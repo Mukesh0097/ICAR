@@ -1,0 +1,17 @@
+{
+ "id": "it03-backup-recovery-and-distributed-databases",
+ "explanation": "## Recovery\n**Write-ahead logging:** the log record reaches stable storage before the data page. After a crash, **redo** committed work and **undo** uncommitted work. A **checkpoint** limits how far back recovery must look.\n\n## Backups\n| Type | Copies | Restore needs |\n|---|---|---|\n| Full | Everything | That backup |\n| Differential | Changes since last full | Full + latest differential |\n| Incremental | Changes since last backup | Full + every incremental |\n\n**RPO** is tolerable data loss; **RTO** is tolerable downtime.\n\n## Distributed databases\nFragmentation (horizontal: rows, vertical: columns), replication, two-phase commit.",
+ "revisionNote": "- WAL: log first\n- Deferred update needs no undo\n- Vertical fragments keep the key in each fragment\n- Shadow paging recovers without a log in simple cases",
+ "probableTypes": [
+  {
+   "type": "Restore set",
+   "example": "What is needed to restore with differential backups?",
+   "why": "Practical and unambiguous."
+  },
+  {
+   "type": "Fragmentation type",
+   "example": "Splitting by rows is which fragmentation?",
+   "why": "Recall."
+  }
+ ]
+}

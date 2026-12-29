@@ -1,0 +1,17 @@
+{
+ "id": "it10-model-evaluation",
+ "explanation": "## Confusion matrix\n| | Predicted positive | Predicted negative |\n|---|---|---|\n| Actual positive | TP | FN |\n| Actual negative | FP | TN |\n\nAccuracy = (TP+TN)/all. Precision = TP/(TP+FP). Recall = TP/(TP+FN). F1 = 2PR/(P+R). Regression uses MAE, MSE, RMSE, R².\n\n## Generalisation\n**Overfitting**: good on training, poor on new data. **Underfitting**: poor on both. Use train/validation/test splits and k-fold cross-validation.",
+ "revisionNote": "- Accuracy misleads on imbalanced classes\n- Recall matters when misses are costly\n- Regularisation and more data reduce overfitting",
+ "probableTypes": [
+  {
+   "type": "Metric calculation",
+   "example": "Precision from TP and FP.",
+   "why": "Numerical."
+  },
+  {
+   "type": "Fit diagnosis",
+   "example": "99% train, 60% test.",
+   "why": "Scenario."
+  }
+ ]
+}

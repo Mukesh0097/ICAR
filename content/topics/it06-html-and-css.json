@@ -1,0 +1,17 @@
+{
+ "id": "it06-html-and-css",
+ "explanation": "## HTML\nStructure and meaning. Semantic elements: header, nav, main, article, section, footer. `<a href>`, `<img src alt>`, `<form method action>`. Block elements start a new line; inline ones flow.\n\n## CSS\nSpecificity: inline > ID > class, attribute, pseudo-class > element. Later rules win ties.\n\nBox model, inside out: content, padding, border, margin. `box-sizing: border-box` makes width include padding and border.\n\nLayout: Flexbox (one dimension), Grid (two). Responsive design uses media queries.",
+ "revisionNote": "- alt text serves screen readers\n- GET puts data in the URL; POST in the body\n- position: absolute is relative to the nearest positioned ancestor",
+ "probableTypes": [
+  {
+   "type": "Box model width",
+   "example": "Total width with padding and border.",
+   "why": "Numerical."
+  },
+  {
+   "type": "Specificity",
+   "example": "Which selector wins?",
+   "why": "Recall."
+  }
+ ]
+}

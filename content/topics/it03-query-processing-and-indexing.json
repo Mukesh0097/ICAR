@@ -1,0 +1,17 @@
+{
+ "id": "it03-query-processing-and-indexing",
+ "explanation": "## Processing\nParse, translate to algebra, **optimise** (heuristic and cost based), execute. A key heuristic: apply selections and projections early.\n\nJoins: nested loop, sort-merge, hash.\n\n## Indexes\n| Index | Built on |\n|---|---|\n| Primary | Ordering key of a sorted file (sparse) |\n| Clustering | Ordering non-key field |\n| Secondary | Non-ordering field (dense) |\n\n**B+ tree:** records only in leaves, leaves linked, good for ranges. **Hash index:** good for equality, poor for ranges.",
+ "revisionNote": "- Only one clustering order per table\n- B+ tree search cost grows with log of the number of keys\n- Indexes speed reads and slow writes\n- Push selection down before joins",
+ "probableTypes": [
+  {
+   "type": "Index choice",
+   "example": "Best index for range queries?",
+   "why": "Recall with a reason."
+  },
+  {
+   "type": "Optimisation rule",
+   "example": "Which should be applied first?",
+   "why": "Heuristics."
+  }
+ ]
+}

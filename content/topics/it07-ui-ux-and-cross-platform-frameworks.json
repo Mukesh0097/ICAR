@@ -1,0 +1,17 @@
+{
+ "id": "it07-ui-ux-and-cross-platform-frameworks",
+ "explanation": "## UI and UX\n**UI** is what users see and touch; **UX** is the whole experience. Principles: consistency, feedback, visibility of system status, error prevention, accessibility. Android uses Material Design; Apple uses its Human Interface Guidelines. `dp` and `sp` are density-independent units; `sp` also follows the font size setting.\n\n## Approaches\n| Framework | Language | Rendering |\n|---|---|---|\n| Flutter | Dart | Draws its own widgets |\n| React Native | JavaScript, TypeScript | Native components |\n| .NET MAUI | C# | Native controls |\n| Ionic | Web technologies | WebView |",
+ "revisionNote": "- Flutter = Dart, widgets\n- React Native = native components driven by JS\n- Use sp for text, dp for layout\n- Hybrid apps run web code in a WebView",
+ "probableTypes": [
+  {
+   "type": "Framework to language",
+   "example": "Flutter uses which language?",
+   "why": "Very common."
+  },
+  {
+   "type": "Units",
+   "example": "Which unit for text size?",
+   "why": "Recall."
+  }
+ ]
+}

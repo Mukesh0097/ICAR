@@ -1,0 +1,17 @@
+{
+ "id": "it07-languages-tools-apis-and-databases",
+ "explanation": "## Languages and tools\nKotlin (preferred for Android), Java, Swift. Gradle builds Android apps; **ADB** talks to devices; emulators and simulators test without hardware.\n\n## APIs\n**REST** uses HTTP verbs on resources: GET (read), POST (create), PUT (replace), PATCH (partial update), DELETE. JSON is the usual format. **SOAP** is an XML protocol. **GraphQL** lets the client name the fields.\n\n## Storage\nSQLite (embedded, relational), Room (Android layer over SQLite), Core Data (Apple), SharedPreferences or DataStore for small key-value data, Firebase for cloud data.",
+ "revisionNote": "- GET, PUT, DELETE are idempotent; POST is not\n- 201 Created, 401 unauthorised, 403 forbidden\n- SQLite needs no server",
+ "probableTypes": [
+  {
+   "type": "HTTP methods",
+   "example": "Which method is not idempotent?",
+   "why": "Common."
+  },
+  {
+   "type": "Storage choice",
+   "example": "Where to keep a theme setting?",
+   "why": "Practical."
+  }
+ ]
+}

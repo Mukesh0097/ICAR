@@ -1,0 +1,562 @@
+[
+ {
+  "id": "it04-requirements-and-process-models-b1",
+  "topicId": "it04-requirements-and-process-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which process model is explicitly risk driven?",
+  "options": [
+   "Waterfall",
+   "Spiral",
+   "V-model",
+   "Big bang"
+  ],
+  "answer": 1,
+  "explanation": "Each loop begins by assessing risks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-requirements-and-process-models-b2",
+  "topicId": "it04-requirements-and-process-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Pages must load within 2 seconds\" is a",
+  "options": [
+   "non-functional requirement",
+   "functional requirement",
+   "domain model",
+   "test case"
+  ],
+  "answer": 0,
+  "explanation": "It states a quality, not a function.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-requirements-and-process-models-b3",
+  "topicId": "it04-requirements-and-process-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "When users cannot state requirements clearly, the best fit is",
+  "options": [
+   "strict waterfall",
+   "big bang release",
+   "formal methods only",
+   "prototyping"
+  ],
+  "answer": 3,
+  "explanation": "A working mock-up draws out feedback.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-requirements-and-process-models-t1",
+  "topicId": "it04-requirements-and-process-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The document that records software requirements is the",
+  "options": [
+   "DFD",
+   "ERD",
+   "Gantt chart",
+   "SRS"
+  ],
+  "answer": 3,
+  "explanation": "Software requirements specification.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-requirements-and-process-models-t2",
+  "topicId": "it04-requirements-and-process-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Good module design aims for",
+  "options": [
+   "low cohesion and high coupling",
+   "high cohesion and high coupling",
+   "high cohesion and low coupling",
+   "low cohesion and low coupling"
+  ],
+  "answer": 2,
+  "explanation": "Modules stay focused and independent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-requirements-and-process-models-t3",
+  "topicId": "it04-requirements-and-process-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In Scrum, the product backlog is ordered by the",
+  "options": [
+   "Scrum Master",
+   "Product Owner",
+   "tester",
+   "project sponsor's auditor"
+  ],
+  "answer": 1,
+  "explanation": "The Product Owner is accountable for it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-requirements-and-process-models-s1",
+  "topicId": "it04-requirements-and-process-models",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The model that pairs each development phase with a testing phase is the",
+  "options": [
+   "V-model",
+   "spiral model",
+   "prototype model",
+   "Kanban"
+  ],
+  "answer": 0,
+  "explanation": "Its two arms form a V.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-metrics-and-software-quality-b1",
+  "topicId": "it04-metrics-and-software-quality",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A connected flow graph has 11 edges and 9 nodes. Its cyclomatic complexity is",
+  "options": [
+   "4",
+   "2",
+   "20",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "11 - 9 + 2 = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-metrics-and-software-quality-b2",
+  "topicId": "it04-metrics-and-software-quality",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In CMMI, maturity level 3 is called",
+  "options": [
+   "Managed",
+   "Optimizing",
+   "Initial",
+   "Defined"
+  ],
+  "answer": 3,
+  "explanation": "Processes are standard across the organisation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-metrics-and-software-quality-b3",
+  "topicId": "it04-metrics-and-software-quality",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A system has MTBF 98 hours and MTTR 2 hours. Its availability is",
+  "options": [
+   "96%",
+   "99%",
+   "98%",
+   "49%"
+  ],
+  "answer": 2,
+  "explanation": "98 / 100 = 0.98.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-metrics-and-software-quality-t1",
+  "topicId": "it04-metrics-and-software-quality",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A measure of size that does not depend on programming language is",
+  "options": [
+   "lines of code",
+   "function points",
+   "number of source files",
+   "compile time"
+  ],
+  "answer": 1,
+  "explanation": "It counts delivered functionality.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-metrics-and-software-quality-t2",
+  "topicId": "it04-metrics-and-software-quality",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A project has 30 defects in 15 KLOC. Defect density per KLOC is",
+  "options": [
+   "0.5",
+   "2",
+   "15",
+   "45"
+  ],
+  "answer": 1,
+  "explanation": "30 / 15 = 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-metrics-and-software-quality-t3",
+  "topicId": "it04-metrics-and-software-quality",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Activities that prevent defects by improving the process belong to",
+  "options": [
+   "quality assurance",
+   "quality control",
+   "debugging",
+   "regression testing"
+  ],
+  "answer": 0,
+  "explanation": "Assurance is about the process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-metrics-and-software-quality-s1",
+  "topicId": "it04-metrics-and-software-quality",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A single function has three if statements and one while loop, each with a simple condition. V(G) is",
+  "options": [
+   "4",
+   "3",
+   "8",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Four decisions plus one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-testing-and-maintenance-b1",
+  "topicId": "it04-testing-and-maintenance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Top-down integration testing requires",
+  "options": [
+   "drivers",
+   "beta users",
+   "stubs",
+   "mutation tools only"
+  ],
+  "answer": 2,
+  "explanation": "Lower modules not yet ready are stubbed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-testing-and-maintenance-b2",
+  "topicId": "it04-testing-and-maintenance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Modifying software to run on a new operating system is",
+  "options": [
+   "corrective maintenance",
+   "perfective maintenance",
+   "adaptive maintenance",
+   "preventive maintenance"
+  ],
+  "answer": 2,
+  "explanation": "The environment changed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-testing-and-maintenance-b3",
+  "topicId": "it04-testing-and-maintenance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A field accepts 1 to 100. Which set is chosen by boundary value analysis?",
+  "options": [
+   "25, 50, 75",
+   "0, 1, 100, 101",
+   "10, 20, 30",
+   "-50, 500"
+  ],
+  "answer": 1,
+  "explanation": "Values at and just outside the limits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-testing-and-maintenance-t1",
+  "topicId": "it04-testing-and-maintenance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Testing done by real users in their own environment before release is",
+  "options": [
+   "beta testing",
+   "alpha testing",
+   "unit testing",
+   "smoke testing"
+  ],
+  "answer": 0,
+  "explanation": "Alpha happens at the developer's site.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-testing-and-maintenance-t2",
+  "topicId": "it04-testing-and-maintenance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Re-running tests after a change to find new faults is",
+  "options": [
+   "stress testing",
+   "usability testing",
+   "recovery testing",
+   "regression testing"
+  ],
+  "answer": 3,
+  "explanation": "It guards existing behaviour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-testing-and-maintenance-t3",
+  "topicId": "it04-testing-and-maintenance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which statement is true?",
+  "options": [
+   "Full statement coverage implies full branch coverage",
+   "Both always imply full path coverage",
+   "Black box testing measures branch coverage",
+   "Full branch coverage implies full statement coverage"
+  ],
+  "answer": 3,
+  "explanation": "Taking every branch reaches every statement.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-testing-and-maintenance-s1",
+  "topicId": "it04-testing-and-maintenance",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Validation answers which question?",
+  "options": [
+   "Are we building the product right?",
+   "How fast is the compiler?",
+   "Are we building the right product?",
+   "Who wrote the module?"
+  ],
+  "answer": 2,
+  "explanation": "Validation checks user needs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-project-planning-gantt-pert-cpm-and-case-b1",
+  "topicId": "it04-project-planning-gantt-pert-cpm-and-case",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With optimistic 2, most likely 5 and pessimistic 14 days, the PERT expected time is",
+  "options": [
+   "5 days",
+   "6 days",
+   "7 days",
+   "21 days"
+  ],
+  "answer": 1,
+  "explanation": "(2 + 20 + 14) / 6 = 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-project-planning-gantt-pert-cpm-and-case-b2",
+  "topicId": "it04-project-planning-gantt-pert-cpm-and-case",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The critical path of a project network is the",
+  "options": [
+   "longest path",
+   "shortest path",
+   "path with most resources",
+   "path with most slack"
+  ],
+  "answer": 0,
+  "explanation": "Any delay on it delays the project.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-project-planning-gantt-pert-cpm-and-case-b3",
+  "topicId": "it04-project-planning-gantt-pert-cpm-and-case",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An activity has earliest start 4 and latest start 9. Its slack is",
+  "options": [
+   "5",
+   "4",
+   "9",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "9 - 4 = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-project-planning-gantt-pert-cpm-and-case-t1",
+  "topicId": "it04-project-planning-gantt-pert-cpm-and-case",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For a PERT activity with optimistic 4 and pessimistic 16, the variance is",
+  "options": [
+   "2",
+   "12",
+   "36",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "((16 - 4)/6) squared = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-project-planning-gantt-pert-cpm-and-case-t2",
+  "topicId": "it04-project-planning-gantt-pert-cpm-and-case",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A chart that shows tasks as horizontal bars against time is a",
+  "options": [
+   "pie chart",
+   "data flow diagram",
+   "Gantt chart",
+   "class diagram"
+  ],
+  "answer": 2,
+  "explanation": "Bar length shows duration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-project-planning-gantt-pert-cpm-and-case-t3",
+  "topicId": "it04-project-planning-gantt-pert-cpm-and-case",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Tools that support requirements analysis and design are called",
+  "options": [
+   "lower CASE",
+   "upper CASE",
+   "compilers",
+   "profilers"
+  ],
+  "answer": 1,
+  "explanation": "They cover the early phases.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it04-project-planning-gantt-pert-cpm-and-case-s1",
+  "topicId": "it04-project-planning-gantt-pert-cpm-and-case",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which COCOMO mode applies to tightly constrained, complex systems?",
+  "options": [
+   "Organic",
+   "Embedded",
+   "Semi-detached",
+   "Basic agile"
+  ],
+  "answer": 1,
+  "explanation": "It has the largest exponent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

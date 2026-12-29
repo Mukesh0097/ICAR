@@ -1,0 +1,17 @@
+{
+ "id": "it04-project-planning-gantt-pert-cpm-and-case",
+ "explanation": "## Scheduling\nA **Gantt chart** shows activities as bars on a time line. **CPM** uses single deterministic durations. **PERT** uses three estimates: expected time t = (o + 4m + p)/6, variance ((p − o)/6)².\n\nThe **critical path** is the longest path; its activities have zero slack and it fixes the project duration.\n\n## Estimation\nBasic COCOMO: effort = a(KLOC)^b person-months. Organic a=2.4, b=1.05; semi-detached 3.0, 1.12; embedded 3.6, 1.20.\n\n## CASE\nUpper CASE supports analysis and design; lower CASE supports coding, testing and maintenance.",
+ "revisionNote": "- Slack = LS − ES = LF − EF\n- Critical path = longest path\n- PERT: (o + 4m + p)/6\n- Crash critical activities first to shorten a project",
+ "probableTypes": [
+  {
+   "type": "PERT estimate",
+   "example": "o=2, m=5, p=14. Expected time?",
+   "why": "Numerical."
+  },
+  {
+   "type": "Critical path",
+   "example": "Which activities have zero slack?",
+   "why": "Concept."
+  }
+ ]
+}

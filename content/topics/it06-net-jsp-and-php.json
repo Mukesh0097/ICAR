@@ -1,0 +1,17 @@
+{
+ "id": "it06-net-jsp-and-php",
+ "explanation": "## Server-side technologies\n| Technology | Language | Runs on |\n|---|---|---|\n| ASP.NET Core | C# | .NET runtime (CLR) |\n| JSP | Java | Servlet container such as Tomcat |\n| PHP | PHP | PHP interpreter with a web server |\n\n.NET compiles to **IL**, which the CLR compiles just in time. A JSP page is translated into a **servlet**. JSP tags: `<% %>` scriptlet, `<%= %>` expression, `<%! %>` declaration.\n\nPHP variables start with `$`; `.` concatenates; `$_GET`, `$_POST`, `$_SESSION` are superglobals. Use prepared statements against SQL injection.",
+ "revisionNote": "- JSP → servlet → bytecode\n- CLR provides garbage collection and type safety\n- Sessions are stored server side; cookies client side",
+ "probableTypes": [
+  {
+   "type": "JSP life cycle",
+   "example": "A JSP is converted to what?",
+   "why": "Recall."
+  },
+  {
+   "type": "PHP syntax",
+   "example": "Which operator joins strings?",
+   "why": "Recall."
+  }
+ ]
+}

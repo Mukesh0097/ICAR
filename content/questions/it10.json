@@ -1,0 +1,842 @@
+[
+ {
+  "id": "it10-ai-concepts-ethics-and-challenges-b1",
+  "topicId": "it10-ai-concepts-ethics-and-challenges",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An agent that learns by receiving rewards and penalties uses",
+  "options": [
+   "supervised learning",
+   "clustering",
+   "rule induction from labels",
+   "reinforcement learning"
+  ],
+  "answer": 3,
+  "explanation": "It improves through interaction.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-ai-concepts-ethics-and-challenges-b2",
+  "topicId": "it10-ai-concepts-ethics-and-challenges",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which relationship is correct?",
+  "options": [
+   "Machine learning is a subset of deep learning",
+   "AI is a subset of deep learning",
+   "Deep learning is a subset of machine learning",
+   "Deep learning is unrelated to AI"
+  ],
+  "answer": 2,
+  "explanation": "And machine learning is a subset of AI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-ai-concepts-ethics-and-challenges-b3",
+  "topicId": "it10-ai-concepts-ethics-and-challenges",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A model that treats a group unfairly most often inherits this from",
+  "options": [
+   "the monitor resolution",
+   "its training data",
+   "the programming font",
+   "the network cable"
+  ],
+  "answer": 1,
+  "explanation": "Historical skew is learned.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-ai-concepts-ethics-and-challenges-t1",
+  "topicId": "it10-ai-concepts-ethics-and-challenges",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The test of whether a machine's conversation can be told apart from a human's was proposed by",
+  "options": [
+   "John von Neumann",
+   "Alan Turing",
+   "E. F. Codd",
+   "Tim Berners-Lee"
+  ],
+  "answer": 1,
+  "explanation": "The imitation game of 1950.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-ai-concepts-ethics-and-challenges-t2",
+  "topicId": "it10-ai-concepts-ethics-and-challenges",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Being able to say why a model reached a decision is",
+  "options": [
+   "explainability",
+   "scalability",
+   "tokenisation",
+   "quantisation"
+  ],
+  "answer": 0,
+  "explanation": "It supports accountability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-ai-concepts-ethics-and-challenges-t3",
+  "topicId": "it10-ai-concepts-ethics-and-challenges",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's Digital Personal Data Protection Act was enacted in",
+  "options": [
+   "2000",
+   "2008",
+   "2011",
+   "2023"
+  ],
+  "answer": 3,
+  "explanation": "The IT Act dates from 2000 and was amended in 2008.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-ai-concepts-ethics-and-challenges-s1",
+  "topicId": "it10-ai-concepts-ethics-and-challenges",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is an example of unsupervised learning?",
+  "options": [
+   "Predicting price from labelled sales",
+   "Spam filtering from labelled mail",
+   "Grouping customers without labels",
+   "Learning chess from rewards"
+  ],
+  "answer": 2,
+  "explanation": "No target labels are given.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-regression-classification-clustering-and-ensembles-b1",
+  "topicId": "it10-regression-classification-clustering-and-ensembles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a clustering algorithm?",
+  "options": [
+   "k-nearest neighbours",
+   "Logistic regression",
+   "k-means",
+   "Naive Bayes"
+  ],
+  "answer": 2,
+  "explanation": "The others are supervised.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-regression-classification-clustering-and-ensembles-b2",
+  "topicId": "it10-regression-classification-clustering-and-ensembles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Logistic regression is mainly used for",
+  "options": [
+   "clustering",
+   "classification",
+   "sorting",
+   "compression"
+  ],
+  "answer": 1,
+  "explanation": "It outputs class probabilities.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-regression-classification-clustering-and-ensembles-b3",
+  "topicId": "it10-regression-classification-clustering-and-ensembles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Random forest is an example of",
+  "options": [
+   "bagging",
+   "boosting",
+   "clustering",
+   "reinforcement learning"
+  ],
+  "answer": 0,
+  "explanation": "Trees are trained on bootstrap samples.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-regression-classification-clustering-and-ensembles-t1",
+  "topicId": "it10-regression-classification-clustering-and-ensembles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which ensemble method trains models one after another to correct earlier errors?",
+  "options": [
+   "Bagging",
+   "Random forest",
+   "Majority voting of independent models",
+   "Boosting"
+  ],
+  "answer": 3,
+  "explanation": "Each learner focuses on mistakes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-regression-classification-clustering-and-ensembles-t2",
+  "topicId": "it10-regression-classification-clustering-and-ensembles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Predicting tomorrow's temperature is a",
+  "options": [
+   "classification task",
+   "clustering task",
+   "association task",
+   "regression task"
+  ],
+  "answer": 3,
+  "explanation": "The output is a number.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-regression-classification-clustering-and-ensembles-t3",
+  "topicId": "it10-regression-classification-clustering-and-ensembles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which algorithm can find arbitrarily shaped clusters and mark noise points?",
+  "options": [
+   "k-means",
+   "Linear regression",
+   "DBSCAN",
+   "Apriori"
+  ],
+  "answer": 2,
+  "explanation": "It is density based.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-regression-classification-clustering-and-ensembles-s1",
+  "topicId": "it10-regression-classification-clustering-and-ensembles",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Naive Bayes assumes that features are",
+  "options": [
+   "perfectly correlated",
+   "conditionally independent given the class",
+   "all categorical",
+   "unlabelled"
+  ],
+  "answer": 1,
+  "explanation": "That is the naive assumption.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-model-evaluation-b1",
+  "topicId": "it10-model-evaluation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With TP = 40, FP = 10, FN = 20 and TN = 30, precision is",
+  "options": [
+   "0.80",
+   "0.67",
+   "0.70",
+   "0.75"
+  ],
+  "answer": 0,
+  "explanation": "40 / 50.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-model-evaluation-b2",
+  "topicId": "it10-model-evaluation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With TP = 40, FP = 10, FN = 20 and TN = 30, accuracy is",
+  "options": [
+   "0.70",
+   "0.80",
+   "0.67",
+   "0.60"
+  ],
+  "answer": 0,
+  "explanation": "(40 + 30) / 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-model-evaluation-b3",
+  "topicId": "it10-model-evaluation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A model with 99% training accuracy and 60% test accuracy is",
+  "options": [
+   "underfitting",
+   "well generalised",
+   "untrained",
+   "overfitting"
+  ],
+  "answer": 3,
+  "explanation": "It memorised the training data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-model-evaluation-t1",
+  "topicId": "it10-model-evaluation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With precision 0.5 and recall 1.0, the F1 score is about",
+  "options": [
+   "0.75",
+   "0.50",
+   "0.67",
+   "1.50"
+  ],
+  "answer": 2,
+  "explanation": "2 x 0.5 / 1.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-model-evaluation-t2",
+  "topicId": "it10-model-evaluation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Recall is defined as",
+  "options": [
+   "TP / (TP + FP)",
+   "TP / (TP + FN)",
+   "TN / (TN + FP)",
+   "TP / all cases"
+  ],
+  "answer": 1,
+  "explanation": "It is the share of actual positives found.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-model-evaluation-t3",
+  "topicId": "it10-model-evaluation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In k-fold cross-validation each fold is used for testing",
+  "options": [
+   "k times",
+   "exactly once",
+   "never",
+   "only if accuracy is low"
+  ],
+  "answer": 1,
+  "explanation": "The other folds train the model.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-model-evaluation-s1",
+  "topicId": "it10-model-evaluation",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which metric is used for regression?",
+  "options": [
+   "RMSE",
+   "F1 score",
+   "Precision",
+   "Recall"
+  ],
+  "answer": 0,
+  "explanation": "It measures the size of numeric errors.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-deep-learning-and-transformers-b1",
+  "topicId": "it10-deep-learning-and-transformers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The key mechanism of the Transformer is",
+  "options": [
+   "convolution pooling",
+   "recurrence through time",
+   "decision splitting",
+   "self-attention"
+  ],
+  "answer": 3,
+  "explanation": "Each token attends to the others.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-deep-learning-and-transformers-b2",
+  "topicId": "it10-deep-learning-and-transformers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which network type is most associated with image recognition?",
+  "options": [
+   "RNN",
+   "k-means",
+   "CNN",
+   "Apriori"
+  ],
+  "answer": 2,
+  "explanation": "Convolutions detect local patterns.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-deep-learning-and-transformers-b3",
+  "topicId": "it10-deep-learning-and-transformers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which activation turns a vector of scores into probabilities that sum to 1?",
+  "options": [
+   "ReLU",
+   "tanh",
+   "Softmax",
+   "Step"
+  ],
+  "answer": 2,
+  "explanation": "Used in multi-class outputs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-deep-learning-and-transformers-t1",
+  "topicId": "it10-deep-learning-and-transformers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Neural network weight gradients are computed by",
+  "options": [
+   "forward chaining",
+   "backpropagation",
+   "pruning search",
+   "hashing"
+  ],
+  "answer": 1,
+  "explanation": "It applies the chain rule backwards.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-deep-learning-and-transformers-t2",
+  "topicId": "it10-deep-learning-and-transformers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A GAN consists of a generator and a",
+  "options": [
+   "discriminator",
+   "compiler",
+   "scheduler",
+   "tokenizer only"
+  ],
+  "answer": 0,
+  "explanation": "The two are trained against each other.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-deep-learning-and-transformers-t3",
+  "topicId": "it10-deep-learning-and-transformers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Because attention has no built-in word order, Transformers add",
+  "options": [
+   "max pooling",
+   "a forget gate",
+   "dropout only",
+   "positional encoding"
+  ],
+  "answer": 3,
+  "explanation": "It marks each token's position.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-deep-learning-and-transformers-s1",
+  "topicId": "it10-deep-learning-and-transformers",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ReLU activation outputs",
+  "options": [
+   "1 / (1 + e^-x)",
+   "x squared",
+   "the sign of x only",
+   "max(0, x)"
+  ],
+  "answer": 3,
+  "explanation": "Negative inputs become zero.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-frameworks-image-processing-and-tools-b1",
+  "topicId": "it10-frameworks-image-processing-and-tools",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which library is mainly used for computer vision?",
+  "options": [
+   "pandas",
+   "Matplotlib",
+   "OpenCV",
+   "Flask"
+  ],
+  "answer": 2,
+  "explanation": "It provides image and video operations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-frameworks-image-processing-and-tools-b2",
+  "topicId": "it10-frameworks-image-processing-and-tools",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An uncompressed 1024 x 1024 image with 8-bit RGB channels occupies",
+  "options": [
+   "1 MB",
+   "3 MB",
+   "8 MB",
+   "24 MB"
+  ],
+  "answer": 1,
+  "explanation": "Three bytes per pixel.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-frameworks-image-processing-and-tools-b3",
+  "topicId": "it10-frameworks-image-processing-and-tools",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Salt-and-pepper noise is best removed by a",
+  "options": [
+   "median filter",
+   "Sobel operator",
+   "histogram plot",
+   "Canny detector"
+  ],
+  "answer": 0,
+  "explanation": "Extreme values are discarded by the median.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-frameworks-image-processing-and-tools-t1",
+  "topicId": "it10-frameworks-image-processing-and-tools",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An 8-bit grayscale pixel can take how many values?",
+  "options": [
+   "256",
+   "8",
+   "128",
+   "1024"
+  ],
+  "answer": 0,
+  "explanation": "2^8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-frameworks-image-processing-and-tools-t2",
+  "topicId": "it10-frameworks-image-processing-and-tools",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Canny is an algorithm for",
+  "options": [
+   "compression",
+   "clustering text",
+   "speech synthesis",
+   "edge detection"
+  ],
+  "answer": 3,
+  "explanation": "It finds thin, connected edges.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-frameworks-image-processing-and-tools-t3",
+  "topicId": "it10-frameworks-image-processing-and-tools",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which Python library provides data frames?",
+  "options": [
+   "NumPy",
+   "Matplotlib",
+   "pandas",
+   "OpenCV"
+  ],
+  "answer": 2,
+  "explanation": "NumPy provides arrays.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-frameworks-image-processing-and-tools-s1",
+  "topicId": "it10-frameworks-image-processing-and-tools",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a library for classical machine learning in Python?",
+  "options": [
+   "Gradle",
+   "scikit-learn",
+   "Bootstrap",
+   "JUnit"
+  ],
+  "answer": 1,
+  "explanation": "It offers regression, trees, clustering and more.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-generative-ai-llms-and-agents-b1",
+  "topicId": "it10-generative-ai-llms-and-agents",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An LLM producing confident but false information is called",
+  "options": [
+   "overclocking",
+   "hallucination",
+   "tokenisation",
+   "normalisation"
+  ],
+  "answer": 1,
+  "explanation": "Output should be verified.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-generative-ai-llms-and-agents-b2",
+  "topicId": "it10-generative-ai-llms-and-agents",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To let a model answer from an organisation's latest documents without retraining it, use",
+  "options": [
+   "retrieval-augmented generation",
+   "a higher temperature",
+   "a smaller context window",
+   "image augmentation"
+  ],
+  "answer": 0,
+  "explanation": "Relevant passages are retrieved into the prompt.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-generative-ai-llms-and-agents-b3",
+  "topicId": "it10-generative-ai-llms-and-agents",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Lowering the temperature of a language model makes its output",
+  "options": [
+   "more random",
+   "longer in every case",
+   "factually guaranteed",
+   "more predictable"
+  ],
+  "answer": 3,
+  "explanation": "Likely tokens are favoured more strongly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-generative-ai-llms-and-agents-t1",
+  "topicId": "it10-generative-ai-llms-and-agents",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum amount of text a model can consider at once is its",
+  "options": [
+   "learning rate",
+   "batch norm",
+   "context window",
+   "epoch"
+  ],
+  "answer": 2,
+  "explanation": "It is measured in tokens.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-generative-ai-llms-and-agents-t2",
+  "topicId": "it10-generative-ai-llms-and-agents",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A system in which a model plans, calls tools and acts on the results is",
+  "options": [
+   "a compiler",
+   "a confusion matrix",
+   "an AI agent",
+   "a firewall"
+  ],
+  "answer": 2,
+  "explanation": "It works in a loop toward a goal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-generative-ai-llms-and-agents-t3",
+  "topicId": "it10-generative-ai-llms-and-agents",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hidden instructions in a web page that hijack a model reading it are",
+  "options": [
+   "SQL sharding",
+   "prompt injection",
+   "overfitting",
+   "buffer pooling"
+  ],
+  "answer": 1,
+  "explanation": "Untrusted content must be treated as data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it10-generative-ai-llms-and-agents-s1",
+  "topicId": "it10-generative-ai-llms-and-agents",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit of text that a language model processes is a",
+  "options": [
+   "token",
+   "pixel",
+   "packet",
+   "tuple"
+  ],
+  "answer": 0,
+  "explanation": "A token may be a word or part of one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

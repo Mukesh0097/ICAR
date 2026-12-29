@@ -1,0 +1,422 @@
+[
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-b1",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "MongoDB is which kind of database?",
+  "options": [
+   "Key-value only",
+   "Graph",
+   "Relational",
+   "Document"
+  ],
+  "answer": 3,
+  "explanation": "It stores JSON-like documents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-b2",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a graph database?",
+  "options": [
+   "Redis",
+   "Cassandra",
+   "Neo4j",
+   "MySQL"
+  ],
+  "answer": 2,
+  "explanation": "It stores nodes and relationships.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-b3",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two entities with a many-to-many relationship usually map to how many tables?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "One per entity and one for the relationship.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-t1",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a one-to-many relationship the foreign key is placed on the",
+  "options": [
+   "many side",
+   "one side",
+   "both sides always",
+   "neither side"
+  ],
+  "answer": 0,
+  "explanation": "Each row on that side refers to one parent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-t2",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In an ER diagram a relationship is drawn as a",
+  "options": [
+   "diamond",
+   "rectangle",
+   "ellipse",
+   "triangle"
+  ],
+  "answer": 0,
+  "explanation": "Rectangles are entities.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-t3",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The BASE approach accepts",
+  "options": [
+   "immediate consistency always",
+   "no availability",
+   "a single server only",
+   "eventual consistency"
+  ],
+  "answer": 3,
+  "explanation": "Basically available, soft state, eventually consistent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-s1",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Redis is best described as a",
+  "options": [
+   "relational database",
+   "graph database",
+   "key-value store",
+   "spreadsheet"
+  ],
+  "answer": 2,
+  "explanation": "Values are looked up by key, mostly in memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-b1",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The default port of MySQL is",
+  "options": [
+   "5432",
+   "3306",
+   "1433",
+   "1521"
+  ],
+  "answer": 1,
+  "explanation": "5432 is PostgreSQL.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-b2",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which command shows how a query will be executed?",
+  "options": [
+   "DESCRIBE USER",
+   "EXPLAIN",
+   "COMMIT",
+   "VACUUM FULL ONLY"
+  ],
+  "answer": 1,
+  "explanation": "It prints the plan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-b3",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Increasing the database buffer cache mainly reduces",
+  "options": [
+   "physical disk reads",
+   "network latency",
+   "SQL syntax errors",
+   "the number of tables"
+  ],
+  "answer": 0,
+  "explanation": "More pages are found in memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-t1",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The default port of PostgreSQL is",
+  "options": [
+   "3306",
+   "27017",
+   "1433",
+   "5432"
+  ],
+  "answer": 3,
+  "explanation": "27017 is MongoDB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-t2",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Connection pooling improves performance by",
+  "options": [
+   "disabling transactions",
+   "dropping indexes",
+   "reusing open connections",
+   "duplicating tables"
+  ],
+  "answer": 2,
+  "explanation": "Opening a connection is costly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-t3",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With an ordinary index on name, which condition is likely to prevent its use?",
+  "options": [
+   "WHERE name = 'Ram'",
+   "WHERE name LIKE 'Ra%'",
+   "WHERE UPPER(name) = 'RAM'",
+   "WHERE name > 'M'"
+  ],
+  "answer": 2,
+  "explanation": "The function hides the indexed value.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-s1",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The default port of Microsoft SQL Server is",
+  "options": [
+   "1521",
+   "1433",
+   "3306",
+   "8080"
+  ],
+  "answer": 1,
+  "explanation": "1521 is the Oracle listener.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-b1",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A backup taken while the database stays online is a",
+  "options": [
+   "hot backup",
+   "cold backup",
+   "frozen backup",
+   "shadow page"
+  ],
+  "answer": 0,
+  "explanation": "Users can keep working.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-b2",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To recover to the moment just before an accidental delete you need",
+  "options": [
+   "only an index rebuild",
+   "only yesterday's schema",
+   "a larger buffer cache",
+   "a base backup and the transaction logs"
+  ],
+  "answer": 3,
+  "explanation": "Logs are replayed up to the chosen time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-b3",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which utility takes a logical backup of a PostgreSQL database?",
+  "options": [
+   "mysqldump",
+   "rman",
+   "bcp only",
+   "pg_dump"
+  ],
+  "answer": 3,
+  "explanation": "mysqldump is for MySQL.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-t1",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Granting privileges to a named group that users are then assigned is",
+  "options": [
+   "discretionary deletion",
+   "sharding",
+   "role-based access control",
+   "denormalisation"
+  ],
+  "answer": 2,
+  "explanation": "Administration happens on the role.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-t2",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The delay between a primary and its copy is called",
+  "options": [
+   "seek time",
+   "replication lag",
+   "deadlock",
+   "checkpoint"
+  ],
+  "answer": 1,
+  "explanation": "Monitoring it protects failover.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-t3",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Protecting data stored on disk with encryption is encryption",
+  "options": [
+   "at rest",
+   "in transit",
+   "in use only",
+   "by obscurity"
+  ],
+  "answer": 0,
+  "explanation": "TLS covers data in transit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-s1",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The best way to confirm a backup is usable is to",
+  "options": [
+   "restore it in a test environment",
+   "check its file name",
+   "compress it again",
+   "delete the older ones"
+  ],
+  "answer": 0,
+  "explanation": "Only a restore proves it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "id": "it08-command-line-and-server-roles",
+ "explanation": "## Linux commands\n| Task | Linux | Windows |\n|---|---|---|\n| List files | ls | dir, Get-ChildItem |\n| Processes | ps, top | tasklist, Get-Process |\n| Network config | ip addr | ipconfig |\n| Search text | grep | findstr, Select-String |\n\n`/etc` holds configuration, `/var/log` logs, `/home` user data.\n\n## Windows Server roles\nAD DS (directory), DNS, DHCP, IIS (web), File and Storage, Hyper-V. A **domain controller** runs AD DS.",
+ "revisionNote": "- Pipe sends output of one command to another\n- > overwrites, >> appends\n- IIS is the Windows web server",
+ "probableTypes": [
+  {
+   "type": "Command purpose",
+   "example": "Which command shows disk usage?",
+   "why": "Recall."
+  },
+  {
+   "type": "Server role",
+   "example": "Which role provides central login?",
+   "why": "Recall."
+  }
+ ]
+}

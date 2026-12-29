@@ -1,0 +1,17 @@
+{
+ "id": "it04-requirements-and-process-models",
+ "explanation": "## Requirements\n**Functional** say what the system does; **non-functional** say how well (speed, security, usability). They are recorded in an SRS.\n\n## Process models\n| Model | Fits |\n|---|---|\n| Waterfall | Stable, well understood requirements |\n| Prototyping | Unclear requirements |\n| Incremental | Early partial delivery |\n| Spiral (Boehm) | Large, high-risk projects |\n| V-model | Each development phase paired with a test level |\n| Agile (Scrum, XP, Kanban) | Changing requirements |\n\nScrum roles: Product Owner, Scrum Master, Developers.",
+ "revisionNote": "- Spiral is risk driven\n- Sprint: fixed length, one month or less\n- SRS should be complete, consistent, unambiguous, verifiable\n- Cohesion high, coupling low",
+ "probableTypes": [
+  {
+   "type": "Model selection",
+   "example": "Which model suits high-risk projects?",
+   "why": "Very common."
+  },
+  {
+   "type": "Requirement type",
+   "example": "Response under 2 seconds is what kind?",
+   "why": "Recall with an example."
+  }
+ ]
+}

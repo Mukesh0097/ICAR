@@ -1,0 +1,17 @@
+{
+ "id": "it10-ai-concepts-ethics-and-challenges",
+ "explanation": "## Terms\nAI ⊃ machine learning ⊃ deep learning. **Narrow** AI does specific tasks; **general** AI is hypothetical.\n\n| Learning | Data |\n|---|---|\n| Supervised | Labelled |\n| Unsupervised | Unlabelled |\n| Reinforcement | Rewards from actions |\n\n## Ethics\nBias, fairness, transparency and explainability, privacy, accountability, safety. India's Digital Personal Data Protection Act, 2023 governs personal data.",
+ "revisionNote": "- Turing test (1950)\n- Bias often comes from training data\n- Explainability: why a model decided",
+ "probableTypes": [
+  {
+   "type": "Learning type",
+   "example": "Game playing with rewards.",
+   "why": "Common."
+  },
+  {
+   "type": "Ethics",
+   "example": "Source of model bias.",
+   "why": "Recall."
+  }
+ ]
+}

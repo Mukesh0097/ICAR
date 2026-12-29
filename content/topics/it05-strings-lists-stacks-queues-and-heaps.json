@@ -1,0 +1,17 @@
+{
+ "id": "it05-strings-lists-stacks-queues-and-heaps",
+ "explanation": "## Structures\n| Structure | Order | Key operations |\n|---|---|---|\n| Stack | LIFO | push, pop O(1) |\n| Queue | FIFO | enqueue, dequeue O(1) |\n| Linked list | Sequential | insert at head O(1), search O(n) |\n| Binary heap | Partial order | insert, delete-top O(log n) |\n\nArray heap, 0-based: children of i are 2i+1 and 2i+2; parent is (i−1)//2. Building a heap bottom up is O(n).\n\nStacks serve recursion and expression evaluation; queues serve scheduling and BFS.",
+ "revisionNote": "- Circular queue full (one slot spare): (rear+1) % n == front\n- Peek at heap top is O(1)\n- Infix to postfix uses a stack",
+ "probableTypes": [
+  {
+   "type": "Postfix evaluation",
+   "example": "Evaluate 2 3 4 * +.",
+   "why": "Numerical."
+  },
+  {
+   "type": "Stack sequence",
+   "example": "Which pop order is impossible?",
+   "why": "Common puzzle."
+  }
+ ]
+}

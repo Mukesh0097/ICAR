@@ -59,8 +59,8 @@ npm run typecheck
 
 ## What is not done yet
 
-- **Study notes:** 4 of 112 topics have sample notes. The rest show "notes pending".
-- **Questions:** 36 practice questions, checked by hand but not by a second person.
+- **Study notes:** 49 of 112 topics (all 47 Mains IT topics and 2 Prelims samples). The other 63 show "notes pending".
+- **Questions:** 351. The first 36 were checked by hand. The 315 Mains IT questions are AI-drafted and self-checked, with no second review.
 - **PYQs:** none. No past papers have been sourced, so no PYQ section or PYQ paper appears.
 - **Mocks:** 0 of 10 Prelims and 0 of 10 Mains full mocks. There are two 4-question sample mocks.
 - **Deployment:** tested locally against MongoDB 8.0, not yet on Vercel or Atlas.

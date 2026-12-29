@@ -1,0 +1,17 @@
+{
+ "id": "it09-security-backup-recovery-and-monitoring",
+ "explanation": "## Security\nRoles with least privilege, encryption at rest and in transit, parameterised queries, auditing.\n\n## Backup\nLogical (SQL dump, e.g. mysqldump, pg_dump) or physical (data files). Cold: database offline. Hot: online. **Point-in-time recovery** = base backup + replay of logs.\n\n## Monitoring\nSlow query log, locks, connections, disk growth, replication lag.",
+ "revisionNote": "- A backup is proven only by a test restore\n- PITR needs logs\n- Roles group privileges",
+ "probableTypes": [
+  {
+   "type": "Backup type",
+   "example": "Backup while the database runs.",
+   "why": "Recall."
+  },
+  {
+   "type": "Recovery method",
+   "example": "How to recover to just before a mistake.",
+   "why": "Scenario."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "it04-testing-and-maintenance",
+ "explanation": "## Levels\nUnit, integration, system, acceptance (alpha at the developer site, beta by users at their own).\n\n## Techniques\n| Black box | White box |\n|---|---|\n| Equivalence partitioning | Statement coverage |\n| Boundary value analysis | Branch coverage |\n| Decision tables | Path testing |\n\nTop-down integration uses **stubs**; bottom-up uses **drivers**. **Regression** testing checks that changes broke nothing.\n\n## Maintenance\nCorrective (fix faults), adaptive (new environment), perfective (improvements), preventive (future-proofing).",
+ "revisionNote": "- Verification: building it right. Validation: building the right thing\n- Stubs replace called modules; drivers replace callers\n- 100% branch coverage implies 100% statement coverage",
+ "probableTypes": [
+  {
+   "type": "Stub or driver",
+   "example": "Which does top-down testing need?",
+   "why": "Classic confusion."
+  },
+  {
+   "type": "Maintenance type",
+   "example": "Porting to a new OS is which type?",
+   "why": "Scenario item."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "it07-platforms-and-app-life-cycle",
+ "explanation": "## Platforms\n| | Android | iOS |\n|---|---|---|\n| Kernel | Linux | XNU (Darwin) |\n| Languages | Kotlin, Java | Swift, Objective-C |\n| IDE | Android Studio | Xcode |\n| Package | APK, AAB | IPA |\n\n## Android\nComponents: **Activity**, **Service**, **BroadcastReceiver**, **ContentProvider**, declared in `AndroidManifest.xml`.\n\nActivity callbacks: onCreate, onStart, onResume, (running), onPause, onStop, onDestroy; onRestart when returning from stopped.\n\niOS states: not running, inactive, active, background, suspended.",
+ "revisionNote": "- onPause is called when focus is lost\n- Intent: message asking a component to act\n- Play Store uploads use AAB for new apps",
+ "probableTypes": [
+  {
+   "type": "Lifecycle order",
+   "example": "Which callback follows onCreate?",
+   "why": "Very common."
+  },
+  {
+   "type": "Component",
+   "example": "Which component runs without a UI?",
+   "why": "Recall."
+  }
+ ]
+}
