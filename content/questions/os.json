@@ -1,0 +1,135 @@
+[
+ {
+  "id": "os-b1",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which algorithm can suffer from the convoy effect?",
+  "options": [
+   "Round robin",
+   "FCFS",
+   "SRTF",
+   "Multilevel feedback queue"
+  ],
+  "answer": 1,
+  "explanation": "Under FCFS a long job holds up all the short ones behind it.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "os-b2",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Processes with bursts 24, 3 and 3 ms arrive at time 0 in that order. The average waiting time under FCFS is",
+  "options": [
+   "3 ms",
+   "10 ms",
+   "17 ms",
+   "27 ms"
+  ],
+  "answer": 2,
+  "explanation": "Waits are 0, 24 and 27. Their average is 17 ms.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "os-b3",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(arrival, burst): P1(0,7), P2(2,4), P3(4,1), P4(5,4). The average waiting time under SRTF is",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Waits are 9, 1, 0 and 2. Their average is 3.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "os-t1",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Starvation in priority scheduling is prevented by",
+  "options": [
+   "Paging",
+   "Ageing",
+   "Spooling",
+   "Thrashing"
+  ],
+  "answer": 1,
+  "explanation": "Ageing slowly raises the priority of waiting processes.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "os-t2",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Round robin with a very large time quantum behaves like",
+  "options": [
+   "SJF",
+   "SRTF",
+   "FCFS",
+   "Priority scheduling"
+  ],
+  "answer": 2,
+  "explanation": "No process is preempted before finishing.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "os-t3",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Bursts 24, 3, 3 ms arrive at 0 in that order. With round robin and a 4 ms quantum, the average waiting time is",
+  "options": [
+   "3 ms",
+   "5.67 ms",
+   "7 ms",
+   "17 ms"
+  ],
+  "answer": 1,
+  "explanation": "Waits are 6, 4 and 7. Their average is 17/3 = 5.67 ms.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "os-s1",
+  "topicId": "it01-process-scheduling",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Waiting time equals",
+  "options": [
+   "Completion − arrival",
+   "Turnaround − burst",
+   "Burst − response",
+   "First run − arrival"
+  ],
+  "answer": 1,
+  "explanation": "Turnaround includes both running and waiting.",
+  "check": {
+   "status": "verified"
+  }
+ }
+]

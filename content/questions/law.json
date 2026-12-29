@@ -1,0 +1,116 @@
+[
+ {
+  "id": "law-b1",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Seeds Act was passed in",
+  "options": [
+   "1955",
+   "1966",
+   "1972",
+   "1983"
+  ],
+  "answer": 1,
+  "explanation": "The Seeds Act, 1966.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "law-b2",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The headquarters of the National Biodiversity Authority is at",
+  "options": [
+   "New Delhi",
+   "Chennai",
+   "Hyderabad",
+   "Dehradun"
+  ],
+  "answer": 1,
+  "explanation": "The NBA is based in Chennai.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "law-b3",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under the PPV&FR Act, 2001, the protection period for trees and vines is",
+  "options": [
+   "10 years",
+   "15 years",
+   "18 years",
+   "20 years"
+  ],
+  "answer": 2,
+  "explanation": "18 years for trees and vines, 15 for other crops.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "law-t1",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Protection of Plant Varieties and Farmers' Rights Act was enacted in",
+  "options": [
+   "1999",
+   "2001",
+   "2002",
+   "2005"
+  ],
+  "answer": 1,
+  "explanation": "The Act dates from 2001.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "law-t2",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Biological Diversity Act, 2002 was last amended, per the syllabus, in",
+  "options": [
+   "2010",
+   "2016",
+   "2021",
+   "2023"
+  ],
+  "answer": 3,
+  "explanation": "The syllabus names the 2023 amendment.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "law-s1",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Insecticides Act was passed in",
+  "options": [
+   "1966",
+   "1968",
+   "1972",
+   "2003"
+  ],
+  "answer": 1,
+  "explanation": "The Insecticides Act, 1968.",
+  "check": {
+   "status": "verified"
+  }
+ }
+]

@@ -1,0 +1,733 @@
+[
+ {
+  "paper": "prelims",
+  "subject": {
+   "id": "gk",
+   "name": "General Knowledge"
+  },
+  "units": [
+   {
+    "id": "gk1",
+    "name": "GK1 Environment and society",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "gk1-environment-and-its-application-to-society",
+      "name": "Environment and its application to society"
+     }
+    ]
+   },
+   {
+    "id": "gk2",
+    "name": "GK2 Current events",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "gk2-current-events",
+      "name": "Current events"
+     }
+    ]
+   },
+   {
+    "id": "gk3",
+    "name": "GK3 Everyday science",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "gk3-everyday-observations-with-a-scientific-basis",
+      "name": "Everyday observations with a scientific basis"
+     }
+    ]
+   },
+   {
+    "id": "gk4",
+    "name": "GK4 India and its neighbours",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "gk4-history",
+      "name": "History"
+     },
+     {
+      "id": "gk4-culture",
+      "name": "Culture"
+     },
+     {
+      "id": "gk4-geography",
+      "name": "Geography"
+     },
+     {
+      "id": "gk4-economy-and-policy",
+      "name": "Economy and policy"
+     },
+     {
+      "id": "gk4-scientific-research",
+      "name": "Scientific research"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "prelims",
+  "subject": {
+   "id": "ge",
+   "name": "General English"
+  },
+  "units": [
+   {
+    "id": "ge1",
+    "name": "GE1 Correct usage",
+    "origin": "breakdown",
+    "topics": [
+     {
+      "id": "ge1-error-spotting-and-sentence-correction",
+      "name": "Error spotting and sentence correction"
+     },
+     {
+      "id": "ge1-vocabulary-synonyms-and-antonyms",
+      "name": "Vocabulary: synonyms and antonyms"
+     }
+    ]
+   },
+   {
+    "id": "ge2",
+    "name": "GE2 Comprehension",
+    "origin": "breakdown",
+    "topics": [
+     {
+      "id": "ge2-reading-comprehension",
+      "name": "Reading comprehension"
+     }
+    ]
+   },
+   {
+    "id": "ge3",
+    "name": "GE3 Writing ability",
+    "origin": "breakdown",
+    "topics": [
+     {
+      "id": "ge3-sentence-arrangement-and-completion",
+      "name": "Sentence arrangement and completion"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "prelims",
+  "subject": {
+   "id": "qa",
+   "name": "Quantitative Aptitude"
+  },
+  "units": [
+   {
+    "id": "qa1",
+    "name": "QA1 Number system",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa1-whole-numbers-decimals-and-fractions",
+      "name": "Whole numbers, decimals and fractions"
+     },
+     {
+      "id": "qa1-relationships-between-numbers",
+      "name": "Relationships between numbers"
+     }
+    ]
+   },
+   {
+    "id": "qa2",
+    "name": "QA2 Arithmetic",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa2-percentage",
+      "name": "Percentage"
+     },
+     {
+      "id": "qa2-ratio-and-proportion",
+      "name": "Ratio and proportion"
+     },
+     {
+      "id": "qa2-square-roots",
+      "name": "Square roots"
+     },
+     {
+      "id": "qa2-averages",
+      "name": "Averages"
+     }
+    ]
+   },
+   {
+    "id": "qa3",
+    "name": "QA3 Commercial arithmetic",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa3-interest",
+      "name": "Interest"
+     },
+     {
+      "id": "qa3-profit-and-loss",
+      "name": "Profit and loss"
+     },
+     {
+      "id": "qa3-discount",
+      "name": "Discount"
+     },
+     {
+      "id": "qa3-partnership",
+      "name": "Partnership"
+     },
+     {
+      "id": "qa3-mixture-and-alligation",
+      "name": "Mixture and alligation"
+     }
+    ]
+   },
+   {
+    "id": "qa4",
+    "name": "QA4 Time",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa4-time-and-distance",
+      "name": "Time and distance"
+     },
+     {
+      "id": "qa4-time-and-work",
+      "name": "Time and work"
+     }
+    ]
+   },
+   {
+    "id": "qa5",
+    "name": "QA5 Algebra",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa5-basic-identities",
+      "name": "Basic identities"
+     },
+     {
+      "id": "qa5-elementary-surds",
+      "name": "Elementary surds"
+     },
+     {
+      "id": "qa5-graphs-of-linear-equations",
+      "name": "Graphs of linear equations"
+     }
+    ]
+   },
+   {
+    "id": "qa6",
+    "name": "QA6 Plane geometry",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa6-triangles-and-their-centres",
+      "name": "Triangles and their centres"
+     },
+     {
+      "id": "qa6-congruence-and-similarity",
+      "name": "Congruence and similarity"
+     },
+     {
+      "id": "qa6-circles",
+      "name": "Circles"
+     },
+     {
+      "id": "qa6-quadrilaterals-and-regular-polygons",
+      "name": "Quadrilaterals and regular polygons"
+     }
+    ]
+   },
+   {
+    "id": "qa7",
+    "name": "QA7 Mensuration",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa7-prism-cone-and-cylinder",
+      "name": "Prism, cone and cylinder"
+     },
+     {
+      "id": "qa7-sphere-and-hemisphere",
+      "name": "Sphere and hemisphere"
+     },
+     {
+      "id": "qa7-parallelepiped-and-pyramid",
+      "name": "Parallelepiped and pyramid"
+     }
+    ]
+   },
+   {
+    "id": "qa8",
+    "name": "QA8 Trigonometry",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa8-ratios-degrees-and-radians",
+      "name": "Ratios, degrees and radians"
+     },
+     {
+      "id": "qa8-identities-and-complementary-angles",
+      "name": "Identities and complementary angles"
+     },
+     {
+      "id": "qa8-heights-and-distances",
+      "name": "Heights and distances"
+     }
+    ]
+   },
+   {
+    "id": "qa9",
+    "name": "QA9 Data interpretation",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "qa9-histogram-and-frequency-polygon",
+      "name": "Histogram and frequency polygon"
+     },
+     {
+      "id": "qa9-bar-diagram-and-pie-chart",
+      "name": "Bar diagram and pie chart"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "prelims",
+  "subject": {
+   "id": "ga",
+   "name": "General Agriculture"
+  },
+  "units": [
+   {
+    "id": "ga1",
+    "name": "GA1 Agronomy and farming systems",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga1-agro-ecosystems-and-agro-meteorology",
+      "name": "Agro-ecosystems and agro-meteorology"
+     },
+     {
+      "id": "ga1-dryland-farming-and-agroforestry",
+      "name": "Dryland farming and agroforestry"
+     },
+     {
+      "id": "ga1-soil-testing-and-fertility",
+      "name": "Soil testing and fertility"
+     },
+     {
+      "id": "ga1-integrated-farming-systems-and-climate-change",
+      "name": "Integrated farming systems and climate change"
+     }
+    ]
+   },
+   {
+    "id": "ga2",
+    "name": "GA2 Crops",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga2-cereals-pulses-oilseeds-and-forage",
+      "name": "Cereals, pulses, oilseeds and forage"
+     },
+     {
+      "id": "ga2-horticultural-crops",
+      "name": "Horticultural crops"
+     },
+     {
+      "id": "ga2-plant-breeding-seed-production-and-tissue-culture",
+      "name": "Plant breeding, seed production and tissue culture"
+     },
+     {
+      "id": "ga2-major-crop-diseases",
+      "name": "Major crop diseases"
+     },
+     {
+      "id": "ga2-weeds",
+      "name": "Weeds"
+     }
+    ]
+   },
+   {
+    "id": "ga3",
+    "name": "GA3 Animals and fisheries",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga3-animal-breeding-cloning-and-health",
+      "name": "Animal breeding, cloning and health"
+     },
+     {
+      "id": "ga3-livestock-poultry-and-small-ruminants",
+      "name": "Livestock, poultry and small ruminants"
+     },
+     {
+      "id": "ga3-beekeeping",
+      "name": "Beekeeping"
+     },
+     {
+      "id": "ga3-freshwater-and-marine-fisheries",
+      "name": "Freshwater and marine fisheries"
+     }
+    ]
+   },
+   {
+    "id": "ga4",
+    "name": "GA4 Engineering and post-harvest",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga4-farm-machinery-agri-energy-and-ergonomics",
+      "name": "Farm machinery, agri-energy and ergonomics"
+     },
+     {
+      "id": "ga4-post-harvest-technology",
+      "name": "Post-harvest technology"
+     },
+     {
+      "id": "ga4-ict-in-agriculture",
+      "name": "ICT in agriculture"
+     }
+    ]
+   },
+   {
+    "id": "ga5",
+    "name": "GA5 Economics",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga5-agribusiness-and-socio-economics",
+      "name": "Agribusiness and socio-economics"
+     },
+     {
+      "id": "ga5-price-policy-and-crop-insurance",
+      "name": "Price policy and crop insurance"
+     }
+    ]
+   },
+   {
+    "id": "ga6",
+    "name": "GA6 Institutions and extension",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga6-icar-naarm-and-agricultural-universities",
+      "name": "ICAR, NAARM and agricultural universities"
+     },
+     {
+      "id": "ga6-kvks-ngos-and-self-help-groups",
+      "name": "KVKs, NGOs and self-help groups"
+     },
+     {
+      "id": "ga6-cooperatives-and-human-resources",
+      "name": "Cooperatives and human resources"
+     },
+     {
+      "id": "ga6-education-policy-2020",
+      "name": "Education policy 2020"
+     }
+    ]
+   },
+   {
+    "id": "ga7",
+    "name": "GA7 Laws and regulators",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga7-seed-plant-variety-and-biodiversity-laws",
+      "name": "Seed, plant variety and biodiversity laws"
+     },
+     {
+      "id": "ga7-insecticides-and-plant-quarantine",
+      "name": "Insecticides and plant quarantine"
+     }
+    ]
+   },
+   {
+    "id": "ga8",
+    "name": "GA8 International organisations",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "ga8-cgiar-and-international-research-centres",
+      "name": "CGIAR and international research centres"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "mains",
+  "subject": {
+   "id": "it",
+   "name": "Information Technology"
+  },
+  "units": [
+   {
+    "id": "it01",
+    "name": "IT01 Operating systems",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it01-inter-process-communication",
+      "name": "Inter-process communication"
+     },
+     {
+      "id": "it01-process-scheduling",
+      "name": "Process scheduling"
+     },
+     {
+      "id": "it01-memory-management",
+      "name": "Memory management"
+     },
+     {
+      "id": "it01-deadlocks-and-semaphores",
+      "name": "Deadlocks and semaphores"
+     },
+     {
+      "id": "it01-file-systems-security-and-protection",
+      "name": "File systems, security and protection"
+     },
+     {
+      "id": "it01-distributed-operating-systems",
+      "name": "Distributed operating systems"
+     }
+    ]
+   },
+   {
+    "id": "it02",
+    "name": "IT02 Computer networking",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it02-network-types-topologies-and-management",
+      "name": "Network types, topologies and management"
+     },
+     {
+      "id": "it02-osi-and-tcp-ip-models",
+      "name": "OSI and TCP/IP models"
+     },
+     {
+      "id": "it02-internet-standards-and-services",
+      "name": "Internet standards and services"
+     },
+     {
+      "id": "it02-cryptography-and-data-compression",
+      "name": "Cryptography and data compression"
+     },
+     {
+      "id": "it02-authentication-and-firewalls",
+      "name": "Authentication and firewalls"
+     }
+    ]
+   },
+   {
+    "id": "it03",
+    "name": "IT03 Database management systems",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it03-data-models-and-relational-algebra",
+      "name": "Data models and relational algebra"
+     },
+     {
+      "id": "it03-database-design-and-normalisation",
+      "name": "Database design and normalisation"
+     },
+     {
+      "id": "it03-concurrency-security-and-integrity",
+      "name": "Concurrency, security and integrity"
+     },
+     {
+      "id": "it03-query-processing-and-indexing",
+      "name": "Query processing and indexing"
+     },
+     {
+      "id": "it03-backup-recovery-and-distributed-databases",
+      "name": "Backup, recovery and distributed databases"
+     },
+     {
+      "id": "it03-sql-and-pl-sql",
+      "name": "SQL and PL/SQL"
+     }
+    ]
+   },
+   {
+    "id": "it04",
+    "name": "IT04 Software engineering",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it04-requirements-and-process-models",
+      "name": "Requirements and process models"
+     },
+     {
+      "id": "it04-metrics-and-software-quality",
+      "name": "Metrics and software quality"
+     },
+     {
+      "id": "it04-testing-and-maintenance",
+      "name": "Testing and maintenance"
+     },
+     {
+      "id": "it04-project-planning-gantt-pert-cpm-and-case",
+      "name": "Project planning: Gantt, PERT, CPM and CASE"
+     }
+    ]
+   },
+   {
+    "id": "it05",
+    "name": "IT05 Data structures and programming",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it05-strings-lists-stacks-queues-and-heaps",
+      "name": "Strings, lists, stacks, queues and heaps"
+     },
+     {
+      "id": "it05-trees-and-graphs",
+      "name": "Trees and graphs"
+     },
+     {
+      "id": "it05-sorting-and-searching",
+      "name": "Sorting and searching"
+     },
+     {
+      "id": "it05-object-oriented-programming",
+      "name": "Object-oriented programming"
+     },
+     {
+      "id": "it05-pointers-memory-and-file-handling",
+      "name": "Pointers, memory and file handling"
+     }
+    ]
+   },
+   {
+    "id": "it06",
+    "name": "IT06 Web development",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it06-html-and-css",
+      "name": "HTML and CSS"
+     },
+     {
+      "id": "it06-javascript",
+      "name": "JavaScript"
+     },
+     {
+      "id": "it06-content-management-systems",
+      "name": "Content management systems"
+     },
+     {
+      "id": "it06-net-jsp-and-php",
+      "name": ".NET, JSP and PHP"
+     },
+     {
+      "id": "it06-web-security-and-performance",
+      "name": "Web security and performance"
+     }
+    ]
+   },
+   {
+    "id": "it07",
+    "name": "IT07 Mobile application development",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it07-platforms-and-app-life-cycle",
+      "name": "Platforms and app life cycle"
+     },
+     {
+      "id": "it07-ui-ux-and-cross-platform-frameworks",
+      "name": "UI/UX and cross-platform frameworks"
+     },
+     {
+      "id": "it07-languages-tools-apis-and-databases",
+      "name": "Languages, tools, APIs and databases"
+     },
+     {
+      "id": "it07-testing-security-deployment-and-monetisation",
+      "name": "Testing, security, deployment and monetisation"
+     }
+    ]
+   },
+   {
+    "id": "it08",
+    "name": "IT08 Linux and Windows server administration",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it08-command-line-and-server-roles",
+      "name": "Command line and server roles"
+     },
+     {
+      "id": "it08-users-groups-networking-and-security",
+      "name": "Users, groups, networking and security"
+     },
+     {
+      "id": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+      "name": "Monitoring, backup, virtualisation and troubleshooting"
+     }
+    ]
+   },
+   {
+    "id": "it09",
+    "name": "IT09 Database administration",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it09-relational-and-nosql-databases-and-modelling",
+      "name": "Relational and NoSQL databases and modelling"
+     },
+     {
+      "id": "it09-installation-configuration-and-tuning",
+      "name": "Installation, configuration and tuning"
+     },
+     {
+      "id": "it09-security-backup-recovery-and-monitoring",
+      "name": "Security, backup, recovery and monitoring"
+     }
+    ]
+   },
+   {
+    "id": "it10",
+    "name": "IT10 AI technologies",
+    "origin": "official",
+    "topics": [
+     {
+      "id": "it10-ai-concepts-ethics-and-challenges",
+      "name": "AI concepts, ethics and challenges"
+     },
+     {
+      "id": "it10-regression-classification-clustering-and-ensembles",
+      "name": "Regression, classification, clustering and ensembles"
+     },
+     {
+      "id": "it10-model-evaluation",
+      "name": "Model evaluation"
+     },
+     {
+      "id": "it10-deep-learning-and-transformers",
+      "name": "Deep learning and Transformers"
+     },
+     {
+      "id": "it10-frameworks-image-processing-and-tools",
+      "name": "Frameworks, image processing and tools"
+     },
+     {
+      "id": "it10-generative-ai-llms-and-agents",
+      "name": "Generative AI, LLMs and agents"
+     }
+    ]
+   }
+  ]
+ }
+]

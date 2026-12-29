@@ -1,0 +1,43 @@
+[
+ {
+  "id": "sample-mock-prelims",
+  "kind": "mock",
+  "paper": "prelims",
+  "title": "Sample mini mock: Prelims (4 questions)",
+  "sample": true,
+  "sections": [
+   {
+    "name": "Quantitative Aptitude",
+    "questionIds": [
+     "m-p1",
+     "m-p2"
+    ]
+   },
+   {
+    "name": "General Agriculture",
+    "questionIds": [
+     "m-l1",
+     "m-l2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sample-mock-mains",
+  "kind": "mock",
+  "paper": "mains",
+  "title": "Sample mini mock: Mains IT (4 questions)",
+  "sample": true,
+  "sections": [
+   {
+    "name": "Information Technology",
+    "questionIds": [
+     "m-s1",
+     "m-s2",
+     "m-d1",
+     "m-d2"
+    ]
+   }
+  ]
+ }
+]

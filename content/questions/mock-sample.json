@@ -1,0 +1,154 @@
+[
+ {
+  "id": "m-p1",
+  "topicId": "qa2-percentage",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 60% of 150?",
+  "options": [
+   "80",
+   "90",
+   "96",
+   "100"
+  ],
+  "answer": 1,
+  "explanation": "150 × 0.6 = 90.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "m-p2",
+  "topicId": "qa2-percentage",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A salary of 20,000 is raised by 10% twice in a row. The new salary is",
+  "options": [
+   "24,000",
+   "24,200",
+   "22,000",
+   "24,400"
+  ],
+  "answer": 1,
+  "explanation": "20000 × 1.1 × 1.1 = 24200.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "m-l1",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which authority administers the registration of plant varieties in India?",
+  "options": [
+   "National Biodiversity Authority",
+   "PPV&FR Authority",
+   "Central Insecticides Board",
+   "APEDA"
+  ],
+  "answer": 1,
+  "explanation": "The PPV&FR Authority registers plant varieties.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "m-l2",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of these was enacted first?",
+  "options": [
+   "PPV&FR Act",
+   "Biological Diversity Act",
+   "Seeds Act",
+   "Plant Quarantine Order in force today"
+  ],
+  "answer": 2,
+  "explanation": "Seeds Act 1966, before 2001, 2002 and 2003.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "m-s1",
+  "topicId": "it01-process-scheduling",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which gives the minimum average waiting time when all processes arrive together?",
+  "options": [
+   "FCFS",
+   "SJF",
+   "Round robin",
+   "LIFO"
+  ],
+  "answer": 1,
+  "explanation": "SJF is optimal for average waiting time in this case.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "m-s2",
+  "topicId": "it01-process-scheduling",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A process that is waiting only for the CPU is in the",
+  "options": [
+   "Ready state",
+   "Waiting state",
+   "New state",
+   "Terminated state"
+  ],
+  "answer": 0,
+  "explanation": "Ready processes wait for the CPU. The waiting state is for events such as I/O.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "m-d1",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A partial dependency violates",
+  "options": [
+   "1NF",
+   "2NF",
+   "BCNF only",
+   "4NF only"
+  ],
+  "answer": 1,
+  "explanation": "2NF forbids partial dependencies.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "m-d2",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "mock",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Update anomalies are mainly caused by",
+  "options": [
+   "Redundant data",
+   "Indexes",
+   "Views",
+   "Triggers"
+  ],
+  "answer": 0,
+  "explanation": "Repeated data can be updated inconsistently.",
+  "check": {
+   "status": "verified"
+  }
+ }
+]

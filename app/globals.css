@@ -1,0 +1,15 @@
+@import "tailwindcss";
+:root { color-scheme: light dark; }
+@utility card { @apply rounded-xl border border-neutral-300 dark:border-neutral-700 p-4; }
+@utility btn { @apply inline-flex items-center justify-center rounded-lg border border-neutral-300 dark:border-neutral-700 px-3 py-2 text-sm font-medium cursor-pointer disabled:opacity-50; }
+@utility btn-primary { @apply btn border-transparent bg-blue-600 text-white; }
+@utility tag { @apply rounded-full bg-neutral-200 dark:bg-neutral-800 px-2 py-0.5 text-xs; }
+@utility h1 { @apply text-2xl font-bold mb-4; }
+@utility h2 { @apply text-lg font-semibold mt-8 mb-3; }
+.prose h2 { font-size: 1.1rem; font-weight: 600; margin: 1.25rem 0 .5rem; }
+.prose p, .prose ul { margin: .5rem 0; }
+.prose ul { list-style: disc; padding-left: 1.25rem; }
+.prose pre { overflow-x: auto; padding: .75rem; border-radius: .5rem; background: rgb(127 127 127 / .12); font-size: .85rem; }
+.prose table { display: block; overflow-x: auto; border-collapse: collapse; margin: .75rem 0; }
+.prose th, .prose td, table.data th, table.data td { border: 1px solid rgb(127 127 127 / .35); padding: .35rem .6rem; text-align: left; }
+table.data { width: 100%; border-collapse: collapse; font-size: .875rem; }

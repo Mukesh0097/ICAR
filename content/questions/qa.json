@@ -1,0 +1,154 @@
+[
+ {
+  "id": "qa-b1",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 15% of 240?",
+  "options": [
+   "32",
+   "36",
+   "38",
+   "42"
+  ],
+  "answer": 1,
+  "explanation": "240 × 15/100 = 36.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "qa-b2",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price of sugar rises by 25%. By what percent must consumption fall so that spending does not change?",
+  "options": [
+   "20%",
+   "25%",
+   "15%",
+   "30%"
+  ],
+  "answer": 0,
+  "explanation": "25/125 × 100 = 20%.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "qa-b3",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A number is increased by 10% and then decreased by 10%. The net change is",
+  "options": [
+   "No change",
+   "1% increase",
+   "1% decrease",
+   "2% decrease"
+  ],
+  "answer": 2,
+  "explanation": "10 − 10 − 100/100 = −1%.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "qa-t1",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "If 40% of x is 120, then x is",
+  "options": [
+   "48",
+   "280",
+   "300",
+   "320"
+  ],
+  "answer": 2,
+  "explanation": "x = 120/0.4 = 300.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "qa-t2",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The pass mark is 35%. A candidate scores 150 and fails by 25 marks. The maximum marks are",
+  "options": [
+   "400",
+   "450",
+   "500",
+   "550"
+  ],
+  "answer": 2,
+  "explanation": "Pass mark = 175 = 35% of 500.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "qa-t3",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A is 20% more than B. B is what percent less than A?",
+  "options": [
+   "20%",
+   "16.67%",
+   "25%",
+   "18%"
+  ],
+  "answer": 1,
+  "explanation": "20/120 × 100 = 16.67%.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "qa-s1",
+  "topicId": "qa2-percentage",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "12.5% expressed as a fraction is",
+  "options": [
+   "1/6",
+   "1/8",
+   "1/12",
+   "1/5"
+  ],
+  "answer": 1,
+  "explanation": "12.5/100 = 1/8.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "qa-s2",
+  "topicId": "qa2-percentage",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A population of 8000 grows by 5% a year. After two years it is",
+  "options": [
+   "8800",
+   "8820",
+   "8840",
+   "9000"
+  ],
+  "answer": 1,
+  "explanation": "8000 × 1.05 × 1.05 = 8820.",
+  "check": {
+   "status": "verified"
+  }
+ }
+]

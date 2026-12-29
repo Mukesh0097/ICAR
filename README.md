@@ -1,0 +1,68 @@
+# ICAR T-3 / T-4 study site (Information Technology)
+
+A single-user study site: syllabus checklist, topic notes, timed tests with negative marking, and performance tracking.
+Next.js (App Router), TypeScript, Tailwind CSS, MongoDB with Mongoose.
+
+## Run locally
+
+Needs Node 20.12 or newer and a MongoDB database.
+
+```bash
+npm install
+cp .env.example .env.local   # fill in MONGODB_URI and APP_PASSWORD
+npm run seed                 # loads content/ into the database
+npm run dev                  # http://localhost:3000
+```
+
+## MongoDB Atlas (free tier)
+
+1. Sign up at https://www.mongodb.com/cloud/atlas and create a **Free (M0)** cluster in Mumbai (ap-south-1).
+2. **Database Access**: add a database user with a long password and read/write access.
+3. **Network Access**: add `0.0.0.0/0`. Vercel has no fixed IP address, so the database password is your protection.
+4. **Connect > Drivers**: copy the connection string, put in the password, and add `/icar` before the `?`.
+5. Put it in `.env.local` as `MONGODB_URI`, then run `npm run seed`.
+
+## Deploy to Vercel
+
+1. Sign in at https://vercel.com with GitHub, choose **Add New > Project**, and import this repository.
+2. Under **Environment Variables** add `MONGODB_URI` and `APP_PASSWORD` (long; this is the only lock on a public URL).
+3. Deploy, open the URL and sign in.
+
+`vercel.json` runs the functions in Mumbai (`bom1`), next to the database.
+
+## Adding study content
+
+| What | Where |
+|---|---|
+| Subjects, units, topics | `content/syllabus.json` |
+| Notes for a topic | `content/topics/<topic-id>.json` |
+| Questions | `content/questions/*.json` |
+| Full mocks and PYQ papers | `content/tests.json` |
+
+Each question has one `pool`: `bank` (shown on the topic page), `topic-test`, `subject-test`, `mock` or `pyq`.
+Topic and subject tests are built from the pools automatically. Run `npm run check-content`, then `npm run seed`.
+Seeding never writes or deletes attempts, progress or the wrong-answer list.
+
+The check fails if a PYQ has no source, if a test borrows a question from another pool, if the same question appears
+twice, or if a full mock has the wrong number of questions.
+
+## Settings
+
+Marks, timing and negative marking are only in `config/exam.ts`.
+
+## Tests
+
+```bash
+npm test
+npm run typecheck
+```
+
+## What is not done yet
+
+- **Study notes:** 4 of 112 topics have sample notes. The rest show "notes pending".
+- **Questions:** 36 practice questions, checked by hand but not by a second person.
+- **PYQs:** none. No past papers have been sourced, so no PYQ section or PYQ paper appears.
+- **Mocks:** 0 of 10 Prelims and 0 of 10 Mains full mocks. There are two 4-question sample mocks.
+- **Deployment:** tested locally against MongoDB 8.0, not yet on Vercel or Atlas.
+- **Syllabus:** topic names are paraphrased from a scanned official PDF. General English topic splits are our own.
+- **Sign-in:** wrong passwords are delayed by one second, with no lockout. Use a long password.

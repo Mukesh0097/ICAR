@@ -1,0 +1,17 @@
+{
+ "id": "qa2-percentage",
+ "explanation": "## What a percentage is\nA percentage is a fraction with denominator 100. So 35% = 35/100 = 0.35.\n\n| Fraction | 1/2 | 1/3 | 1/4 | 1/5 | 1/6 | 1/8 |\n|---|---|---|---|---|---|---|\n| Percent | 50% | 33.33% | 25% | 20% | 16.67% | 12.5% |\n\n## Successive changes\nChanges of a% then b% do **not** add. The net change is `a + b + ab/100`.\n\n```text\n100 --(+10%)--> 110 --(-10%)--> 99      net = -1%\n```\n\n**Example.** Sugar becomes 25% dearer. To spend the same, consumption must fall by 25/125 = 20%.",
+ "revisionNote": "- x% of y = xy/100 (and y% of x is the same)\n- Successive change: a + b + ab/100\n- Price up r% → cut consumption by r/(100+r) × 100\n- A is r% more than B → B is r/(100+r) × 100 less than A",
+ "probableTypes": [
+  {
+   "type": "Successive percentage change",
+   "example": "A value rises 20% and then falls 20%. Net change?",
+   "why": "Tests whether you add percentages wrongly."
+  },
+  {
+   "type": "Expenditure held constant",
+   "example": "Price rises 25%. By what percent should use fall?",
+   "why": "A single formula with a tempting wrong option."
+  }
+ ]
+}

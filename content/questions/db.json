@@ -1,0 +1,135 @@
+[
+ {
+  "id": "db-b1",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which normal form requires all attribute values to be atomic?",
+  "options": [
+   "1NF",
+   "2NF",
+   "3NF",
+   "BCNF"
+  ],
+  "answer": 0,
+  "explanation": "Atomic values define 1NF.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "db-b2",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Removing transitive dependencies from a 2NF relation gives",
+  "options": [
+   "1NF",
+   "3NF",
+   "4NF",
+   "5NF"
+  ],
+  "answer": 1,
+  "explanation": "3NF removes transitive dependencies of non-prime attributes.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "db-b3",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C,D) has AB → C and C → D. The highest normal form of R is",
+  "options": [
+   "1NF",
+   "2NF",
+   "3NF",
+   "BCNF"
+  ],
+  "answer": 1,
+  "explanation": "The key is AB. There is no partial dependency, but C → D is transitive.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "db-t1",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Normalisation mainly reduces",
+  "options": [
+   "Redundancy",
+   "Indexes",
+   "Users",
+   "Transactions"
+  ],
+  "answer": 0,
+  "explanation": "Less redundancy means fewer anomalies.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "db-t2",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A relation in 1NF whose candidate keys are all single attributes is always in",
+  "options": [
+   "2NF",
+   "3NF",
+   "BCNF",
+   "4NF"
+  ],
+  "answer": 0,
+  "explanation": "A partial dependency needs a composite key.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "db-t3",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C) has AB → C and C → B. R is in",
+  "options": [
+   "2NF but not 3NF",
+   "3NF but not BCNF",
+   "BCNF",
+   "1NF only"
+  ],
+  "answer": 1,
+  "explanation": "Keys are AB and AC, so all attributes are prime. C is not a superkey.",
+  "check": {
+   "status": "verified"
+  }
+ },
+ {
+  "id": "db-s1",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "BCNF requires that every determinant is a",
+  "options": [
+   "Foreign key",
+   "Superkey",
+   "Prime attribute",
+   "Composite attribute"
+  ],
+  "answer": 1,
+  "explanation": "That is the definition of BCNF.",
+  "check": {
+   "status": "verified"
+  }
+ }
+]
