@@ -28,6 +28,9 @@ npm run dev                  # http://localhost:3000
 2. Under **Environment Variables** add `MONGODB_URI` and `APP_PASSWORD` (long; this is the only lock on a public URL).
 3. Deploy, open the URL and sign in.
 
+Every production build loads `content/` into the database, so you never seed by hand there. Preview and local builds skip it.
+If seeding fails, the build stops with a `[seed] FAILED` line in the build log and the previous deployment stays live.
+
 `vercel.json` runs the functions in Mumbai (`bom1`), next to the database.
 
 ## Adding study content
