@@ -1,0 +1,17 @@
+{
+ "id": "it01-inter-process-communication",
+ "explanation": "## Why IPC\nProcesses have separate address spaces, so they need a kernel-provided way to exchange data and to synchronise.\n\n| Mechanism | How data moves | Note |\n|---|---|---|\n| Shared memory | Both map the same region | Fastest; needs explicit synchronisation |\n| Message passing | send() and receive() through the kernel | Easier across machines |\n| Pipe | Byte stream, one direction | Unnamed pipes need a common ancestor |\n| Named pipe (FIFO) | Byte stream with a file-system name | Unrelated processes can use it |\n| Socket | Endpoint addressed by IP and port, or a path | Works over a network |\n| Signal | Asynchronous notification | Carries almost no data |\n\n## Blocking behaviour\nA **rendezvous** happens when both send and receive are blocking.",
+ "revisionNote": "- Shared memory is fastest because data is not copied through the kernel\n- Unnamed pipe: related processes, one way\n- SIGKILL and SIGSTOP cannot be caught or ignored\n- Blocking send + blocking receive = rendezvous",
+ "probableTypes": [
+  {
+   "type": "Choose the mechanism",
+   "example": "Which IPC method is fastest for large data?",
+   "why": "Single definite answer."
+  },
+  {
+   "type": "Pipes and FIFOs",
+   "example": "Which pipe can connect unrelated processes?",
+   "why": "Tests a common confusion."
+  }
+ ]
+}

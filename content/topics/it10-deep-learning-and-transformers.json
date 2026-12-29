@@ -1,0 +1,17 @@
+{
+ "id": "it10-deep-learning-and-transformers",
+ "explanation": "## Networks\nA neuron computes a weighted sum plus bias, then an activation (ReLU, sigmoid, tanh, softmax). Training uses **backpropagation** and gradient descent.\n\n| Architecture | Typical use |\n|---|---|\n| CNN | Images |\n| RNN, LSTM | Sequences |\n| GAN | Generation with generator and discriminator |\n| Transformer | Language and more |\n\n## Transformers\nIntroduced in \"Attention Is All You Need\" (2017). **Self-attention** relates every token to every other, so training runs in parallel. Positional encoding supplies order. BERT is encoder based; GPT is decoder based.",
+ "revisionNote": "- Backpropagation computes gradients\n- Softmax gives a probability distribution\n- LSTM eases the vanishing gradient problem",
+ "probableTypes": [
+  {
+   "type": "Architecture use",
+   "example": "Which network suits images?",
+   "why": "Very common."
+  },
+  {
+   "type": "Transformer facts",
+   "example": "Key mechanism of Transformers.",
+   "why": "Recall."
+  }
+ ]
+}

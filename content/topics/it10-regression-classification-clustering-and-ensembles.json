@@ -1,0 +1,17 @@
+{
+ "id": "it10-regression-classification-clustering-and-ensembles",
+ "explanation": "## Tasks\n**Regression** predicts a number; **classification** a category; **clustering** groups unlabelled data.\n\n| Method | Use |\n|---|---|\n| Linear regression | Numeric prediction |\n| Logistic regression | Classification |\n| Decision tree, SVM, naive Bayes, k-NN | Classification |\n| k-means, hierarchical, DBSCAN | Clustering |\n\n## Ensembles\n**Bagging** trains models independently on bootstrap samples (random forest), reducing variance. **Boosting** trains sequentially on earlier errors (AdaBoost, gradient boosting), reducing bias. **Stacking** learns how to combine models.",
+ "revisionNote": "- Logistic regression is a classifier\n- k-means needs k; k-NN is supervised\n- Random forest = bagging + random features",
+ "probableTypes": [
+  {
+   "type": "Algorithm category",
+   "example": "Which is used for clustering?",
+   "why": "Very common."
+  },
+  {
+   "type": "Bagging or boosting",
+   "example": "Which trains sequentially?",
+   "why": "Recall."
+  }
+ ]
+}

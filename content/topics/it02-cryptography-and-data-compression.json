@@ -1,0 +1,17 @@
+{
+ "id": "it02-cryptography-and-data-compression",
+ "explanation": "## Cryptography\n| Type | Keys | Examples |\n|---|---|---|\n| Symmetric | One shared secret | AES, DES, 3DES |\n| Asymmetric | Public and private pair | RSA, ECC, Diffie-Hellman (key exchange) |\n| Hash | None | SHA-256, SHA-3; MD5 is broken |\n\nTo send a secret: encrypt with the **receiver's public key**. To sign: use the **sender's private key**. n users need n(n-1)/2 symmetric keys.\n\n## Compression\n**Lossless:** Huffman, run-length, LZW (ZIP uses DEFLATE, PNG too). **Lossy:** JPEG, MP3, MPEG.",
+ "revisionNote": "- AES block 128 bits; keys 128, 192, 256\n- DES key 56 bits\n- Huffman: frequent symbols get shorter prefix-free codes\n- Signature gives integrity, authentication, non-repudiation",
+ "probableTypes": [
+  {
+   "type": "Which key is used",
+   "example": "Which key verifies a digital signature?",
+   "why": "Classic trap."
+  },
+  {
+   "type": "Lossy or lossless",
+   "example": "Which format is lossy?",
+   "why": "Recall."
+  }
+ ]
+}

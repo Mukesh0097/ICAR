@@ -1,0 +1,562 @@
+[
+ {
+  "id": "it07-platforms-and-app-life-cycle-b1",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which Activity callback is called right after onCreate()?",
+  "options": [
+   "onResume()",
+   "onPause()",
+   "onRestart()",
+   "onStart()"
+  ],
+  "answer": 3,
+  "explanation": "The order is create, start, resume.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-b2",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which Android component performs long work with no user interface?",
+  "options": [
+   "Activity",
+   "Content provider",
+   "View",
+   "Service"
+  ],
+  "answer": 3,
+  "explanation": "Services run in the background.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-b3",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Android app components are declared in",
+  "options": [
+   "strings.xml",
+   "build output",
+   "AndroidManifest.xml",
+   "Info.plist"
+  ],
+  "answer": 2,
+  "explanation": "Info.plist belongs to iOS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-t1",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "When a stopped activity comes back, the first callback is",
+  "options": [
+   "onCreate()",
+   "onRestart()",
+   "onResume()",
+   "onDestroy()"
+  ],
+  "answer": 1,
+  "explanation": "It is followed by onStart and onResume.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-t2",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The official IDE for native iOS development is",
+  "options": [
+   "Xcode",
+   "Android Studio",
+   "Eclipse",
+   "NetBeans"
+  ],
+  "answer": 0,
+  "explanation": "It is made by Apple.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-t3",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Data is shared between Android apps in a structured way through a",
+  "options": [
+   "content provider",
+   "broadcast receiver",
+   "toast",
+   "layout file"
+  ],
+  "answer": 0,
+  "explanation": "It exposes data by URI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-s1",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An Android message object used to start an activity is an",
+  "options": [
+   "Adapter",
+   "Fragment",
+   "Manifest",
+   "Intent"
+  ],
+  "answer": 3,
+  "explanation": "It names the action or target.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-b1",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Flutter apps are written in",
+  "options": [
+   "Kotlin",
+   "Swift",
+   "Dart",
+   "JavaScript"
+  ],
+  "answer": 2,
+  "explanation": "Flutter is Google's Dart toolkit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-b2",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The recommended Android unit for text size is",
+  "options": [
+   "px",
+   "sp",
+   "pt",
+   "dp"
+  ],
+  "answer": 1,
+  "explanation": "sp respects the user's font size.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-b3",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which framework lets developers use React to build native mobile apps?",
+  "options": [
+   "Angular Material",
+   "React Native",
+   "Django",
+   "Laravel"
+  ],
+  "answer": 1,
+  "explanation": "It maps components to native views.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-t1",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A hybrid app built with Ionic displays its UI in a",
+  "options": [
+   "WebView",
+   "native game engine",
+   "terminal",
+   "kernel module"
+  ],
+  "answer": 0,
+  "explanation": "The UI is HTML, CSS and JavaScript.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-t2",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Google's design system for Android interfaces is",
+  "options": [
+   "Human Interface Guidelines",
+   "Fluent only",
+   "Bootstrap",
+   "Material Design"
+  ],
+  "answer": 3,
+  "explanation": "Apple publishes the Human Interface Guidelines.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-t3",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Showing a progress bar during a download applies which usability principle?",
+  "options": [
+   "Recognition of syntax",
+   "Data independence",
+   "Visibility of system status",
+   "Least privilege"
+  ],
+  "answer": 2,
+  "explanation": "Users see what the system is doing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-s1",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which framework renders its own widgets rather than using the platform's controls?",
+  "options": [
+   "React Native",
+   ".NET MAUI",
+   "Flutter",
+   "native UIKit"
+  ],
+  "answer": 2,
+  "explanation": "It paints the whole UI itself.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-b1",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which embedded relational database ships with Android?",
+  "options": [
+   "Oracle",
+   "SQLite",
+   "MongoDB",
+   "Cassandra"
+  ],
+  "answer": 1,
+  "explanation": "It is a library with no server process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-b2",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which HTTP method is not idempotent?",
+  "options": [
+   "POST",
+   "GET",
+   "PUT",
+   "DELETE"
+  ],
+  "answer": 0,
+  "explanation": "Repeating a POST may create more than one resource.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-b3",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Room in Android is",
+  "options": [
+   "a cloud server",
+   "a layout manager",
+   "a chat library",
+   "an abstraction layer over SQLite"
+  ],
+  "answer": 3,
+  "explanation": "It checks SQL at compile time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-t1",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The command line tool used to communicate with an Android device is",
+  "options": [
+   "NPM",
+   "SSH only",
+   "GDB server",
+   "ADB"
+  ],
+  "answer": 3,
+  "explanation": "Android Debug Bridge.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-t2",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In REST, the usual status after successfully creating a resource is",
+  "options": [
+   "204 only",
+   "301",
+   "201",
+   "404"
+  ],
+  "answer": 2,
+  "explanation": "201 means Created.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-t3",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which API style lets the client request exactly the fields it needs?",
+  "options": [
+   "SOAP",
+   "GraphQL",
+   "FTP",
+   "SMTP"
+  ],
+  "answer": 1,
+  "explanation": "The query names the fields.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-s1",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Android's build system is",
+  "options": [
+   "Gradle",
+   "Make only",
+   "Maven Central",
+   "CocoaPods"
+  ],
+  "answer": 0,
+  "explanation": "CocoaPods manages Apple dependencies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-b1",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Apple's service for distributing beta builds is",
+  "options": [
+   "TestFlight",
+   "Espresso",
+   "Gradle",
+   "ADB"
+  ],
+  "answer": 0,
+  "explanation": "Testers install through it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-b2",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A free app that charges for advanced features follows which model?",
+  "options": [
+   "Paid download",
+   "Licensing by CPU",
+   "Open tender",
+   "Freemium"
+  ],
+  "answer": 3,
+  "explanation": "Free plus premium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-b3",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cryptographic keys on Android should be kept in the",
+  "options": [
+   "source code",
+   "external storage",
+   "Android Keystore",
+   "strings resource file"
+  ],
+  "answer": 2,
+  "explanation": "Keystore keeps key material protected.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-t1",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a UI testing framework for Android?",
+  "options": [
+   "Xcode Instruments",
+   "Espresso",
+   "Postman",
+   "Wireshark"
+  ],
+  "answer": 1,
+  "explanation": "It drives views on a device.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-t2",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Signing an app mainly lets the system",
+  "options": [
+   "speed up the code",
+   "verify the publisher and integrity of updates",
+   "reduce screen size",
+   "remove permissions"
+  ],
+  "answer": 1,
+  "explanation": "Updates must be signed by the same key lineage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-t3",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An API secret needed by your backend should be",
+  "options": [
+   "kept on the server only",
+   "hard-coded in the app",
+   "placed in the manifest",
+   "sent in analytics"
+  ],
+  "answer": 0,
+  "explanation": "Anything in the app package can be extracted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-s1",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Requesting only the permissions an app actually needs follows the principle of",
+  "options": [
+   "open design",
+   "data redundancy",
+   "polymorphism",
+   "least privilege"
+  ],
+  "answer": 3,
+  "explanation": "It limits damage if the app is abused.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

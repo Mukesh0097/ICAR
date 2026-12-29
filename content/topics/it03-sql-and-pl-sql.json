@@ -1,0 +1,17 @@
+{
+ "id": "it03-sql-and-pl-sql",
+ "explanation": "## SQL groups\n| Group | Commands |\n|---|---|\n| DDL | CREATE, ALTER, DROP, TRUNCATE |\n| DML | INSERT, UPDATE, DELETE, SELECT |\n| DCL | GRANT, REVOKE |\n| TCL | COMMIT, ROLLBACK, SAVEPOINT |\n\nLogical order: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY. `WHERE` filters rows; `HAVING` filters groups. `NULL` needs `IS NULL`. `COUNT(*)` counts rows; `COUNT(col)` skips nulls.\n\n## PL/SQL\nBlock: `DECLARE`, `BEGIN`, `EXCEPTION`, `END`. Procedures, functions (return a value), triggers (fire on events), cursors (row-by-row).",
+ "revisionNote": "- TRUNCATE is DDL; DELETE can have WHERE\n- UNION removes duplicates; UNION ALL keeps them\n- LIKE: % any string, _ one character\n- Only BEGIN and END are mandatory in a PL/SQL block",
+ "probableTypes": [
+  {
+   "type": "Query output",
+   "example": "COUNT(*) against COUNT(col) with nulls.",
+   "why": "Frequent trap."
+  },
+  {
+   "type": "Command category",
+   "example": "Is TRUNCATE DDL or DML?",
+   "why": "Recall."
+  }
+ ]
+}

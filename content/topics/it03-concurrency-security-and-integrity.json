@@ -1,0 +1,17 @@
+{
+ "id": "it03-concurrency-security-and-integrity",
+ "explanation": "## ACID\nAtomicity, Consistency, Isolation, Durability.\n\n## Anomalies and isolation levels\n| Level | Dirty read | Non-repeatable read | Phantom |\n|---|---|---|---|\n| Read uncommitted | Possible | Possible | Possible |\n| Read committed | No | Possible | Possible |\n| Repeatable read | No | No | Possible |\n| Serializable | No | No | No |\n\n## Control\n**Two-phase locking** (growing, then shrinking) guarantees conflict serialisability but can deadlock. A schedule is conflict serialisable if its precedence graph has no cycle.\n\n## Integrity and security\nEntity integrity: primary key not null. Referential integrity: foreign key matches a key or is null. `GRANT` and `REVOKE` manage rights.",
+ "revisionNote": "- Strict 2PL holds exclusive locks until commit, avoiding cascading rollback\n- Shared with shared is the only compatible lock pair\n- Conflict: same item, different transactions, at least one write",
+ "probableTypes": [
+  {
+   "type": "Isolation anomaly",
+   "example": "Which level still allows phantoms?",
+   "why": "Table recall."
+  },
+  {
+   "type": "Serialisability",
+   "example": "A cycle in the precedence graph means what?",
+   "why": "Core concept."
+  }
+ ]
+}

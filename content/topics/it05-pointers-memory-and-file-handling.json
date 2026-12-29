@@ -1,0 +1,17 @@
+{
+ "id": "it05-pointers-memory-and-file-handling",
+ "explanation": "## Pointers (C)\nA pointer stores an address. `*p` dereferences, `&x` takes an address. `p + 1` advances by `sizeof *p` bytes.\n\n## Memory\n| Function | Effect |\n|---|---|\n| malloc(n) | n bytes, uninitialised |\n| calloc(n, s) | n × s bytes, zeroed |\n| realloc | Resize |\n| free | Release |\n\nFaults: leak, dangling pointer, double free.\n\n## Files\n`fopen` modes: r (must exist), w (truncate or create), a (append). `fseek`, `ftell`, `fclose`.",
+ "revisionNote": "- calloc zeroes, malloc does not\n- Local variables on stack; malloc on heap\n- Using memory after free is undefined behaviour",
+ "probableTypes": [
+  {
+   "type": "Pointer arithmetic",
+   "example": "Value of *(a+2).",
+   "why": "Code reading."
+  },
+  {
+   "type": "File mode",
+   "example": "Which mode truncates?",
+   "why": "Recall."
+  }
+ ]
+}

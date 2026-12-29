@@ -1,0 +1,702 @@
+[
+ {
+  "id": "it01-inter-process-communication-b1",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which IPC mechanism avoids copying data through the kernel on every transfer?",
+  "options": [
+   "Shared memory",
+   "Message queue",
+   "Pipe",
+   "Socket"
+  ],
+  "answer": 0,
+  "explanation": "After the region is mapped, processes read and write it directly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-b2",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An unnamed UNIX pipe can normally be used only between",
+  "options": [
+   "processes on different hosts",
+   "processes of different users only",
+   "kernel threads only",
+   "related processes"
+  ],
+  "answer": 3,
+  "explanation": "The descriptors are shared by inheritance through fork().",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-b3",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "When both send and receive are blocking, the scheme is called",
+  "options": [
+   "spooling",
+   "polling",
+   "rendezvous",
+   "buffering"
+  ],
+  "answer": 2,
+  "explanation": "Sender and receiver meet before either continues.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-t1",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which signal cannot be caught or ignored?",
+  "options": [
+   "SIGINT",
+   "SIGKILL",
+   "SIGTERM",
+   "SIGHUP"
+  ],
+  "answer": 1,
+  "explanation": "The kernel always applies SIGKILL, as it does SIGSTOP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-t2",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A named pipe is also called a",
+  "options": [
+   "semaphore",
+   "FIFO",
+   "mailbox lock",
+   "socket pair"
+  ],
+  "answer": 1,
+  "explanation": "mkfifo creates a pipe with a name in the file system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-t3",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two processes using shared memory must themselves provide",
+  "options": [
+   "synchronisation",
+   "address translation",
+   "disk scheduling",
+   "routing"
+  ],
+  "answer": 0,
+  "explanation": "The kernel does not order their accesses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-s1",
+  "topicId": "it01-inter-process-communication",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which IPC method is the natural choice between processes on two different computers?",
+  "options": [
+   "Unnamed pipes",
+   "Shared memory segments",
+   "Signals",
+   "Sockets"
+  ],
+  "answer": 3,
+  "explanation": "Sockets are addressed across a network.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-b1",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "With a page size of 4 KB, the page offset needs",
+  "options": [
+   "10 bits",
+   "14 bits",
+   "12 bits",
+   "16 bits"
+  ],
+  "answer": 2,
+  "explanation": "4 KB is 2 to the power 12 bytes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-b2",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which scheme removes external fragmentation?",
+  "options": [
+   "Segmentation",
+   "Variable partitioning",
+   "Paging",
+   "First fit allocation"
+  ],
+  "answer": 2,
+  "explanation": "Any free frame can hold any page.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-b3",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "TLB time 10 ns, memory time 100 ns, TLB hit ratio 0.8, one-level paging. The effective access time is",
+  "options": [
+   "110 ns",
+   "130 ns",
+   "120 ns",
+   "210 ns"
+  ],
+  "answer": 1,
+  "explanation": "0.8 x 110 + 0.2 x 210 = 130.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-t1",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Belady's anomaly can occur with",
+  "options": [
+   "FIFO replacement",
+   "LRU replacement",
+   "Optimal replacement",
+   "no replacement algorithm"
+  ],
+  "answer": 0,
+  "explanation": "Under FIFO more frames can give more faults.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-t2",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Excessive paging that leaves little time for useful work is",
+  "options": [
+   "swapping in",
+   "compaction",
+   "spooling",
+   "thrashing"
+  ],
+  "answer": 3,
+  "explanation": "Processes keep faulting because their working sets do not fit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-t3",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A 32-bit logical address space with 4 KB pages has how many page table entries?",
+  "options": [
+   "2^12",
+   "2^22",
+   "2^32",
+   "2^20"
+  ],
+  "answer": 3,
+  "explanation": "32 - 12 = 20 bits of page number.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-s1",
+  "topicId": "it01-memory-management",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Allocating the smallest free hole that is large enough is called",
+  "options": [
+   "first fit",
+   "worst fit",
+   "best fit",
+   "next fit"
+  ],
+  "answer": 2,
+  "explanation": "Best fit searches for the tightest hole.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-b1",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT a necessary condition for deadlock?",
+  "options": [
+   "Mutual exclusion",
+   "Starvation",
+   "Hold and wait",
+   "Circular wait"
+  ],
+  "answer": 1,
+  "explanation": "The fourth condition is no preemption.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-b2",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A counting semaphore is 10. After 6 P operations and 4 V operations its value is",
+  "options": [
+   "8",
+   "0",
+   "12",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "10 - 6 + 4 = 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-b3",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Three processes each need at most 2 units of one resource type. The minimum number of units that guarantees no deadlock is",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "n(k-1)+1 = 3 x 1 + 1 = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-t1",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Banker's algorithm is used for deadlock",
+  "options": [
+   "prevention",
+   "detection only",
+   "recovery",
+   "avoidance"
+  ],
+  "answer": 3,
+  "explanation": "It grants a request only if the state stays safe.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-t2",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Requiring processes to request resources in a fixed numerical order prevents",
+  "options": [
+   "mutual exclusion",
+   "preemption",
+   "circular wait",
+   "starvation in all cases"
+  ],
+  "answer": 2,
+  "explanation": "A cycle cannot form when requests only go upward.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-t3",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A solution to the critical section problem need NOT guarantee",
+  "options": [
+   "mutual exclusion",
+   "equal CPU time",
+   "progress",
+   "bounded waiting"
+  ],
+  "answer": 1,
+  "explanation": "CPU share is not one of the three requirements.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-s1",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A system in an unsafe state",
+  "options": [
+   "is already deadlocked",
+   "may or may not reach deadlock",
+   "can never deadlock",
+   "has no running process"
+  ],
+  "answer": 1,
+  "explanation": "Unsafe means a deadlock-free order cannot be guaranteed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-b1",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT stored in a UNIX inode?",
+  "options": [
+   "File name",
+   "File size",
+   "Owner ID",
+   "Permission bits"
+  ],
+  "answer": 0,
+  "explanation": "Names live in directory entries.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-b2",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "chmod 640 gives the group",
+  "options": [
+   "read and write",
+   "execute only",
+   "no access",
+   "read only"
+  ],
+  "answer": 3,
+  "explanation": "The middle digit 4 is read.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-b3",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An access matrix stored column by column gives",
+  "options": [
+   "capability lists",
+   "page tables",
+   "access control lists",
+   "lock tables"
+  ],
+  "answer": 2,
+  "explanation": "Each column lists who may use one object.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-t1",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which allocation method gives poor direct access?",
+  "options": [
+   "Contiguous allocation",
+   "Indexed allocation",
+   "Linked allocation",
+   "Extent-based contiguous allocation"
+  ],
+  "answer": 2,
+  "explanation": "Blocks must be followed one by one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-t2",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The File Allocation Table is a variation of",
+  "options": [
+   "contiguous allocation",
+   "linked allocation",
+   "hashed allocation",
+   "indexed sequential access"
+  ],
+  "answer": 1,
+  "explanation": "FAT keeps the block links in a table.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-t3",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A second hard link to a file",
+  "options": [
+   "refers to the same inode",
+   "stores a copy of the data",
+   "stores the path of the first name",
+   "gets a new inode"
+  ],
+  "answer": 0,
+  "explanation": "The inode link count rises by one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-s1",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A program that appears useful but carries hidden malicious code is a",
+  "options": [
+   "worm",
+   "firewall",
+   "sniffer",
+   "Trojan horse"
+  ],
+  "answer": 3,
+  "explanation": "A worm spreads by itself; a Trojan relies on being run.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-b1",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The bully algorithm is used for",
+  "options": [
+   "deadlock avoidance",
+   "page replacement",
+   "disk scheduling",
+   "leader election"
+  ],
+  "answer": 3,
+  "explanation": "The highest-numbered live process becomes coordinator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-b2",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Hiding where a resource is physically located is",
+  "options": [
+   "failure transparency",
+   "concurrency transparency",
+   "location transparency",
+   "replication transparency"
+  ],
+  "answer": 2,
+  "explanation": "Users name it without knowing its place.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-b3",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In RPC, parameters are packed into a message by the",
+  "options": [
+   "scheduler",
+   "stub",
+   "pager",
+   "loader"
+  ],
+  "answer": 1,
+  "explanation": "Packing is called marshalling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-t1",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which can tell whether two events are concurrent?",
+  "options": [
+   "Vector clocks",
+   "Lamport scalar clocks",
+   "Wall-clock time alone",
+   "Process IDs"
+  ],
+  "answer": 0,
+  "explanation": "Incomparable vectors mean concurrency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-t2",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two-phase commit is used to achieve",
+  "options": [
+   "atomic commitment",
+   "clock synchronisation",
+   "data compression",
+   "load balancing"
+  ],
+  "answer": 0,
+  "explanation": "All sites commit or all abort.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-t3",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Berkeley algorithm is used for",
+  "options": [
+   "mutual exclusion",
+   "election",
+   "routing",
+   "clock synchronisation"
+  ],
+  "answer": 3,
+  "explanation": "A master averages the clocks and sends adjustments.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-s1",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "According to the CAP theorem, during a network partition a system must trade consistency against",
+  "options": [
+   "atomicity",
+   "durability",
+   "availability",
+   "latency only"
+  ],
+  "answer": 2,
+  "explanation": "It can answer everyone or stay consistent, not both.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

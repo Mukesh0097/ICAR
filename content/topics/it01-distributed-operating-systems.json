@@ -1,0 +1,17 @@
+{
+ "id": "it01-distributed-operating-systems",
+ "explanation": "## Idea\nIndependent computers that appear to users as one system.\n\n**Transparency** kinds: access, location, migration, replication, concurrency, failure.\n\n## Core problems\n| Problem | Typical technique |\n|---|---|\n| Ordering events | Lamport logical clocks, vector clocks |\n| Clock sync | Cristian's algorithm, Berkeley algorithm, NTP |\n| Leader election | Bully, ring |\n| Mutual exclusion | Central coordinator, Ricart-Agrawala, token ring |\n| Atomic commit | Two-phase commit |\n| Remote calls | RPC with client and server stubs |\n\n**CAP:** during a network partition a system must give up either consistency or availability.",
+ "revisionNote": "- Lamport: a happens-before b implies C(a) < C(b), not the reverse\n- Vector clocks can detect concurrent events\n- Bully: highest ID wins\n- 2PC can block if the coordinator fails",
+ "probableTypes": [
+  {
+   "type": "Algorithm purpose",
+   "example": "The bully algorithm is used for what?",
+   "why": "Matching questions are common."
+  },
+  {
+   "type": "Transparency type",
+   "example": "Hiding where a resource is located is which transparency?",
+   "why": "Definition recall."
+  }
+ ]
+}

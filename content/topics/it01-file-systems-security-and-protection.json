@@ -1,0 +1,17 @@
+{
+ "id": "it01-file-systems-security-and-protection",
+ "explanation": "## Allocation methods\n| Method | Good at | Weakness |\n|---|---|---|\n| Contiguous | Fast sequential and direct access | External fragmentation |\n| Linked (FAT is a variant) | No external fragmentation | Poor direct access |\n| Indexed (UNIX inode) | Direct access | Index block overhead |\n\nAn **inode** stores size, owner, permissions, timestamps, link count and block pointers. It does **not** store the file name; the directory entry maps name to inode.\n\n## Protection\nAn **access matrix** has domains as rows and objects as columns. Stored by column it is an **access control list**; by row, a **capability list**.",
+ "revisionNote": "- UNIX permissions: r=4, w=2, x=1\n- chmod 754 = rwxr-xr--\n- Hard link: same inode. Symbolic link: a file holding a path\n- ACL is per object; capability list is per domain",
+ "probableTypes": [
+  {
+   "type": "Permission bits",
+   "example": "What does chmod 640 grant?",
+   "why": "Easy to test and to get wrong."
+  },
+  {
+   "type": "Inode contents",
+   "example": "Which item is not stored in an inode?",
+   "why": "Classic trap."
+  }
+ ]
+}

@@ -1,0 +1,702 @@
+[
+ {
+  "id": "it03-data-models-and-relational-algebra-b1",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which relational algebra operator selects columns?",
+  "options": [
+   "Selection",
+   "Join",
+   "Division",
+   "Projection"
+  ],
+  "answer": 3,
+  "explanation": "Selection filters rows.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-b2",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "R has 3 columns and 4 rows; S has 2 columns and 5 rows. R × S has",
+  "options": [
+   "6 columns and 9 rows",
+   "5 columns and 9 rows",
+   "5 columns and 20 rows",
+   "6 columns and 20 rows"
+  ],
+  "answer": 2,
+  "explanation": "Degrees add and cardinalities multiply.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-b3",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Changing the storage structure without changing the conceptual schema is",
+  "options": [
+   "logical data independence",
+   "referential integrity",
+   "physical data independence",
+   "normalisation"
+  ],
+  "answer": 2,
+  "explanation": "The internal level changes alone.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-t1",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"Find students enrolled in all courses\" is most directly expressed with",
+  "options": [
+   "union",
+   "division",
+   "projection only",
+   "rename"
+  ],
+  "answer": 1,
+  "explanation": "Division expresses universal quantification.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-t2",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The number of attributes in a relation is its",
+  "options": [
+   "degree",
+   "cardinality",
+   "domain",
+   "tuple"
+  ],
+  "answer": 0,
+  "explanation": "Cardinality counts tuples.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-t3",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT a fundamental relational algebra operator?",
+  "options": [
+   "Set difference",
+   "Cartesian product",
+   "Selection",
+   "Intersection"
+  ],
+  "answer": 3,
+  "explanation": "Intersection can be written using difference.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-s1",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A minimal superkey is called a",
+  "options": [
+   "foreign key",
+   "composite attribute",
+   "secondary index",
+   "candidate key"
+  ],
+  "answer": 3,
+  "explanation": "No attribute can be removed from it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-b1",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which ACID property means a transaction happens entirely or not at all?",
+  "options": [
+   "Consistency",
+   "Isolation",
+   "Atomicity",
+   "Durability"
+  ],
+  "answer": 2,
+  "explanation": "Partial effects are undone.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-b2",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Reading data written by an uncommitted transaction is a",
+  "options": [
+   "phantom read",
+   "dirty read",
+   "lost index",
+   "repeatable read"
+  ],
+  "answer": 1,
+  "explanation": "The writer may still roll back.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-b3",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A schedule is conflict serialisable exactly when its precedence graph is",
+  "options": [
+   "acyclic",
+   "complete",
+   "connected",
+   "cyclic"
+  ],
+  "answer": 0,
+  "explanation": "A topological order gives the serial schedule.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-t1",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In two-phase locking, once a transaction releases a lock it",
+  "options": [
+   "cannot acquire any new lock",
+   "must commit immediately",
+   "may only acquire exclusive locks",
+   "must abort"
+  ],
+  "answer": 0,
+  "explanation": "It has entered the shrinking phase.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-t2",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A rule that a primary key cannot be null is",
+  "options": [
+   "referential integrity",
+   "domain independence",
+   "durability",
+   "entity integrity"
+  ],
+  "answer": 3,
+  "explanation": "Every row must be identifiable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-t3",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which is the weakest standard isolation level that prevents non-repeatable reads?",
+  "options": [
+   "Read committed",
+   "Read uncommitted",
+   "Repeatable read",
+   "Serializable"
+  ],
+  "answer": 2,
+  "explanation": "Read committed still allows them.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-s1",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The SQL command that withdraws a privilege is",
+  "options": [
+   "DROP",
+   "REVOKE",
+   "DENY ALL ROWS",
+   "DELETE"
+  ],
+  "answer": 1,
+  "explanation": "GRANT gives and REVOKE takes back.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-b1",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which index structure best supports range queries?",
+  "options": [
+   "Hash index",
+   "B+ tree",
+   "Bitmap of one row",
+   "No index can"
+  ],
+  "answer": 1,
+  "explanation": "Linked leaves allow sequential scanning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-b2",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A common query optimisation heuristic is to",
+  "options": [
+   "perform selections as early as possible",
+   "perform Cartesian products first",
+   "postpone all projections and selections",
+   "avoid using indexes"
+  ],
+  "answer": 0,
+  "explanation": "Smaller intermediate results cost less.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-b3",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a B+ tree, the actual record pointers are held in",
+  "options": [
+   "the root only",
+   "internal nodes only",
+   "every node equally",
+   "leaf nodes only"
+  ],
+  "answer": 3,
+  "explanation": "Internal nodes guide the search.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-t1",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An index on a non-ordering field of a data file is a",
+  "options": [
+   "primary index",
+   "clustering index",
+   "secondary index",
+   "sparse primary index"
+  ],
+  "answer": 2,
+  "explanation": "The file is not sorted on that field.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-t2",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Adding many indexes to a table usually",
+  "options": [
+   "speeds all writes",
+   "removes the need for storage",
+   "slows inserts and updates",
+   "prevents deadlocks"
+  ],
+  "answer": 2,
+  "explanation": "Each index must be maintained.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-t3",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which join method builds an in-memory table on one input and probes it with the other?",
+  "options": [
+   "Sort-merge join",
+   "Hash join",
+   "Nested loop join",
+   "Cross join"
+  ],
+  "answer": 1,
+  "explanation": "Build and probe are its two phases.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-s1",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A file has 1024 sorted blocks. The worst-case block reads for a binary search on the ordering key is about",
+  "options": [
+   "10",
+   "32",
+   "512",
+   "1024"
+  ],
+  "answer": 0,
+  "explanation": "log2 1024 = 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-b1",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A full backup is taken on Sunday and incrementals daily. To restore after Wednesday's backup you need",
+  "options": [
+   "Sunday full and Wednesday incremental only",
+   "Wednesday incremental only",
+   "Sunday full only",
+   "Sunday full and the Monday, Tuesday and Wednesday incrementals"
+  ],
+  "answer": 3,
+  "explanation": "Each incremental holds only that day's changes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-b2",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Write-ahead logging requires that",
+  "options": [
+   "data pages are written before the log",
+   "no log is kept after commit",
+   "checkpoints replace the log",
+   "log records reach stable storage before the changed pages"
+  ],
+  "answer": 3,
+  "explanation": "This makes undo and redo possible.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-b3",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Dividing a table's rows among sites is",
+  "options": [
+   "vertical fragmentation",
+   "normalisation",
+   "horizontal fragmentation",
+   "indexing"
+  ],
+  "answer": 2,
+  "explanation": "Each fragment keeps all columns.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-t1",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The maximum acceptable amount of lost data is expressed by the",
+  "options": [
+   "RTO",
+   "RPO",
+   "MTTR",
+   "SLA uptime"
+  ],
+  "answer": 1,
+  "explanation": "Recovery point objective.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-t2",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main purpose of a checkpoint is to",
+  "options": [
+   "shorten recovery",
+   "encrypt the log",
+   "remove indexes",
+   "prevent all deadlocks"
+  ],
+  "answer": 0,
+  "explanation": "Recovery need not scan the whole log.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-t3",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With deferred database modification, recovery never needs to",
+  "options": [
+   "undo",
+   "redo",
+   "read the log",
+   "use commit records"
+  ],
+  "answer": 0,
+  "explanation": "Uncommitted changes are never written to the database.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-s1",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Keeping copies of the same data at several sites is",
+  "options": [
+   "fragmentation",
+   "partition tolerance",
+   "aggregation",
+   "replication"
+  ],
+  "answer": 3,
+  "explanation": "It improves availability and read speed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-b1",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which clause filters groups formed by GROUP BY?",
+  "options": [
+   "WHERE",
+   "ORDER BY",
+   "HAVING",
+   "DISTINCT"
+  ],
+  "answer": 2,
+  "explanation": "WHERE is applied before grouping.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-b2",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A column has the values 5, NULL, 7 in three rows. COUNT(column) returns",
+  "options": [
+   "3",
+   "2",
+   "12",
+   "NULL"
+  ],
+  "answer": 1,
+  "explanation": "COUNT of a column ignores nulls.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-b3",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a DDL command?",
+  "options": [
+   "UPDATE",
+   "TRUNCATE",
+   "COMMIT",
+   "GRANT"
+  ],
+  "answer": 1,
+  "explanation": "TRUNCATE removes all rows as a definition-level operation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-t1",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In SQL LIKE, the underscore matches",
+  "options": [
+   "exactly one character",
+   "any number of characters",
+   "only a space",
+   "only digits"
+  ],
+  "answer": 0,
+  "explanation": "The percent sign matches any length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-t2",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which PL/SQL object runs automatically on a table event?",
+  "options": [
+   "Cursor",
+   "Package specification",
+   "Sequence",
+   "Trigger"
+  ],
+  "answer": 3,
+  "explanation": "Triggers fire on insert, update or delete.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-t3",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which sections of an anonymous PL/SQL block are mandatory?",
+  "options": [
+   "DECLARE and BEGIN",
+   "EXCEPTION and END",
+   "BEGIN and END",
+   "DECLARE and EXCEPTION"
+  ],
+  "answer": 2,
+  "explanation": "Declarations and handlers are optional.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-s1",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which operator combines two result sets and keeps duplicate rows?",
+  "options": [
+   "UNION",
+   "INTERSECT",
+   "UNION ALL",
+   "MINUS"
+  ],
+  "answer": 2,
+  "explanation": "UNION removes duplicates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "id": "it09-installation-configuration-and-tuning",
+ "explanation": "## Setup\nCheck hardware and OS requirements, install, secure default accounts, set memory, connections and storage paths. MySQL port 3306, PostgreSQL 5432, SQL Server 1433, Oracle listener 1521, MongoDB 27017.\n\n## Tuning\nMeasure first. Read plans with `EXPLAIN`. Add suitable indexes, avoid `SELECT *`, keep statistics current, size the buffer cache, use connection pooling.",
+ "revisionNote": "- EXPLAIN shows the execution plan\n- Buffer cache reduces disk I/O\n- Functions on an indexed column can stop index use",
+ "probableTypes": [
+  {
+   "type": "Default ports",
+   "example": "Default MySQL port.",
+   "why": "Recall."
+  },
+  {
+   "type": "Tuning step",
+   "example": "How to see a query's plan?",
+   "why": "Recall."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "it07-testing-security-deployment-and-monetisation",
+ "explanation": "## Testing\nUnit tests, instrumented or UI tests (Espresso, XCUITest), device and beta testing (testing tracks, TestFlight).\n\n## Security\nAsk for least permissions; store secrets in **Keystore** or **Keychain**; use HTTPS; never ship server secrets in the app; validate on the server. Apps must be **signed**.\n\n## Release and revenue\nGoogle Play and Apple App Store. Models: paid download, freemium, in-app purchase, subscription, advertising.",
+ "revisionNote": "- Android Keystore, iOS Keychain\n- Obfuscation (R8) raises effort but is not security\n- TestFlight is Apple's beta channel\n- Freemium: free base, paid extras",
+ "probableTypes": [
+  {
+   "type": "Secure storage",
+   "example": "Where are cryptographic keys kept?",
+   "why": "Recall."
+  },
+  {
+   "type": "Revenue model",
+   "example": "Free app with paid features.",
+   "why": "Recall."
+  }
+ ]
+}

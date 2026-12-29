@@ -1,0 +1,17 @@
+{
+ "id": "it02-network-types-topologies-and-management",
+ "explanation": "## By size\nPAN, LAN, MAN, WAN.\n\n| Topology | Links for n devices | Failure behaviour |\n|---|---|---|\n| Bus | One shared cable | Cable break splits network |\n| Star | n to a central device | Hub or switch is single point of failure |\n| Ring | n | One break affects a simple ring |\n| Full mesh | n(n-1)/2 | Most fault tolerant, costly |\n\n## Devices\nHub and repeater work at layer 1, switch and bridge at layer 2, router at layer 3.\n\n## Management\n**SNMP** uses a manager, agents and a MIB over UDP ports 161 and 162. ISO model areas are **FCAPS**: fault, configuration, accounting, performance, security.",
+ "revisionNote": "- Full mesh links = n(n-1)/2\n- Switch splits collision domains; router splits broadcast domains\n- SNMP: UDP 161 (queries), 162 (traps)\n- FCAPS",
+ "probableTypes": [
+  {
+   "type": "Mesh link count",
+   "example": "Links needed for a full mesh of 8 nodes?",
+   "why": "Simple formula."
+  },
+  {
+   "type": "Device to layer",
+   "example": "Which device works at the network layer?",
+   "why": "Recall."
+  }
+ ]
+}

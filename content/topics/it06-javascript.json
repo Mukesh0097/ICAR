@@ -1,0 +1,17 @@
+{
+ "id": "it06-javascript",
+ "explanation": "## Basics\nDynamically typed; runs in browsers and on Node.js. `var` is function scoped; `let` and `const` are block scoped.\n\n`==` converts types; `===` does not. `typeof null` is \"object\". A **closure** keeps access to the outer scope.\n\n## Async\nSingle thread with an **event loop**. Promise callbacks (microtasks) run before timer callbacks. `async`/`await` wraps promises.\n\n## DOM\n`getElementById`, `querySelector`, `addEventListener`; events bubble upward.",
+ "revisionNote": "- \"5\" + 1 is \"51\"; \"5\" - 1 is 4\n- NaN !== NaN\n- const prevents reassignment, not mutation",
+ "probableTypes": [
+  {
+   "type": "Output prediction",
+   "example": "Result of \"5\" + 1.",
+   "why": "Very common."
+  },
+  {
+   "type": "Event loop order",
+   "example": "Promise against setTimeout.",
+   "why": "Tests understanding."
+  }
+ ]
+}

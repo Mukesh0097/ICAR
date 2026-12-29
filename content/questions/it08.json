@@ -1,0 +1,422 @@
+[
+ {
+  "id": "it08-command-line-and-server-roles-b1",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which Linux command reports free space on mounted file systems?",
+  "options": [
+   "du",
+   "ps",
+   "df",
+   "cat"
+  ],
+  "answer": 2,
+  "explanation": "du sums the usage of files and directories.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-b2",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The web server role included in Windows Server is",
+  "options": [
+   "Apache Tomcat",
+   "Nginx",
+   "IIS",
+   "Postfix"
+  ],
+  "answer": 2,
+  "explanation": "Internet Information Services.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-b3",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A server that runs Active Directory Domain Services is a",
+  "options": [
+   "proxy server",
+   "domain controller",
+   "print spooler",
+   "load balancer"
+  ],
+  "answer": 1,
+  "explanation": "It authenticates domain accounts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-t1",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a Linux shell, >> does what?",
+  "options": [
+   "Appends output to a file",
+   "Overwrites a file",
+   "Reads input from a file",
+   "Pipes to a command"
+  ],
+  "answer": 0,
+  "explanation": "A single > overwrites.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-t2",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "System-wide configuration files in Linux are usually in",
+  "options": [
+   "/tmp",
+   "/home",
+   "/dev",
+   "/etc"
+  ],
+  "answer": 3,
+  "explanation": "/dev holds device nodes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-t3",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command searches file contents for a pattern?",
+  "options": [
+   "find by name only",
+   "pwd",
+   "chown",
+   "grep"
+  ],
+  "answer": 3,
+  "explanation": "grep prints matching lines.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-s1",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which Windows command shows the IP configuration?",
+  "options": [
+   "ifup",
+   "netplan",
+   "ipconfig",
+   "chmod"
+  ],
+  "answer": 2,
+  "explanation": "ipconfig /all gives full detail.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-b1",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Linux stores password hashes in",
+  "options": [
+   "/etc/passwd",
+   "/etc/shadow",
+   "/etc/group",
+   "/etc/hosts"
+  ],
+  "answer": 1,
+  "explanation": "Only root can read it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-b2",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The user ID of the root account is",
+  "options": [
+   "0",
+   "1",
+   "100",
+   "1000"
+  ],
+  "answer": 0,
+  "explanation": "UID 0 has full privilege.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-b3",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Windows settings are applied centrally to domain computers using",
+  "options": [
+   "Group Policy",
+   "Task Manager",
+   "Disk Management",
+   "Event Viewer"
+  ],
+  "answer": 0,
+  "explanation": "Group Policy Objects are linked to sites, domains or units.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-t1",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command adds a user to a supplementary group without removing other groups?",
+  "options": [
+   "usermod -G",
+   "groupdel",
+   "userdel -r",
+   "usermod -aG"
+  ],
+  "answer": 3,
+  "explanation": "Without -a the group list is replaced.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-t2",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which command changes a file's owner?",
+  "options": [
+   "chmod",
+   "umask",
+   "chown",
+   "passwd"
+  ],
+  "answer": 2,
+  "explanation": "chmod changes permissions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-t3",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With umask 022, a new regular file normally gets permissions",
+  "options": [
+   "755",
+   "644",
+   "666",
+   "622"
+  ],
+  "answer": 1,
+  "explanation": "666 with 022 removed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-s1",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Running a single command with administrator rights in Linux is done with",
+  "options": [
+   "cd",
+   "sudo",
+   "echo",
+   "man"
+  ],
+  "answer": 1,
+  "explanation": "It is logged and controlled by sudoers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-b1",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Four 2 TB disks in RAID 5 give a usable capacity of",
+  "options": [
+   "6 TB",
+   "8 TB",
+   "4 TB",
+   "2 TB"
+  ],
+  "answer": 0,
+  "explanation": "One disk's worth goes to parity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-b2",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The cron entry 0 2 * * * runs a job",
+  "options": [
+   "every 2 minutes",
+   "on the 2nd of each month",
+   "every 2 hours",
+   "daily at 2:00 a.m."
+  ],
+  "answer": 3,
+  "explanation": "Minute 0 of hour 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-b3",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a Type 1 hypervisor?",
+  "options": [
+   "Oracle VirtualBox",
+   "VMware Workstation",
+   "VMware ESXi",
+   "Parallels Desktop"
+  ],
+  "answer": 2,
+  "explanation": "ESXi installs directly on hardware.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-t1",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which RAID level gives no redundancy?",
+  "options": [
+   "RAID 1",
+   "RAID 5",
+   "RAID 0",
+   "RAID 6"
+  ],
+  "answer": 2,
+  "explanation": "It only stripes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-t2",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which tool is used to check DNS resolution?",
+  "options": [
+   "chkdsk",
+   "nslookup",
+   "top",
+   "tar"
+  ],
+  "answer": 1,
+  "explanation": "dig serves the same purpose.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-t3",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Unlike virtual machines, containers",
+  "options": [
+   "share the host kernel",
+   "each boot a full guest OS",
+   "need a Type 1 hypervisor",
+   "cannot be networked"
+  ],
+  "answer": 0,
+  "explanation": "This makes them lightweight.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-s1",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The minimum number of disks for RAID 6 is",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Two disks' worth of parity plus data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

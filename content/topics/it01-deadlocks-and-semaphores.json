@@ -1,0 +1,17 @@
+{
+ "id": "it01-deadlocks-and-semaphores",
+ "explanation": "## Critical section\nA solution needs **mutual exclusion**, **progress** and **bounded waiting**.\n\nA semaphore is an integer changed only by atomic `wait` (P, decrement) and `signal` (V, increment). A binary semaphore takes 0 or 1; a counting semaphore tracks several resource instances.\n\n## Deadlock\nAll four Coffman conditions must hold together:\n1. Mutual exclusion\n2. Hold and wait\n3. No preemption\n4. Circular wait\n\n| Approach | Method |\n|---|---|\n| Prevention | Break one condition, e.g. order resources |\n| Avoidance | Banker's algorithm keeps the state safe |\n| Detection | Wait-for graph, then recover |\n| Ignore | Ostrich algorithm |",
+ "revisionNote": "- Unsafe state does not always mean deadlock\n- With single-instance resources, a cycle means deadlock\n- Deadlock-free if resources >= n(k-1)+1 for n processes each needing k\n- Ordering resources breaks circular wait",
+ "probableTypes": [
+  {
+   "type": "Coffman conditions",
+   "example": "Which is not a necessary condition?",
+   "why": "Frequent recall item."
+  },
+  {
+   "type": "Semaphore arithmetic",
+   "example": "Value after some P and V operations.",
+   "why": "Quick numerical."
+  }
+ ]
+}
