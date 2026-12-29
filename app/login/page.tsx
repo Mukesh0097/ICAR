@@ -1,5 +1,8 @@
 "use client";
+import { GraduationCap } from "lucide-react";
 import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 
 export default function Login() {
   const [error, setError] = useState("");
@@ -14,11 +17,17 @@ export default function Login() {
     setBusy(false);
   }
   return (
-    <form onSubmit={submit} className="card mx-auto mt-10 flex max-w-sm flex-col gap-3">
-      <h1 className="text-xl font-bold">Sign in</h1>
-      <input name="password" type="password" required autoFocus placeholder="Password" className="rounded-lg border border-neutral-400 bg-transparent px-3 py-2" />
-      {error && <p className="text-sm text-red-600">{error}</p>}
-      <button className="btn-primary" disabled={busy}>Sign in</button>
-    </form>
+    <Card className="w-full max-w-sm !p-7">
+      <span className="mb-4 grid size-12 place-items-center rounded-xl bg-primary text-primary-foreground"><GraduationCap className="size-6" /></span>
+      <h1 className="text-2xl font-bold tracking-tight">Welcome back</h1>
+      <p className="mt-1 mb-6 text-sm text-muted-foreground">ICAR T-3 / T-4, Information Technology</p>
+      <form onSubmit={submit} className="space-y-3">
+        <label htmlFor="password" className="block text-sm font-medium">Password</label>
+        <input id="password" name="password" type="password" required autoFocus autoComplete="current-password"
+          className="h-11 w-full rounded-lg border bg-background px-3 outline-none focus-visible:border-primary focus-visible:ring-3 focus-visible:ring-primary/30" />
+        {error && <p role="alert" className="text-sm text-danger">{error}</p>}
+        <Button size="lg" className="w-full" disabled={busy}>{busy ? "Signing in…" : "Sign in"}</Button>
+      </form>
+    </Card>
   );
 }

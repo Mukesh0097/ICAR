@@ -1,7 +1,15 @@
 "use client";
+import { ChevronLeft, ChevronRight, Flag, LayoutGrid, Timer, X } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { AlertDialog, Dialog } from "radix-ui";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Letter } from "@/components/Review";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Progress } from "@/components/ui/progress";
 import type { PublicAttempt } from "@/lib/attempts";
+import { cn } from "@/lib/utils";
 
 type Q = PublicAttempt["questions"][number];
 const clock = (ms: number) => {
@@ -110,52 +118,108 @@ export function TestScreen({ attempt }: { attempt: PublicAttempt }) {
     void save();
   }
 
+  async function leave() {
+    tick();
+    await save();
+    router.push("/tests");
+  }
+
   const q = qs[current];
   const answered = qs.filter((x) => x.selected !== null).length;
   const tone = (x: Q) =>
-    x.marked ? "bg-purple-600 text-white" : x.selected !== null ? "bg-green-600 text-white" : x.visited ? "bg-red-500/30" : "";
+    x.marked ? "border-review bg-review text-white" : x.selected !== null ? "border-success bg-success text-white dark:text-black"
+      : x.visited ? "border-danger/50 bg-danger/15" : "bg-card";
 
+  const palette = (
+    <>
+      <div className="grid grid-cols-5 gap-2">
+        {qs.map((x, i) => (
+          <button key={i} onClick={() => go(i)} aria-label={`Question ${i + 1}`} aria-current={i === current}
+            className={cn("h-10 rounded-lg border text-sm font-semibold tabular-nums", tone(x), i === current && "ring-3 ring-primary")}>{i + 1}</button>
+        ))}
+      </div>
+      <ul className="mt-4 grid grid-cols-2 gap-2 text-xs text-muted-foreground">
+        {[["bg-success", "Answered"], ["bg-review", "Marked (answer counts)"], ["bg-danger/30", "Seen, no answer"], ["border bg-card", "Not seen"]].map(([c, l]) =>
+          <li key={l} className="flex items-center gap-2"><span className={cn("size-3 shrink-0 rounded", c)} />{l}</li>)}
+      </ul>
+      <AlertDialog.Root>
+        <AlertDialog.Trigger asChild><Button className="mt-4 w-full" disabled={submitting}>{submitting ? "Submitting…" : "Submit test"}</Button></AlertDialog.Trigger>
+        <AlertDialog.Portal>
+          <AlertDialog.Overlay className="fixed inset-0 z-60 bg-black/50" />
+          <AlertDialog.Content className="fixed top-1/2 left-1/2 z-60 w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 -translate-y-1/2 rounded-xl border bg-card p-5 shadow-xl">
+            <AlertDialog.Title className="text-lg font-semibold">Submit this test?</AlertDialog.Title>
+            <AlertDialog.Description className="mt-1 text-sm text-muted-foreground">{answered} answered, {qs.length - answered} unanswered. You cannot change answers afterwards.</AlertDialog.Description>
+            <div className="mt-5 flex justify-end gap-2">
+              <AlertDialog.Cancel asChild><Button variant="outline">Keep going</Button></AlertDialog.Cancel>
+              <AlertDialog.Action asChild><Button onClick={() => void finish()}>Submit</Button></AlertDialog.Action>
+            </div>
+          </AlertDialog.Content>
+        </AlertDialog.Portal>
+      </AlertDialog.Root>
+    </>
+  );
+
+  // Covers the site navigation so nothing distracts during a test.
   return (
-    <div>
-      <div className="sticky top-0 z-10 flex items-center justify-between gap-3 bg-white py-2 dark:bg-neutral-950">
-        <h1 className="truncate font-semibold">{attempt.title}</h1>
-        <span className={`font-mono text-lg ${left < 60_000 ? "text-red-600" : ""}`} role="timer">{clock(left)}</span>
-      </div>
-      <p className="mb-3 text-sm text-neutral-500">+{attempt.rules.marks} for correct, −{attempt.rules.negative} for wrong. {answered}/{qs.length} answered.</p>
-      {error && <p className="card mb-3 text-red-600">{error}</p>}
-      <div className="grid gap-4 md:grid-cols-[1fr_16rem]">
-        <div className="card">
-          <p className="mb-2 flex gap-2 text-xs"><span className="tag">Question {current + 1}</span><span className="tag">{q.section}</span></p>
-          <p className="mb-3 whitespace-pre-wrap">{q.stem}</p>
-          <div className="space-y-2">
-            {q.options.map((o, i) => (
-              <label key={i} className={`flex cursor-pointer gap-3 rounded-lg border p-3 ${q.selected === i ? "border-blue-600 bg-blue-600/10" : "border-neutral-300 dark:border-neutral-700"}`}>
-                <input type="radio" name="option" checked={q.selected === i} onChange={() => answer({ selected: i })} disabled={submitting} />
-                <span>{o}</span>
-              </label>
-            ))}
+    <div className="fixed inset-0 z-30 flex flex-col bg-background">
+      <header className="border-b bg-card">
+        <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-2.5">
+          <Button variant="ghost" size="icon" aria-label="Leave test (timer keeps running)" onClick={() => void leave()}><X /></Button>
+          <div className="min-w-0 flex-1">
+            <h1 className="truncate text-sm font-semibold">{attempt.title}</h1>
+            <p className="text-xs text-muted-foreground">{answered}/{qs.length} answered · +{attempt.rules.marks} / −{attempt.rules.negative}</p>
           </div>
-          <div className="mt-4 flex flex-wrap gap-2">
-            <button className="btn" disabled={current === 0} onClick={() => go(current - 1)}>Previous</button>
-            <button className="btn" disabled={current === qs.length - 1} onClick={() => go(current + 1)}>Next</button>
-            <button className="btn" onClick={() => answer({ marked: !q.marked })}>{q.marked ? "Unmark" : "Mark for review"}</button>
-            <button className="btn" disabled={q.selected === null} onClick={() => answer({ selected: null })}>Clear</button>
-          </div>
+          <span role="timer" className={cn("flex items-center gap-1.5 rounded-lg bg-muted px-3 py-1.5 font-mono text-base tabular-nums", left < 60_000 && "bg-danger/15 text-danger")}>
+            <Timer className="size-4" />{clock(left)}
+          </span>
         </div>
-        <aside className="card h-fit">
-          <div className="grid grid-cols-5 gap-2">
-            {qs.map((x, i) => (
-              <button key={i} onClick={() => go(i)} aria-label={`Question ${i + 1}`}
-                className={`btn !px-0 ${tone(x)} ${i === current ? "ring-2 ring-blue-600" : ""}`}>{i + 1}</button>
-            ))}
+        <Progress value={Math.round((100 * answered) / qs.length)} label="Answered" className="h-1 rounded-none" />
+      </header>
+
+      <div className="flex-1 overflow-y-auto">
+        <div className="mx-auto grid max-w-5xl gap-4 p-4 md:grid-cols-[1fr_18rem]">
+          <div>
+            {error && <p role="alert" className="mb-3 rounded-lg border border-danger/40 bg-danger/10 px-3 py-2 text-sm text-danger">{error}</p>}
+            <div className="mb-3 flex flex-wrap gap-2"><Badge tone="primary">Question {current + 1} of {qs.length}</Badge><Badge>{q.section}</Badge></div>
+            <p className="mb-4 text-lg leading-relaxed whitespace-pre-wrap">{q.stem}</p>
+            <div className="space-y-2.5">
+              {q.options.map((o, i) => (
+                <label key={i} data-clickable className={cn("flex items-center gap-3 rounded-xl border bg-card p-3.5 transition-colors has-focus-visible:ring-3 has-focus-visible:ring-primary/40",
+                  q.selected === i ? "border-primary bg-primary/10" : "hover:bg-muted")}>
+                  <input type="radio" name="option" className="sr-only" checked={q.selected === i} onChange={() => answer({ selected: i })} disabled={submitting} />
+                  <Letter i={i} className={cn("size-7", q.selected === i && "border-primary bg-primary text-primary-foreground")} />
+                  <span>{o}</span>
+                </label>
+              ))}
+            </div>
+            <div className="mt-4 flex gap-2">
+              <Button variant="outline" size="sm" onClick={() => answer({ marked: !q.marked })}><Flag />{q.marked ? "Unmark" : "Mark for review"}</Button>
+              <Button variant="ghost" size="sm" disabled={q.selected === null} onClick={() => answer({ selected: null })}>Clear answer</Button>
+            </div>
           </div>
-          <p className="mt-3 text-xs text-neutral-500">Green: answered. Purple: marked (an answer still counts). Red: seen, not answered.</p>
-          <button className="btn-primary mt-3 w-full" disabled={submitting}
-            onClick={() => { if (window.confirm(`Submit? ${qs.length - answered} unanswered.`)) void finish(); }}>
-            {submitting ? "Submitting…" : "Submit test"}
-          </button>
-        </aside>
+          <Card className="hidden h-fit md:block">{palette}</Card>
+        </div>
       </div>
+
+      <footer className="border-t bg-card pb-[env(safe-area-inset-bottom)]">
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-3">
+          <Button variant="outline" disabled={current === 0} onClick={() => go(current - 1)}><ChevronLeft />Previous</Button>
+          <Dialog.Root>
+            <Dialog.Trigger asChild><Button variant="ghost" className="md:hidden"><LayoutGrid />All questions</Button></Dialog.Trigger>
+            <Dialog.Portal>
+              <Dialog.Overlay className="fixed inset-0 z-40 bg-black/50" />
+              <Dialog.Content aria-describedby={undefined} className="fixed inset-x-0 bottom-0 z-50 max-h-[80dvh] overflow-y-auto rounded-t-2xl border-t bg-card p-4 pb-8 shadow-xl">
+                <div className="mb-3 flex items-center justify-between">
+                  <Dialog.Title className="font-semibold">Questions</Dialog.Title>
+                  <Dialog.Close asChild><Button variant="ghost" size="icon" aria-label="Close"><X /></Button></Dialog.Close>
+                </div>
+                {palette}
+              </Dialog.Content>
+            </Dialog.Portal>
+          </Dialog.Root>
+          <Button disabled={current === qs.length - 1} onClick={() => go(current + 1)}>Next<ChevronRight /></Button>
+        </div>
+      </footer>
     </div>
   );
 }

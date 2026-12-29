@@ -1,4 +1,11 @@
+import { CheckCircle2, ClipboardList, MinusCircle, PlayCircle } from "lucide-react";
 import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Empty, PageHeader, SectionTitle } from "@/components/ui/page";
+import { Progress } from "@/components/ui/progress";
+import { Table } from "@/components/ui/table";
+import { exam } from "@/config/exam";
 import { finishExpired } from "@/lib/attempts";
 import { accuracy, secondsEach, seen, summarise, WEAK } from "@/lib/stats";
 import type { Attempt, Breakdown } from "@/lib/types";
@@ -12,24 +19,33 @@ function Trend({ title, attempts }: { title: string; attempts: Attempt[] }) {
   const x = (i: number) => (pct.length === 1 ? 150 : 10 + (280 * i) / (pct.length - 1));
   const y = (p: number) => 90 - 0.8 * Math.max(0, p);
   return (
-    <div className="card">
+    <Card>
       <p className="text-sm font-medium">{title}</p>
-      <svg viewBox="0 0 300 100" role="img" aria-label={`${title}: ${pct.map((p) => `${Math.round(p)}%`).join(", ")}`} className="w-full">
-        {[0, 50, 100].map((g) => <line key={g} x1="10" x2="290" y1={y(g)} y2={y(g)} stroke="currentColor" opacity=".15" />)}
-        <polyline fill="none" stroke="#2563eb" strokeWidth="2" points={pct.map((p, i) => `${x(i)},${y(p)}`).join(" ")} />
-        {pct.map((p, i) => <circle key={i} cx={x(i)} cy={y(p)} r="3" fill="#2563eb"><title>{`${day(attempts[i].submittedAt!)}: ${Math.round(p)}%`}</title></circle>)}
+      <svg viewBox="0 0 300 100" role="img" aria-label={`${title}: ${pct.map((p) => `${Math.round(p)}%`).join(", ")}`} className="w-full text-primary">
+        {[0, 50, 100].map((g) => <line key={g} x1="10" x2="290" y1={y(g)} y2={y(g)} className="stroke-border" />)}
+        <polyline fill="none" stroke="currentColor" strokeWidth="2" points={pct.map((p, i) => `${x(i)},${y(p)}`).join(" ")} />
+        {pct.map((p, i) => <circle key={i} cx={x(i)} cy={y(p)} r="3" fill="currentColor"><title>{`${day(attempts[i].submittedAt!)}: ${Math.round(p)}%`}</title></circle>)}
       </svg>
-      <p className="text-xs text-neutral-500">Latest {Math.round(pct.at(-1)!)}% over {pct.length} attempt(s). Scale 0 to 100%.</p>
-    </div>
+      <p className="text-xs text-muted-foreground">Latest {Math.round(pct.at(-1)!)}% over {pct.length} attempt(s). Scale 0 to 100%.</p>
+    </Card>
   );
 }
 
-function Table({ rows, name }: { rows: Breakdown[]; name: (id: string) => React.ReactNode }) {
+function Stat({ icon: Icon, label, value, note }: { icon: typeof ClipboardList; label: string; value: React.ReactNode; note: string }) {
   return (
-    <table className="data">
-      <thead><tr><th>Name</th><th>Accuracy</th><th>Questions</th><th>Seconds each</th></tr></thead>
-      <tbody>{rows.map((b) => <tr key={b.id}><td>{name(b.id)}</td><td>{accuracy(b)}%</td><td>{seen(b)}</td><td>{secondsEach(b)}</td></tr>)}</tbody>
-    </table>
+    <Card>
+      <p className="flex items-center justify-between text-sm text-muted-foreground">{label}<Icon className="size-4" /></p>
+      <p className="mt-2 text-3xl font-bold tracking-tight tabular-nums">{value}</p>
+      <p className="mt-1 text-xs text-muted-foreground">{note}</p>
+    </Card>
+  );
+}
+
+function Breakdowns({ rows, name }: { rows: Breakdown[]; name: (id: string) => React.ReactNode }) {
+  return (
+    <Table head={["Name", "Accuracy", "Questions", "Seconds each"]}>
+      {rows.map((b) => <tr key={b.id}><td>{name(b.id)}</td><td>{accuracy(b)}%</td><td>{seen(b)}</td><td>{secondsEach(b)}</td></tr>)}
+    </Table>
   );
 }
 
@@ -38,43 +54,68 @@ export default async function Dashboard() {
   const [attempts, open, topics, completed] = await Promise.all([
     AttemptModel.find({ status: "submitted" }, { responses: 0 }).sort({ submittedAt: 1 }).lean<Attempt[]>(),
     AttemptModel.find({ status: "in-progress" }, { title: 1 }).lean<Attempt[]>(),
-    Topic.find({ retired: false }, { name: 1, subject: 1 }).lean(),
+    Topic.find({ retired: false }, { name: 1, subject: 1, paper: 1 }).lean(),
     TopicProgress.find({ status: "completed" }, { _id: 1 }).lean(),
   ]);
   const s = summarise(attempts);
   const topicName = new Map(topics.map((t) => [t._id, t.name]));
   const subjectName = new Map(topics.map((t) => [t.subject.id, t.subject.name]));
-  const done = completed.filter((c) => topicName.has(c._id)).length;
-  const percent = topics.length ? Math.round((100 * done) / topics.length) : 0;
-  const link = (id: string) => <Link className="underline" href={`/topics/${id}`}>{topicName.get(id) ?? id}</Link>;
+  const doneIds = new Set(completed.map((c) => c._id).filter((id) => topicName.has(id)));
+  const percent = (n: number, of: number) => (of ? Math.round((100 * n) / of) : 0);
+  const link = (id: string) => <Link className="font-medium hover:text-primary hover:underline" href={`/topics/${id}`}>{topicName.get(id) ?? id}</Link>;
   return (
     <div>
-      <h1 className="h1">My performance</h1>
-      {open.map((a) => <p key={a._id} className="card mb-3">Unfinished test: <Link className="underline" href={`/attempts/${a._id}`}>{a.title}</Link></p>)}
+      <PageHeader title="My performance" description="Your syllabus coverage, scores and weak areas.">
+        <Button asChild><Link href="/tests">Take a test</Link></Button>
+      </PageHeader>
+      {open.map((a) => (
+        <Card key={a._id} className="mb-3 flex flex-wrap items-center justify-between gap-3 border-primary/40 bg-primary/5">
+          <p className="flex items-center gap-2 text-sm font-medium"><PlayCircle className="size-5 text-primary" />Unfinished: {a.title}</p>
+          <Button size="sm" asChild><Link href={`/attempts/${a._id}`}>Resume</Link></Button>
+        </Card>
+      ))}
       <div className="grid gap-3 sm:grid-cols-3">
-        <div className="card"><p className="text-xs text-neutral-500">Syllabus completed</p><p className="text-2xl font-bold">{percent}%</p><p className="text-xs">{done} of {topics.length} topics</p></div>
-        <div className="card"><p className="text-xs text-neutral-500">Tests submitted</p><p className="text-2xl font-bold">{attempts.length}</p></div>
-        <div className="card"><p className="text-xs text-neutral-500">Marks lost to negative marking</p><p className="text-2xl font-bold">{s.lostToNegative}</p></div>
+        <Stat icon={CheckCircle2} label="Syllabus completed" value={`${percent(doneIds.size, topics.length)}%`} note={`${doneIds.size} of ${topics.length} topics`} />
+        <Stat icon={ClipboardList} label="Tests submitted" value={attempts.length} note="All kinds" />
+        <Stat icon={MinusCircle} label="Lost to negative" value={s.lostToNegative} note="Marks, across all tests" />
       </div>
-      <h2 className="h2">Mock score trend</h2>
-      <div className="grid gap-3 sm:grid-cols-2">
-        <Trend title="Prelims mocks" attempts={attempts.filter((a) => a.kind === "mock" && a.paper === "prelims")} />
-        <Trend title="Mains mocks" attempts={attempts.filter((a) => a.kind === "mock" && a.paper === "mains")} />
-      </div>
-      {!attempts.some((a) => a.kind === "mock") && <p className="text-sm text-neutral-500">No mock submitted yet.</p>}
-      <h2 className="h2">Weak topics</h2>
+      <Card className="mt-3 space-y-4">
+        {(["prelims", "mains"] as const).map((paper) => {
+          const list = topics.filter((t) => t.paper === paper);
+          const n = list.filter((t) => doneIds.has(t._id)).length;
+          return (
+            <div key={paper}>
+              <p className="mb-1.5 flex justify-between text-sm"><span className="font-medium">{exam[paper].label}</span><span className="text-muted-foreground tabular-nums">{n}/{list.length}</span></p>
+              <Progress value={percent(n, list.length)} label={`${exam[paper].label} syllabus completed`} />
+            </div>
+          );
+        })}
+      </Card>
+      <SectionTitle>Mock score trend</SectionTitle>
+      {attempts.some((a) => a.kind === "mock") ? (
+        <div className="grid gap-3 sm:grid-cols-2">
+          <Trend title="Prelims mocks" attempts={attempts.filter((a) => a.kind === "mock" && a.paper === "prelims")} />
+          <Trend title="Mains mocks" attempts={attempts.filter((a) => a.kind === "mock" && a.paper === "mains")} />
+        </div>
+      ) : <Empty>No mock submitted yet.</Empty>}
+      <SectionTitle>Weak topics</SectionTitle>
       {s.weak.length ? (
-        <ul className="list-disc pl-5">{s.weak.map((w) => <li key={w.id}>{link(w.id)}: {accuracy(w)}% of {seen(w)}</li>)}</ul>
-      ) : <p className="text-sm text-neutral-500">None yet. A topic is listed below {WEAK.belowPercent}% after {WEAK.minQuestions} questions.</p>}
+        <Card className="space-y-3">{s.weak.map((w) => (
+          <div key={w.id}>
+            <p className="mb-1.5 flex justify-between gap-3 text-sm">{link(w.id)}<span className="shrink-0 text-muted-foreground">{accuracy(w)}% of {seen(w)}</span></p>
+            <Progress value={accuracy(w)} label="Accuracy" />
+          </div>
+        ))}</Card>
+      ) : <Empty>None yet. A topic is listed below {WEAK.belowPercent}% accuracy after {WEAK.minQuestions} questions.</Empty>}
       {s.byTopic.length > 0 && <>
-        <h2 className="h2">By subject</h2><Table rows={s.bySubject} name={(id) => subjectName.get(id) ?? id} />
-        <h2 className="h2">By topic</h2><Table rows={s.byTopic} name={link} />
-        <h2 className="h2">All attempts</h2>
-        <table className="data"><thead><tr><th>Date</th><th>Test</th><th>Score</th></tr></thead>
-          <tbody>{[...attempts].reverse().map((a) => <tr key={a._id}><td>{day(a.submittedAt!)}</td><td><Link className="underline" href={`/attempts/${a._id}`}>{a.title}</Link></td><td>{a.result!.score} / {a.result!.maxScore}</td></tr>)}</tbody>
-        </table>
+        <SectionTitle>By subject</SectionTitle><Breakdowns rows={s.bySubject} name={(id) => subjectName.get(id) ?? id} />
+        <SectionTitle>By topic</SectionTitle><Breakdowns rows={s.byTopic} name={link} />
+        <SectionTitle>All attempts</SectionTitle>
+        <Table head={["Date", "Test", "Score"]}>
+          {[...attempts].reverse().map((a) => <tr key={a._id}><td>{day(a.submittedAt!)}</td><td><Link className="hover:underline" href={`/attempts/${a._id}`}>{a.title}</Link></td><td>{a.result!.score} / {a.result!.maxScore}</td></tr>)}
+        </Table>
       </>}
-      <form action="/api/logout" method="post" className="mt-8"><button className="btn">Sign out</button></form>
+      <form action="/api/logout" method="post" className="mt-8 md:hidden"><Button variant="outline">Sign out</Button></form>
     </div>
   );
 }

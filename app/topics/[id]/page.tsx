@@ -1,22 +1,31 @@
+import { ChevronLeft, NotebookPen } from "lucide-react";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { Answered, Source } from "@/components/Review";
+import { TabList, TabsContent, TabsRoot } from "@/components/radix";
+import { Letter, Reveal, Source } from "@/components/Review";
 import { StartButton } from "@/components/StartButton";
 import { StatusSelect } from "@/components/StatusSelect";
+import { Badge } from "@/components/ui/badge";
+import { Card } from "@/components/ui/card";
+import { Empty, PageHeader, SectionTitle } from "@/components/ui/page";
 import { db } from "@/lib/db";
 import { Question, Test, Topic, TopicProgress, type QuestionDoc } from "@/models";
 
 const Md = ({ children }: { children: string }) => <div className="prose"><ReactMarkdown remarkPlugins={[remarkGfm]}>{children}</ReactMarkdown></div>;
+const tone = { easy: "success", medium: "warning", hard: "danger" } as const;
 
 function Questions({ list }: { list: QuestionDoc[] }) {
   return (
-    <ol className="space-y-3">{list.map((q) => (
-      <li key={q._id} className="card">
-        <Source q={q} />
-        <p className="mt-1 whitespace-pre-wrap">{q.stem}</p>
-        <ul className="mt-1 text-sm">{q.options.map((o, i) => <li key={i}>{"ABCD"[i]}. {o}</li>)}</ul>
-        <details className="mt-2"><summary className="cursor-pointer text-sm underline">Show answer</summary><Answered q={q} /></details>
+    <ol className="space-y-3">{list.map((q, n) => (
+      <li key={q._id}>
+        <Card>
+          <div className="flex flex-wrap items-center gap-2"><span className="text-xs font-semibold text-muted-foreground">Q{n + 1}</span><Badge tone={tone[q.difficulty]}>{q.difficulty}</Badge><Source q={q} /></div>
+          <p className="mt-2 font-medium whitespace-pre-wrap">{q.stem}</p>
+          <ul className="mt-2 space-y-1.5 text-sm">{q.options.map((o, i) => <li key={i} className="flex items-center gap-3"><Letter i={i} />{o}</li>)}</ul>
+          <Reveal q={q} />
+        </Card>
       </li>
     ))}</ol>
   );
@@ -33,31 +42,43 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
     TopicProgress.findById(id).lean(),
     Test.exists({ _id: `topic-${id}`, retired: false }),
   ]);
+  const order = ["easy", "medium", "hard"];
   const pyqs = questions.filter((q) => q.pool === "pyq");
-  const bank = questions.filter((q) => q.pool === "bank");
+  const bank = questions.filter((q) => q.pool === "bank").sort((a, b) => order.indexOf(a.difficulty) - order.indexOf(b.difficulty));
   return (
     <article>
-      <p className="text-sm text-neutral-500">{topic.subject.name} › {topic.unit.name}{topic.origin === "breakdown" && " (topic split is our own)"}</p>
-      <h1 className="h1">{topic.name}</h1>
-      <div className="flex flex-wrap items-center gap-3">
-        <StatusSelect topicId={id} initial={progress?.status ?? "not-started"} />
-        {test && <StartButton testId={`topic-${id}`} label="Take topic test" />}
-      </div>
-      {!topic.explanation && <p className="card mt-4">Study notes for this topic are not written yet.</p>}
-      {topic.explanation && <><h2 className="h2">Explanation</h2><Md>{topic.explanation}</Md></>}
-      {topic.revisionNote && <><h2 className="h2">Revision note</h2><div className="card"><Md>{topic.revisionNote}</Md></div></>}
-      {pyqs.length > 0 && <><h2 className="h2">Previous year questions</h2><Questions list={pyqs} /></>}
-      {topic.probableTypes.length > 0 && <>
-        <h2 className="h2">Probable question types</h2>
-        <p className="mb-2 text-sm text-neutral-500">Estimates, not guarantees. No past papers are loaded yet, so these rest on the syllabus only.</p>
-        <ul className="space-y-2">{topic.probableTypes.map((p) => (
-          <li key={p.type} className="card"><p className="font-medium">{p.type}</p><p className="text-sm">Example: {p.example}</p><p className="text-sm text-neutral-500">Why: {p.why}</p></li>
-        ))}</ul>
-      </>}
-      {(["easy", "medium", "hard"] as const).map((d) => {
-        const list = bank.filter((q) => q.difficulty === d);
-        return list.length ? <section key={d}><h2 className="h2">Practice: {d}</h2><Questions list={list} /></section> : null;
-      })}
+      <Link href="/syllabus" className="mb-3 inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"><ChevronLeft className="size-4" />Syllabus</Link>
+      <PageHeader title={topic.name} description={<>{topic.subject.name} › {topic.unit.name}{topic.origin === "breakdown" && " (topic split is our own)"}</>}>
+        <div className="flex items-center gap-2">
+          <StatusSelect topicId={id} initial={progress?.status ?? "not-started"} />
+          {test && <StartButton testId={`topic-${id}`} label="Take topic test" />}
+        </div>
+      </PageHeader>
+      <TabsRoot defaultValue="notes">
+        <TabList tabs={[{ value: "notes", label: "Notes" }, { value: "practice", label: `Practice (${bank.length + pyqs.length})` }, { value: "exam", label: "Exam types" }]} />
+        <TabsContent value="notes" className="space-y-3 outline-none">
+          {!topic.explanation && <Empty>Study notes for this topic are not written yet.</Empty>}
+          {topic.explanation && <Card><Md>{topic.explanation}</Md></Card>}
+          {topic.revisionNote && (
+            <Card className="border-primary/30 bg-primary/5">
+              <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-primary"><NotebookPen className="size-4" />Revision note</p>
+              <Md>{topic.revisionNote}</Md>
+            </Card>
+          )}
+        </TabsContent>
+        <TabsContent value="practice" className="outline-none">
+          {pyqs.length > 0 && <><SectionTitle>Previous year questions</SectionTitle><Questions list={pyqs} /><SectionTitle>Practice</SectionTitle></>}
+          {bank.length ? <Questions list={bank} /> : <Empty>No practice questions yet.</Empty>}
+        </TabsContent>
+        <TabsContent value="exam" className="space-y-3 outline-none">
+          {topic.probableTypes.length ? <>
+            <p className="text-sm text-muted-foreground">Estimates, not guarantees. No past papers are loaded yet, so these rest on the syllabus only.</p>
+            {topic.probableTypes.map((p) => (
+              <Card key={p.type}><p className="font-semibold">{p.type}</p><p className="mt-1 text-sm">Example: {p.example}</p><p className="mt-1 text-sm text-muted-foreground">Why: {p.why}</p></Card>
+            ))}
+          </> : <Empty>Not written yet.</Empty>}
+        </TabsContent>
+      </TabsRoot>
     </article>
   );
 }

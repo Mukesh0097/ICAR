@@ -1,5 +1,9 @@
 "use client";
+import { Download } from "lucide-react";
 import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { PageHeader } from "@/components/ui/page";
 
 const PAGE = 10;
 type Backup = { app: string; version: number; progress: unknown[]; mistakes: unknown[]; attempts: unknown[] };
@@ -52,18 +56,20 @@ export default function BackupPage() {
   });
 
   return (
-    <div className="space-y-4">
-      <h1 className="h1">Backup</h1>
-      <div className="card">
-        <p className="mb-3">Download your progress, attempts and wrong-answer list.</p>
-        <button className="btn-primary" disabled={busy} onClick={exportAll}>Export</button>
-      </div>
-      <div className="card">
-        <p className="mb-3">Restore from a backup file. Matching records are replaced; nothing is deleted.</p>
-        <input type="file" accept="application/json" disabled={busy}
+    <div className="space-y-3">
+      <PageHeader title="Backup" description="Keep a copy of your progress." />
+      <Card className="flex flex-wrap items-center justify-between gap-3">
+        <div><p className="font-semibold">Export</p><p className="text-sm text-muted-foreground">Download your progress, attempts and wrong-answer list.</p></div>
+        <Button disabled={busy} onClick={exportAll}><Download />Export</Button>
+      </Card>
+      <Card>
+        <p className="font-semibold">Restore</p>
+        <p className="mb-3 text-sm text-muted-foreground">Matching records are replaced; nothing is deleted.</p>
+        <input type="file" accept="application/json" aria-label="Backup file" disabled={busy}
+          className="block w-full text-sm file:mr-3 file:cursor-pointer file:rounded-lg file:border file:bg-card file:px-4 file:py-2 file:font-medium file:text-foreground hover:file:bg-muted"
           onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f && confirm("Import this backup?")) void importFile(f); }} />
-      </div>
-      {message && <p className="card">{message}</p>}
+      </Card>
+      {message && <Card role="status" className="text-sm">{message}</Card>}
     </div>
   );
 }
