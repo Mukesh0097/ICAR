@@ -14,7 +14,7 @@ Audited on 30 December 2026.
 | Syllabus | Verified official source, T-3 and T-4 mapped separately, versions, subtopics | Paraphrased from a scanned PDF, one shared mapping, no versions, no subtopics |
 | Chapters | Textbook depth | 95 to 895 words per topic (median 268); 59 topics are under 300 words |
 | References | Bibliography per topic, verification status | None |
-| Explanations | Meaningful for every answer | 1,189 questions only restate the answer ("The answer is X."); 5,249 explanations are under 40 characters |
+| Explanations | Meaningful for every answer | Was 1,189 questions that only restated the answer ("The answer is X."), now rewritten (AI-written, not checked against sources). Many other explanations are still very short |
 | PYQs | Verified, with exam, year, paper, question number, key | None |
 | Categories | PYQ, adapted, exam-pattern, conceptual | Everything is "practice" |
 | Difficulty | Four levels | Three, set by the generator |
