@@ -1,17 +1,32 @@
 {
  "id": "ga5-agribusiness-and-socio-economics",
- "explanation": "## Basics\n**Agricultural economics** studies how scarce resources are allocated in farming. **Agribusiness** covers input supply, production, processing and marketing.\n\n## Core laws\n| Law | Statement |\n|---|---|\n| Demand | Other things equal, price up, quantity demanded down |\n| Supply | Price up, quantity supplied up |\n| Diminishing returns | More of one input with others fixed gives smaller extra output |\n| Engel | Food's share of spending falls as income rises |\n| Equi-marginal returns | Allocate so last rupee earns equally everywhere |\n\n**Elasticity** = % change in quantity ÷ % change in price; farm food demand is usually **inelastic**. **Cobweb theorem** explains price cycles with production lags. **Opportunity cost** is the best alternative forgone. **Comparative advantage** (Ricardo).\n\n## Costs and farm management\nTotal = fixed + variable. Average cost = total ÷ output. Profit is maximum where **marginal cost = marginal revenue**. CACP cost concepts: **A2** (paid out), **A2+FL** (plus family labour), **C2** (plus imputed rent and interest).\n\n## Marketing and credit\nChannels, **marketing margin**, regulated APMC markets, e-NAM, **FPO** (10,000 FPO scheme 2020), contract farming, **NAFED**. Credit: short term (crop loan), medium (15 months to 5 years), long term (over 5 years). **NABARD** (1982, from Shivaraman Committee), **KCC** (1998), **RRBs** (1975). Three Cs/Rs of credit: returns, repayment capacity, risk bearing ability.\n\n## Holdings\nMarginal (< 1 ha), small (1 to 2), semi-medium (2 to 4), medium (4 to 10), large (> 10). Marginal plus small are about **86%** (Agriculture Census 2015-16).",
- "revisionNote": "- Engel's law; inelastic food demand\n- MC = MR\n- NABARD 1982; KCC 1998; RRB 1975",
+ "explanation": "> How to read this chapter: sections cite the NCERT book listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against it. Schemes, rates and figures change; confirm current values before the exam.\n\n## Introduction\n**Agricultural economics** studies how scarce resources are allocated in farming; **agribusiness** covers input supply, production, processing and marketing. Rural development depends on credit, markets and work outside the crop season as much as on yields.\n\n## Economic laws †\n| Law | Statement |\n|---|---|\n| Demand | Other things equal, a higher price lowers quantity demanded |\n| Supply | A higher price raises quantity supplied |\n| Diminishing returns | More of one input, others fixed, adds less and less |\n| Engel | The share of income spent on food falls as income rises |\n| Equi-marginal returns | Allocate so the last rupee earns the same in every use |\n\n**Price elasticity = % change in quantity / % change in price.** Demand for staple food is inelastic, so a bumper crop can lower farm income. The **cobweb** model explains price cycles caused by the lag between sowing and harvest.\n\n## Costs and returns †\nTotal cost = fixed cost + variable cost. Profit is greatest where **marginal cost = marginal revenue**. **Opportunity cost** is the best alternative given up.\n\n*Example:* fixed cost ₹20,000, variable cost ₹15 per kg, price ₹25 per kg. Break-even output = 20,000 / (25 − 15) = **2,000 kg**.\n\n## Rural credit\nAt independence, moneylenders and traders lent at high rates and kept farmers in debt. In **1969** India adopted social banking and a **multi-agency** approach: commercial banks, regional rural banks, cooperatives and land development banks. **NABARD** (1982) is the apex body for rural finance. Collateral demands still shut many poor households out of formal credit, and farm loan defaults have been high.\n\n| Credit term † | Period | Use |\n|---|---|---|\n| Short | up to about 15 months | Crop loan |\n| Medium | 15 months to 5 years | Pumps, animals |\n| Long | over 5 years | Land development, tractors |\n\n## Agricultural marketing\nOlder problems were false weighing, manipulated accounts, poor price information and lack of storage; the source still puts wastage for want of storage at over 10% of produce. Government measures were:\n\n1. Regulation of markets for orderly, transparent trade.\n2. Infrastructure: roads, warehouses, cold storage, processing.\n3. Cooperative marketing, with Gujarat's milk cooperatives as the success story.\n4. Policy instruments: minimum support price, buffer stocks and the public distribution system.\n\n**e-NAM** (2016) links regulated market yards online. Direct channels include Apni Mandi (Punjab, Haryana, Rajasthan), Hadaspar Mandi (Pune), Rythu Bazars (Andhra Pradesh, Telangana) and Uzhavar Sandies (Tamil Nadu). Three marketing laws passed in 2020 were later repealed.\n\n## Diversification\nIt means both changing the crop mix and moving workers into allied and non-farm work. It matters because farm work peaks in kharif and is scarce in rabi where irrigation is poor. Options are livestock, fisheries, horticulture, agro-processing, leather, tourism and household industry. Operation Flood helped milk output rise about twelvefold between 1951 and 2021.\n\n## Organic farming\nIt avoids synthetic fertilisers and pesticides to protect ecological balance. It uses local inputs, needs more labour and can earn a 10 to 100% price premium, but yields are lower in early years, produce has a shorter shelf life and small farmers find scaling up hard.\n\n## Holdings †\nMarginal (below 1 ha), small (1 to 2), semi-medium (2 to 4), medium (4 to 10), large (above 10). Marginal and small holdings were about 86% in the 2015-16 Agriculture Census.\n\n## Examination angles\nName a law from its statement, break-even or elasticity numericals, credit institutions and years, marketing channels by state. No verified past paper has been checked.",
+ "revisionNote": "- Engel: food share falls with income\n- Profit max: MC = MR\n- 1969 social banking; NABARD 1982\n- e-NAM 2016\n- Rythu Bazar AP/Telangana; Uzhavar Sandies TN; Apni Mandi Punjab\n- Operation Flood: milk up about 12x (1951-2021)\n- Marginal + small about 86% (2015-16)",
  "probableTypes": [
   {
-   "type": "Laws",
-   "example": "Name the law from its statement.",
-   "why": "Very common."
+   "type": "Numerical",
+   "example": "Break-even output from fixed cost, variable cost and price.",
+   "why": "Applies cost concepts."
   },
   {
-   "type": "Institutions",
-   "example": "Year of NABARD.",
-   "why": "Recall."
+   "type": "Matching",
+   "example": "Match market channel to state.",
+   "why": "Tests marketing."
+  },
+  {
+   "type": "Recall",
+   "example": "Year NABARD was set up.",
+   "why": "1982."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Indian Economic Development, Class XI",
+   "publisher": "NCERT",
+   "locator": "Chapter on rural development",
+   "url": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+   "supports": "Rural credit, NABARD, self-help groups, agricultural marketing, price support, cooperatives, diversification and organic farming"
   }
  ]
 }

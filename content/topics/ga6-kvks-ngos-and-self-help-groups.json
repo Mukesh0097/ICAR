@@ -1,6 +1,6 @@
 {
  "id": "ga6-kvks-ngos-and-self-help-groups",
- "explanation": "## Basics\nA **Krishi Vigyan Kendra** is a district-level farm science centre of ICAR. An **NGO** is a non-government organisation. A **Self Help Group** is a small homogeneous savings and credit group.\n\n## KVK\nFirst KVK: **Puducherry, 1974** (under Tamil Nadu Agricultural University), on the recommendation of the **Mohan Singh Mehta Committee**. Over 700 KVKs, about one per rural district. Mandate: **technology assessment, refinement and demonstration**; **On-farm trials (OFT)**, **Front-line demonstrations (FLD)**, training of farmers and extension workers, critical inputs like seed. Monitored by **ATARIs**. Principle: **learning by doing**. **ATMA** coordinates extension at district level.\n\n## SHGs\nTypically **10 to 20 members**, usually women, regular savings, internal lending, meetings, bookkeeping (Panchsutra: regular meetings, savings, inter-loaning, repayment, books). Origin: **Grameen Bank**, Muhammad Yunus (Bangladesh). India: **SHG-Bank Linkage Programme** by **NABARD in 1992**. **DAY-NRLM** (2011) builds SHGs; **Lakhpati Didi** aims to raise women's income.\n\n## NGOs and registration\nRegistered as trust, society (**Societies Registration Act 1860**) or Section 8 company; foreign funds under **FCRA 2010**. **FPOs** are farmer producer organisations.\n\n## Extension history\nCommunity Development Programme (2 October 1952), National Extension Service (1953), T&V system (Benor), Lab to Land (1979), Sriniketan (Tagore), Gurgaon experiment (Brayne).",
+ "explanation": "> How to read this chapter: sections cite the NCERT book listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against it. Schemes, rates and figures change; confirm current values before the exam.\n\n## Basics †\nA **Krishi Vigyan Kendra** is a district-level farm science centre of ICAR. An **NGO** is a non-government organisation. A **Self Help Group** is a small homogeneous savings and credit group.\n\n## KVK †\nFirst KVK: **Puducherry, 1974** (under Tamil Nadu Agricultural University), on the recommendation of the **Mohan Singh Mehta Committee**. Over 700 KVKs, about one per rural district. Mandate: **technology assessment, refinement and demonstration**; **On-farm trials (OFT)**, **Front-line demonstrations (FLD)**, training of farmers and extension workers, critical inputs like seed. Monitored by **ATARIs**. Principle: **learning by doing**. **ATMA** coordinates extension at district level.\n\n## SHGs †\nTypically **10 to 20 members**, usually women, regular savings, internal lending, meetings, bookkeeping (Panchsutra: regular meetings, savings, inter-loaning, repayment, books). Origin: **Grameen Bank**, Muhammad Yunus (Bangladesh). India: **SHG-Bank Linkage Programme** by **NABARD in 1992**. **DAY-NRLM** (2011) builds SHGs; **Lakhpati Didi** aims to raise women's income.\n\n## NGOs and registration †\nRegistered as trust, society (**Societies Registration Act 1860**) or Section 8 company; foreign funds under **FCRA 2010**. **FPOs** are farmer producer organisations.\n\n## Extension history †\nCommunity Development Programme (2 October 1952), National Extension Service (1953), T&V system (Benor), Lab to Land (1979), Sriniketan (Tagore), Gurgaon experiment (Brayne).\n\n## Self-help groups and micro-credit in practice\nMembers save a small fixed amount regularly; the pooled money is lent to members in need at reasonable interest and repaid in small instalments. This reaches households that lack collateral. By May 2019 nearly 6 crore women had joined 54 lakh groups. Groups receive about ₹10,000 to 15,000 as a revolving fund and ₹2.5 lakh as a community investment support fund. They are credited with empowering women, while critics note that much borrowing goes to consumption. **Kudumbashree** in Kerala, started in 1995 as a thrift and credit society, is one of the largest informal banking networks in Asia.",
  "revisionNote": "- First KVK Puducherry 1974\n- SHG 10-20; SHG-BLP 1992\n- CDP 1952",
  "probableTypes": [
   {
@@ -12,6 +12,16 @@
    "type": "Mandate",
    "example": "Which is a KVK activity?",
    "why": "Recall."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Indian Economic Development, Class XI",
+   "publisher": "NCERT",
+   "locator": "Chapter on rural development",
+   "url": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+   "supports": "Rural credit, NABARD, self-help groups, agricultural marketing, price support, cooperatives, diversification and organic farming"
   }
  ]
 }
