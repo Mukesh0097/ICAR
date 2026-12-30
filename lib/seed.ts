@@ -17,6 +17,7 @@ export async function seed(c: Content) {
     id: t.id, name: t.name, paper: s.paper, subject: s.subject, unit: { id: u.id, name: u.name }, origin: u.origin,
     order: order++, explanation: notes.get(t.id)?.explanation ?? "", revisionNote: notes.get(t.id)?.revisionNote ?? "",
     probableTypes: notes.get(t.id)?.probableTypes ?? [],
+    status: notes.get(t.id)?.status ?? "draft", sources: notes.get(t.id)?.sources ?? [],
   }))));
   const topicById = new Map(topics.map((t) => [t.id, t]));
 

@@ -1,16 +1,21 @@
 import type { Paper } from "@/config/exam";
 
-export type Label = "official-pyq" | "memory-pyq" | "predicted" | "practice";
+export type Label = "official-pyq" | "memory-pyq" | "adapted-pyq" | "predicted" | "practice" | "conceptual";
+export type ContentStatus = "draft" | "generated" | "under-review" | "needs-improvement" | "verified" | "published";
+export interface Source { title: string; publisher: string; year?: number; locator?: string; url: string; supports: string }
+export interface Pyq { year: number; exam: string; sourceUrl: string; paper?: string; number?: string; answerKeyUrl?: string }
 export type Difficulty = "easy" | "medium" | "hard";
 export type Pool = "bank" | "topic-test" | "subject-test" | "mock" | "pyq";
 export type ProgressStatus = "not-started" | "studying" | "completed";
-export type TestKind = "topic" | "subject" | "pyq" | "mock" | "mistakes";
+export type TestKind = "topic" | "subject" | "pyq" | "mock" | "mistakes" | "quiz";
 
 export const LABELS: Record<Label, string> = {
   "official-pyq": "Official PYQ",
   "memory-pyq": "Memory-based PYQ",
+  "adapted-pyq": "Adapted from a PYQ",
   predicted: "Predicted",
   practice: "Practice",
+  conceptual: "Conceptual practice",
 };
 
 export interface QuestionSnapshot {
@@ -19,7 +24,8 @@ export interface QuestionSnapshot {
   answer: number;
   explanation: string;
   label: Label;
-  pyq?: { year: number; exam: string; sourceUrl: string } | null;
+  pyq?: Pyq | null;
+  difficulty?: Difficulty;
   check: { status: "verified" | "doubtful"; note?: string };
 }
 

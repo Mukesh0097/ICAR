@@ -1,6 +1,7 @@
 # ICAR T-3 / T-4 study site (Information Technology)
 
-A single-user study site: syllabus checklist, topic notes, timed tests with negative marking, and performance tracking.
+A single-user study site: syllabus checklist, topic notes, timed tests with negative marking, spaced revision,
+bookmarks, search, a weekly study plan and performance tracking. See `docs/gap-analysis.md` for what is still missing.
 Next.js (App Router), TypeScript, Tailwind CSS, MongoDB with Mongoose.
 
 ## Run locally
@@ -45,6 +46,10 @@ If seeding fails, the build stops with a `[seed] FAILED` line in the build log a
 Each question has one `pool`: `bank` (shown on the topic page), `topic-test`, `subject-test`, `mock` or `pyq`.
 Topic and subject tests are built from the pools automatically. Run `npm run check-content`, then `npm run seed`.
 Seeding never writes or deletes attempts, progress or the wrong-answer list.
+
+Question labels: `official-pyq` (needs year, exam, source, paper and number), `memory-pyq`, `adapted-pyq` (needs a
+reference to the original), `practice`, `conceptual` and `predicted`. Notes carry a `status` and a list of `sources`;
+they cannot be `verified` or `published` without one.
 
 The check fails if a PYQ has no source, if a test borrows a question from another pool, if the same question appears
 twice, or if a full mock has the wrong number of questions.

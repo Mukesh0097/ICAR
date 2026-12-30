@@ -9,16 +9,24 @@ const syllabusSchema = z.array(z.object({
   units: z.array(z.object({ id: z.string(), name: z.string(), origin: z.enum(["official", "breakdown"]),
     topics: z.array(z.object({ id: z.string(), name: z.string() })) })),
 }));
+const source = z.object({
+  title: z.string().min(1), publisher: z.string().min(1), year: z.number().int().optional(), locator: z.string().optional(),
+  url: z.url(), supports: z.string().min(1),
+});
 const topicContentSchema = z.object({
   id: z.string(), explanation: z.string(), revisionNote: z.string(),
+  status: z.enum(["draft", "generated", "under-review", "needs-improvement", "verified", "published"]).default("generated"),
+  sources: z.array(source).default([]),
   probableTypes: z.array(z.object({ type: z.string(), example: z.string(), why: z.string() })),
 });
 const questionSchema = z.object({
   id: z.string(), topicId: z.string(), pool: z.enum(["bank", "topic-test", "subject-test", "mock", "pyq"]),
-  label: z.enum(["official-pyq", "memory-pyq", "predicted", "practice"]), difficulty: z.enum(["easy", "medium", "hard"]),
+  label: z.enum(["official-pyq", "memory-pyq", "adapted-pyq", "predicted", "practice", "conceptual"]), difficulty: z.enum(["easy", "medium", "hard"]),
   stem: z.string().min(1), options: z.array(z.string().min(1)).length(4), answer: z.number().int().min(0).max(3),
   explanation: z.string().min(1),
-  pyq: z.object({ year: z.number().int(), exam: z.string().min(1), sourceUrl: z.url() }).optional(),
+  // For an adapted question this points at the original it was changed from.
+  pyq: z.object({ year: z.number().int(), exam: z.string().min(1), sourceUrl: z.url(), paper: z.string().optional(),
+    number: z.string().optional(), answerKeyUrl: z.url().optional() }).optional(),
   check: z.object({ status: z.enum(["verified", "doubtful"]), note: z.string().optional() }),
 });
 const testSchema = z.object({
@@ -50,15 +58,20 @@ export function validate(c: Content): string[] {
   unique(topics.map((t) => t.id), "topic");
   unique(c.questions.map((q) => q.id), "question");
   unique(c.tests.map((t) => t.id), "test");
-  for (const n of c.notes) if (!topicIds.has(n.id)) errors.push(`Notes for unknown topic ${n.id}`);
+  for (const n of c.notes) {
+    if (!topicIds.has(n.id)) errors.push(`Notes for unknown topic ${n.id}`);
+    if ((n.status === "verified" || n.status === "published") && !n.sources.length) errors.push(`${n.id}: ${n.status} notes need a source`);
+  }
 
   const stems = new Map<string, string>();
   for (const q of c.questions) {
     if (!topicIds.has(q.topicId)) errors.push(`${q.id}: unknown topic ${q.topicId}`);
     if (new Set(q.options).size !== 4) errors.push(`${q.id}: options repeat`);
-    const isPyq = q.label.endsWith("pyq");
+    const isPyq = q.label === "official-pyq" || q.label === "memory-pyq";
     if (isPyq !== (q.pool === "pyq")) errors.push(`${q.id}: PYQ labels and the pyq pool must go together`);
     if (isPyq && !q.pyq) errors.push(`${q.id}: a PYQ needs its year, exam and source`);
+    if (q.label === "official-pyq" && q.pyq && !(q.pyq.paper && q.pyq.number)) errors.push(`${q.id}: an official PYQ needs its paper and question number`);
+    if (q.label === "adapted-pyq" && !q.pyq) errors.push(`${q.id}: an adapted question needs a reference to its original`);
     // Same wording twice would let a mock question be seen beforehand.
     const key = `${q.stem} ${[...q.options].sort().join("|")}`.toLowerCase().replace(/\s+/g, " ");
     if (stems.has(key)) errors.push(`${q.id}: same question as ${stems.get(key)}`);
