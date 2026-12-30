@@ -1,17 +1,39 @@
 {
  "id": "ga4-farm-machinery-agri-energy-and-ergonomics",
- "explanation": "## Basics\n**Farm mechanisation** uses machines for field work; **agri-energy** powers it; **ergonomics** fits tools and work to people.\n\n## Implements by operation\n| Operation | Implements |\n|---|---|\n| Primary tillage | Mouldboard plough (inverts soil), disc plough (hard, stumpy land), chisel plough |\n| Secondary tillage | Harrow, cultivator, rotavator, leveller |\n| Sowing | Seed drill, planter, rice transplanter |\n| Weeding | Cono weeder, wheel hoe |\n| Plant protection | Knapsack, power sprayer, duster |\n| Harvest | Sickle, reaper, combine harvester, thresher |\n\n**Field capacity** (ha/h) = width (m) × speed (km/h) × efficiency ÷ 10. **Draft** is the horizontal pull needed; **drawbar power** = draft × speed. Tractor engines are usually **diesel**, four stroke. The three point linkage was developed by **Harry Ferguson**. **PTO** (power take off) drives implements.\n\n## Irrigation devices\nCentrifugal and submersible pumps; drip (90%+ efficiency) and sprinkler save water.\n\n## Energy\nSources: human, animal, diesel, electricity, solar, wind, biomass. **Biogas** (methane about 55-65%); plants: KVIC (floating drum), Deenbandhu (fixed dome). **PM-KUSUM** (2019) promotes solar pumps. Ethanol blending uses sugarcane and grain.\n\n## Ergonomics\nStudies workload, posture, safety, drudgery reduction, especially for women farmers. Heart rate and oxygen consumption measure workload. Guards on PTO shafts and threshers prevent accidents.",
- "revisionNote": "- MB plough primary; harrow secondary\n- Field capacity = SWE/10\n- Ferguson three point linkage",
+ "explanation": "> How to read this chapter: sections cite the NCERT books listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against them.\n\n## Introduction\n**Farm mechanisation** applies machines to field work, **agri-energy** powers them and **ergonomics** fits tools to the people using them. The gains are timeliness, saved labour and less drudgery.\n\n## Tillage\nTillage works the soil into a condition that suits the crop: loose enough for roots and air, free of weeds, with residues mixed in. **Primary tillage** † is the first deep working; **secondary tillage** follows at shallow depth to break clods and prepare the seedbed.\n\n| Implement | Action |\n|---|---|\n| Mouldboard plough | Cuts and inverts a furrow slice; reversible types bring lower soil up |\n| Disc plough | Rotating discs; suits hard, dry or sticky soil, to about 15 cm in the source |\n| Sub-soiler and chisel plough | Break a hard pan without inversion; more power needed |\n| Cultivator (tyne) | Stirs topsoil |\n| Harrow (disc, tyne, chain) | Secondary tillage, clod breaking |\n| Rotavator | Powered blades mix the topsoil |\n| Puddler | Churns wet paddy soil |\n| Laser leveller | Precise levelling; saves irrigation water |\n\n**Puddling** reduces percolation and controls weeds in transplanted rice. Level land gives even irrigation, less erosion and a better stand.\n\n## Sowing to storage\n| Operation | Traditional | Mechanised |\n|---|---|---|\n| Sowing | Funnel drill with pipes | Seed drill, planter, transplanter |\n| Weeding | Khurpi, hoe | Wheel hoe, cono weeder † |\n| Harvesting | Sickle | Reaper, combine |\n| Cleaning | Winnowing | Winnower, thresher |\n\nA **seed drill** places seed at even depth and spacing and covers it, protecting it from birds. A **combine** harvests and threshes in one pass.\n\n## Field performance †\n**Effective field capacity (ha/h) = width (m) × speed (km/h) × field efficiency / 10**\n\n*Example:* 2 m width, 5 km/h, 80% efficiency: 2 × 5 × 0.8 / 10 = **0.8 ha/h**, so 4 ha takes 5 hours.\n\n**Draft** is the horizontal pull to move an implement. **Drawbar power (kW) = draft (kN) × speed (m/s)**. With 12 kN at 1.5 m/s the power is 18 kW. One metric horsepower is about 735.5 W.\n\n## Tractor and power †\nFarm tractors use four-stroke diesel engines. The **three-point linkage** is due to Harry Ferguson. The **power take-off (PTO)** shaft drives implements and must be guarded.\n\n## Irrigation equipment\nCentrifugal and submersible pumps lift water and may run on diesel, electricity, biogas or solar power. Sprinklers suit uneven land; drip delivers water to the root zone with the least loss.\n\n## Agri-energy †\n| Source | Example |\n|---|---|\n| Human and animal | Hand tools, bullock implements |\n| Fossil and grid | Diesel, electricity |\n| Renewable | Solar pumps (PM-KUSUM, 2019), wind, biomass, biogas |\n\nBiogas is mostly methane (about 55 to 65%) with carbon dioxide. KVIC plants have a floating drum; Deenbandhu is a fixed dome type.\n\n## Ergonomics †\nIt studies workload, posture and safety. Heart rate and oxygen consumption measure physical workload. Tools designed for women workers reduce drudgery; guards on PTO shafts and threshers prevent serious injuries.\n\n## Comparisons\n| Mouldboard plough | Disc plough † |\n|---|---|\n| Good inversion | Partial inversion |\n| Suffers in stony or stumpy land | Rolls over obstacles |\n\n## Common misconceptions †\n- *“Deeper ploughing is always better.”* It costs energy and can bring up poor subsoil.\n- *“Theoretical and effective field capacity are the same.”* Turning and overlap lower the effective value.\n\n## Examination angles\nImplement to operation, primary or secondary classification, field capacity and power numericals. No verified past paper has been checked.",
+ "revisionNote": "- Primary: mouldboard, disc, chisel. Secondary: harrow, cultivator\n- Puddling: paddy, cuts percolation\n- Seed drill: even depth and spacing\n- Field capacity = width x speed x efficiency / 10\n- Drawbar kW = kN x m/s\n- 1 metric hp = 735.5 W\n- Ferguson: three point linkage\n- Biogas methane 55-65%",
  "probableTypes": [
   {
-   "type": "Implement use",
-   "example": "Which does primary tillage?",
-   "why": "Very common."
+   "type": "Numerical",
+   "example": "Field capacity for 1.5 m, 4 km/h, 75%.",
+   "why": "0.45 ha/h."
   },
   {
-   "type": "Unit",
-   "example": "Watts in one horsepower.",
-   "why": "Recall."
+   "type": "Classification",
+   "example": "Which is a secondary tillage implement?",
+   "why": "Tests tillage."
+  },
+  {
+   "type": "Matching",
+   "example": "Match combine, seed drill, puddler to operations.",
+   "why": "Tests use."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Paddy Farmer, Class IX (vocational)",
+   "publisher": "NCERT",
+   "locator": "Land preparation chapter",
+   "url": "https://ncert.nic.in/vocational/pdf/iepf102.pdf",
+   "supports": "Ploughing, harrowing, levelling, puddling and implements"
+  },
+  {
+   "title": "Science textbook, chapter on crop production and management",
+   "publisher": "NCERT",
+   "locator": "Crop Production and Management",
+   "url": "https://ncert.nic.in/textbook/pdf/hesc101.pdf",
+   "supports": "Seasons, basic practices, implements, manure and fertiliser, irrigation, harvest and storage"
   }
  ]
 }

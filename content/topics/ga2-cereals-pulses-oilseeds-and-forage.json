@@ -1,17 +1,39 @@
 {
  "id": "ga2-cereals-pulses-oilseeds-and-forage",
- "explanation": "## Basics\n**Field crops** are grouped by use: cereals (grass family, grain for food), pulses (legumes, protein), oilseeds, fibre, sugar and forage crops.\n\n## Cereals\n| Crop | Botanical name | Note |\n|---|---|---|\n| Rice | *Oryza sativa* | Staple of the east and south; C3 |\n| Wheat | *Triticum aestivum* | Rabi; crown root initiation is the most critical stage for irrigation |\n| Maize | *Zea mays* | C4, \"queen of cereals\" |\n| Sorghum | *Sorghum bicolor* | Drought hardy |\n| Pearl millet | *Pennisetum glaucum* | Bajra |\n\nThe **International Year of Millets** was 2023.\n\n## Pulses\nChickpea (*Cicer arietinum*, India's largest pulse), pigeon pea (*Cajanus cajan*), green gram (*Vigna radiata*), black gram (*Vigna mungo*), lentil (*Lens culinaris*). *Rhizobium* in root nodules fixes nitrogen.\n\n## Oilseeds\nGroundnut (*Arachis hypogaea*, pegging), mustard (*Brassica juncea*), soybean (*Glycine max*, about 40% protein and 20% oil), sunflower, sesame, castor, safflower, linseed.\n\n## Forage\n**Berseem** (*Trifolium alexandrinum*, \"king of fodders\"), lucerne (*Medicago sativa*, \"queen of fodders\"), Napier grass, fodder sorghum and maize. **Silage** is fermented green fodder; **hay** is dried.\n\n## Other terms\n**C3** (rice, wheat) and **C4** (maize, sorghum, sugarcane) photosynthesis. **Ratoon** is a crop grown from the stubble. **Intercropping** grows crops together in rows; **mixed cropping** without rows; **relay cropping** sows the next before harvest.",
- "revisionNote": "- Wheat CRI about 21 days\n- Berseem king, lucerne queen of fodders\n- Maize C4; 2023 millets",
+ "explanation": "> How to read this chapter: sections cite the NCERT books listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against them.\n\n## Introduction\nField crops supply food, fodder, fibre, oil and sugar. A crop's season, climate and soil needs decide where and when it can be grown.\n\n## Seasons and farming systems\n| Season | Sown and grown | Examples |\n|---|---|---|\n| Kharif | Rainy season, about June to September | paddy, maize, soybean, groundnut, cotton |\n| Rabi | Winter, about October to March | wheat, gram, pea, mustard, linseed |\n| Zaid † | Short summer season | watermelon, cucumber, summer moong |\n\n| System | Features |\n|---|---|\n| Intensive subsistence | Small holdings, much labour, several crops a year |\n| Shifting (jhum) | Forest cleared and burnt, plot left when fertility falls |\n| Commercial grain | Large mechanised wheat or maize farms |\n| Mixed | Crops with livestock |\n| Plantation | One crop on a large area with heavy capital and labour, such as tea or rubber |\n\n## Climate and soil needs\n| Crop | Temperature and water | Soil | Note |\n|---|---|---|---|\n| Rice | Hot, humid, high rainfall | Clayey alluvial that holds water | Nursery then transplanting |\n| Wheat | Moderate, bright sun at ripening | Well-drained loam | Rabi in India |\n| Millets (jowar, bajra, ragi) | Low rainfall, warm | Poorer, sandy soils | Hardy coarse grains |\n| Maize | Moderate, plenty of sun | Fertile, well drained | |\n| Cotton | Hot, light rain, about 210 frost-free days | Black and alluvial | |\n| Jute | Hot, very wet | Alluvial | “Golden fibre” |\n\n## Cereals †\n| Crop | Botanical name | Note |\n|---|---|---|\n| Rice | *Oryza sativa* | C3 |\n| Wheat | *Triticum aestivum* | Crown root initiation (about 21 days) is the most critical irrigation stage |\n| Maize | *Zea mays* | C4 |\n| Sorghum | *Sorghum bicolor* | C4, drought hardy |\n| Pearl millet | *Pennisetum glaucum* | C4 |\n\n2023 was the International Year of Millets †.\n\n## Pulses and oilseeds †\nPulses are legumes whose root nodules hold *Rhizobium*, which fixes atmospheric nitrogen, so they fit well in rotations.\n\n| Crop | Botanical name | Group |\n|---|---|---|\n| Chickpea | *Cicer arietinum* | Pulse |\n| Pigeon pea | *Cajanus cajan* | Pulse |\n| Green gram | *Vigna radiata* | Pulse |\n| Black gram | *Vigna mungo* | Pulse |\n| Lentil | *Lens culinaris* | Pulse |\n| Groundnut | *Arachis hypogaea* | Oilseed; pods form underground after pegging |\n| Indian mustard | *Brassica juncea* | Oilseed |\n| Soybean | *Glycine max* | About 40% protein and 20% oil |\n\n## Forage †\n**Berseem** (*Trifolium alexandrinum*) is called the king of fodders and **lucerne** (*Medicago sativa*) the queen. Napier hybrids, fodder sorghum and maize are others. **Hay** is dried fodder; **silage** is green fodder preserved by anaerobic fermentation.\n\n## Growing a crop\n1. **Soil preparation:** plough, break clods, level, add manure.\n2. **Sowing:** healthy seed of a good variety at correct spacing; damaged seeds are lighter and float in water.\n3. **Nutrition:** manure improves structure and water holding; fertilisers give concentrated N, P and K. Rotating cereals with legumes restores nitrogen.\n4. **Irrigation:** traditional lifts (moat, chain pump, dhekli, rahat) or water-saving **sprinkler** (uneven land) and **drip** (orchards, scarce water).\n5. **Weeding,** ideally before weeds flower.\n6. **Harvest and threshing;** a cereal usually matures in three to four months.\n7. **Storage:** dry the grain first; moisture invites insects and fungi.\n\n## Comparisons †\n| Intercropping | Mixed cropping |\n|---|---|\n| Crops in definite rows | Seeds mixed, no rows |\n\n**Relay cropping** sows the next crop before harvesting the standing one; a **ratoon** crop grows from the stubble.\n\n## Common misconceptions †\n- *“Millets are not cereals.”* They are small-grained cereals.\n- *“All legumes are pulses.”* Pulses are harvested for dry grain; groundnut and soybean are counted as oilseeds.\n\n## Examination angles\nSeason of a crop, soil and climate match, botanical names, critical irrigation stage and cropping-system terms. No verified past paper has been checked.",
+ "revisionNote": "- Kharif Jun-Sep: paddy, maize, cotton. Rabi Oct-Mar: wheat, gram, mustard\n- Cotton: 210 frost-free days, black soil\n- Wheat critical stage: crown root initiation\n- C4: maize, sorghum, pearl millet\n- Berseem king, lucerne queen of fodders\n- Drip for orchards; sprinkler for uneven land",
  "probableTypes": [
   {
-   "type": "Critical stage",
-   "example": "Wheat irrigation stage.",
-   "why": "Very common."
+   "type": "Classification",
+   "example": "Which of these is a rabi crop?",
+   "why": "Tests seasons."
   },
   {
-   "type": "Nicknames",
-   "example": "Which is king of fodders?",
-   "why": "Recall."
+   "type": "Matching",
+   "example": "Match crop to soil and climate.",
+   "why": "Tests requirements."
+  },
+  {
+   "type": "Recall",
+   "example": "Botanical name of pigeon pea.",
+   "why": "Tests names."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Social Science (Geography) textbook, chapter on agriculture",
+   "publisher": "NCERT",
+   "locator": "Agriculture",
+   "url": "https://ncert.nic.in/textbook/pdf/hess403.pdf",
+   "supports": "Types of farming and climate and soil needs of major crops"
+  },
+  {
+   "title": "Science textbook, chapter on crop production and management",
+   "publisher": "NCERT",
+   "locator": "Crop Production and Management",
+   "url": "https://ncert.nic.in/textbook/pdf/hesc101.pdf",
+   "supports": "Seasons, basic practices, implements, manure and fertiliser, irrigation, harvest and storage"
   }
  ]
 }
