@@ -1,17 +1,55 @@
 {
  "id": "ga4-post-harvest-technology",
- "explanation": "## Basics\n**Post-harvest technology** covers handling, storage and processing after harvest to cut losses and add value.\n\n## Chain\nHarvest at the right maturity → cleaning → grading → drying → pre-cooling → packaging → storage → transport → processing.\n\n## Physiology\nFruits continue to **respire**. **Climacteric** fruits (mango, banana, papaya, apple, tomato) ripen after harvest with an ethylene burst; **non-climacteric** (grape, citrus, pineapple, litchi, strawberry) do not. Ripening with calcium carbide is **banned**; ethylene (ethephon) is permitted.\n\n## Grain storage\nSafe moisture about 12% for cereals (lower for oilseeds, about 8 to 9%). Pests: rice weevil (*Sitophilus oryzae*), lesser grain borer, khapra beetle, rats, fungi. Structures: Pusa bin, metal silos, CAP storage. Fumigant: aluminium phosphide (phosphine).\n\n## Processing and preservation\n| Method | Note |\n|---|---|\n| Pasteurisation | LTLT 63 °C 30 min; HTST 72 °C 15 s |\n| Blanching | Stops enzymes before freezing or drying |\n| Canning | Heat sterilisation; *Clostridium botulinum* concern |\n| Sugar/salt | Reduce water activity |\n| Parboiling | Soaking, steaming, drying paddy |\n| CA/MA storage | Low O₂, high CO₂ |\n\n**Cold chain**, **FSSAI** (2006 Act), **AGMARK** grading, **HACCP**. **CIPHET** is at Ludhiana; CFTRI (CSIR) at Mysuru.",
- "revisionNote": "- Climacteric: mango, banana\n- Cereal moisture ≈12%\n- HTST 72 °C/15 s",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\nAfter harvest, produce is still alive and still perishable. **Post-harvest technology** covers handling, storage and processing that cut losses and add value. A CIPHET study for the Ministry of Food Processing Industries (2015) valued quantitative losses in 45 commodities at **₹92,651 crore**: cereals, pulses and oilseeds ₹32,853 crore, livestock produce ₹18,987 crore, fruits ₹16,644 crore, vegetables ₹14,842 crore and spices and plantation crops ₹9,325 crore.\n\n## Levels of processing\n| Level | Work |\n|---|---|\n| Primary | Cleaning, grading |\n| Secondary | Turning into food-ready forms (cooking, roasting, frying) |\n| Tertiary | Ready-to-eat products |\n\n## Physiology\nHarvested fruit and vegetables respire and lose water. Respiration roughly doubles or triples for each 18 °F (10 °C) rise, so **cooling is the first defence**. Ripening fruit gives off **ethylene**, which hastens ripening nearby, so keep ripe and unripe lots apart.\n\n| Climacteric † (ripen after harvest) | Non-climacteric † |\n|---|---|\n| Mango, banana, papaya, apple, tomato | Citrus, grape, pineapple, litchi, strawberry |\n\nRipening with calcium carbide is banned in India; controlled ethylene is permitted †.\n\n## Maturity\nHarvest stage sets storage life. Bananas for distant markets are cut green; apples for long storage are fully mature but not ripe; roots and bulbs store better when fully mature.\n\n## Operations\nHarvest → sorting and grading → curing or drying → pre-cooling → packaging → storage → transport.\n\n- **Curing** (warm and humid) thickens skin and heals wounds: roots at about 25 to 35 °C and high humidity for a few days.\n- **Bulbs** such as onion are dried until the neck is tight.\n- **Pre-cooling** removes field heat before storage or transport.\n\n## Storage conditions\n| Produce | Temperature | Relative humidity |\n|---|---|---|\n| Apple | 0 to 4 °C | 90 to 95% |\n| Onion, garlic | about 0 °C | 65 to 70% |\n| Potato | 4 to 6 °C | high †; keep dark |\n\nTropical produce is generally held at **10 °C or above** to avoid **chilling injury**; temperate produce below 10 °C. Potatoes exposed to light turn green and develop toxins.\n\n### Ripening rooms\n| Fruit | Ripening | Holding after ripening |\n|---|---|---|\n| Banana | 15 to 18 °C | 13 to 14 °C |\n| Mango | 20 to 22 °C | 10 to 13 °C |\n| Tomato | 18 to 20 °C | 12.5 °C |\n\nHumidity is kept at 90 to 95%, ethylene typically 10 to 200 ppm, and CO₂ vented so that it stays below about 5,000 ppm.\n\n## Controlled and modified atmosphere †\nLowering oxygen and raising carbon dioxide slows respiration. **CA** storage controls the gases continuously; **MA** packaging lets them settle by the produce's own respiration.\n\n## Grain storage †\nDry cereals to about 12% moisture (oilseeds lower). Main pests: rice weevil (*Sitophilus oryzae*), lesser grain borer, khapra beetle, rodents and fungi. Structures: Pusa bin, metal silo, cover-and-plinth storage. Fumigation uses phosphine from aluminium phosphide, by trained persons only.\n\n## Preservation\nReducing moisture, heat, low temperature and chemical or biological agents all limit spoilage. Foods with about 20 to 50% moisture and enough dissolved solutes can resist microbes without refrigeration. Fruit drying starts near 43 °C and rises to about 66 to 71 °C; **osmotic dehydration** soaks fruit in sugar or salt first.\n\n| Method † | Note |\n|---|---|\n| Pasteurisation | 63 °C for 30 min, or 72 °C for 15 s |\n| Blanching | Inactivates enzymes before freezing or drying |\n| Canning | Heat sterilisation; guards against *Clostridium botulinum* |\n| Parboiling | Soak, steam, dry paddy |\n\n## Standards and institutes †\nFSSAI (Act of 2006), AGMARK grading, HACCP. CIPHET is at Ludhiana and CFTRI at Mysuru.\n\n## Common misconceptions †\n- *“Colder is always better.”* Tropical fruit suffers chilling injury.\n- *“Washing always lengthens life.”* Wet produce can rot faster.\n\n## Examination angles\nClimacteric classification, storage temperature, processing temperatures and pest to grain.",
+ "revisionNote": "- 2015 CIPHET: losses Rs 92,651 crore\n- Respiration x2-3 per 10 C\n- Climacteric: mango, banana, papaya, apple, tomato\n- Apple 0-4 C; tropical produce 10 C or above\n- Curing heals wounds\n- Pasteurisation 63 C/30 min; 72 C/15 s\n- Cereal storage moisture about 12%",
  "probableTypes": [
   {
-   "type": "Process terms",
-   "example": "What is blanching?",
-   "why": "Very common."
+   "type": "Classification",
+   "example": "Which is a non-climacteric fruit?",
+   "why": "Core physiology."
   },
   {
-   "type": "Temperatures",
-   "example": "HTST conditions.",
-   "why": "Recall."
+   "type": "Application",
+   "example": "Why not store banana at 4 C?",
+   "why": "Chilling injury."
+  },
+  {
+   "type": "Recall",
+   "example": "HTST temperature and time.",
+   "why": "72 C, 15 s."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Study on post-harvest losses (PIB release)",
+   "publisher": "Press Information Bureau",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910360",
+   "supports": "Value of losses"
+  },
+  {
+   "title": "Post Harvest Technology, Agritech Portal",
+   "publisher": "Tamil Nadu Agricultural University",
+   "url": "https://agritech.tnau.ac.in/postharvest/pht_intro.html",
+   "supports": "Processing levels and preservation"
+  },
+  {
+   "title": "Small-scale post-harvest handling manual",
+   "publisher": "Food and Agriculture Organization",
+   "url": "https://www.fao.org/4/s8270e/S8270E07.htm",
+   "supports": "Maturity, curing, storage conditions, ethylene"
+  },
+  {
+   "title": "Ripening chamber guidance",
+   "publisher": "National Horticulture Board",
+   "url": "https://nhb.gov.in/documents/cs4.pdf",
+   "supports": "Ripening temperatures, humidity, gases, respiration"
+  },
+  {
+   "title": "Post Harvest of fruits, Agritech Portal",
+   "publisher": "Tamil Nadu Agricultural University",
+   "url": "https://agritech.tnau.ac.in/postharvest/pht_fruits_intro.html",
+   "supports": "Dehydration and intermediate moisture foods"
   }
  ]
 }

@@ -1,17 +1,37 @@
 {
  "id": "ga8-cgiar-and-international-research-centres",
- "explanation": "## Basics\n**CGIAR** (Consultative Group on International Agricultural Research), founded **1971**, is a global partnership of research centres for food security. It is now \"One CGIAR\" with its system office in **Montpellier**, France. India is a member and donor.\n\n## Centres\n| Centre | Focus | Headquarters |\n|---|---|---|\n| IRRI (1960) | Rice | Los Baños, Philippines |\n| CIMMYT | Maize, wheat | Texcoco, Mexico |\n| ICRISAT (1972) | Semi-arid tropics crops | Patancheru, Hyderabad |\n| ICARDA | Dry areas (barley, lentil, faba bean) | Beirut, Lebanon |\n| CIP | Potato, sweet potato | Lima, Peru |\n| IITA | Tropical crops | Ibadan, Nigeria |\n| ILRI | Livestock | Nairobi, Kenya |\n| IFPRI | Food policy | Washington DC |\n| IWMI | Water | Colombo, Sri Lanka |\n| WorldFish | Aquaculture | Penang, Malaysia |\n| Alliance of Bioversity and CIAT | Biodiversity, beans, cassava | Rome / Cali |\n| CIFOR-ICRAF | Forestry, agroforestry | Bogor / Nairobi |\n| AfricaRice | Rice in Africa | Abidjan, Côte d'Ivoire |\n\n**ICRISAT mandate crops:** sorghum, pearl millet, chickpea, pigeon pea, groundnut (plus finger millet and others).\n\n## Other bodies\n**FAO** (1945, Rome; World Food Day 16 October), **IFAD** (Rome), **WFP** (Rome, Nobel Peace Prize 2020), **WTO** (Geneva, 1995), **WHO** (Geneva). The Svalbard Global Seed Vault is in Norway. **IR8**, the \"miracle rice\", came from IRRI; CIMMYT's dwarf wheats from **Norman Borlaug** (Nobel Peace 1970). The **World Food Prize** was founded by Borlaug.",
- "revisionNote": "- CGIAR 1971\n- IRRI Philippines, CIMMYT Mexico\n- ICRISAT five mandate crops",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\n**CGIAR** (originally the Consultative Group on International Agricultural Research) is a global partnership of research centres working for food security. It was established on **19 May 1971**. A governing **CGIAR Council** and a **System Board** oversee it, and an integration agreement of 2023 moved the centres towards working as one CGIAR.\n\n## Centres\n| Centre | Area of work | Headquarters |\n|---|---|---|\n| IRRI (1960) | Rice | Los Baños, Philippines |\n| CIMMYT (1963) | Maize and wheat | Texcoco, Mexico |\n| ICRISAT | Semi-arid tropics | Patancheru, Hyderabad |\n| ICARDA | Dry areas | Beirut, Lebanon |\n| CIP | Potato, sweet potato | Lima, Peru |\n| IITA | Tropical agriculture | Ibadan, Nigeria |\n| ILRI | Livestock | Nairobi, Kenya |\n| IFPRI | Food policy | Washington, D.C. |\n| IWMI | Water | Battaramulla (Colombo), Sri Lanka |\n| WorldFish | Fish | Penang, Malaysia |\n| Alliance of Bioversity International and CIAT | Biodiversity, tropical agriculture | Rome; Palmira, Colombia |\n| CIFOR and ICRAF | Forestry and agroforestry | Bogor; Nairobi |\n| AfricaRice | Rice in Africa | Abidjan, Côte d'Ivoire |\n\n**Two centres predate CGIAR:** IRRI and CIMMYT.\n\n## ICRISAT mandate crops †\nSorghum, pearl millet, chickpea, pigeon pea and groundnut, with finger millet and other small millets.\n\n## Impact †\nIRRI's **IR8** and CIMMYT's semi-dwarf wheats drove the Green Revolution. **Norman Borlaug** received the Nobel Peace Prize in 1970 and later founded the World Food Prize.\n\n## Other international bodies †\n| Body | Headquarters | Note |\n|---|---|---|\n| FAO (1945) | Rome | World Food Day 16 October |\n| IFAD | Rome | Rural development finance |\n| WFP | Rome | Nobel Peace Prize 2020 |\n| WTO (1995) | Geneva | Trade rules |\n\nThe Svalbard Global Seed Vault is in Norway.\n\n## Common misconceptions †\n- *“CGIAR is a UN agency.”* It is a separate partnership.\n- *“IFPRI breeds crops.”* It researches policy.\n\n## Examination angles\nCentre to crop and headquarters, founding years, ICRISAT mandate crops.",
+ "revisionNote": "- CGIAR 1971\n- IRRI Los Banos; CIMMYT Mexico; ICRISAT Hyderabad\n- ICARDA Beirut; CIP Lima; IITA Ibadan\n- ILRI Nairobi; IFPRI Washington; WorldFish Penang\n- IRRI 1960, CIMMYT 1963 predate CGIAR\n- ICRISAT: sorghum, pearl millet, chickpea, pigeon pea, groundnut",
  "probableTypes": [
   {
-   "type": "HQ matching",
-   "example": "Where is CIMMYT?",
-   "why": "Very common."
+   "type": "Matching",
+   "example": "Match centre to headquarters.",
+   "why": "Very common format."
   },
   {
-   "type": "Mandate",
-   "example": "ICRISAT crops.",
-   "why": "Recall."
+   "type": "Recall",
+   "example": "Year CGIAR was established.",
+   "why": "1971."
+  },
+  {
+   "type": "Crop",
+   "example": "Which is not an ICRISAT mandate crop?",
+   "why": "Tests mandate."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "The CGIAR system",
+   "publisher": "CGIAR",
+   "url": "https://cgiar.org/cgiar-system",
+   "supports": "List of centres and governance"
+  },
+  {
+   "title": "CGIAR",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CGIAR",
+   "supports": "Establishment date and headquarters"
   }
  ]
 }

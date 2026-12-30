@@ -1,17 +1,31 @@
 {
  "id": "ga6-education-policy-2020",
- "explanation": "## Basics\nThe **National Education Policy 2020** (approved 29 July 2020) replaced the 1986 policy (modified 1992). Draft committee chair: **K. Kasturirangan**. Earlier policies: 1968 (Kothari Commission), 1986.\n\n## School education\n**5+3+3+4** for ages 3 to 18: Foundational (5), Preparatory (3), Middle (3), Secondary (4). **Foundational literacy and numeracy** by grade 3 (NIPUN Bharat). Mother tongue or regional language preferably up to at least grade 5. Vocational exposure from grade 6; report card as holistic progress card; **PARAKH** assessment centre; board exams easier; teacher minimum qualification 4-year B.Ed by 2030.\n\n## Higher education\n**Gross Enrolment Ratio 50% by 2035**. Four year UG with **multiple entry and exit** (certificate after 1 year, diploma after 2, degree after 3 or 4), **Academic Bank of Credits**, **Higher Education Commission of India** (excluding medical and legal), **National Research Foundation** (now ANRF), multidisciplinary universities, M.Phil discontinued. Public spending on education: **6% of GDP**. Agricultural education is to be integrated and holistic, under the policy's professional education chapter.\n\n## Agricultural education\nICAR's Fifth and Sixth Deans' Committees revise the agricultural UG curriculum; the sixth aligns it with NEP.",
- "revisionNote": "- 5+3+3+4\n- GER 50% by 2035\n- 6% GDP; Kasturirangan",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\nThe **National Education Policy (NEP) 2020** replaced the 1986 policy (revised 1992) †. It was approved on 29 July 2020 †. The committee that drafted the final version was chaired by **K. Kasturirangan**; an earlier committee was led by T.S.R. Subramanian. The draft was submitted on 31 May 2019. Earlier national policies date from 1968 (after the Kothari Commission) and 1986 †.\n\n## School education\nThe 10+2 structure is replaced by **5+3+3+4**.\n\n| Stage † | Years | Ages | Classes |\n|---|---|---|---|\n| Foundational | 5 | 3 to 8 | Pre-school 3 years, classes 1 and 2 |\n| Preparatory | 3 | 8 to 11 | 3 to 5 |\n| Middle | 3 | 11 to 14 | 6 to 8 |\n| Secondary | 4 | 14 to 18 | 9 to 12 |\n\n- **Early childhood care and education** gets a national framework and Anganwadi training.\n- **Foundational literacy and numeracy** is pursued through **NIPUN Bharat** (launched 5 July 2021).\n- The aim is **100% gross enrolment in school education by 2030**.\n- A **three-language formula** continues; mother tongue or regional language is preferred as medium at least up to class 5 †.\n- **PARAKH** is the national assessment centre †.\n\n## Higher education\n| Provision | Detail |\n|---|---|\n| Gross enrolment ratio | **50% by 2035**, with 3.5 crore new seats |\n| Multiple entry and exit | Certificate, diploma, degree at successive exits † |\n| Academic Bank of Credit | Stores and transfers credits |\n| National Research Foundation | Apex body for research funding |\n| MERUs | Multidisciplinary Education and Research Universities at par with IITs and IIMs |\n| Regulator † | Higher Education Commission of India with four verticals: regulation (NHERC), accreditation (NAC), grants (HEGC), standards (GEC); medical and legal education excluded |\n\nPublic investment in education is to reach **6% of GDP** †. The M.Phil. is discontinued †.\n\n## Teachers\nNational Professional Standards for Teachers, a National Mission for Mentoring and reform of the Teacher Eligibility Test are provided for. A four-year integrated B.Ed. is to be the minimum degree by 2030 †.\n\n## Agricultural education\nNEP places agriculture within professional education and asks for it to be integrated with general education rather than isolated †. ICAR's Deans' Committees revise the agricultural degree curriculum; the Sixth Committee's report aligns it with NEP †.\n\n## Comparisons\n| Before | NEP 2020 |\n|---|---|\n| 10+2, schooling from age 6 † | 5+3+3+4 from age 3 |\n| Single exit degree † | Multiple entry and exit |\n\n## Common misconceptions †\n- *“5+3+3+4 adds years of school.”* It regroups ages 3 to 18.\n- *“NEP is an Act.”* It is a policy, not legislation.\n\n## Examination angles\nStage structure, targets with years, new bodies and committee chair.",
+ "revisionNote": "- Approved 29 July 2020; Kasturirangan\n- 5+3+3+4, ages 3-18\n- NIPUN Bharat 5 July 2021\n- School GER 100% by 2030; higher education 50% by 2035\n- NRF, MERU, Academic Bank of Credit\n- HECI verticals: NHERC, NAC, HEGC, GEC\n- 6% of GDP",
  "probableTypes": [
   {
-   "type": "Structure",
-   "example": "New school pattern.",
-   "why": "Very common."
+   "type": "Recall",
+   "example": "GER target for higher education and year.",
+   "why": "50% by 2035."
   },
   {
-   "type": "Targets",
-   "example": "GER target year.",
-   "why": "Recall."
+   "type": "Sequence",
+   "example": "Order the four school stages.",
+   "why": "Core structure."
+  },
+  {
+   "type": "Matching",
+   "example": "Match vertical to HECI function.",
+   "why": "Tests regulators."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "National Education Policy 2020 implementation booklet",
+   "publisher": "Press Information Bureau",
+   "url": "https://static.pib.gov.in/WriteReadData/userfiles/file/NEPBookletFinalFO2Z.pdf",
+   "supports": "5+3+3+4, targets, NIPUN, ABC, NRF, MERU, committee chairs"
   }
  ]
 }
