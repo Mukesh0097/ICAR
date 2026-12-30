@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "gk2-current-events-d1",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Union Budget 2026-27 was presented on",
+  "options": [
+   "28 February 2026",
+   "1 February 2026",
+   "1 April 2026",
+   "31 January 2026"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1 February 2026.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d2",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bharat-VISTAAR, announced in Budget 2026-27, is",
+  "options": [
+   "a multilingual AI advisory tool for farmers",
+   "a river linking canal",
+   "a fishing vessel scheme",
+   "a rural bank"
+  ],
+  "answer": 0,
+  "explanation": "The answer is a multilingual AI advisory tool for farmers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d3",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kharif 2026-27 MSP of common paddy (per quintal) was",
+  "options": [
+   "₹2,610",
+   "₹1,940",
+   "₹3,100",
+   "₹2,441"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ₹2,441.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d4",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kharif 2026-27 MSP of moong (per quintal) was",
+  "options": [
+   "₹7,390",
+   "₹6,613",
+   "₹8,780",
+   "₹2,441"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ₹8,780.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d5",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Kharif 2026-27 MSP of arhar (per quintal) was",
+  "options": [
+   "₹5,000",
+   "₹10,346",
+   "₹8,450",
+   "₹7,215"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ₹8,450.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d6",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Rabi 2027-28 MSP of wheat (per quintal) is",
+  "options": [
+   "₹2,441",
+   "₹2,610",
+   "₹2,015",
+   "₹3,200"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ₹2,610.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d7",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Rabi 2027-28 MSP of masur (per quintal) is",
+  "options": [
+   "₹7,390",
+   "₹8,780",
+   "₹6,613",
+   "₹5,100"
+  ],
+  "answer": 0,
+  "explanation": "The answer is ₹7,390.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d8",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Rabi 2027-28 MSP of rapeseed-mustard (per quintal) is",
+  "options": [
+   "₹7,215",
+   "₹5,200",
+   "₹2,610",
+   "₹6,613"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ₹6,613.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d9",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Rabi 2027-28 MSP of safflower (per quintal) is",
+  "options": [
+   "₹6,613",
+   "₹4,400",
+   "₹9,000",
+   "₹7,215"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ₹7,215.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d10",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The UN designated 2026 as the International Year of the",
+  "options": [
+   "Millets",
+   "Camelids",
+   "Woman Farmer",
+   "Cooperatives"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Woman Farmer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d11",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Another international year observed in 2026 is that of",
+  "options": [
+   "Pulses",
+   "Rangelands and Pastoralists",
+   "Soils",
+   "Fruits and Vegetables"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Rangelands and Pastoralists.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d12",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The India AI Impact Summit 2026 was held in",
+  "options": [
+   "New Delhi",
+   "Bengaluru",
+   "Hyderabad",
+   "Mumbai"
+  ],
+  "answer": 0,
+  "explanation": "The answer is New Delhi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d13",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 18th BRICS Summit in September 2026 was hosted by",
+  "options": [
+   "India",
+   "Brazil",
+   "China",
+   "Russia"
+  ],
+  "answer": 0,
+  "explanation": "The answer is India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d14",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The 2026 SCO Summit was held in",
+  "options": [
+   "Astana",
+   "Tianjin",
+   "Samarkand",
+   "Bishkek"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Bishkek.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d15",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "COP31 of the UN climate convention was held in",
+  "options": [
+   "Belem",
+   "Baku",
+   "Antalya",
+   "Dubai"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Antalya.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d16",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CBD COP17 (2026) was hosted at",
+  "options": [
+   "Cali",
+   "Yerevan",
+   "Montreal",
+   "Nairobi"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Yerevan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d17",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 14th WTO Ministerial Conference (2026) was held in",
+  "options": [
+   "Switzerland",
+   "Cameroon",
+   "Kenya",
+   "Qatar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Cameroon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d18",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 2026 G7 Summit was held at",
+  "options": [
+   "Évian-les-Bains",
+   "Kananaskis",
+   "Apulia",
+   "Hiroshima"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Évian-les-Bains.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d19",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 2026 ICC Men's T20 World Cup was won by",
+  "options": [
+   "New Zealand",
+   "Sri Lanka",
+   "Australia",
+   "India"
+  ],
+  "answer": 3,
+  "explanation": "The answer is India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d20",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "India's opponent in the 2026 T20 World Cup final was",
+  "options": [
+   "England",
+   "South Africa",
+   "New Zealand",
+   "Pakistan"
+  ],
+  "answer": 2,
+  "explanation": "The answer is New Zealand.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d21",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The 2026 T20 World Cup was co-hosted by India and",
+  "options": [
+   "Bangladesh",
+   "UAE",
+   "Sri Lanka",
+   "Nepal"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Sri Lanka.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d22",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 2026 FIFA World Cup was won by",
+  "options": [
+   "Argentina",
+   "Spain",
+   "France",
+   "Brazil"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Spain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d23",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 2026 FIFA World Cup was hosted by",
+  "options": [
+   "USA, Canada and Mexico",
+   "Qatar",
+   "Morocco and Spain",
+   "Russia"
+  ],
+  "answer": 0,
+  "explanation": "The answer is USA, Canada and Mexico.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d24",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 2026 Asian Games were held at",
+  "options": [
+   "Hangzhou",
+   "Doha",
+   "Jakarta",
+   "Aichi-Nagoya"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Aichi-Nagoya.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d25",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "India's gold medal count at the 2026 Asian Games was",
+  "options": [
+   "13",
+   "40",
+   "5",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 21.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d26",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 2026 Commonwealth Games were held in",
+  "options": [
+   "Birmingham",
+   "Gold Coast",
+   "Glasgow",
+   "Ahmedabad"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Glasgow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d27",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 2026 Nobel Peace Prize went to",
+  "options": [
+   "Narges Mohammadi",
+   "Navi Pillay",
+   "Maria Corina Machado",
+   "Malala Yousafzai"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Navi Pillay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d28",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Jnanpith winner named in 2026 was",
+  "options": [
+   "R. Vairamuthu",
+   "Vinod Kumar Shukla",
+   "Amitav Ghosh",
+   "Gulzar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is R. Vairamuthu.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d29",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of Padma awards announced for 2026 was",
+  "options": [
+   "131",
+   "25",
+   "500",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 131.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d30",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The ministry that releases official government news through PIB is Information and Broadcasting; PIB stands for",
+  "options": [
+   "Public Investment Board",
+   "Press India Board",
+   "Planning Information Branch",
+   "Press Information Bureau"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Press Information Bureau.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d31",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): 2026 drew global attention to women in agriculture.\nReason (R): The UN observed it as the International Year of the Woman Farmer.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Recognition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d32",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Current affairs notes need regular updating.\nReason (R): Schemes, prices and office holders change.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Recency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d33",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. India hosted the BRICS Summit in 2026.\n2. New Zealand won the 2026 Men's T20 World Cup.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: India hosted the BRICS Summit in 2026. India won the 2026 Men's T20 World Cup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d34",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. COP31 was held in India.\n2. Spain won the 2026 FIFA World Cup.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: COP31 was held in Türkiye. Spain won the 2026 FIFA World Cup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d35",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The 2026 Asian Games were in Japan.\n2. The Union Budget 2026-27 was presented in February 2026.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: The 2026 Asian Games were in Japan. The Union Budget 2026-27 was presented in February 2026.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d36",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The wheat MSP for Rabi 2027-28 is ₹1,200 per quintal.\n2. 2026 is the International Year of Millets.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: The wheat MSP for Rabi 2027-28 is ₹2,610 per quintal. 2026 is the International Year of the Woman Farmer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d37",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) AI Impact Summit, (Q) COP31, (R) CBD COP17 with (1) Yerevan, (2) New Delhi, (3) Antalya.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "AI Impact Summit: New Delhi; COP31: Antalya; CBD COP17: Yerevan",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d38",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) SCO 2026, (Q) G7 2026, (R) WTO MC14 with (1) Evian, (2) Yaounde, (3) Bishkek.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "SCO 2026: Bishkek; G7 2026: Evian; WTO MC14: Yaounde",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d39",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) T20 World Cup, (Q) FIFA World Cup, (R) Nobel Peace with (1) Spain, (2) India, (3) Navi Pillay.",
+  "options": [
+   "P-2, Q-1, R-3",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "T20 World Cup: India; FIFA World Cup: Spain; Nobel Peace: Navi Pillay",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d40",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "New Zealand won the 2026 Men's T20 World Cup.",
+   "COP31 was held in India.",
+   "Argentina won the 2026 FIFA World Cup.",
+   "India hosted the BRICS Summit in 2026."
+  ],
+  "answer": 3,
+  "explanation": "India hosted the BRICS Summit in 2026.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d41",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "COP31 was held in India.",
+   "Argentina won the 2026 FIFA World Cup.",
+   "The 2026 Asian Games were in China.",
+   "India won the 2026 Men's T20 World Cup."
+  ],
+  "answer": 3,
+  "explanation": "India won the 2026 Men's T20 World Cup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d42",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Argentina won the 2026 FIFA World Cup.",
+   "The 2026 Asian Games were in China.",
+   "COP31 was held in Türkiye.",
+   "There was no Union Budget for 2026-27."
+  ],
+  "answer": 2,
+  "explanation": "COP31 was held in Türkiye.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d43",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The 2026 Asian Games were in China.",
+   "Spain won the 2026 FIFA World Cup.",
+   "There was no Union Budget for 2026-27.",
+   "The wheat MSP for Rabi 2027-28 is ₹1,200 per quintal."
+  ],
+  "answer": 1,
+  "explanation": "Spain won the 2026 FIFA World Cup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d44",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The 2026 Asian Games were in Japan.",
+   "There was no Union Budget for 2026-27.",
+   "The wheat MSP for Rabi 2027-28 is ₹1,200 per quintal.",
+   "2026 is the International Year of Millets."
+  ],
+  "answer": 0,
+  "explanation": "The 2026 Asian Games were in Japan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d45",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Union Budget 2026-27 was presented in February 2026.",
+   "The wheat MSP for Rabi 2027-28 is ₹1,200 per quintal.",
+   "2026 is the International Year of Millets.",
+   "Brazil hosted the 2026 BRICS Summit in New Delhi."
+  ],
+  "answer": 0,
+  "explanation": "The Union Budget 2026-27 was presented in February 2026.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d46",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "2026 is the International Year of Millets.",
+   "Brazil hosted the 2026 BRICS Summit in New Delhi.",
+   "New Zealand won the 2026 Men's T20 World Cup.",
+   "The wheat MSP for Rabi 2027-28 is ₹2,610 per quintal."
+  ],
+  "answer": 3,
+  "explanation": "The wheat MSP for Rabi 2027-28 is ₹2,610 per quintal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d47",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Brazil hosted the 2026 BRICS Summit in New Delhi.",
+   "New Zealand won the 2026 Men's T20 World Cup.",
+   "2026 is the International Year of the Woman Farmer.",
+   "COP31 was held in India."
+  ],
+  "answer": 2,
+  "explanation": "2026 is the International Year of the Woman Farmer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d48",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "India won the 2026 Men's T20 World Cup.",
+   "Brazil hosted the 2026 BRICS Summit in New Delhi.",
+   "COP31 was held in Türkiye.",
+   "Spain won the 2026 FIFA World Cup."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: India hosted the BRICS Summit in 2026.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d49",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Spain won the 2026 FIFA World Cup.",
+   "COP31 was held in India.",
+   "The 2026 Asian Games were in Japan.",
+   "The Union Budget 2026-27 was presented in February 2026."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: COP31 was held in Türkiye.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d50",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The 2026 Asian Games were in China.",
+   "The Union Budget 2026-27 was presented in February 2026.",
+   "The wheat MSP for Rabi 2027-28 is ₹2,610 per quintal.",
+   "2026 is the International Year of the Woman Farmer."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: The 2026 Asian Games were in Japan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-d51",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "2026 is the International Year of the Woman Farmer.",
+   "India hosted the BRICS Summit in 2026.",
+   "India won the 2026 Men's T20 World Cup.",
+   "The wheat MSP for Rabi 2027-28 is ₹1,200 per quintal."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: The wheat MSP for Rabi 2027-28 is ₹2,610 per quintal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "gk1-environment-and-its-application-to-society-d1",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The term ecology was coined by",
+  "options": [
+   "Ernst Haeckel",
+   "Tansley",
+   "Darwin",
+   "Odum"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Ernst Haeckel.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d2",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The term ecosystem was introduced by",
+  "options": [
+   "Haeckel",
+   "Mendel",
+   "Lamarck",
+   "A. G. Tansley"
+  ],
+  "answer": 3,
+  "explanation": "The answer is A. G. Tansley.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d3",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which are the producers in an ecosystem?",
+  "options": [
+   "Herbivores",
+   "Carnivores",
+   "Green plants",
+   "Fungi"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Green plants.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d4",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Decomposers are mainly",
+  "options": [
+   "grasses",
+   "bacteria and fungi",
+   "tigers",
+   "deer"
+  ],
+  "answer": 1,
+  "explanation": "The answer is bacteria and fungi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d5",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The 10% energy law is associated with",
+  "options": [
+   "Newton",
+   "Lindeman",
+   "Haeckel",
+   "Raunkiaer"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Lindeman.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d6",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If producers fix 10,000 kJ, the energy available to secondary consumers is about",
+  "options": [
+   "100 kJ",
+   "1,000 kJ",
+   "10 kJ",
+   "5,000 kJ"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 100 kJ.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d7",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which pyramid is always upright?",
+  "options": [
+   "Pyramid of numbers",
+   "Pyramid of biomass",
+   "All three",
+   "Pyramid of energy"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Pyramid of energy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d8",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The accumulation of DDT up a food chain is",
+  "options": [
+   "eutrophication",
+   "nitrification",
+   "biomagnification",
+   "succession"
+  ],
+  "answer": 2,
+  "explanation": "The answer is biomagnification.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d9",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Excess nutrients in a lake causing algal bloom is",
+  "options": [
+   "biomagnification",
+   "salinisation",
+   "eutrophication",
+   "desertification"
+  ],
+  "answer": 2,
+  "explanation": "The answer is eutrophication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d10",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A high BOD value indicates",
+  "options": [
+   "very pure water",
+   "heavily polluted water",
+   "hard water only",
+   "no organic matter"
+  ],
+  "answer": 1,
+  "explanation": "The answer is heavily polluted water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d11",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Acid rain is caused mainly by",
+  "options": [
+   "SO2 and nitrogen oxides",
+   "O2 and N2",
+   "argon",
+   "water vapour alone"
+  ],
+  "answer": 0,
+  "explanation": "The answer is SO2 and nitrogen oxides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d12",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ozone layer lies mainly in the",
+  "options": [
+   "troposphere",
+   "mesosphere",
+   "thermosphere",
+   "stratosphere"
+  ],
+  "answer": 3,
+  "explanation": "The answer is stratosphere.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d13",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main cause of ozone depletion is",
+  "options": [
+   "CO2",
+   "methane from rice",
+   "dust",
+   "CFCs"
+  ],
+  "answer": 3,
+  "explanation": "The answer is CFCs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d14",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Noise level is measured in",
+  "options": [
+   "hertz only",
+   "pascals only",
+   "decibels",
+   "lux"
+  ],
+  "answer": 2,
+  "explanation": "The answer is decibels.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d15",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The first national park of India was set up in",
+  "options": [
+   "1947",
+   "1936",
+   "1972",
+   "1980"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1936.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d16",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first biosphere reserve of India is",
+  "options": [
+   "Nilgiri",
+   "Sundarbans",
+   "Nanda Devi",
+   "Gulf of Mannar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Nilgiri.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d17",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an ex situ conservation method?",
+  "options": [
+   "Seed gene bank",
+   "National park",
+   "Wildlife sanctuary",
+   "Biosphere reserve"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Seed gene bank.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d18",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Project Tiger started in",
+  "options": [
+   "1992",
+   "1986",
+   "2005",
+   "1973"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1973.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d19",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Project Elephant started in",
+  "options": [
+   "1973",
+   "2010",
+   "1992",
+   "2000"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d20",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Cheetahs were reintroduced in India in 2022 at",
+  "options": [
+   "Gir",
+   "Kuno National Park",
+   "Kaziranga",
+   "Periyar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Kuno National Park.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d21",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The National Green Tribunal was set up in",
+  "options": [
+   "1986",
+   "2010",
+   "1997",
+   "2018"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2010.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d22",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Water (Prevention and Control of Pollution) Act dates from",
+  "options": [
+   "1974",
+   "1981",
+   "1986",
+   "1972"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1974.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d23",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Air (Prevention and Control of Pollution) Act dates from",
+  "options": [
+   "1974",
+   "1995",
+   "2005",
+   "1981"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1981.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d24",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Chipko movement was mainly about protecting",
+  "options": [
+   "rivers from dams only",
+   "tigers",
+   "trees",
+   "soil from mining"
+  ],
+  "answer": 2,
+  "explanation": "The answer is trees.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d25",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "CITES regulates",
+  "options": [
+   "ozone chemicals",
+   "hazardous chemicals at sea",
+   "international trade in endangered species",
+   "carbon credits"
+  ],
+  "answer": 2,
+  "explanation": "The answer is international trade in endangered species.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d26",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Ramsar Convention was adopted in",
+  "options": [
+   "1987",
+   "1971",
+   "1992",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1971.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d27",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mission LiFE promotes",
+  "options": [
+   "lifestyle for the environment",
+   "life insurance",
+   "live fish export",
+   "literacy"
+  ],
+  "answer": 0,
+  "explanation": "The answer is lifestyle for the environment.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d28",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which gas is the largest share of dry air?",
+  "options": [
+   "Oxygen",
+   "Argon",
+   "Carbon dioxide",
+   "Nitrogen"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d29",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The nutrient cycle without a significant gaseous phase is",
+  "options": [
+   "carbon",
+   "nitrogen",
+   "water",
+   "phosphorus"
+  ],
+  "answer": 3,
+  "explanation": "The answer is phosphorus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d30",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The gradual change of communities over time is",
+  "options": [
+   "mutation",
+   "migration",
+   "ecological succession",
+   "adaptation"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ecological succession.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d31",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a renewable resource?",
+  "options": [
+   "Coal",
+   "Solar energy",
+   "Petroleum",
+   "Natural gas"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Solar energy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d32",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Planting trees helps against climate change.\nReason (R): Trees absorb carbon dioxide.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Carbon sink.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d33",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Food chains are usually short.\nReason (R): Much energy is lost at each step.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "10% rule.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d34",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Energy flow in an ecosystem is one way.\n2. Nutrients flow only one way and are lost.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "1 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Energy flow in an ecosystem is one way. Nutrients cycle within ecosystems.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d35",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Thar desert is one of the four hotspots listed for India.\n2. National parks are in situ conservation.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Western Ghats is a biodiversity hotspot. National parks are in situ conservation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d36",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. CFCs deplete ozone.\n2. The Environment (Protection) Act was passed in 1986.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: CFCs deplete ozone. The Environment (Protection) Act was passed in 1986.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d37",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Most plastics decompose within a week.\n2. Wetlands have no ecological value.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Plastics persist long in soil. Wetlands help in flood control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d38",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Ramsar, (Q) Montreal, (R) CITES with (1) wildlife trade, (2) wetlands, (3) ozone.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Ramsar: wetlands; Montreal: ozone; CITES: wildlife trade",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d39",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Project Tiger, (Q) Wildlife Act, (R) NGT with (1) 1972, (2) 2010, (3) 1973.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Project Tiger: 1973; Wildlife Act: 1972; NGT: 2010",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d40",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) SO2, (Q) CFC, (R) Nitrates with (1) ozone depletion, (2) acid rain, (3) eutrophication.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "SO2: acid rain; CFC: ozone depletion; Nitrates: eutrophication",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d41",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Nutrients flow only one way and are lost.",
+   "Thar desert is one of the four hotspots listed for India.",
+   "Energy flow in an ecosystem is one way.",
+   "Zoos are in situ conservation."
+  ],
+  "answer": 2,
+  "explanation": "Energy flow in an ecosystem is one way.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d42",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Thar desert is one of the four hotspots listed for India.",
+   "Nutrients cycle within ecosystems.",
+   "Zoos are in situ conservation.",
+   "CFCs are the main cause of acid rain."
+  ],
+  "answer": 1,
+  "explanation": "Nutrients cycle within ecosystems.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d43",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Western Ghats is a biodiversity hotspot.",
+   "Zoos are in situ conservation.",
+   "CFCs are the main cause of acid rain.",
+   "The Environment (Protection) Act was passed in 1927."
+  ],
+  "answer": 0,
+  "explanation": "Western Ghats is a biodiversity hotspot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d44",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "CFCs are the main cause of acid rain.",
+   "The Environment (Protection) Act was passed in 1927.",
+   "Most plastics decompose within a week.",
+   "National parks are in situ conservation."
+  ],
+  "answer": 3,
+  "explanation": "National parks are in situ conservation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d45",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Environment (Protection) Act was passed in 1927.",
+   "Most plastics decompose within a week.",
+   "Wetlands have no ecological value.",
+   "CFCs deplete ozone."
+  ],
+  "answer": 3,
+  "explanation": "CFCs deplete ozone.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d46",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Most plastics decompose within a week.",
+   "Wetlands have no ecological value.",
+   "The Environment (Protection) Act was passed in 1986.",
+   "Energy is recycled completely within an ecosystem."
+  ],
+  "answer": 2,
+  "explanation": "The Environment (Protection) Act was passed in 1986.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d47",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Wetlands have no ecological value.",
+   "Plastics persist long in soil.",
+   "Energy is recycled completely within an ecosystem.",
+   "Nutrients flow only one way and are lost."
+  ],
+  "answer": 1,
+  "explanation": "Plastics persist long in soil.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d48",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Wetlands help in flood control.",
+   "Energy is recycled completely within an ecosystem.",
+   "Nutrients flow only one way and are lost.",
+   "Thar desert is one of the four hotspots listed for India."
+  ],
+  "answer": 0,
+  "explanation": "Wetlands help in flood control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d49",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Energy is recycled completely within an ecosystem.",
+   "Nutrients cycle within ecosystems.",
+   "Western Ghats is a biodiversity hotspot.",
+   "National parks are in situ conservation."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Energy flow in an ecosystem is one way.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d50",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "National parks are in situ conservation.",
+   "CFCs deplete ozone.",
+   "The Environment (Protection) Act was passed in 1986.",
+   "Thar desert is one of the four hotspots listed for India."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Western Ghats is a biodiversity hotspot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d51",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The Environment (Protection) Act was passed in 1986.",
+   "Plastics persist long in soil.",
+   "CFCs are the main cause of acid rain.",
+   "Wetlands help in flood control."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: CFCs deplete ozone.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-d52",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Wetlands help in flood control.",
+   "Most plastics decompose within a week.",
+   "Energy flow in an ecosystem is one way.",
+   "Nutrients cycle within ecosystems."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Plastics persist long in soil.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d1",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Woollen clothes keep us warm because they",
+  "options": [
+   "produce heat",
+   "absorb cold",
+   "trap air, a poor conductor",
+   "conduct heat well"
+  ],
+  "answer": 2,
+  "explanation": "The answer is trap air, a poor conductor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d2",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Water boils at a lower temperature on mountains because",
+  "options": [
+   "gravity is zero",
+   "water is lighter",
+   "air pressure is lower",
+   "air is warmer"
+  ],
+  "answer": 2,
+  "explanation": "The answer is air pressure is lower.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d3",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An earthen pot keeps water cool mainly by",
+  "options": [
+   "condensation",
+   "evaporation",
+   "radiation of sunlight",
+   "chemical reaction"
+  ],
+  "answer": 1,
+  "explanation": "The answer is evaporation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d4",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In summer we prefer light coloured clothes because they",
+  "options": [
+   "reflect more heat",
+   "absorb more heat",
+   "conduct electricity",
+   "trap moisture"
+  ],
+  "answer": 0,
+  "explanation": "The answer is reflect more heat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d5",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Water has maximum density at about",
+  "options": [
+   "0 °C",
+   "100 °C",
+   "−4 °C",
+   "4 °C"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 4 °C.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d6",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Lakes freeze from the top because",
+  "options": [
+   "ice is denser",
+   "the bottom is warmer than 100 °C",
+   "salt rises",
+   "water at 4 °C sinks below"
+  ],
+  "answer": 3,
+  "explanation": "The answer is water at 4 °C sinks below.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d7",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The red colour of sunsets is due to",
+  "options": [
+   "absorption by ozone only",
+   "reflection from the sea",
+   "scattering over a longer path",
+   "refraction in glass"
+  ],
+  "answer": 2,
+  "explanation": "The answer is scattering over a longer path.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d8",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A rainbow is formed by",
+  "options": [
+   "diffraction only",
+   "refraction, dispersion and internal reflection",
+   "polarisation only",
+   "magnetism"
+  ],
+  "answer": 1,
+  "explanation": "The answer is refraction, dispersion and internal reflection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d9",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pencil in water looks bent due to",
+  "options": [
+   "refraction",
+   "reflection only",
+   "scattering",
+   "interference"
+  ],
+  "answer": 0,
+  "explanation": "The answer is refraction.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d10",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Optical fibres work on",
+  "options": [
+   "total internal reflection",
+   "refraction only",
+   "diffraction",
+   "the photoelectric effect"
+  ],
+  "answer": 0,
+  "explanation": "The answer is total internal reflection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d11",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mirror used as a rear view mirror is",
+  "options": [
+   "concave",
+   "plane only",
+   "cylindrical",
+   "convex"
+  ],
+  "answer": 3,
+  "explanation": "The answer is convex.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d12",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A concave lens corrects",
+  "options": [
+   "hypermetropia",
+   "colour blindness",
+   "myopia",
+   "cataract"
+  ],
+  "answer": 2,
+  "explanation": "The answer is myopia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d13",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hypermetropia is corrected with",
+  "options": [
+   "a concave lens",
+   "a convex lens",
+   "a plane glass",
+   "a prism only"
+  ],
+  "answer": 1,
+  "explanation": "The answer is a convex lens.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d14",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "We see lightning before hearing thunder because",
+  "options": [
+   "sound is produced later",
+   "light travels much faster than sound",
+   "the eye is nearer to the cloud",
+   "air stops light"
+  ],
+  "answer": 1,
+  "explanation": "The answer is light travels much faster than sound.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d15",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Sound travels fastest in",
+  "options": [
+   "solids",
+   "gases",
+   "vacuum",
+   "liquids only"
+  ],
+  "answer": 0,
+  "explanation": "The answer is solids.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d16",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "When a bus stops suddenly passengers lurch forward due to",
+  "options": [
+   "friction",
+   "gravity",
+   "buoyancy",
+   "inertia"
+  ],
+  "answer": 3,
+  "explanation": "The answer is inertia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d17",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A rocket works on",
+  "options": [
+   "Archimedes' principle",
+   "Boyle's law",
+   "Newton's third law",
+   "Ohm's law"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Newton's third law.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d18",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A sharp knife cuts easily because",
+  "options": [
+   "it weighs more",
+   "it is colder",
+   "a small area gives high pressure",
+   "friction rises"
+  ],
+  "answer": 2,
+  "explanation": "The answer is a small area gives high pressure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d19",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A ship floats because of",
+  "options": [
+   "magnetism",
+   "buoyant force",
+   "surface tension only",
+   "centrifugal force"
+  ],
+  "answer": 1,
+  "explanation": "The answer is buoyant force.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d20",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "It is easier to swim in sea water because it",
+  "options": [
+   "has higher density",
+   "is warmer",
+   "has less salt",
+   "has no waves"
+  ],
+  "answer": 0,
+  "explanation": "The answer is has higher density.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d21",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Rusting of iron needs",
+  "options": [
+   "nitrogen alone",
+   "carbon dioxide only",
+   "sunlight only",
+   "oxygen and moisture"
+  ],
+  "answer": 3,
+  "explanation": "The answer is oxygen and moisture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d22",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Milk turns to curd due to",
+  "options": [
+   "yeast only",
+   "viruses",
+   "algae",
+   "Lactobacillus"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Lactobacillus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d23",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bread rises because yeast releases",
+  "options": [
+   "oxygen",
+   "nitrogen",
+   "carbon dioxide",
+   "hydrogen"
+  ],
+  "answer": 2,
+  "explanation": "The answer is carbon dioxide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d24",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cut apples turn brown because of",
+  "options": [
+   "freezing",
+   "oxidation",
+   "radiation",
+   "electrolysis"
+  ],
+  "answer": 1,
+  "explanation": "The answer is oxidation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d25",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Ant stings contain",
+  "options": [
+   "formic acid",
+   "acetic acid",
+   "citric acid",
+   "lactic acid"
+  ],
+  "answer": 0,
+  "explanation": "The answer is formic acid.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d26",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Soap cleans oily dirt by forming",
+  "options": [
+   "micelles",
+   "crystals",
+   "acids",
+   "gases"
+  ],
+  "answer": 0,
+  "explanation": "The answer is micelles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d27",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The vitamin made in skin in sunlight is",
+  "options": [
+   "A",
+   "C",
+   "K",
+   "D"
+  ],
+  "answer": 3,
+  "explanation": "The answer is D.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d28",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Deficiency of vitamin B1 causes",
+  "options": [
+   "scurvy",
+   "rickets",
+   "beriberi",
+   "night blindness"
+  ],
+  "answer": 2,
+  "explanation": "The answer is beriberi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d29",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Blood clotting needs vitamin",
+  "options": [
+   "B12",
+   "K",
+   "C",
+   "A"
+  ],
+  "answer": 1,
+  "explanation": "The answer is K.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d30",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Antacids relieve acidity by",
+  "options": [
+   "adding more acid",
+   "neutralising excess acid",
+   "killing blood cells",
+   "raising temperature"
+  ],
+  "answer": 1,
+  "explanation": "The answer is neutralising excess acid.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d31",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A metal chair feels colder than a wooden one.\nReason (R): Metal conducts heat away from the body faster.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Conductivity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d32",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Cooking is faster in a pressure cooker.\nReason (R): Water boils at a higher temperature there.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Pressure effect.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d33",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Metals are good conductors of heat.\n2. Sound travels fastest through vacuum.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Metals are good conductors of heat. Sound cannot travel through vacuum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d34",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Galvanising speeds up rusting.\n2. Evaporation produces cooling.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Galvanising protects iron from rusting. Evaporation produces cooling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d35",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Convex mirrors give a wider field of view.\n2. Friction helps us walk.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Convex mirrors give a wider field of view. Friction helps us walk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d36",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Pressure cookers lower the boiling point of water.\n2. Ice is denser than liquid water.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Pressure cookers raise the boiling point of water. Ice is less dense than liquid water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d37",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Sky blue, (Q) Straw bent, (R) Mirage with (1) total internal reflection, (2) scattering, (3) refraction.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Sky blue: scattering; Straw bent: refraction; Mirage: total internal reflection",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d38",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Scurvy, (Q) Rickets, (R) Night blindness with (1) vitamin D, (2) vitamin A, (3) vitamin C.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Scurvy: vitamin C; Rickets: vitamin D; Night blindness: vitamin A",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d39",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Curd, (Q) Bread, (R) Rust with (1) yeast, (2) Lactobacillus, (3) oxidation of iron.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Curd: Lactobacillus; Bread: yeast; Rust: oxidation of iron",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d40",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Rocket, (Q) Bus jerk, (R) Floating with (1) third law, (2) buoyancy, (3) inertia.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Rocket: third law; Bus jerk: inertia; Floating: buoyancy",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d41",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Metals are good conductors of heat.",
+   "Sound travels fastest through vacuum.",
+   "Galvanising speeds up rusting.",
+   "Evaporation warms the skin."
+  ],
+  "answer": 0,
+  "explanation": "Metals are good conductors of heat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d42",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sound cannot travel through vacuum.",
+   "Galvanising speeds up rusting.",
+   "Evaporation warms the skin.",
+   "Concave mirrors are used because they widen the rear view."
+  ],
+  "answer": 0,
+  "explanation": "Sound cannot travel through vacuum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d43",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Evaporation warms the skin.",
+   "Concave mirrors are used because they widen the rear view.",
+   "Friction prevents all walking.",
+   "Galvanising protects iron from rusting."
+  ],
+  "answer": 3,
+  "explanation": "Galvanising protects iron from rusting.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d44",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Concave mirrors are used because they widen the rear view.",
+   "Friction prevents all walking.",
+   "Evaporation produces cooling.",
+   "Pressure cookers lower the boiling point of water."
+  ],
+  "answer": 2,
+  "explanation": "Evaporation produces cooling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d45",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Friction prevents all walking.",
+   "Convex mirrors give a wider field of view.",
+   "Pressure cookers lower the boiling point of water.",
+   "Ice is denser than liquid water."
+  ],
+  "answer": 1,
+  "explanation": "Convex mirrors give a wider field of view.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d46",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Pressure cookers lower the boiling point of water.",
+   "Friction helps us walk.",
+   "Ice is denser than liquid water.",
+   "Wood is a better heat conductor than copper."
+  ],
+  "answer": 1,
+  "explanation": "Friction helps us walk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d47",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Pressure cookers raise the boiling point of water.",
+   "Ice is denser than liquid water.",
+   "Wood is a better heat conductor than copper.",
+   "Sound travels fastest through vacuum."
+  ],
+  "answer": 0,
+  "explanation": "Pressure cookers raise the boiling point of water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d48",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Wood is a better heat conductor than copper.",
+   "Sound travels fastest through vacuum.",
+   "Galvanising speeds up rusting.",
+   "Ice is less dense than liquid water."
+  ],
+  "answer": 3,
+  "explanation": "Ice is less dense than liquid water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d49",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Sound cannot travel through vacuum.",
+   "Galvanising protects iron from rusting.",
+   "Wood is a better heat conductor than copper.",
+   "Evaporation produces cooling."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Metals are good conductors of heat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d50",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Evaporation produces cooling.",
+   "Convex mirrors give a wider field of view.",
+   "Galvanising speeds up rusting.",
+   "Friction helps us walk."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Galvanising protects iron from rusting.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d51",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Friction helps us walk.",
+   "Concave mirrors are used because they widen the rear view.",
+   "Pressure cookers raise the boiling point of water.",
+   "Ice is less dense than liquid water."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Convex mirrors give a wider field of view.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-d52",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Pressure cookers lower the boiling point of water.",
+   "Ice is less dense than liquid water.",
+   "Metals are good conductors of heat.",
+   "Sound cannot travel through vacuum."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Pressure cookers raise the boiling point of water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
