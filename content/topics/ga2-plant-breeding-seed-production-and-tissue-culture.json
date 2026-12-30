@@ -1,17 +1,32 @@
 {
  "id": "ga2-plant-breeding-seed-production-and-tissue-culture",
- "explanation": "## Basics\n**Plant breeding** improves the genetic make-up of crops. Steps: variability → selection → evaluation → release.\n\n## Methods\n| Crop type | Methods |\n|---|---|\n| Self-pollinated (wheat, rice) | Introduction, pure line selection, pedigree, bulk, backcross |\n| Cross-pollinated (maize) | Mass selection, recurrent selection, hybrids, synthetics |\n| Vegetatively propagated | Clonal selection |\n\nJohannsen gave the **pure line theory**. Mendel gave the laws of inheritance. **Heterosis** (Shull) is hybrid vigour. **Emasculation** removes anthers before they shed pollen. **Male sterility** (CMS with A, B, R lines) makes hybrid seed practical. **Backcrossing** transfers a single trait. **Mutation breeding** uses gamma rays or EMS; **polyploidy** is induced by colchicine; **Triticale** = wheat × rye. Norman Borlaug and M. S. Swaminathan led the Green Revolution.\n\n## Seed\nClasses: **nucleus → breeder → foundation → certified**. Tags: breeder **golden yellow**, foundation **white**, certified **azure blue** (truthfully labelled is opal green). The **Seeds Act** is 1966; the Protection of Plant Varieties and Farmers' Rights Act is 2001. **Isolation distance** prevents contamination; **roguing** removes off types. Germination and viability (tetrazolium test) are tested.\n\n## Tissue culture\nHaberlandt proposed **totipotency**. An **explant** is grown on **MS medium** (Murashige and Skoog), sterilised by autoclaving at 121 °C. **Callus** is an unorganised mass. **Auxins** favour roots, **cytokinins** shoots. **Meristem culture** gives virus-free plants; **anther culture** gives haploids; **embryo rescue** saves wide crosses; **protoplast fusion** gives somatic hybrids.",
- "revisionNote": "- Tags: golden, white, blue\n- Haploids from anther culture\n- Virus free from meristem",
+ "explanation": "> How to read this chapter: sections cite the NCERT books listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against them. Production figures are those printed in the book for the years named.\n\n## Introduction\n**Plant breeding** changes the genetic make-up of crops to raise yield, quality and resistance. It moves through creating variability, selection, evaluation, release and seed multiplication. **Tissue culture** adds tools that work at the level of cells.\n\n## Breeding methods †\nThe mode of pollination decides the method.\n\n| Crop type | Genetic state | Methods |\n|---|---|---|\n| Self-pollinated (wheat, rice) | Mostly homozygous | Introduction, pure line selection, pedigree, bulk, backcross |\n| Cross-pollinated (maize) | Heterozygous | Mass and recurrent selection, hybrids, synthetics |\n| Vegetatively propagated (potato, sugarcane) | Heterozygous, cloned | Clonal selection |\n\n- **Pure line theory** (Johannsen): selection within a pure line has no further genetic effect.\n- **Heterosis** (term by Shull): an F₁ exceeding its parents.\n- **Backcross:** repeated crossing to the recurrent parent to add one trait. The recurrent parent's share after n backcrosses is 1 − (1/2)ⁿ⁺¹, so BC₁ is 75% and BC₃ 93.75%.\n- **Emasculation** removes anthers before they shed; **male sterility** (the A, B and R line system) makes hybrid seed practical.\n- **Mutation breeding** uses gamma rays or EMS. **Colchicine** doubles chromosomes. **Triticale** is wheat × rye.\n\n## Seed production †\n| Seed class | Source | Tag colour |\n|---|---|---|\n| Nucleus | Breeder's basic stock | none |\n| Breeder | Nucleus seed | golden yellow |\n| Foundation | Breeder seed | white |\n| Certified | Foundation seed | azure blue |\n\nTruthfully labelled seed carries an opal green tag. **Isolation distance** prevents genetic contamination and **roguing** removes off-types. The Seeds Act dates from 1966 and the Protection of Plant Varieties and Farmers' Rights Act from 2001.\n\n## Plant tissue culture\nPTC grows cells, tissues or organs on synthetic media under aseptic, controlled conditions. It rests on **totipotency**, the capacity of a vegetative cell to regenerate a whole plant.\n\n### Milestones\n| Year | Work |\n|---|---|\n| 1902 | Haberlandt proposes culture of plant cells (\"father of plant tissue culture\") |\n| 1934 | White grows tomato root tips continuously |\n| 1955 | Skoog and Miller discover kinetin |\n| 1957 | Skoog and Miller show auxin to cytokinin ratio controls organ formation |\n| 1962 | Murashige and Skoog publish MS medium |\n| 1964 | Guha and Maheshwari obtain haploid *Datura* from anther culture |\n\n### Medium\nMacronutrients, micronutrients, vitamins (such as thiamine), amino acids, **sucrose** (about 2 to 5%) as the carbon source, **agar** to solidify, growth regulators, and a pH of about 5.8 to 6.0. The medium is sterilised by autoclaving (121 °C †) or filtration; explants are surface-sterilised with sodium hypochlorite.\n\n### Hormone balance\n| Auxin : cytokinin | Response |\n|---|---|\n| High auxin | Roots |\n| High cytokinin | Shoots |\n| Intermediate | Callus |\n\n### Steps in micropropagation\nSterilise medium, select and sterilise explant, inoculate, incubate (callus), regenerate shoots, root them, **harden** plantlets in soil, then plant out. Regeneration may follow **organogenesis** (shoot or root formation) or **somatic embryogenesis**.\n\n### Techniques and uses\n| Technique | Product or use |\n|---|---|\n| Micropropagation | Uniform clones; banana, potato, carnation |\n| Meristem culture | Virus-free plants; explant under 1 mm |\n| Anther or pollen culture | Haploids; colchicine gives doubled haploids that are homozygous |\n| Protoplast fusion (PEG) | Somatic hybrids; walls removed with cellulase and pectinase |\n| Cybrid | Nucleus of one parent with cytoplasm of both or the other |\n| Synthetic seed | Somatic embryo in calcium alginate |\n| Suspension or hairy root culture | Secondary metabolites such as taxol and shikonin |\n| Somaclonal variation | Variation among regenerants, a source of new traits (Larkin and Scowcroft, 1981) |\n\n## Comparisons\n| Somatic embryogenesis | Zygotic embryogenesis |\n|---|---|\n| From a body cell | From a fertilised egg |\n| Genetically like the donor | New combination of parents |\n\n## Common misconceptions\n- *“Tissue culture always gives identical plants.”* Somaclonal variation occurs.\n- *“All tissue-cultured plants are virus free.”* Only when clean meristems are used and plants are indexed †.\n- *“A haploid is a useful variety.”* It is usually sterile until its chromosomes are doubled †.\n\n## Examination angles\nMethod by pollination type, tag colours, backcross percentages, hormone ratio and technique to product. No verified past paper has been checked.",
+ "revisionNote": "- Self: pure line, pedigree, backcross. Cross: recurrent selection, hybrid\n- BC1 75%, BC3 93.75% recurrent parent\n- Tags: breeder golden yellow, foundation white, certified azure blue\n- Totipotency; Haberlandt 1902\n- MS medium 1962; sucrose, agar, pH 5.8\n- Auxin roots, cytokinin shoots\n- Meristem virus free; anther haploid; PEG fusion",
  "probableTypes": [
   {
-   "type": "Tag colour",
-   "example": "Colour of certified seed tag.",
-   "why": "Very common."
+   "type": "Numerical",
+   "example": "Recurrent parent share after BC2.",
+   "why": "87.5%."
   },
   {
-   "type": "Terminology",
-   "example": "Meaning of totipotency.",
-   "why": "Recall."
+   "type": "Matching",
+   "example": "Match technique to product.",
+   "why": "Tests applications."
+  },
+  {
+   "type": "Recall",
+   "example": "Tag colour of foundation seed.",
+   "why": "Tests seed classes."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Biotechnology, Class XII",
+   "publisher": "NCERT",
+   "locator": "Chapter on plant tissue culture",
+   "url": "https://ncert.nic.in/textbook/pdf/lebt107.pdf",
+   "supports": "Totipotency, history, media, hormones, culture types and applications"
   }
  ]
 }
