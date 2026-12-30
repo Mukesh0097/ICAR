@@ -1,0 +1,5222 @@
+[
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d1",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The botanical name of rice is",
+  "options": [
+   "Oryza sativa",
+   "Triticum aestivum",
+   "Zea mays",
+   "Glycine max"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Oryza sativa.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d2",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The botanical name of bread wheat is",
+  "options": [
+   "Hordeum vulgare",
+   "Avena sativa",
+   "Oryza sativa",
+   "Triticum aestivum"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Triticum aestivum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d3",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The botanical name of maize is",
+  "options": [
+   "Sorghum bicolor",
+   "Pennisetum glaucum",
+   "Zea mays",
+   "Cicer arietinum"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Zea mays.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d4",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Pearl millet is also known as",
+  "options": [
+   "jowar",
+   "bajra",
+   "ragi",
+   "kodo"
+  ],
+  "answer": 1,
+  "explanation": "The answer is bajra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d5",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Finger millet is",
+  "options": [
+   "bajra",
+   "ragi",
+   "jowar",
+   "sawan"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ragi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d6",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which cereal is a C4 plant?",
+  "options": [
+   "Maize",
+   "Rice",
+   "Wheat",
+   "Barley"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Maize.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d7",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which is a C3 plant?",
+  "options": [
+   "Maize",
+   "Sugarcane",
+   "Sorghum",
+   "Wheat"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Wheat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d8",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The crown root initiation stage of wheat occurs about how many days after sowing?",
+  "options": [
+   "5-7",
+   "60-65",
+   "20-25",
+   "90-100"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 20-25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d9",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The botanical name of chickpea is",
+  "options": [
+   "Cajanus cajan",
+   "Lens culinaris",
+   "Cicer arietinum",
+   "Pisum sativum"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Cicer arietinum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d10",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Pigeon pea is botanically",
+  "options": [
+   "Vigna mungo",
+   "Cajanus cajan",
+   "Cicer arietinum",
+   "Phaseolus vulgaris"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Cajanus cajan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d11",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Green gram is",
+  "options": [
+   "Vigna radiata",
+   "Vigna mungo",
+   "Arachis hypogaea",
+   "Lathyrus sativus"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Vigna radiata.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d12",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which pulse is associated with lathyrism when eaten heavily?",
+  "options": [
+   "Lentil",
+   "Pea",
+   "Cowpea",
+   "Khesari"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Khesari.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d13",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Peg formation is characteristic of",
+  "options": [
+   "mustard",
+   "sesame",
+   "sunflower",
+   "groundnut"
+  ],
+  "answer": 3,
+  "explanation": "The answer is groundnut.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d14",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The botanical name of soybean is",
+  "options": [
+   "Arachis hypogaea",
+   "Helianthus annuus",
+   "Glycine max",
+   "Ricinus communis"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Glycine max.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d15",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The approximate protein content of soybean is",
+  "options": [
+   "10%",
+   "40%",
+   "75%",
+   "5%"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 40%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d16",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Indian mustard is",
+  "options": [
+   "Brassica juncea",
+   "Sesamum indicum",
+   "Linum usitatissimum",
+   "Carthamus tinctorius"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Brassica juncea.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d17",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Castor oil comes from",
+  "options": [
+   "Ricinus communis",
+   "Sesamum indicum",
+   "Cocos nucifera",
+   "Brassica napus"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Ricinus communis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d18",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which crop is called the queen of fodders?",
+  "options": [
+   "Berseem",
+   "Maize",
+   "Oat",
+   "Lucerne"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Lucerne.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d19",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Berseem is botanically",
+  "options": [
+   "Medicago sativa",
+   "Pennisetum purpureum",
+   "Trifolium alexandrinum",
+   "Avena sativa"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Trifolium alexandrinum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d20",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Green fodder preserved by anaerobic fermentation is",
+  "options": [
+   "hay",
+   "silage",
+   "straw",
+   "stover"
+  ],
+  "answer": 1,
+  "explanation": "The answer is silage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d21",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fodder dried to low moisture for storage is",
+  "options": [
+   "silage",
+   "hay",
+   "haylage slurry",
+   "compost"
+  ],
+  "answer": 1,
+  "explanation": "The answer is hay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d22",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A crop raised from the stubble of the previous harvest is",
+  "options": [
+   "ratoon",
+   "catch crop",
+   "cover crop",
+   "trap crop"
+  ],
+  "answer": 0,
+  "explanation": "The answer is ratoon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d23",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sowing the next crop before the present one is harvested is",
+  "options": [
+   "mono cropping",
+   "mixed farming",
+   "fallowing",
+   "relay cropping"
+  ],
+  "answer": 3,
+  "explanation": "The answer is relay cropping.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d24",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Growing two or more crops together in a definite row pattern is",
+  "options": [
+   "mixed cropping",
+   "ratooning",
+   "intercropping",
+   "crop rotation"
+  ],
+  "answer": 2,
+  "explanation": "The answer is intercropping.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d25",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The golden fibre of India is",
+  "options": [
+   "cotton",
+   "sunn hemp",
+   "jute",
+   "flax"
+  ],
+  "answer": 2,
+  "explanation": "The answer is jute.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d26",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cotton fibre comes from the",
+  "options": [
+   "stem phloem",
+   "seed coat",
+   "leaf",
+   "root"
+  ],
+  "answer": 1,
+  "explanation": "The answer is seed coat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d27",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The edible part of the sugarcane used for sugar is the",
+  "options": [
+   "stem",
+   "root",
+   "leaf sheath only",
+   "seed"
+  ],
+  "answer": 0,
+  "explanation": "The answer is stem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d28",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The national rice research institute of ICAR is at",
+  "options": [
+   "Karnal",
+   "Kanpur",
+   "Indore",
+   "Cuttack"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Cuttack.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d29",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Indian Institute of Wheat and Barley Research is at",
+  "options": [
+   "Cuttack",
+   "Hyderabad",
+   "Junagadh",
+   "Karnal"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Karnal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d30",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Indian Institute of Pulses Research is at",
+  "options": [
+   "Indore",
+   "Bharatpur",
+   "Kanpur",
+   "Lucknow"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Kanpur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d31",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The institute for soybean research is at",
+  "options": [
+   "Kanpur",
+   "Indore",
+   "Karnal",
+   "Junagadh"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Indore.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d32",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Directorate of Groundnut Research is at",
+  "options": [
+   "Junagadh",
+   "Bharatpur",
+   "Nagpur",
+   "Rajendranagar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Junagadh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d33",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Pulses improve soil fertility.\nReason (R): Their root nodules fix atmospheric nitrogen.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Symbiosis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d34",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Irrigation at crown root initiation matters in wheat.\nReason (R): Stress then reduces tillering and yield.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Critical stage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d35",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Wheat is mainly a rabi crop in India.\n2. Chickpea cannot fix any nitrogen.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Wheat is mainly a rabi crop in India. Chickpea fixes nitrogen with Rhizobium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d36",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Rice follows the C4 pathway.\n2. Berseem is a leguminous fodder.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Maize follows the C4 pathway. Berseem is a leguminous fodder.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d37",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The year 2023 was the International Year of Millets.\n2. Mustard is an important rabi oilseed.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: The year 2023 was the International Year of Millets. Mustard is an important rabi oilseed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d38",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Hay is made by fermentation in airtight silos.\n2. Jute fibre is obtained from the seed.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Silage is made by fermentation. Jute fibre is obtained from the stem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d39",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Rice, (Q) Chickpea, (R) Soybean with (1) Glycine max, (2) Oryza sativa, (3) Cicer arietinum.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Rice: Oryza sativa; Chickpea: Cicer arietinum; Soybean: Glycine max",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d40",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Bajra, (Q) Jowar, (R) Ragi with (1) sorghum, (2) finger millet, (3) pearl millet.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Bajra: pearl millet; Jowar: sorghum; Ragi: finger millet",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d41",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Wheat research, (Q) Rice research, (R) Pulses research with (1) Cuttack, (2) Karnal, (3) Kanpur.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Wheat research: Karnal; Rice research: Cuttack; Pulses research: Kanpur",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d42",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Berseem, (Q) Lucerne, (R) Maize with (1) king of fodders, (2) queen of cereals, (3) queen of fodders.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Berseem: king of fodders; Lucerne: queen of fodders; Maize: queen of cereals",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d43",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Wheat is mainly a rabi crop in India.",
+   "Chickpea cannot fix any nitrogen.",
+   "Rice follows the C4 pathway.",
+   "Berseem is a cereal fodder."
+  ],
+  "answer": 0,
+  "explanation": "Wheat is mainly a rabi crop in India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d44",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Rice follows the C4 pathway.",
+   "Berseem is a cereal fodder.",
+   "The year 2016 was the International Year of Millets.",
+   "Chickpea fixes nitrogen with Rhizobium."
+  ],
+  "answer": 3,
+  "explanation": "Chickpea fixes nitrogen with Rhizobium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d45",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Berseem is a cereal fodder.",
+   "The year 2016 was the International Year of Millets.",
+   "Mustard is a fibre crop.",
+   "Maize follows the C4 pathway."
+  ],
+  "answer": 3,
+  "explanation": "Maize follows the C4 pathway.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d46",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The year 2016 was the International Year of Millets.",
+   "Mustard is a fibre crop.",
+   "Berseem is a leguminous fodder.",
+   "Hay is made by fermentation in airtight silos."
+  ],
+  "answer": 2,
+  "explanation": "Berseem is a leguminous fodder.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d47",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Mustard is a fibre crop.",
+   "The year 2023 was the International Year of Millets.",
+   "Hay is made by fermentation in airtight silos.",
+   "Jute fibre is obtained from the seed."
+  ],
+  "answer": 1,
+  "explanation": "The year 2023 was the International Year of Millets.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d48",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Mustard is an important rabi oilseed.",
+   "Hay is made by fermentation in airtight silos.",
+   "Jute fibre is obtained from the seed.",
+   "Wheat is mainly a kharif crop in India."
+  ],
+  "answer": 0,
+  "explanation": "Mustard is an important rabi oilseed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d49",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Silage is made by fermentation.",
+   "Jute fibre is obtained from the seed.",
+   "Wheat is mainly a kharif crop in India.",
+   "Chickpea cannot fix any nitrogen."
+  ],
+  "answer": 0,
+  "explanation": "Silage is made by fermentation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d50",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Wheat is mainly a kharif crop in India.",
+   "Chickpea cannot fix any nitrogen.",
+   "Rice follows the C4 pathway.",
+   "Jute fibre is obtained from the stem."
+  ],
+  "answer": 3,
+  "explanation": "Jute fibre is obtained from the stem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d51",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Chickpea fixes nitrogen with Rhizobium.",
+   "Berseem is a leguminous fodder.",
+   "Wheat is mainly a kharif crop in India.",
+   "Mustard is an important rabi oilseed."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Wheat is mainly a rabi crop in India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d52",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Berseem is a leguminous fodder.",
+   "Rice follows the C4 pathway.",
+   "Mustard is an important rabi oilseed.",
+   "Jute fibre is obtained from the stem."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Maize follows the C4 pathway.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d53",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Mustard is an important rabi oilseed.",
+   "The year 2016 was the International Year of Millets.",
+   "Jute fibre is obtained from the stem.",
+   "Chickpea fixes nitrogen with Rhizobium."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The year 2023 was the International Year of Millets.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-d54",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Hay is made by fermentation in airtight silos.",
+   "Jute fibre is obtained from the stem.",
+   "Chickpea fixes nitrogen with Rhizobium.",
+   "Berseem is a leguminous fodder."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Silage is made by fermentation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d1",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The branch dealing with fruit growing is",
+  "options": [
+   "olericulture",
+   "floriculture",
+   "sericulture",
+   "pomology"
+  ],
+  "answer": 3,
+  "explanation": "The answer is pomology.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d2",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The study of vegetable growing is",
+  "options": [
+   "pomology",
+   "apiculture",
+   "olericulture",
+   "viticulture"
+  ],
+  "answer": 2,
+  "explanation": "The answer is olericulture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d3",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Viticulture is the cultivation of",
+  "options": [
+   "roses",
+   "silkworms",
+   "grapes",
+   "oysters"
+  ],
+  "answer": 2,
+  "explanation": "The answer is grapes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d4",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The national fruit of India is",
+  "options": [
+   "banana",
+   "mango",
+   "apple",
+   "guava"
+  ],
+  "answer": 1,
+  "explanation": "The answer is mango.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d5",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The mango variety Mallika is a cross of",
+  "options": [
+   "Neelum and Dashehari",
+   "Alphonso and Totapuri",
+   "Langra and Kesar",
+   "Chausa and Banganapalli"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Neelum and Dashehari.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d6",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Banana is commonly propagated by",
+  "options": [
+   "seeds of commercial cultivars",
+   "leaf cuttings",
+   "spores",
+   "suckers"
+  ],
+  "answer": 3,
+  "explanation": "The answer is suckers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d7",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Litchi is commonly propagated by",
+  "options": [
+   "seed only",
+   "leaf budding",
+   "tubers",
+   "air layering"
+  ],
+  "answer": 3,
+  "explanation": "The answer is air layering.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d8",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The part of a graft that forms the root system is the",
+  "options": [
+   "scion",
+   "bud wood",
+   "rootstock",
+   "cambium only"
+  ],
+  "answer": 2,
+  "explanation": "The answer is rootstock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d9",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Potato tuber is a modified",
+  "options": [
+   "root",
+   "stem",
+   "leaf",
+   "fruit"
+  ],
+  "answer": 1,
+  "explanation": "The answer is stem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d10",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Sweet potato is a modified",
+  "options": [
+   "root",
+   "stem",
+   "leaf",
+   "flower"
+  ],
+  "answer": 0,
+  "explanation": "The answer is root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d11",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ginger is a",
+  "options": [
+   "rhizome",
+   "bulb",
+   "corm",
+   "tuber root"
+  ],
+  "answer": 0,
+  "explanation": "The answer is rhizome.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d12",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Onion is a",
+  "options": [
+   "rhizome",
+   "stem tuber",
+   "corm",
+   "bulb"
+  ],
+  "answer": 3,
+  "explanation": "The answer is bulb.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d13",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The red colour of tomato is due to",
+  "options": [
+   "curcumin",
+   "chlorophyll",
+   "lycopene",
+   "capsaicin"
+  ],
+  "answer": 2,
+  "explanation": "The answer is lycopene.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d14",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The pungency of chilli is due to",
+  "options": [
+   "allicin",
+   "capsaicin",
+   "piperine",
+   "curcumin"
+  ],
+  "answer": 1,
+  "explanation": "The answer is capsaicin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d15",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The pungency of black pepper is mainly due to",
+  "options": [
+   "capsaicin",
+   "piperine",
+   "allyl sulphide",
+   "tannin"
+  ],
+  "answer": 1,
+  "explanation": "The answer is piperine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d16",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The yellow colour of turmeric is due to",
+  "options": [
+   "curcumin",
+   "carotene",
+   "xanthophyll",
+   "anthocyanin"
+  ],
+  "answer": 0,
+  "explanation": "The answer is curcumin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d17",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which spice is called the queen of spices?",
+  "options": [
+   "Black pepper",
+   "Clove",
+   "Cumin",
+   "Cardamom"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Cardamom.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d18",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Saffron is obtained from the",
+  "options": [
+   "bark",
+   "root",
+   "stigma and style of Crocus sativus",
+   "leaf"
+  ],
+  "answer": 2,
+  "explanation": "The answer is stigma and style of Crocus sativus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d19",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Clove is the dried",
+  "options": [
+   "fruit",
+   "seed",
+   "flower bud",
+   "bark"
+  ],
+  "answer": 2,
+  "explanation": "The answer is flower bud.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d20",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Cinnamon is obtained from the",
+  "options": [
+   "bud",
+   "bark",
+   "rhizome",
+   "stigma"
+  ],
+  "answer": 1,
+  "explanation": "The answer is bark.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d21",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which crop is called kalpavriksha?",
+  "options": [
+   "Coconut",
+   "Cashew",
+   "Rubber",
+   "Tea"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Coconut.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d22",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rubber latex is obtained from",
+  "options": [
+   "Camellia sinensis",
+   "Coffea arabica",
+   "Areca catechu",
+   "Hevea brasiliensis"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Hevea brasiliensis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d23",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The botanical name of tea is",
+  "options": [
+   "Coffea canephora",
+   "Theobroma cacao",
+   "Piper nigrum",
+   "Camellia sinensis"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Camellia sinensis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d24",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which fruit is very rich in vitamin C?",
+  "options": [
+   "Banana",
+   "Sapota",
+   "Aonla",
+   "Date"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Aonla.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d25",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The chilling requirement is important for",
+  "options": [
+   "mango",
+   "apple",
+   "papaya",
+   "banana"
+  ],
+  "answer": 1,
+  "explanation": "The answer is apple.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d26",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Growing crops in polyhouses is",
+  "options": [
+   "protected cultivation",
+   "dryland farming",
+   "jhum",
+   "ratooning"
+  ],
+  "answer": 0,
+  "explanation": "The answer is protected cultivation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d27",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Removing parts of a plant to regulate growth and fruiting is",
+  "options": [
+   "pruning",
+   "grafting",
+   "layering",
+   "mulching"
+  ],
+  "answer": 0,
+  "explanation": "The answer is pruning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d28",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Indian Institute of Horticultural Research is at",
+  "options": [
+   "Shimla",
+   "Lucknow",
+   "Nagpur",
+   "Bengaluru"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Bengaluru.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d29",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Potato Research Institute is at",
+  "options": [
+   "Lucknow",
+   "Varanasi",
+   "Shimla",
+   "Trichy"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Shimla.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d30",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Indian Institute of Vegetable Research is at",
+  "options": [
+   "Nasik",
+   "Varanasi",
+   "Solan",
+   "Rajgurunagar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Varanasi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d31",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Research Centre for Banana is at",
+  "options": [
+   "Nagpur",
+   "Tiruchirappalli",
+   "Muzaffarpur",
+   "Solapur"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Tiruchirappalli.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d32",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Research Centre for Litchi is at",
+  "options": [
+   "Muzaffarpur",
+   "Nagpur",
+   "Pune",
+   "Bikaner"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Muzaffarpur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d33",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Tissue culture banana plants give uniform crops.\nReason (R): They are clones of selected mother plants.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Genetic uniformity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d34",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Grafted mango plants bear true to type.\nReason (R): Seedlings of mango are often variable.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Vegetative propagation retains the traits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d35",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Potato is a stem tuber.\n2. Guava has no vitamin C.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Potato is a stem tuber. Guava is rich in vitamin C.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d36",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Clove is a root.\n2. Amrapali is a hybrid of Dashehari and Neelum.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Clove is a flower bud. Amrapali is a hybrid of Dashehari and Neelum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d37",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Pomology deals with fruit crops.\n2. India is the largest producer of mango.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Pomology deals with fruit crops. India is the largest producer of mango.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d38",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Cumin is called the king of spices.\n2. The scion forms the root system.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Black pepper is called the king of spices. The scion forms the upper part of a graft.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d39",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Potato, (Q) Ginger, (R) Onion with (1) bulb, (2) stem tuber, (3) rhizome.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Potato: stem tuber; Ginger: rhizome; Onion: bulb",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d40",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Tomato, (Q) Chilli, (R) Turmeric with (1) capsaicin, (2) curcumin, (3) lycopene.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Tomato: lycopene; Chilli: capsaicin; Turmeric: curcumin",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d41",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Clove, (Q) Cinnamon, (R) Saffron with (1) bark, (2) flower bud, (3) stigma.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Clove: flower bud; Cinnamon: bark; Saffron: stigma",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d42",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Potato research, (Q) Vegetable research, (R) Horticultural research with (1) Shimla, (2) Bengaluru, (3) Varanasi.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Potato research: Shimla; Vegetable research: Varanasi; Horticultural research: Bengaluru",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d43",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Potato is a stem tuber.",
+   "Guava has no vitamin C.",
+   "Clove is a root.",
+   "Amrapali is a wild species of banana."
+  ],
+  "answer": 0,
+  "explanation": "Potato is a stem tuber.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d44",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Clove is a root.",
+   "Amrapali is a wild species of banana.",
+   "Pomology deals with silkworms.",
+   "Guava is rich in vitamin C."
+  ],
+  "answer": 3,
+  "explanation": "Guava is rich in vitamin C.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d45",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Amrapali is a wild species of banana.",
+   "Pomology deals with silkworms.",
+   "Clove is a flower bud.",
+   "India grows no mango commercially."
+  ],
+  "answer": 2,
+  "explanation": "Clove is a flower bud.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d46",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Pomology deals with silkworms.",
+   "Amrapali is a hybrid of Dashehari and Neelum.",
+   "India grows no mango commercially.",
+   "Cumin is called the king of spices."
+  ],
+  "answer": 1,
+  "explanation": "Amrapali is a hybrid of Dashehari and Neelum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d47",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "India grows no mango commercially.",
+   "Pomology deals with fruit crops.",
+   "Cumin is called the king of spices.",
+   "The scion forms the root system."
+  ],
+  "answer": 1,
+  "explanation": "Pomology deals with fruit crops.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d48",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "India is the largest producer of mango.",
+   "Cumin is called the king of spices.",
+   "The scion forms the root system.",
+   "Potato is a root tuber."
+  ],
+  "answer": 0,
+  "explanation": "India is the largest producer of mango.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d49",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The scion forms the root system.",
+   "Potato is a root tuber.",
+   "Guava has no vitamin C.",
+   "Black pepper is called the king of spices."
+  ],
+  "answer": 3,
+  "explanation": "Black pepper is called the king of spices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d50",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Potato is a root tuber.",
+   "Guava has no vitamin C.",
+   "The scion forms the upper part of a graft.",
+   "Clove is a root."
+  ],
+  "answer": 2,
+  "explanation": "The scion forms the upper part of a graft.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d51",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Guava is rich in vitamin C.",
+   "Amrapali is a hybrid of Dashehari and Neelum.",
+   "Potato is a root tuber.",
+   "India is the largest producer of mango."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Potato is a stem tuber.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d52",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Amrapali is a hybrid of Dashehari and Neelum.",
+   "Clove is a root.",
+   "India is the largest producer of mango.",
+   "The scion forms the upper part of a graft."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Clove is a flower bud.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d53",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Pomology deals with silkworms.",
+   "India is the largest producer of mango.",
+   "The scion forms the upper part of a graft.",
+   "Guava is rich in vitamin C."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Pomology deals with fruit crops.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-d54",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The scion forms the upper part of a graft.",
+   "Guava is rich in vitamin C.",
+   "Amrapali is a hybrid of Dashehari and Neelum.",
+   "Cumin is called the king of spices."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Black pepper is called the king of spices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d1",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT a side of the disease triangle?",
+  "options": [
+   "Susceptible host",
+   "Pathogen",
+   "Environment",
+   "Fertiliser price"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Fertiliser price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d2",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Most plant diseases are caused by",
+  "options": [
+   "protozoa",
+   "algae",
+   "fungi",
+   "helminths of animals"
+  ],
+  "answer": 2,
+  "explanation": "The answer is fungi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d3",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rice blast is caused by",
+  "options": [
+   "Puccinia graminis",
+   "Pyricularia oryzae",
+   "Xanthomonas oryzae",
+   "Ustilago nuda"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Pyricularia oryzae.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d4",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Tungro of rice is transmitted by",
+  "options": [
+   "green leafhopper",
+   "whitefly",
+   "aphid",
+   "thrips"
+  ],
+  "answer": 0,
+  "explanation": "The answer is green leafhopper.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d5",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The causal organism of rice brown spot is",
+  "options": [
+   "Bipolaris (Helminthosporium) oryzae",
+   "Phytophthora infestans",
+   "Cercospora arachidicola",
+   "Albugo candida"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Bipolaris (Helminthosporium) oryzae.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d6",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Bengal famine of 1943 is associated with which rice disease?",
+  "options": [
+   "Blast",
+   "Tungro",
+   "Sheath blight",
+   "Brown spot"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Brown spot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d7",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Wheat rust fungi belong to the genus",
+  "options": [
+   "Ustilago",
+   "Fusarium",
+   "Puccinia",
+   "Alternaria"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Puccinia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d8",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which wheat rust is called black rust?",
+  "options": [
+   "Leaf rust",
+   "Stem rust",
+   "Stripe rust",
+   "Crown rust"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Stem rust.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d9",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Karnal bunt of wheat is caused by",
+  "options": [
+   "Puccinia striiformis",
+   "Tilletia indica",
+   "Claviceps purpurea",
+   "Erysiphe graminis"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Tilletia indica.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d10",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The pathogen of loose smut of wheat survives",
+  "options": [
+   "inside the seed embryo",
+   "only in water",
+   "on the glume surface only",
+   "in insects"
+  ],
+  "answer": 0,
+  "explanation": "The answer is inside the seed embryo.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d11",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Irish potato famine was caused by",
+  "options": [
+   "early blight",
+   "black scurf",
+   "wart",
+   "late blight"
+  ],
+  "answer": 3,
+  "explanation": "The answer is late blight.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d12",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Red rot of sugarcane is caused by",
+  "options": [
+   "Ustilago scitaminea",
+   "Fusarium moniliforme",
+   "Colletotrichum falcatum",
+   "Puccinia kuehnii"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Colletotrichum falcatum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d13",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Whip smut is a disease of",
+  "options": [
+   "wheat",
+   "rice",
+   "sugarcane",
+   "cotton"
+  ],
+  "answer": 2,
+  "explanation": "The answer is sugarcane.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d14",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Yellow vein mosaic of okra is caused by a",
+  "options": [
+   "fungus",
+   "virus",
+   "bacterium",
+   "nematode"
+  ],
+  "answer": 1,
+  "explanation": "The answer is virus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d15",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Citrus canker is caused by",
+  "options": [
+   "a bacterium",
+   "a virus",
+   "a fungus",
+   "a phytoplasma"
+  ],
+  "answer": 0,
+  "explanation": "The answer is a bacterium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d16",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Little leaf of brinjal is caused by",
+  "options": [
+   "fungus",
+   "nematode",
+   "virus of whitefly",
+   "phytoplasma"
+  ],
+  "answer": 3,
+  "explanation": "The answer is phytoplasma.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d17",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Green ear disease affects",
+  "options": [
+   "paddy",
+   "chickpea",
+   "mustard",
+   "pearl millet"
+  ],
+  "answer": 3,
+  "explanation": "The answer is pearl millet.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d18",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Tikka disease affects",
+  "options": [
+   "potato",
+   "wheat",
+   "groundnut",
+   "mango"
+  ],
+  "answer": 2,
+  "explanation": "The answer is groundnut.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d19",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "White rust of mustard is caused by",
+  "options": [
+   "Puccinia recondita",
+   "Albugo candida",
+   "Ustilago tritici",
+   "Phytophthora parasitica"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Albugo candida.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d20",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Ergot of pearl millet is caused by",
+  "options": [
+   "Claviceps",
+   "Pythium",
+   "Rhizoctonia",
+   "Sclerotium"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Claviceps.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d21",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Damping off of seedlings is commonly caused by",
+  "options": [
+   "Pythium",
+   "Puccinia",
+   "Ustilago",
+   "Cercospora"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Pythium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d22",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Root knot of vegetables is caused by",
+  "options": [
+   "aphids",
+   "mites",
+   "fungi",
+   "nematodes of the genus Meloidogyne"
+  ],
+  "answer": 3,
+  "explanation": "The answer is nematodes of the genus Meloidogyne.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d23",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Wilt of pigeon pea is caused by",
+  "options": [
+   "Xanthomonas",
+   "Alternaria solani",
+   "Fusarium udum",
+   "Puccinia arachidis"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Fusarium udum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d24",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Early blight of tomato is caused by",
+  "options": [
+   "Phytophthora infestans",
+   "Alternaria solani",
+   "Verticillium",
+   "Colletotrichum"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Alternaria solani.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d25",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Bordeaux mixture contains copper sulphate and",
+  "options": [
+   "sulphur",
+   "lime",
+   "zinc",
+   "urea"
+  ],
+  "answer": 1,
+  "explanation": "The answer is lime.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d26",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bordeaux mixture was discovered by",
+  "options": [
+   "Millardet",
+   "Pasteur",
+   "Koch",
+   "de Bary"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Millardet.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d27",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A biocontrol fungus widely used against soil borne diseases is",
+  "options": [
+   "Aspergillus flavus",
+   "Claviceps",
+   "Puccinia",
+   "Trichoderma"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Trichoderma.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d28",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Aflatoxin in stored groundnut is produced by",
+  "options": [
+   "Trichoderma viride",
+   "Rhizobium",
+   "Aspergillus flavus",
+   "Azotobacter"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Aspergillus flavus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d29",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Powdery mildews appear as",
+  "options": [
+   "black galls in roots",
+   "yellow veins",
+   "white powdery growth on the surface",
+   "water in stems"
+  ],
+  "answer": 2,
+  "explanation": "The answer is white powdery growth on the surface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d30",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Seed treatment mainly protects against",
+  "options": [
+   "hail",
+   "seed and soil borne pathogens",
+   "frost",
+   "birds"
+  ],
+  "answer": 1,
+  "explanation": "The answer is seed and soil borne pathogens.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d31",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Vector control helps manage viral diseases.\nReason (R): Many plant viruses are carried by insects.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Cut transmission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d32",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Fungicides cure viral diseases.\nReason (R): Viruses are not fungi.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Fungicides do not act on viruses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d33",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Late blight of potato is caused by Phytophthora infestans.\n2. Loose smut of wheat is spread only by leafhoppers.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "1 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Late blight of potato is caused by Phytophthora infestans. Loose smut of wheat is internally seed borne.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d34",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Aphids of wheat transmit red rot of sugarcane.\n2. Xanthomonas causes bacterial leaf blight of rice.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Whitefly transmits yellow vein mosaic of okra. Xanthomonas causes bacterial leaf blight of rice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d35",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Trichoderma is used as a biocontrol agent.\n2. Meloidogyne causes root knot.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Trichoderma is used as a biocontrol agent. Meloidogyne causes root knot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d36",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Red rot is a disease of rice grains only.\n2. Weather never affects plant disease.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Red rot is a major sugarcane disease. A disease needs a suitable environment to develop.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d37",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Rice blast, (Q) Citrus canker, (R) Tungro with (1) virus, (2) fungus, (3) bacterium.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Rice blast: fungus; Citrus canker: bacterium; Tungro: virus",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d38",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Red rot, (Q) Tikka, (R) Green ear with (1) groundnut, (2) pearl millet, (3) sugarcane.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Red rot: sugarcane; Tikka: groundnut; Green ear: pearl millet",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d39",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Late blight, (Q) Wheat rust, (R) Root knot with (1) Puccinia, (2) Phytophthora, (3) Meloidogyne.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Late blight: Phytophthora; Wheat rust: Puccinia; Root knot: Meloidogyne",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d40",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Tungro, (Q) Yellow vein mosaic, (R) Loose smut with (1) green leafhopper, (2) seed, (3) whitefly.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Tungro: green leafhopper; Yellow vein mosaic: whitefly; Loose smut: seed",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d41",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Loose smut of wheat is spread only by leafhoppers.",
+   "Late blight of potato is caused by Phytophthora infestans.",
+   "Aphids of wheat transmit red rot of sugarcane.",
+   "Puccinia causes bacterial leaf blight of rice."
+  ],
+  "answer": 1,
+  "explanation": "Late blight of potato is caused by Phytophthora infestans.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d42",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Loose smut of wheat is internally seed borne.",
+   "Aphids of wheat transmit red rot of sugarcane.",
+   "Puccinia causes bacterial leaf blight of rice.",
+   "Trichoderma causes rice blast."
+  ],
+  "answer": 0,
+  "explanation": "Loose smut of wheat is internally seed borne.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d43",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Puccinia causes bacterial leaf blight of rice.",
+   "Trichoderma causes rice blast.",
+   "Meloidogyne causes wheat rust.",
+   "Whitefly transmits yellow vein mosaic of okra."
+  ],
+  "answer": 3,
+  "explanation": "Whitefly transmits yellow vein mosaic of okra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d44",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Trichoderma causes rice blast.",
+   "Meloidogyne causes wheat rust.",
+   "Xanthomonas causes bacterial leaf blight of rice.",
+   "Red rot is a disease of rice grains only."
+  ],
+  "answer": 2,
+  "explanation": "Xanthomonas causes bacterial leaf blight of rice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d45",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Meloidogyne causes wheat rust.",
+   "Red rot is a disease of rice grains only.",
+   "Trichoderma is used as a biocontrol agent.",
+   "Weather never affects plant disease."
+  ],
+  "answer": 2,
+  "explanation": "Trichoderma is used as a biocontrol agent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d46",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Red rot is a disease of rice grains only.",
+   "Meloidogyne causes root knot.",
+   "Weather never affects plant disease.",
+   "Late blight of potato is caused by a virus."
+  ],
+  "answer": 1,
+  "explanation": "Meloidogyne causes root knot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d47",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Red rot is a major sugarcane disease.",
+   "Weather never affects plant disease.",
+   "Late blight of potato is caused by a virus.",
+   "Loose smut of wheat is spread only by leafhoppers."
+  ],
+  "answer": 0,
+  "explanation": "Red rot is a major sugarcane disease.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d48",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Late blight of potato is caused by a virus.",
+   "Loose smut of wheat is spread only by leafhoppers.",
+   "Aphids of wheat transmit red rot of sugarcane.",
+   "A disease needs a suitable environment to develop."
+  ],
+  "answer": 3,
+  "explanation": "A disease needs a suitable environment to develop.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d49",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Loose smut of wheat is internally seed borne.",
+   "Xanthomonas causes bacterial leaf blight of rice.",
+   "Meloidogyne causes root knot.",
+   "Late blight of potato is caused by a virus."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Late blight of potato is caused by Phytophthora infestans.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d50",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Xanthomonas causes bacterial leaf blight of rice.",
+   "Meloidogyne causes root knot.",
+   "Aphids of wheat transmit red rot of sugarcane.",
+   "A disease needs a suitable environment to develop."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Whitefly transmits yellow vein mosaic of okra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d51",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Meloidogyne causes root knot.",
+   "Trichoderma causes rice blast.",
+   "A disease needs a suitable environment to develop.",
+   "Loose smut of wheat is internally seed borne."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Trichoderma is used as a biocontrol agent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-d52",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Red rot is a disease of rice grains only.",
+   "A disease needs a suitable environment to develop.",
+   "Loose smut of wheat is internally seed borne.",
+   "Xanthomonas causes bacterial leaf blight of rice."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Red rot is a major sugarcane disease.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d1",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Pure line theory was proposed by",
+  "options": [
+   "Johannsen",
+   "Mendel",
+   "Darwin",
+   "Shull"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Johannsen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d2",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The term heterosis was coined by",
+  "options": [
+   "Borlaug",
+   "Johannsen",
+   "Haberlandt",
+   "Shull"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Shull.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d3",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Totipotency was first proposed by",
+  "options": [
+   "Murashige",
+   "Watson",
+   "Haberlandt",
+   "Morgan"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Haberlandt.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d4",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The father of genetics is",
+  "options": [
+   "Charles Darwin",
+   "Gregor Mendel",
+   "Louis Pasteur",
+   "Robert Hooke"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Gregor Mendel.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d5",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Who is called the father of the Green Revolution in India?",
+  "options": [
+   "Verghese Kurien",
+   "M. S. Swaminathan",
+   "Hira Lal Chaudhary",
+   "Salim Ali"
+  ],
+  "answer": 1,
+  "explanation": "The answer is M. S. Swaminathan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d6",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Removal of anthers from a bisexual flower before pollen shedding is",
+  "options": [
+   "emasculation",
+   "roguing",
+   "grafting",
+   "vernalisation"
+  ],
+  "answer": 0,
+  "explanation": "The answer is emasculation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d7",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which method transfers one desirable gene into a good variety?",
+  "options": [
+   "Mass selection",
+   "Clonal selection",
+   "Introduction only",
+   "Backcross method"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Backcross method.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d8",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A method suited to vegetatively propagated crops is",
+  "options": [
+   "pure line selection",
+   "pedigree method",
+   "clonal selection",
+   "recurrent selection"
+  ],
+  "answer": 2,
+  "explanation": "The answer is clonal selection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d9",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Triticale is a cross between",
+  "options": [
+   "rice and maize",
+   "wheat and barley",
+   "wheat and rye",
+   "oat and rye"
+  ],
+  "answer": 2,
+  "explanation": "The answer is wheat and rye.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d10",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Colchicine is used to",
+  "options": [
+   "break dormancy",
+   "induce polyploidy",
+   "kill weeds",
+   "fix nitrogen"
+  ],
+  "answer": 1,
+  "explanation": "The answer is induce polyploidy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d11",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A commonly used chemical mutagen is",
+  "options": [
+   "EMS",
+   "DDT",
+   "sucrose",
+   "urea"
+  ],
+  "answer": 0,
+  "explanation": "The answer is EMS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d12",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first class of seed, produced under the breeder from nucleus material, is",
+  "options": [
+   "certified seed",
+   "foundation seed",
+   "truthfully labelled seed",
+   "breeder seed"
+  ],
+  "answer": 3,
+  "explanation": "The answer is breeder seed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d13",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Breeder seed tag colour is",
+  "options": [
+   "white",
+   "azure blue",
+   "green",
+   "golden yellow"
+  ],
+  "answer": 3,
+  "explanation": "The answer is golden yellow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d14",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Foundation seed tag colour is",
+  "options": [
+   "golden yellow",
+   "azure blue",
+   "white",
+   "red"
+  ],
+  "answer": 2,
+  "explanation": "The answer is white.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d15",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Certified seed tag colour is",
+  "options": [
+   "white",
+   "azure blue",
+   "golden yellow",
+   "black"
+  ],
+  "answer": 1,
+  "explanation": "The answer is azure blue.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d16",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Certified seed is produced from",
+  "options": [
+   "foundation seed",
+   "grain from market",
+   "nucleus seed directly",
+   "any farmer's grain"
+  ],
+  "answer": 0,
+  "explanation": "The answer is foundation seed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d17",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Seeds Act of India was enacted in",
+  "options": [
+   "1966",
+   "1955",
+   "1983",
+   "2001"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1966.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d18",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Protection of Plant Varieties and Farmers' Rights Act was passed in",
+  "options": [
+   "1966",
+   "2010",
+   "1972",
+   "2001"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2001.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d19",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Removal of off-type plants from a seed plot is called",
+  "options": [
+   "pruning",
+   "thinning for yield",
+   "roguing",
+   "earthing up"
+  ],
+  "answer": 2,
+  "explanation": "The answer is roguing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d20",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The tetrazolium test measures",
+  "options": [
+   "seed moisture",
+   "seed viability",
+   "seed weight",
+   "seed colour"
+  ],
+  "answer": 1,
+  "explanation": "The answer is seed viability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d21",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The piece of plant used to start a culture is the",
+  "options": [
+   "callus",
+   "explant",
+   "scion",
+   "clone bank"
+  ],
+  "answer": 1,
+  "explanation": "The answer is explant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d22",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An unorganised mass of dividing cells is a",
+  "options": [
+   "callus",
+   "embryo",
+   "meristem",
+   "ovule"
+  ],
+  "answer": 0,
+  "explanation": "The answer is callus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d23",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MS medium is named after",
+  "options": [
+   "Mendel and Shull",
+   "Miller and Steward",
+   "Morgan and Sutton",
+   "Murashige and Skoog"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Murashige and Skoog.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d24",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Autoclaving of media is usually done at",
+  "options": [
+   "60 °C",
+   "80 °C",
+   "121 °C",
+   "200 °C"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 121 °C.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d25",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Virus-free plants are usually obtained by",
+  "options": [
+   "anther culture",
+   "protoplast fusion",
+   "meristem culture",
+   "callus of old leaves"
+  ],
+  "answer": 2,
+  "explanation": "The answer is meristem culture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d26",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Haploid plants are produced by",
+  "options": [
+   "meristem culture",
+   "anther culture",
+   "root culture",
+   "grafting"
+  ],
+  "answer": 1,
+  "explanation": "The answer is anther culture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d27",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Somatic hybrids are obtained by",
+  "options": [
+   "protoplast fusion",
+   "backcrossing",
+   "layering",
+   "mass selection"
+  ],
+  "answer": 0,
+  "explanation": "The answer is protoplast fusion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d28",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A high cytokinin to auxin ratio generally promotes",
+  "options": [
+   "root formation",
+   "cell death",
+   "dormancy",
+   "shoot formation"
+  ],
+  "answer": 3,
+  "explanation": "The answer is shoot formation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d29",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The A line in hybrid seed production is",
+  "options": [
+   "male fertile restorer",
+   "maintainer",
+   "a wild species",
+   "male sterile"
+  ],
+  "answer": 3,
+  "explanation": "The answer is male sterile.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d30",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The R line is the",
+  "options": [
+   "male sterile parent",
+   "maintainer",
+   "fertility restorer",
+   "check variety"
+  ],
+  "answer": 2,
+  "explanation": "The answer is fertility restorer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d31",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Hybrid seed must be bought afresh each season.\nReason (R): The next generation segregates and loses vigour.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Inbreeding and segregation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d32",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Male sterility is useful in hybrid seed production.\nReason (R): It removes the need for hand emasculation.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Saves labour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d33",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Heterosis means hybrid vigour.\n2. Meristem culture mainly produces haploids.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Heterosis means hybrid vigour. Meristem culture can give virus-free plants.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d34",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Certified seed carries a golden yellow tag.\n2. Colchicine induces chromosome doubling.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Breeder seed carries a golden yellow tag. Colchicine induces chromosome doubling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d35",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Wheat is a self-pollinated crop.\n2. Emasculation is done before anthesis.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Wheat is a self-pollinated crop. Emasculation is done before anthesis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d36",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Auxins are a source of carbon in culture media.\n2. Isolation distance is kept to raise fertiliser use.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Auxins favour rooting in culture. Isolation distance is kept to prevent contamination.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d37",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Breeder seed, (Q) Foundation seed, (R) Certified seed with (1) azure blue, (2) golden yellow, (3) white.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Breeder seed: golden yellow; Foundation seed: white; Certified seed: azure blue",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d38",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Pure line theory, (Q) Totipotency, (R) Heterosis with (1) Haberlandt, (2) Shull, (3) Johannsen.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Pure line theory: Johannsen; Totipotency: Haberlandt; Heterosis: Shull",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d39",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Meristem culture, (Q) Anther culture, (R) Protoplast fusion with (1) haploids, (2) virus free plants, (3) somatic hybrids.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "Meristem culture: virus free plants; Anther culture: haploids; Protoplast fusion: somatic hybrids",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d40",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Meristem culture mainly produces haploids.",
+   "Certified seed carries a golden yellow tag.",
+   "Heterosis means hybrid vigour.",
+   "Colchicine halves the chromosome number of all cells."
+  ],
+  "answer": 2,
+  "explanation": "Heterosis means hybrid vigour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d41",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Certified seed carries a golden yellow tag.",
+   "Colchicine halves the chromosome number of all cells.",
+   "Meristem culture can give virus-free plants.",
+   "Maize is a strictly self-pollinated crop."
+  ],
+  "answer": 2,
+  "explanation": "Meristem culture can give virus-free plants.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d42",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Colchicine halves the chromosome number of all cells.",
+   "Breeder seed carries a golden yellow tag.",
+   "Maize is a strictly self-pollinated crop.",
+   "Emasculation is done after fertilisation."
+  ],
+  "answer": 1,
+  "explanation": "Breeder seed carries a golden yellow tag.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d43",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Colchicine induces chromosome doubling.",
+   "Maize is a strictly self-pollinated crop.",
+   "Emasculation is done after fertilisation.",
+   "Auxins are a source of carbon in culture media."
+  ],
+  "answer": 0,
+  "explanation": "Colchicine induces chromosome doubling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d44",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Emasculation is done after fertilisation.",
+   "Auxins are a source of carbon in culture media.",
+   "Isolation distance is kept to raise fertiliser use.",
+   "Wheat is a self-pollinated crop."
+  ],
+  "answer": 3,
+  "explanation": "Wheat is a self-pollinated crop.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d45",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Auxins are a source of carbon in culture media.",
+   "Isolation distance is kept to raise fertiliser use.",
+   "Heterosis means loss of vigour on selfing.",
+   "Emasculation is done before anthesis."
+  ],
+  "answer": 3,
+  "explanation": "Emasculation is done before anthesis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d46",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Isolation distance is kept to raise fertiliser use.",
+   "Heterosis means loss of vigour on selfing.",
+   "Auxins favour rooting in culture.",
+   "Meristem culture mainly produces haploids."
+  ],
+  "answer": 2,
+  "explanation": "Auxins favour rooting in culture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d47",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Heterosis means loss of vigour on selfing.",
+   "Isolation distance is kept to prevent contamination.",
+   "Meristem culture mainly produces haploids.",
+   "Certified seed carries a golden yellow tag."
+  ],
+  "answer": 1,
+  "explanation": "Isolation distance is kept to prevent contamination.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d48",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Heterosis means loss of vigour on selfing.",
+   "Meristem culture can give virus-free plants.",
+   "Breeder seed carries a golden yellow tag.",
+   "Colchicine induces chromosome doubling."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Heterosis means hybrid vigour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d49",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Certified seed carries a golden yellow tag.",
+   "Colchicine induces chromosome doubling.",
+   "Wheat is a self-pollinated crop.",
+   "Emasculation is done before anthesis."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Breeder seed carries a golden yellow tag.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d50",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Emasculation is done before anthesis.",
+   "Auxins favour rooting in culture.",
+   "Isolation distance is kept to prevent contamination.",
+   "Maize is a strictly self-pollinated crop."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Wheat is a self-pollinated crop.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-d51",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Isolation distance is kept to prevent contamination.",
+   "Heterosis means hybrid vigour.",
+   "Auxins are a source of carbon in culture media.",
+   "Meristem culture can give virus-free plants."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Auxins favour rooting in culture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d1",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A weed is best defined as",
+  "options": [
+   "any grass",
+   "a plant growing where it is not wanted",
+   "any poisonous plant",
+   "a plant without flowers"
+  ],
+  "answer": 1,
+  "explanation": "The answer is a plant growing where it is not wanted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d2",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The major grassy weed of wheat in north-west India is",
+  "options": [
+   "Cuscuta",
+   "Phalaris minor",
+   "Eichhornia",
+   "Lantana"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Phalaris minor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d3",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which weed closely mimics rice in the nursery?",
+  "options": [
+   "Echinochloa",
+   "Parthenium",
+   "Striga",
+   "Orobanche"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Echinochloa.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d4",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Nut grass is",
+  "options": [
+   "Cynodon dactylon",
+   "Chenopodium album",
+   "Avena fatua",
+   "Cyperus rotundus"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Cyperus rotundus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d5",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Sedges typically have stems that are",
+  "options": [
+   "round and hollow",
+   "woody",
+   "triangular and solid",
+   "jointed like bamboo"
+  ],
+  "answer": 2,
+  "explanation": "The answer is triangular and solid.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d6",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Congress grass is",
+  "options": [
+   "Lantana camara",
+   "Argemone mexicana",
+   "Parthenium hysterophorus",
+   "Xanthium"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Parthenium hysterophorus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d7",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Water hyacinth is",
+  "options": [
+   "Pistia",
+   "Eichhornia crassipes",
+   "Hydrilla",
+   "Typha"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Eichhornia crassipes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d8",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a root parasite of sorghum?",
+  "options": [
+   "Striga",
+   "Cuscuta",
+   "Loranthus",
+   "Phalaris"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Striga.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d9",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Orobanche is a serious parasite of",
+  "options": [
+   "rice and jute",
+   "tea",
+   "coconut",
+   "tobacco and mustard"
+  ],
+  "answer": 3,
+  "explanation": "The answer is tobacco and mustard.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d10",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Cuscuta is a",
+  "options": [
+   "root parasite",
+   "sedge",
+   "grass",
+   "stem parasite"
+  ],
+  "answer": 3,
+  "explanation": "The answer is stem parasite.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d11",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bathua is the common name of",
+  "options": [
+   "Phalaris minor",
+   "Cyperus",
+   "Chenopodium album",
+   "Amaranthus viridis"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Chenopodium album.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d12",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Wild oat is",
+  "options": [
+   "Avena sativa",
+   "Avena fatua",
+   "Hordeum vulgare",
+   "Lolium rye"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Avena fatua.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d13",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Loranthus is a",
+  "options": [
+   "partial stem parasite of trees",
+   "root parasite of wheat",
+   "water weed",
+   "sedge"
+  ],
+  "answer": 0,
+  "explanation": "The answer is partial stem parasite of trees.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d14",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The beetle used against Parthenium is",
+  "options": [
+   "Zygogramma bicolorata",
+   "Neochetina eichhorniae",
+   "Trichogramma chilonis",
+   "Chrysoperla carnea"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Zygogramma bicolorata.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d15",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Neochetina weevils are used to control",
+  "options": [
+   "Phalaris",
+   "Striga",
+   "Lantana",
+   "water hyacinth"
+  ],
+  "answer": 3,
+  "explanation": "The answer is water hyacinth.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d16",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Lantana control has used",
+  "options": [
+   "Bt cotton",
+   "silkworms",
+   "the lace bug Teleonemia",
+   "earthworms"
+  ],
+  "answer": 2,
+  "explanation": "The answer is the lace bug Teleonemia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d17",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "2,4-D is mainly used to control",
+  "options": [
+   "grasses in grass lawns only",
+   "broadleaved weeds in cereals",
+   "insects",
+   "fungi"
+  ],
+  "answer": 1,
+  "explanation": "The answer is broadleaved weeds in cereals.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d18",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which herbicide is non-selective and systemic?",
+  "options": [
+   "2,4-D",
+   "Glyphosate",
+   "Atrazine in maize",
+   "Pendimethalin"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Glyphosate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d19",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Paraquat is a",
+  "options": [
+   "non-selective contact herbicide",
+   "selective systemic for rice",
+   "pre-emergence fungicide",
+   "growth retardant"
+  ],
+  "answer": 0,
+  "explanation": "The answer is non-selective contact herbicide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d20",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is commonly applied as pre-emergence?",
+  "options": [
+   "Paraquat on standing crop",
+   "2,4-D after flowering",
+   "Glyphosate on the crop",
+   "Pendimethalin"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Pendimethalin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d21",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Atrazine is widely used in",
+  "options": [
+   "mustard",
+   "cotton seedlings only",
+   "maize and sugarcane",
+   "pulses as a post spray"
+  ],
+  "answer": 2,
+  "explanation": "The answer is maize and sugarcane.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d22",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Butachlor is commonly used in",
+  "options": [
+   "apple orchards",
+   "potato storage",
+   "transplanted rice",
+   "wheat grain"
+  ],
+  "answer": 2,
+  "explanation": "The answer is transplanted rice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d23",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A herbicide that kills weeds but not the crop is",
+  "options": [
+   "non-selective",
+   "selective",
+   "fumigant",
+   "sterilant"
+  ],
+  "answer": 1,
+  "explanation": "The answer is selective.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d24",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Preparing a seed bed early and killing emerged weeds before sowing is the",
+  "options": [
+   "stale seed bed technique",
+   "zero tillage always",
+   "mulching",
+   "earthing up"
+  ],
+  "answer": 0,
+  "explanation": "The answer is stale seed bed technique.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d25",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Crops such as cowpea that shade out weeds are",
+  "options": [
+   "trap crops",
+   "catch crops",
+   "guard crops",
+   "smother crops"
+  ],
+  "answer": 3,
+  "explanation": "The answer is smother crops.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d26",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Integrated weed management means",
+  "options": [
+   "using one herbicide every year",
+   "only hand weeding",
+   "burning the soil",
+   "combining several methods"
+  ],
+  "answer": 3,
+  "explanation": "The answer is combining several methods.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d27",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Repeated use of one herbicide can lead to",
+  "options": [
+   "no weeds forever",
+   "more soil oxygen",
+   "resistant weed biotypes",
+   "higher seed viability of crop"
+  ],
+  "answer": 2,
+  "explanation": "The answer is resistant weed biotypes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d28",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The first herbicide-resistance problem of note in Indian wheat was in Phalaris minor against",
+  "options": [
+   "glyphosate",
+   "isoproturon",
+   "paraquat",
+   "2,4-D"
+  ],
+  "answer": 1,
+  "explanation": "The answer is isoproturon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d29",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Weeds should be removed early in the crop's life.\nReason (R): Competition in the critical period lowers yield most.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Critical period.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d30",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Perennial sedges are hard to control.\nReason (R): They regrow from underground tubers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Vegetative reserves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d31",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Phalaris minor is a mimic weed of wheat.\n2. Cuscuta is a root parasite.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "1 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Phalaris minor is a mimic weed of wheat. Cuscuta is a stem parasite.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d32",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Paraquat is a systemic herbicide that moves to roots.\n2. Sedges usually have triangular stems.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Glyphosate is systemic. Sedges usually have triangular stems.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d33",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Zygogramma beetle feeds on Parthenium.\n2. 2,4-D controls many broadleaved weeds.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Zygogramma beetle feeds on Parthenium. 2,4-D controls many broadleaved weeds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d34",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Weeds never compete for light.\n2. Striga is a submerged water weed.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Weeds compete with crops for nutrients. Striga attacks sorghum roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d35",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Phalaris, (Q) Echinochloa, (R) Striga with (1) sorghum, (2) wheat, (3) rice.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Phalaris: wheat; Echinochloa: rice; Striga: sorghum",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d36",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Water hyacinth, (Q) Parthenium, (R) Lantana with (1) Zygogramma, (2) Teleonemia, (3) Neochetina.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Water hyacinth: Neochetina; Parthenium: Zygogramma; Lantana: Teleonemia",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d37",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Cuscuta, (Q) Orobanche, (R) Cyperus with (1) root parasite, (2) stem parasite, (3) sedge.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Cuscuta: stem parasite; Orobanche: root parasite; Cyperus: sedge",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d38",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) 2,4-D, (Q) Paraquat, (R) Glyphosate with (1) broadleaved weed killer, (2) systemic non-selective, (3) contact herbicide.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "2,4-D: broadleaved weed killer; Paraquat: contact herbicide; Glyphosate: systemic non-selective",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d39",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Cuscuta is a root parasite.",
+   "Phalaris minor is a mimic weed of wheat.",
+   "Paraquat is a systemic herbicide that moves to roots.",
+   "Sedges have hollow round stems."
+  ],
+  "answer": 1,
+  "explanation": "Phalaris minor is a mimic weed of wheat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d40",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Cuscuta is a stem parasite.",
+   "Paraquat is a systemic herbicide that moves to roots.",
+   "Sedges have hollow round stems.",
+   "Zygogramma beetle feeds on water hyacinth roots."
+  ],
+  "answer": 0,
+  "explanation": "Cuscuta is a stem parasite.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d41",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sedges have hollow round stems.",
+   "Zygogramma beetle feeds on water hyacinth roots.",
+   "2,4-D is an insecticide.",
+   "Glyphosate is systemic."
+  ],
+  "answer": 3,
+  "explanation": "Glyphosate is systemic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d42",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Zygogramma beetle feeds on water hyacinth roots.",
+   "2,4-D is an insecticide.",
+   "Weeds never compete for light.",
+   "Sedges usually have triangular stems."
+  ],
+  "answer": 3,
+  "explanation": "Sedges usually have triangular stems.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d43",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "2,4-D is an insecticide.",
+   "Weeds never compete for light.",
+   "Zygogramma beetle feeds on Parthenium.",
+   "Striga is a submerged water weed."
+  ],
+  "answer": 2,
+  "explanation": "Zygogramma beetle feeds on Parthenium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d44",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Weeds never compete for light.",
+   "2,4-D controls many broadleaved weeds.",
+   "Striga is a submerged water weed.",
+   "Phalaris minor is a parasitic weed of tobacco."
+  ],
+  "answer": 1,
+  "explanation": "2,4-D controls many broadleaved weeds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d45",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Weeds compete with crops for nutrients.",
+   "Striga is a submerged water weed.",
+   "Phalaris minor is a parasitic weed of tobacco.",
+   "Cuscuta is a root parasite."
+  ],
+  "answer": 0,
+  "explanation": "Weeds compete with crops for nutrients.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d46",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Striga attacks sorghum roots.",
+   "Phalaris minor is a parasitic weed of tobacco.",
+   "Cuscuta is a root parasite.",
+   "Paraquat is a systemic herbicide that moves to roots."
+  ],
+  "answer": 0,
+  "explanation": "Striga attacks sorghum roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d47",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Cuscuta is a stem parasite.",
+   "Glyphosate is systemic.",
+   "Sedges usually have triangular stems.",
+   "Phalaris minor is a parasitic weed of tobacco."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Phalaris minor is a mimic weed of wheat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d48",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Sedges usually have triangular stems.",
+   "Zygogramma beetle feeds on Parthenium.",
+   "Paraquat is a systemic herbicide that moves to roots.",
+   "2,4-D controls many broadleaved weeds."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Glyphosate is systemic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d49",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "2,4-D controls many broadleaved weeds.",
+   "Zygogramma beetle feeds on water hyacinth roots.",
+   "Weeds compete with crops for nutrients.",
+   "Striga attacks sorghum roots."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Zygogramma beetle feeds on Parthenium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-d50",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Striga attacks sorghum roots.",
+   "Weeds never compete for light.",
+   "Phalaris minor is a mimic weed of wheat.",
+   "Cuscuta is a stem parasite."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Weeds compete with crops for nutrients.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
