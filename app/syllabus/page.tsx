@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Empty, PageHeader } from "@/components/ui/page";
 import { Progress } from "@/components/ui/progress";
 import { exam, type Paper } from "@/config/exam";
+import { SYLLABUS_VERSION as V } from "@/config/syllabus";
 import { db } from "@/lib/db";
 import { Topic, TopicProgress, type TopicDoc } from "@/models";
 
@@ -23,6 +24,9 @@ export default async function Syllabus() {
   return (
     <div>
       <PageHeader title="Syllabus" description="Mark each topic as you go." />
+      <p className="mb-4 text-xs text-muted-foreground">
+        Follows the {V.cycle} <a className="underline" href={V.url} target="_blank" rel="noreferrer">official scheme and syllabus</a> ({V.publisher}; {V.reference}). {V.note}
+      </p>
       {!topics.length ? <Empty>No topics yet. They load on the next production deploy.</Empty> : (
         <TabsRoot defaultValue="prelims">
           <TabList tabs={papers.map((p) => ({ value: p, label: exam[p].label }))} />

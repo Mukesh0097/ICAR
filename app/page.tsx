@@ -7,9 +7,9 @@ import { Progress } from "@/components/ui/progress";
 import { Table } from "@/components/ui/table";
 import { exam } from "@/config/exam";
 import { finishExpired } from "@/lib/attempts";
-import { accuracy, secondsEach, seen, summarise, WEAK } from "@/lib/stats";
+import { accuracy, secondsEach, seen, strong, summarise, WEAK } from "@/lib/stats";
 import type { Attempt, Breakdown } from "@/lib/types";
-import { AttemptModel, Topic, TopicProgress } from "@/models";
+import { AttemptModel, Revision, Topic, TopicProgress } from "@/models";
 
 const day = (d: Date) => new Date(d).toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata", day: "2-digit", month: "short" });
 
@@ -51,13 +51,15 @@ function Breakdowns({ rows, name }: { rows: Breakdown[]; name: (id: string) => R
 
 export default async function Dashboard() {
   await finishExpired();
-  const [attempts, open, topics, completed] = await Promise.all([
+  const [attempts, open, topics, completed, revisions] = await Promise.all([
     AttemptModel.find({ status: "submitted" }, { responses: 0 }).sort({ submittedAt: 1 }).lean<Attempt[]>(),
     AttemptModel.find({ status: "in-progress" }, { title: 1 }).lean<Attempt[]>(),
     Topic.find({ retired: false }, { name: 1, subject: 1, paper: 1 }).lean(),
     TopicProgress.find({ status: "completed" }, { _id: 1 }).lean(),
+    Revision.find().sort({ lastAt: -1 }).limit(10).lean(),
   ]);
   const s = summarise(attempts);
+  const all = s.bySubject.reduce((a, b) => ({ q: a.q + seen(b), ms: a.ms + b.timeMs }), { q: 0, ms: 0 });
   const topicName = new Map(topics.map((t) => [t._id, t.name]));
   const subjectName = new Map(topics.map((t) => [t.subject.id, t.subject.name]));
   const doneIds = new Set(completed.map((c) => c._id).filter((id) => topicName.has(id)));
@@ -74,9 +76,10 @@ export default async function Dashboard() {
           <Button size="sm" asChild><Link href={`/attempts/${a._id}`}>Resume</Link></Button>
         </Card>
       ))}
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <Stat icon={CheckCircle2} label="Syllabus completed" value={`${percent(doneIds.size, topics.length)}%`} note={`${doneIds.size} of ${topics.length} topics`} />
         <Stat icon={ClipboardList} label="Tests submitted" value={attempts.length} note="All kinds" />
+        <Stat icon={PlayCircle} label="Questions in tests" value={all.q} note={all.q ? `${Math.round(all.ms / all.q / 1000)} seconds each on average` : "None yet"} />
         <Stat icon={MinusCircle} label="Lost to negative" value={s.lostToNegative} note="Marks, across all tests" />
       </div>
       <Card className="mt-3 space-y-4">
@@ -107,6 +110,16 @@ export default async function Dashboard() {
           </div>
         ))}</Card>
       ) : <Empty>None yet. A topic is listed below {WEAK.belowPercent}% accuracy after {WEAK.minQuestions} questions.</Empty>}
+      {strong(s.byTopic).length > 0 && <>
+        <SectionTitle>Strong topics</SectionTitle>
+        <Card className="space-y-2 text-sm">{strong(s.byTopic).slice(0, 8).map((t) => <p key={t.id} className="flex justify-between gap-3">{link(t.id)}<span className="shrink-0 text-muted-foreground">{accuracy(t)}% of {seen(t)}</span></p>)}</Card>
+      </>}
+      {revisions.length > 0 && <>
+        <SectionTitle>Revision history</SectionTitle>
+        <Table head={["Topic", "Times", "Last"]}>
+          {revisions.map((r) => <tr key={r._id}><td>{link(r._id)}</td><td>{r.history.length}</td><td>{day(r.lastAt)}</td></tr>)}
+        </Table>
+      </>}
       {s.byTopic.length > 0 && <>
         <SectionTitle>By subject</SectionTitle><Breakdowns rows={s.bySubject} name={(id) => subjectName.get(id) ?? id} />
         <SectionTitle>By topic</SectionTitle><Breakdowns rows={s.byTopic} name={link} />
@@ -115,7 +128,10 @@ export default async function Dashboard() {
           {[...attempts].reverse().map((a) => <tr key={a._id}><td>{day(a.submittedAt!)}</td><td><Link className="hover:underline" href={`/attempts/${a._id}`}>{a.title}</Link></td><td>{a.result!.score} / {a.result!.maxScore}</td></tr>)}
         </Table>
       </>}
-      <form action="/api/logout" method="post" className="mt-8 md:hidden"><Button variant="outline">Sign out</Button></form>
+      <nav aria-label="More" className="mt-8 flex flex-wrap gap-4 text-sm font-medium text-primary md:hidden">
+        <Link href="/search">Search</Link><Link href="/mistakes">Wrong answers</Link><Link href="/backup">Backup</Link>
+      </nav>
+      <form action="/api/logout" method="post" className="mt-4 md:hidden"><Button variant="outline">Sign out</Button></form>
     </div>
   );
 }

@@ -6,7 +6,8 @@ import { Card } from "@/components/ui/card";
 import { PageHeader } from "@/components/ui/page";
 
 const PAGE = 10;
-type Backup = { app: string; version: number; progress: unknown[]; mistakes: unknown[]; attempts: unknown[] };
+type Backup = { app: string; version: number; progress: unknown[]; mistakes: unknown[]; attempts: unknown[];
+  bookmarks?: unknown[]; revisions?: unknown[]; plans?: unknown[] };
 
 async function post(body: unknown) {
   const res = await fetch("/api/backup", { method: "POST", body: JSON.stringify(body) });
@@ -27,13 +28,14 @@ export default function BackupPage() {
   }
 
   const exportAll = () => run(async () => {
-    const out: Backup = { app: "icar-study", version: 1, progress: [], mistakes: [], attempts: [] };
+    const out: Backup = { app: "icar-study", version: 1, progress: [], mistakes: [], attempts: [], bookmarks: [], revisions: [], plans: [] };
     for (let skip = 0, total = 1; skip < total; skip += PAGE) {
       const res = await fetch(`/api/backup?skip=${skip}`);
       if (!res.ok) throw new Error("Export failed");
       const page = await res.json();
       total = page.total;
       out.progress.push(...page.progress); out.mistakes.push(...page.mistakes); out.attempts.push(...page.attempts);
+      out.bookmarks!.push(...page.bookmarks); out.revisions!.push(...page.revisions); out.plans!.push(...page.plans);
     }
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(out)], { type: "application/json" }));
@@ -48,7 +50,7 @@ export default function BackupPage() {
     if (data.app !== "icar-study" || data.version !== 1 || !Array.isArray(data.attempts)) throw new Error("This is not a backup from this site.");
     const batches: unknown[][] = [];
     for (let i = 0; i < data.attempts.length; i += PAGE) batches.push(data.attempts.slice(i, i + PAGE));
-    const parts = [{ progress: data.progress, mistakes: data.mistakes }, ...batches.map((attempts) => ({ attempts }))];
+    const parts = [{ progress: data.progress, mistakes: data.mistakes, bookmarks: data.bookmarks, revisions: data.revisions, plans: data.plans }, ...batches.map((attempts) => ({ attempts }))];
     for (const part of parts) await post({ ...part, dryRun: true }); // check everything before writing anything
     let skipped = 0;
     for (const part of parts) skipped += (await post(part)).skipped;
@@ -59,7 +61,7 @@ export default function BackupPage() {
     <div className="space-y-3">
       <PageHeader title="Backup" description="Keep a copy of your progress." />
       <Card className="flex flex-wrap items-center justify-between gap-3">
-        <div><p className="font-semibold">Export</p><p className="text-sm text-muted-foreground">Download your progress, attempts and wrong-answer list.</p></div>
+        <div><p className="font-semibold">Export</p><p className="text-sm text-muted-foreground">Download your progress, attempts, wrong answers, bookmarks, revision history and plan.</p></div>
         <Button disabled={busy} onClick={exportAll}><Download />Export</Button>
       </Card>
       <Card>

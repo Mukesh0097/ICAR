@@ -1,4 +1,4 @@
-import type { Attempt, Breakdown } from "./types";
+import type { Attempt, Breakdown, Response } from "./types";
 
 export function merge(rows: Breakdown[]) {
   const map = new Map<string, Breakdown>();
@@ -26,3 +26,17 @@ export function summarise(attempts: Pick<Attempt, "result">[]) {
       .sort((a, b) => accuracy(a) - accuracy(b)),
   };
 }
+
+export function byDifficulty(responses: Response[]) {
+  return merge(responses.flatMap((r) => r.q.difficulty ? [{
+    id: r.q.difficulty, correct: +(r.result === "correct"), wrong: +(r.result === "wrong"),
+    skipped: +(r.result !== "correct" && r.result !== "wrong"), timeMs: r.timeMs,
+  }] : [])).sort((a, b) => ["easy", "medium", "hard"].indexOf(a.id) - ["easy", "medium", "hard"].indexOf(b.id));
+}
+
+/** Topics to revise after one test: anything under the bar, worst first. */
+export const toRevise = (topics: Breakdown[], limit = 5) =>
+  topics.filter((t) => accuracy(t) < WEAK.belowPercent).sort((a, b) => accuracy(a) - accuracy(b) || seen(b) - seen(a)).slice(0, limit);
+
+export const strong = (topics: Breakdown[]) =>
+  topics.filter((t) => seen(t) >= 5 && accuracy(t) >= 80).sort((a, b) => accuracy(b) - accuracy(a));

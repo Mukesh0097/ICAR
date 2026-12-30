@@ -1,6 +1,7 @@
 # ICAR T-3 / T-4 study site (Information Technology)
 
-A single-user study site: syllabus checklist, topic notes, timed tests with negative marking, and performance tracking.
+A single-user study site: syllabus checklist, topic notes, timed tests with negative marking, spaced revision,
+bookmarks, search, a weekly study plan and performance tracking. See `docs/gap-analysis.md` for what is still missing.
 Next.js (App Router), TypeScript, Tailwind CSS, MongoDB with Mongoose.
 
 ## Run locally
@@ -46,6 +47,10 @@ Each question has one `pool`: `bank` (shown on the topic page), `topic-test`, `s
 Topic and subject tests are built from the pools automatically. Run `npm run check-content`, then `npm run seed`.
 Seeding never writes or deletes attempts, progress or the wrong-answer list.
 
+Question labels: `official-pyq` (needs year, exam, source, paper and number), `memory-pyq`, `adapted-pyq` (needs a
+reference to the original), `practice`, `conceptual` and `predicted`. Notes carry a `status` and a list of `sources`;
+they cannot be `verified` or `published` without one.
+
 The check fails if a PYQ has no source, if a test borrows a question from another pool, if the same question appears
 twice, or if a full mock has the wrong number of questions.
 
@@ -67,5 +72,6 @@ npm run typecheck
 - **PYQs:** none. No past papers have been sourced, so no PYQ section or PYQ paper appears.
 - **Mocks:** 0 of 10 Prelims and 0 of 10 Mains full mocks. There are two 4-question sample mocks.
 - **Deployment:** tested locally against MongoDB 8.0, not yet on Vercel or Atlas.
-- **Syllabus:** topic names are paraphrased from a scanned official PDF. General English topic splits are our own.
+- **Syllabus:** follows the 2026 ICAR scheme recorded in `config/syllabus.ts`, one syllabus for both T-3 and T-4. Topic
+  names are paraphrased from the scanned PDF; General English topic splits are our own. No official subtopic list yet.
 - **Sign-in:** wrong passwords are delayed by one second, with no lockout. Use a long password.

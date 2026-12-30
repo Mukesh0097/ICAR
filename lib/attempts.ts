@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { rulesFor, type Paper } from "../config/exam";
+import { exam, rulesFor, type Paper } from "../config/exam";
 import { AttemptModel, Mistake, Question, Test, Topic, type QuestionDoc } from "../models";
 import { db } from "./db";
 import { isExpired, score } from "./scoring";
@@ -7,6 +7,15 @@ import type { Attempt, TestKind } from "./types";
 
 export const MISTAKES_TEST_ID = "mistakes";
 const MISTAKES_PER_SESSION = 25;
+const TOPIC_QUIZ = 15;
+const MIXED_QUIZ = 25;
+
+/** `quiz-<topicId>` or `mixed-<paper>`: a fresh random draw each time. */
+export function quizFor(testId: string): { topicId?: string; paper?: Paper } | null {
+  if (testId.startsWith("quiz-")) return { topicId: testId.slice(5) };
+  if (testId === "mixed-prelims" || testId === "mixed-mains") return { paper: testId.slice(6) as Paper };
+  return null;
+}
 
 async function create(testId: string, title: string, kind: TestKind, paper: Paper,
   sections: { name: string; questions: QuestionDoc[] }[]) {
@@ -24,7 +33,7 @@ async function create(testId: string, title: string, kind: TestKind, paper: Pape
         questionId: q._id, topicId: q.topicId, subjectId: subjectOf.get(q.topicId) ?? "other", section,
         selected: null, marked: false, visited: false, timeMs: 0,
         q: { stem: q.stem, options: q.options, answer: q.answer, explanation: q.explanation, label: q.label,
-             pyq: q.pyq ?? null, check: q.check },
+             pyq: q.pyq ?? null, difficulty: q.difficulty, check: q.check },
       })),
     });
     return doc._id;
@@ -56,6 +65,18 @@ export async function startOrResume(testId: string): Promise<string> {
     const paper: Paper = (qs[0] && paperOf.get(qs[0].topicId)) || "prelims";
     return create(testId, "Wrong answers practice", "mistakes", paper,
       [{ name: "Wrong answers", questions: qs.filter((q) => paperOf.get(q.topicId) === paper) }]);
+  }
+  const quiz = quizFor(testId);
+  if (quiz) {
+    const topics = await Topic.find(quiz.topicId ? { _id: quiz.topicId, retired: false } : { paper: quiz.paper, retired: false }, { name: 1, paper: 1 }).lean();
+    if (!topics.length) throw new Error("Test not found");
+    // Only bank questions, so topic tests and mocks stay unseen.
+    const qs = await Question.aggregate<QuestionDoc>([
+      { $match: { topicId: { $in: topics.map((t) => t._id) }, pool: "bank", retired: false } },
+      { $sample: { size: quiz.topicId ? TOPIC_QUIZ : MIXED_QUIZ } },
+    ]);
+    const title = quiz.topicId ? `Quick quiz: ${topics[0].name}` : `Mixed quiz: ${exam[topics[0].paper].label}`;
+    return create(testId, title, "quiz", topics[0].paper, [{ name: title, questions: qs }]);
   }
   const test = await Test.findOne({ _id: testId, retired: false }).lean();
   if (!test) throw new Error("Test not found");
