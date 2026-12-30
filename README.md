@@ -14,7 +14,7 @@ npm run seed                 # loads content/ into the database
 npm run dev                  # http://localhost:3000
 ```
 
-## MongoDB Atlas (free tier)
+## MongoDB Atlas 
 
 1. Sign up at https://www.mongodb.com/cloud/atlas and create a **Free (M0)** cluster in Mumbai (ap-south-1).
 2. **Database Access**: add a database user with a long password and read/write access.
