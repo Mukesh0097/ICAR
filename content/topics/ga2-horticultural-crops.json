@@ -1,17 +1,32 @@
 {
  "id": "ga2-horticultural-crops",
- "explanation": "## Basics\n**Horticulture** covers fruit (**pomology**), vegetables (**olericulture**), flowers (**floriculture**), plus plantation crops, spices and medicinal plants. **Arboriculture** deals with trees.\n\n## Fruits\n| Fruit | Note |\n|---|---|\n| Mango | National fruit; king of fruits; hybrid Amrapali = Dashehari × Neelum; Mallika = Neelum × Dashehari |\n| Banana | Propagated by suckers or tissue culture; edible part mesocarp and endocarp |\n| Guava | Apple of the tropics; rich in vitamin C |\n| Papaya | Gynodioecious and dioecious types; ringspot virus |\n| Aonla | Very high vitamin C |\n| Apple | Temperate; needs chilling |\n\nIndia is the largest producer of mango, banana and papaya.\n\n## Vegetables\nPotato (stem tuber), sweet potato (root), onion (bulb), ginger and turmeric (rhizomes), carrot (tap root), tomato (fruit, red colour from lycopene), chilli (pungency from capsaicin), turmeric colour from curcumin.\n\n## Propagation\nSeed (sexual) or vegetative: **cutting**, **layering** (air layering in litchi), **budding**, **grafting** (inarching, veneer), tissue culture. **Rootstock** is the lower part; **scion** the upper.\n\n## Plantation and spices\nTea, coffee, rubber, coconut (\"kalpavriksha\"), arecanut, cashew. Black pepper is the \"king of spices\", cardamom the \"queen\".\n\n## Practices\nTraining and pruning shape plants; **protected cultivation** in polyhouses; **post-harvest** handling reduces losses.",
- "revisionNote": "- Pomology fruit, olericulture vegetables\n- Amrapali Dashehari × Neelum\n- Potato stem tuber; ginger rhizome",
+ "explanation": "> How to read this chapter: sections cite the NCERT books listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against them.\n\n## Introduction\n**Horticulture** deals with fruits, vegetables, flowers, plantation crops, spices and medicinal plants. Most need careful nursery raising or vegetative propagation, so this chapter starts there.\n\n## Branches †\n| Branch | Deals with |\n|---|---|\n| Pomology | Fruits |\n| Olericulture | Vegetables |\n| Floriculture | Flowers |\n| Arboriculture | Trees |\n\n## Nursery\nA **nursery** raises seedlings or rooted plants under favourable conditions before field planting. It saves costly seed, improves germination and uniformity, shortens the time the main field is occupied by at least a month and makes protection easier.\n\n| Basis | Types |\n|---|---|\n| Duration | Temporary (on site), permanent (commercial) |\n| Plants | Ornamental, vegetable, fruit, forest |\n| Structure | Open field, thatched, shade net, poly-tunnel, polyhouse |\n\n### Nursery beds\n| Bed | Use |\n|---|---|\n| Sunken (10 to 15 cm below ground) | Dry, windy sites; conserves moisture |\n| Flat | Summer and winter |\n| Raised | Rainy season; drains well and reduces damping-off |\n\nKeep beds about 1 m wide so they can be worked from the side. Line sowing is better than broadcasting; sow at 3 to 4 times the seed's diameter. High-value hybrid seed goes into **plug trays** with coco peat.\n\n### Growing media\n| Medium | Property |\n|---|---|\n| Sand | Drains well, holds few nutrients |\n| Sphagnum moss | Holds many times its weight in water; air layering |\n| Coir peat | High water retention, acidic |\n| Vermiculite | Heat-expanded mica; light |\n| Perlite | Light volcanic material |\n\nA general container mix in the source: 2 parts sand, 4 loam, 2 peat or leaf mould, 1 rotted FYM.\n\n### Sterilising and protecting\n- **Solarisation:** black polythene over moist soil for 5 to 6 weeks.\n- **Formalin** 0.25% drench, covered 48 hours and aired 7 to 8 days before sowing.\n- **Biocontrol:** *Trichoderma* and *Pseudomonas*.\n- **Damping-off** is the main nursery disease; drainage, seed treatment and thin sowing limit it.\n- **Hardening:** reduce watering a few days before transplanting.\n\nPesticide approvals change, so follow current labels †.\n\n## Propagation\n**Sexual** propagation uses seed and produces variation. **Vegetative** propagation copies the parent.\n\n| Method | Note |\n|---|---|\n| Cutting | Stem (croton), leaf (bryophyllum), root |\n| Layering † | Rooting while attached; air layering in litchi |\n| Budding † | A single bud joined to a rootstock |\n| Grafting † | A **scion** (upper part) joined to a **rootstock** (lower part) |\n| Tissue culture | Disease-free clones, as in banana |\n\n## Plant growth regulators\n1 ppm = 1 mg per litre.\n\n| Group | Examples | Main action |\n|---|---|---|\n| Auxins | IAA, IBA, NAA, 2,4-D | Rooting, apical dominance |\n| Cytokinins | benzyladenine | Cell division, delays ageing |\n| Gibberellins | GA₃ | Cell elongation |\n| Ethylene | ethephon | Ripening |\n| Abscisic acid | ABA | Inhibitor, leaf fall, stress |\n\n*Example †:* for 500 ppm in 10 L you need 500 × 10 = 5000 mg = 5 g of active ingredient.\n\n## Crop facts †\n| Crop | Point |\n|---|---|\n| Mango | National fruit; Amrapali = Dashehari × Neelum; Mallika = Neelum × Dashehari |\n| Banana | Propagated by suckers or tissue culture |\n| Guava, aonla | Rich in vitamin C |\n| Potato | Stem tuber; sweet potato is a root |\n| Onion | Bulb |\n| Ginger, turmeric | Rhizomes; curcumin colours turmeric |\n| Tomato, chilli | Lycopene (red); capsaicin (pungency) |\n| Black pepper, cardamom | King and queen of spices |\n| Plantation crops | Tea, coffee, rubber, coconut, arecanut, cashew |\n\n## Common misconceptions †\n- *“A grafted tree takes all its traits from the rootstock.”* The fruit follows the scion; the rootstock mainly affects vigour and adaptation.\n- *“Potato is a root.”* It is a swollen stem with buds (eyes).\n\n## Examination angles\nBranch names, propagation method by crop, regulator action, ppm calculation and hybrid parentage. No verified past paper has been checked.",
+ "revisionNote": "- Pomology fruit; olericulture vegetables\n- Raised bed for rainy season; sunken for dry windy sites\n- Sow at 3-4 times seed diameter\n- 1 ppm = 1 mg/L\n- IBA/NAA rooting; GA3 elongation; ethephon ripening\n- Scion on top, rootstock below\n- Amrapali = Dashehari x Neelum\n- Potato stem tuber; ginger rhizome",
  "probableTypes": [
   {
-   "type": "Branch names",
-   "example": "Study of vegetables.",
-   "why": "Very common."
+   "type": "Numerical",
+   "example": "Grams of NAA for 100 ppm in 20 L.",
+   "why": "2 g."
   },
   {
-   "type": "Hybrid parentage",
-   "example": "Parents of Amrapali.",
-   "why": "Recall."
+   "type": "Matching",
+   "example": "Match regulator to action.",
+   "why": "Tests PGRs."
+  },
+  {
+   "type": "Application",
+   "example": "Which bed suits the rainy season?",
+   "why": "Tests nursery practice."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Floriculturist (Open Cultivation), Class XI (vocational)",
+   "publisher": "NCERT",
+   "locator": "Unit 2: Nursery Management",
+   "url": "https://ncert.nic.in/vocational/pdf/kefc102.pdf",
+   "supports": "Nursery types, growth regulators, media, beds, sowing, cuttings, potting and nursery protection"
   }
  ]
 }
