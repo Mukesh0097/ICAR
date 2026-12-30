@@ -1,7 +1,7 @@
 {
  "id": "qa7-sphere-and-hemisphere",
- "explanation": "## Basics\nA **sphere** is all points in space at distance r from a centre; a **hemisphere** is half of it.\n\n## Going deeper\n| | Volume | Curved area | Total area |\n|---|---|---|---|\n| Sphere | 4πr³/3 | 4πr² | 4πr² |\n| Hemisphere | 2πr³/3 | 2πr² | 3πr² |\n\n## Example\nMelting a ball of radius 6 gives 27 balls of radius 2.\n\n## Important for the exam\n- Area scales as r², volume as r³",
- "revisionNote": "- V = 4πr³/3\n- Hemisphere total 3πr²",
+ "explanation": "## Basics\n| Solid | Volume | Curved area | Total area |\n|---|---|---|---|\n| Sphere | 4/3 πr³ | 4πr² | 4πr² |\n| Hemisphere | 2/3 πr³ | 2πr² | 3πr² |\n\n## Melting and recasting\nVolume is conserved: number of small solids = large volume / small volume. From a sphere of radius R you get (R/r)³ small spheres of radius r.\n\n## Scaling\nRadius ×k gives area ×k², volume ×k³.\n\n## Hollow sphere\nVolume of material = 4/3 π(R³ − r³).\n\n## Worked examples\n1. **r = 21** (π = 22/7): area **5544 cm²**.\n2. **A sphere of radius 6 melted into balls of radius 1:** **216** balls.\n3. **Hemisphere r = 7:** total area 3π×49 = **462 cm²**.\n4. **Radius up 50%:** volume becomes 1.5³ = 3.375 times.",
+ "revisionNote": "- V = 4πr³/3\n- Area 4πr²\n- Hemisphere total 3πr²",
  "probableTypes": [
   {
    "type": "Recasting",
