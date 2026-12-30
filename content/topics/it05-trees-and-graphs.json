@@ -1,6 +1,6 @@
 {
  "id": "it05-trees-and-graphs",
- "explanation": "## Trees\nLevel l (root at 0) has at most 2^l nodes; height h gives at most 2^(h+1) − 1. In a binary tree, leaves = nodes with two children + 1.\n\nTraversals: inorder (L N R), preorder (N L R), postorder (L R N). Inorder of a BST is sorted. **AVL** keeps balance factor −1, 0, 1.\n\n## Graphs\n| | Adjacency matrix | Adjacency list |\n|---|---|---|\n| Space | O(V²) | O(V+E) |\n\nBFS uses a queue; DFS uses a stack. Dijkstra needs non-negative weights. Prim and Kruskal build minimum spanning trees. A tree on n vertices has n−1 edges.",
+ "explanation": "## Basics\nA **tree** is a hierarchy with one root. A **graph** is a set of vertices joined by edges.\n\n## Trees\nLevel l (root at 0) has at most 2^l nodes; height h gives at most 2^(h+1) − 1. In a binary tree, leaves = nodes with two children + 1.\n\nTraversals: inorder (L N R), preorder (N L R), postorder (L R N). Inorder of a BST is sorted. **AVL** keeps balance factor −1, 0, 1.\n\n## Graphs\n| | Adjacency matrix | Adjacency list |\n|---|---|---|\n| Space | O(V²) | O(V+E) |\n\nBFS uses a queue; DFS uses a stack. Dijkstra needs non-negative weights. Prim and Kruskal build minimum spanning trees. A tree on n vertices has n−1 edges.\n\n## Example\nFolders form a tree; a road map is a graph.",
  "revisionNote": "- Inorder of BST = ascending\n- Complete graph edges = n(n−1)/2\n- Topological sort needs a DAG\n- Sum of degrees = 2E",
  "probableTypes": [
   {

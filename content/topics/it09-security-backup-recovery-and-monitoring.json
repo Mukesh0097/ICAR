@@ -1,6 +1,6 @@
 {
  "id": "it09-security-backup-recovery-and-monitoring",
- "explanation": "## Security\nRoles with least privilege, encryption at rest and in transit, parameterised queries, auditing.\n\n## Backup\nLogical (SQL dump, e.g. mysqldump, pg_dump) or physical (data files). Cold: database offline. Hot: online. **Point-in-time recovery** = base backup + replay of logs.\n\n## Monitoring\nSlow query log, locks, connections, disk growth, replication lag.",
+ "explanation": "## Basics\nThe **DBA** protects data from misuse and loss.\n\n## Security\nRoles with least privilege, encryption at rest and in transit, parameterised queries, auditing.\n\n## Backup\nLogical (SQL dump, e.g. mysqldump, pg_dump) or physical (data files). Cold: database offline. Hot: online. **Point-in-time recovery** = base backup + replay of logs.\n\n## Monitoring\nSlow query log, locks, connections, disk growth, replication lag.\n\n## Example\nA nightly dump plus logs lets you restore to 10:59 after a mistake at 11:00.",
  "revisionNote": "- A backup is proven only by a test restore\n- PITR needs logs\n- Roles group privileges",
  "probableTypes": [
   {

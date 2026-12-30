@@ -1,0 +1,17 @@
+{
+ "id": "qa4-time-and-distance",
+ "explanation": "## Basics\n**Speed** = distance ÷ time.\n\n## Going deeper\nkm/h × 5/18 = m/s. Relative speed adds for opposite directions and subtracts for the same direction. A train passing a pole covers its own length; passing a platform, length plus platform. Boats: downstream b + s, upstream b − s.\n\n## Example\nAt 60 km/h, 150 km takes 2.5 hours.\n\n## Important for the exam\n- Same distance: speed ratio is inverse of time ratio",
+ "revisionNote": "- 18 km/h = 5 m/s\n- Still water speed = (down + up)/2",
+ "probableTypes": [
+  {
+   "type": "Train problems",
+   "example": "Time to cross a platform.",
+   "why": "Very common."
+  },
+  {
+   "type": "Boat and stream",
+   "example": "Find stream speed.",
+   "why": "Common."
+  }
+ ]
+}

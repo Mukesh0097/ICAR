@@ -1,0 +1,17 @@
+{
+ "id": "qa8-ratios-degrees-and-radians",
+ "explanation": "## Basics\nIn a right triangle, sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent. π radians = 180°.\n\n## Going deeper\n| θ | 0° | 30° | 45° | 60° | 90° |\n|---|---|---|---|---|---|\n| sin | 0 | 1/2 | 1/√2 | √3/2 | 1 |\n| cos | 1 | √3/2 | 1/√2 | 1/2 | 0 |\n| tan | 0 | 1/√3 | 1 | √3 | undefined |\n\n## Example\n60° = π/3 radians.\n\n## Important for the exam\n- cosec, sec, cot are the reciprocals\n- Arc length = rθ with θ in radians",
+ "revisionNote": "- Degrees × π/180 = radians",
+ "probableTypes": [
+  {
+   "type": "Conversion",
+   "example": "Degrees to radians.",
+   "why": "Direct."
+  },
+  {
+   "type": "Standard values",
+   "example": "Evaluate an expression.",
+   "why": "Table recall."
+  }
+ ]
+}

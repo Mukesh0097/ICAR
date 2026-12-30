@@ -1,0 +1,17 @@
+{
+ "id": "ga5-price-policy-and-crop-insurance",
+ "explanation": "## Basics\n**Minimum Support Price (MSP)** is the announced price at which government agencies stand ready to buy. **Crop insurance** pays for losses.\n\n## Going deeper\nMSP is recommended by the **CACP** and approved by the Cabinet Committee on Economic Affairs for **22 mandated crops**; sugarcane has a Fair and Remunerative Price. FCI procures mainly wheat and rice.\n\n**PMFBY** (2016): farmer premium 2% kharif, 1.5% rabi, 5% annual commercial and horticultural crops; government pays the rest. **PM-KISAN** (2019) gives ₹6000 a year in three instalments.\n\n## Example\nIf market wheat falls below MSP, a farmer can sell at the procurement centre.\n\n## Important for the exam\n- CACP was set up in 1965 (as Agricultural Prices Commission)\n- WBCIS pays on weather triggers",
+ "revisionNote": "- PMFBY 2/1.5/5\n- 22 MSP crops",
+ "probableTypes": [
+  {
+   "type": "Premium",
+   "example": "Kharif premium under PMFBY.",
+   "why": "Very common."
+  },
+  {
+   "type": "Recommending body",
+   "example": "Who recommends MSP?",
+   "why": "Recall."
+  }
+ ]
+}

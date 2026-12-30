@@ -1,0 +1,482 @@
+[
+ {
+  "id": "qa6-triangles-and-their-centres-b1",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The medians of a triangle meet at the",
+  "options": [
+   "incentre",
+   "circumcentre",
+   "centroid",
+   "orthocentre"
+  ],
+  "answer": 2,
+  "explanation": "By definition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-b2",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, angle A = 70 degrees and I is the incentre. Angle BIC is",
+  "options": [
+   "140 degrees",
+   "125 degrees",
+   "110 degrees",
+   "105 degrees"
+  ],
+  "answer": 1,
+  "explanation": "90 + 35.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-b3",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The circumradius of a right triangle with sides 6, 8, 10 is",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Half the hypotenuse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-t1",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A median is 12 cm long. The distance from the vertex to the centroid is",
+  "options": [
+   "8 cm",
+   "4 cm",
+   "6 cm",
+   "9 cm"
+  ],
+  "answer": 0,
+  "explanation": "Two thirds of 12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-t2",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The inradius of a triangle with sides 5, 12, 13 is",
+  "options": [
+   "3",
+   "2.5",
+   "6.5",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "Area 30 over semi-perimeter 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-s1",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two angles of a triangle are 45 and 65 degrees. The third is",
+  "options": [
+   "80 degrees",
+   "60 degrees",
+   "70 degrees",
+   "110 degrees"
+  ],
+  "answer": 2,
+  "explanation": "180 - 110.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-b1",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT a test of congruence?",
+  "options": [
+   "SSS",
+   "SAS",
+   "AAA",
+   "RHS"
+  ],
+  "answer": 2,
+  "explanation": "Equal angles fix only the shape.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-b2",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two similar triangles have sides in the ratio 3 : 5. Their areas are in the ratio",
+  "options": [
+   "3 : 5",
+   "9 : 25",
+   "6 : 10",
+   "27 : 125"
+  ],
+  "answer": 1,
+  "explanation": "Square the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-b3",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DE is parallel to BC in triangle ABC, with AD = 3, DB = 6 and AE = 4. EC is",
+  "options": [
+   "8",
+   "2",
+   "6",
+   "4.5"
+  ],
+  "answer": 0,
+  "explanation": "3/6 = 4/EC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-t1",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 6 m pole casts a 4 m shadow. A tower with a 28 m shadow is",
+  "options": [
+   "18.7 m",
+   "36 m",
+   "48 m",
+   "42 m"
+  ],
+  "answer": 3,
+  "explanation": "28 x 6 / 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-t2",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The line joining midpoints of two sides of a triangle of area 48 cuts off a small triangle of area",
+  "options": [
+   "24",
+   "16",
+   "36",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Side ratio 1/2, area ratio 1/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-s1",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Corresponding angles of similar triangles are",
+  "options": [
+   "supplementary",
+   "proportional but unequal",
+   "equal",
+   "complementary"
+  ],
+  "answer": 2,
+  "explanation": "Similarity preserves angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-b1",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a circle of radius 13, a chord is 24 long. Its distance from the centre is",
+  "options": [
+   "11",
+   "5",
+   "12",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "√(169 - 144).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-b2",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An arc subtends 80 degrees at the centre. At a point on the remaining circle it subtends",
+  "options": [
+   "40 degrees",
+   "80 degrees",
+   "160 degrees",
+   "100 degrees"
+  ],
+  "answer": 0,
+  "explanation": "Half the central angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-b3",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "One angle of a cyclic quadrilateral is 75 degrees. The opposite angle is",
+  "options": [
+   "105 degrees",
+   "75 degrees",
+   "15 degrees",
+   "285 degrees"
+  ],
+  "answer": 0,
+  "explanation": "They sum to 180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-t1",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "From a point 25 cm from the centre of a circle of radius 7 cm, the tangent length is",
+  "options": [
+   "18 cm",
+   "26 cm",
+   "32 cm",
+   "24 cm"
+  ],
+  "answer": 3,
+  "explanation": "√(625 - 49).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-t2",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angle in a semicircle is",
+  "options": [
+   "180 degrees",
+   "45 degrees",
+   "90 degrees",
+   "60 degrees"
+  ],
+  "answer": 2,
+  "explanation": "Half of the straight angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-s1",
+  "topicId": "qa6-circles",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of a circle of radius 7 (pi = 22/7) is",
+  "options": [
+   "44",
+   "154",
+   "49",
+   "308"
+  ],
+  "answer": 1,
+  "explanation": "22/7 x 49.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-b1",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The number of diagonals of an octagon is",
+  "options": [
+   "16",
+   "20",
+   "28",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "8 x 5 / 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-b2",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each interior angle of a regular polygon is 144 degrees. The number of sides is",
+  "options": [
+   "10",
+   "8",
+   "12",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "Exterior 36, and 360/36.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-b3",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonals of a rhombus are 16 and 12. Its side is",
+  "options": [
+   "14",
+   "20",
+   "28",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Half diagonals 8 and 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-t1",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a trapezium with parallel sides 8 and 12 and height 5 is",
+  "options": [
+   "100",
+   "40",
+   "50",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "(8 + 12) x 5 / 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-t2",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The sum of the interior angles of a pentagon is",
+  "options": [
+   "360 degrees",
+   "720 degrees",
+   "540 degrees",
+   "450 degrees"
+  ],
+  "answer": 2,
+  "explanation": "3 x 180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-s1",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In which quadrilateral are diagonals equal but not necessarily perpendicular?",
+  "options": [
+   "rhombus",
+   "rectangle",
+   "general parallelogram",
+   "kite"
+  ],
+  "answer": 1,
+  "explanation": "A square has both properties.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

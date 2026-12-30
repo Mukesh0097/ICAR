@@ -1,0 +1,17 @@
+{
+ "id": "gk3-everyday-observations-with-a-scientific-basis",
+ "explanation": "## Basics\nEveryday events follow simple science.\n\n## Going deeper\n| Observation | Reason |\n|---|---|\n| Ice floats | Less dense than water |\n| Sky looks blue | Scattering of short wavelengths |\n| Pressure cooker cooks faster | Higher pressure raises boiling point |\n| Salt melts road ice | Lowers freezing point |\n| Water in earthen pot is cool | Evaporation |\n| Iron rusts | Oxidation with water and oxygen |\n\nVitamins: A (night blindness), B1 (beriberi), C (scurvy), D (rickets), K (clotting).\n\n## Example\nA wet cloth dries faster on a windy day because vapour is carried away.\n\n## Important for the exam\n- Sound cannot travel through vacuum",
+ "revisionNote": "- Evaporation cools; pressure raises boiling point",
+ "probableTypes": [
+  {
+   "type": "Why question",
+   "example": "Why does ice float?",
+   "why": "Very common."
+  },
+  {
+   "type": "Deficiency",
+   "example": "Vitamin and disease.",
+   "why": "Recall."
+  }
+ ]
+}

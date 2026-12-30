@@ -1,0 +1,17 @@
+{
+ "id": "qa2-ratio-and-proportion",
+ "explanation": "## Basics\nA **ratio** a:b compares two quantities of the same kind. A **proportion** says two ratios are equal: a:b = c:d.\n\n## Going deeper\nIn a proportion, product of extremes = product of means: ad = bc. The mean proportional of a and b is √(ab). In **inverse proportion** one quantity rises as the other falls.\n\nTo divide an amount in a:b, each share is amount × part/(a+b).\n\n## Example\nA 3:2 mix of rice to dal for 500 g uses 300 g rice and 200 g dal.\n\n## Important for the exam\n- Combine a:b and b:c by making b equal\n- Adding the same number to both terms changes the ratio",
+ "revisionNote": "- ad = bc\n- Mean proportional √(ab); third proportional b²/a",
+ "probableTypes": [
+  {
+   "type": "Sharing",
+   "example": "Divide money in a given ratio.",
+   "why": "Most common form."
+  },
+  {
+   "type": "Chained ratio",
+   "example": "Find a:b:c from a:b and b:c.",
+   "why": "Quick."
+  }
+ ]
+}

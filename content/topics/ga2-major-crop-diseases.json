@@ -1,0 +1,17 @@
+{
+ "id": "ga2-major-crop-diseases",
+ "explanation": "## Basics\nA plant **disease** disturbs normal growth. Causes include fungi, bacteria, viruses, nematodes and deficiencies.\n\n## Going deeper\n| Disease | Crop | Cause |\n|---|---|---|\n| Blast | Rice | Fungus Magnaporthe (Pyricularia) |\n| Bacterial leaf blight | Rice | Xanthomonas oryzae |\n| Rusts | Wheat | Puccinia |\n| Loose smut | Wheat | Ustilago |\n| Late blight | Potato | Phytophthora infestans |\n| Red rot | Sugarcane | Colletotrichum falcatum |\n| Yellow vein mosaic | Okra | Virus spread by whitefly |\n\nThe disease triangle: host, pathogen, environment.\n\n## Example\nCool, humid weather lets late blight sweep a potato field in days.\n\n## Important for the exam\n- Irish famine (1840s): late blight\n- Bengal famine 1943 linked to brown spot of rice",
+ "revisionNote": "- Red rot: \"cancer\" of sugarcane\n- Whitefly carries yellow vein mosaic",
+ "probableTypes": [
+  {
+   "type": "Pathogen matching",
+   "example": "Cause of late blight.",
+   "why": "Very common."
+  },
+  {
+   "type": "Vector",
+   "example": "Insect spreading a virus.",
+   "why": "Recall."
+  }
+ ]
+}

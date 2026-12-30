@@ -1,0 +1,17 @@
+{
+ "id": "qa3-mixture-and-alligation",
+ "explanation": "## Basics\nA **mixture** combines two or more ingredients. **Alligation** is a shortcut for the ratio in which to mix them to get a desired mean value.\n\n## Going deeper\nCheaper : dearer = (dearer − mean) : (mean − cheaper). For repeated replacement of x from V, n times, original left = V(1 − x/V)^n.\n\n## Example\nMix ₹20 and ₹30 grain to get ₹24: ratio 6 : 4 = 3 : 2.\n\n## Important for the exam\n- Works for price, percentage, speed and average",
+ "revisionNote": "- Cross differences give the ratio\n- Left after n replacements: V(1−x/V)^n",
+ "probableTypes": [
+  {
+   "type": "Mixing ratio",
+   "example": "Ratio of two grades.",
+   "why": "Alligation."
+  },
+  {
+   "type": "Replacement",
+   "example": "Milk left after repeated replacement.",
+   "why": "Formula."
+  }
+ ]
+}

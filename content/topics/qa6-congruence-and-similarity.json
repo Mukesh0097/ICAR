@@ -1,0 +1,17 @@
+{
+ "id": "qa6-congruence-and-similarity",
+ "explanation": "## Basics\n**Congruent** figures have the same shape and size. **Similar** figures have the same shape; sides are proportional.\n\n## Going deeper\nCongruence tests: SSS, SAS, ASA, AAS, RHS. Similarity: AA, SAS, SSS. For similar triangles, areas are in the ratio of the squares of sides. **Thales:** a line parallel to one side divides the other two proportionally.\n\n## Example\nA 2 m pole casting a 3 m shadow: a tree with a 12 m shadow is 8 m tall.\n\n## Important for the exam\n- AAA proves similarity, not congruence",
+ "revisionNote": "- Area ratio = (side ratio)²",
+ "probableTypes": [
+  {
+   "type": "Area ratio",
+   "example": "From the side ratio.",
+   "why": "Very common."
+  },
+  {
+   "type": "Basic proportionality",
+   "example": "Find a segment.",
+   "why": "Thales."
+  }
+ ]
+}

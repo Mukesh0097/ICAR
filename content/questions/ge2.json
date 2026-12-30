@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ge2-reading-comprehension-b1",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Bees visit flowers for nectar and carry pollen as they move.\" According to this, bees",
+  "options": [
+   "eat only pollen",
+   "avoid flowers",
+   "make seeds themselves",
+   "help move pollen"
+  ],
+  "answer": 3,
+  "explanation": "The sentence says they carry pollen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-b2",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Though the rains were late, the harvest was good.\" This suggests that",
+  "options": [
+   "there was no rain",
+   "the harvest failed",
+   "late rain did not ruin the crop",
+   "rain came early"
+  ],
+  "answer": 2,
+  "explanation": "\"Though\" signals contrast.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-b3",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The new seed yields more but needs more water.\" A farmer with little water should",
+  "options": [
+   "always choose it",
+   "weigh the water need before choosing it",
+   "assume it needs no care",
+   "expect lower yield in all cases"
+  ],
+  "answer": 1,
+  "explanation": "The passage states a trade-off.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-t1",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Soil lost in an hour of heavy rain may take centuries to form.\" The main point is that soil",
+  "options": [
+   "is slow to replace",
+   "forms in an hour",
+   "is unaffected by rain",
+   "is useless"
+  ],
+  "answer": 0,
+  "explanation": "Loss is fast and formation slow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-t2",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The meeting was adjourned for want of a quorum.\" Adjourned here means",
+  "options": [
+   "postponed",
+   "completed",
+   "cancelled forever",
+   "extended"
+  ],
+  "answer": 0,
+  "explanation": "Too few members were present.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-s1",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"Only vaccinated calves were allowed into the shed.\" It follows that",
+  "options": [
+   "every vaccinated calf entered",
+   "no calf entered",
+   "all calves are vaccinated",
+   "an unvaccinated calf was not allowed in"
+  ],
+  "answer": 3,
+  "explanation": "\"Only\" sets a necessary condition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

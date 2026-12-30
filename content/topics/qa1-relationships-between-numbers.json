@@ -1,0 +1,17 @@
+{
+ "id": "qa1-relationships-between-numbers",
+ "explanation": "## Basics\nA **factor** divides a number exactly; a **multiple** is a number times an integer. A **prime** has exactly two factors. **HCF** is the greatest common factor; **LCM** the least common multiple.\n\n## Going deeper\nFor two numbers, HCF × LCM = product. Co-primes have HCF 1.\n\nDivisibility: 3 and 9 use the digit sum; 4 the last two digits; 8 the last three; 11 the difference of alternate digit sums.\n\n## Example\nBells ring every 12 and 18 minutes. They ring together every LCM = 36 minutes.\n\n## Important for the exam\n- 2 is the only even prime; 1 is neither prime nor composite\n- Number of factors of p^a q^b is (a+1)(b+1)",
+ "revisionNote": "- HCF × LCM = a × b\n- LCM for \"together again\", HCF for \"largest equal groups\"",
+ "probableTypes": [
+  {
+   "type": "HCF-LCM product",
+   "example": "Given HCF, LCM and one number, find the other.",
+   "why": "One-step formula."
+  },
+  {
+   "type": "Divisibility",
+   "example": "Which number is divisible by 11?",
+   "why": "Rule recall."
+  }
+ ]
+}

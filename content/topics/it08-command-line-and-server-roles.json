@@ -1,6 +1,6 @@
 {
  "id": "it08-command-line-and-server-roles",
- "explanation": "## Linux commands\n| Task | Linux | Windows |\n|---|---|---|\n| List files | ls | dir, Get-ChildItem |\n| Processes | ps, top | tasklist, Get-Process |\n| Network config | ip addr | ipconfig |\n| Search text | grep | findstr, Select-String |\n\n`/etc` holds configuration, `/var/log` logs, `/home` user data.\n\n## Windows Server roles\nAD DS (directory), DNS, DHCP, IIS (web), File and Storage, Hyper-V. A **domain controller** runs AD DS.",
+ "explanation": "## Basics\nA **command line** takes typed commands. A **server role** is a job a server does, such as DNS or web.\n\n## Linux commands\n| Task | Linux | Windows |\n|---|---|---|\n| List files | ls | dir, Get-ChildItem |\n| Processes | ps, top | tasklist, Get-Process |\n| Network config | ip addr | ipconfig |\n| Search text | grep | findstr, Select-String |\n\n`/etc` holds configuration, `/var/log` logs, `/home` user data.\n\n## Windows Server roles\nAD DS (directory), DNS, DHCP, IIS (web), File and Storage, Hyper-V. A **domain controller** runs AD DS.\n\n## Example\n`grep error app.log | wc -l` counts error lines.",
  "revisionNote": "- Pipe sends output of one command to another\n- > overwrites, >> appends\n- IIS is the Windows web server",
  "probableTypes": [
   {

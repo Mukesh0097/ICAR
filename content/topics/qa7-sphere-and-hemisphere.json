@@ -1,0 +1,17 @@
+{
+ "id": "qa7-sphere-and-hemisphere",
+ "explanation": "## Basics\nA **sphere** is all points in space at distance r from a centre; a **hemisphere** is half of it.\n\n## Going deeper\n| | Volume | Curved area | Total area |\n|---|---|---|---|\n| Sphere | 4πr³/3 | 4πr² | 4πr² |\n| Hemisphere | 2πr³/3 | 2πr² | 3πr² |\n\n## Example\nMelting a ball of radius 6 gives 27 balls of radius 2.\n\n## Important for the exam\n- Area scales as r², volume as r³",
+ "revisionNote": "- V = 4πr³/3\n- Hemisphere total 3πr²",
+ "probableTypes": [
+  {
+   "type": "Recasting",
+   "example": "Small balls from a big one.",
+   "why": "Cube of ratio."
+  },
+  {
+   "type": "Percentage change",
+   "example": "Radius up, area up.",
+   "why": "Successive change."
+  }
+ ]
+}

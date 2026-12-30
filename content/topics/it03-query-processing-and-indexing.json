@@ -1,6 +1,6 @@
 {
  "id": "it03-query-processing-and-indexing",
- "explanation": "## Processing\nParse, translate to algebra, **optimise** (heuristic and cost based), execute. A key heuristic: apply selections and projections early.\n\nJoins: nested loop, sort-merge, hash.\n\n## Indexes\n| Index | Built on |\n|---|---|\n| Primary | Ordering key of a sorted file (sparse) |\n| Clustering | Ordering non-key field |\n| Secondary | Non-ordering field (dense) |\n\n**B+ tree:** records only in leaves, leaves linked, good for ranges. **Hash index:** good for equality, poor for ranges.",
+ "explanation": "## Basics\n**Query processing** turns SQL into an execution plan. An **index** is a lookup structure that speeds searching.\n\n## Processing\nParse, translate to algebra, **optimise** (heuristic and cost based), execute. A key heuristic: apply selections and projections early.\n\nJoins: nested loop, sort-merge, hash.\n\n## Indexes\n| Index | Built on |\n|---|---|\n| Primary | Ordering key of a sorted file (sparse) |\n| Clustering | Ordering non-key field |\n| Secondary | Non-ordering field (dense) |\n\n**B+ tree:** records only in leaves, leaves linked, good for ranges. **Hash index:** good for equality, poor for ranges.\n\n## Example\nA book's index lets you jump to a page instead of reading every page.",
  "revisionNote": "- Only one clustering order per table\n- B+ tree search cost grows with log of the number of keys\n- Indexes speed reads and slow writes\n- Push selection down before joins",
  "probableTypes": [
   {

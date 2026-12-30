@@ -1,0 +1,242 @@
+[
+ {
+  "id": "qa4-time-and-distance-b1",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "72 km/h in m/s is",
+  "options": [
+   "25",
+   "20",
+   "18",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "72 x 5/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-b2",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 200 m train at 54 km/h crosses a 100 m platform in",
+  "options": [
+   "20 s",
+   "13.3 s",
+   "15 s",
+   "25 s"
+  ],
+  "answer": 0,
+  "explanation": "300 m at 15 m/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-b3",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat goes 12 km/h downstream and 8 km/h upstream. The stream speed is",
+  "options": [
+   "10 km/h",
+   "4 km/h",
+   "3 km/h",
+   "2 km/h"
+  ],
+  "answer": 3,
+  "explanation": "(12 - 8) / 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-t1",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two cars 300 km apart drive towards each other at 40 and 60 km/h. They meet after",
+  "options": [
+   "5 hours",
+   "2.5 hours",
+   "3 hours",
+   "15 hours"
+  ],
+  "answer": 2,
+  "explanation": "300 / 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-t2",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Walking at 3/4 of the usual speed, a man is 20 minutes late. The usual time is",
+  "options": [
+   "80 minutes",
+   "45 minutes",
+   "60 minutes",
+   "40 minutes"
+  ],
+  "answer": 2,
+  "explanation": "Time becomes 4/3, so one third of it is 20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-s1",
+  "topicId": "qa4-time-and-distance",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A man covers 15 km in 2.5 hours. His speed is",
+  "options": [
+   "5 km/h",
+   "6 km/h",
+   "7.5 km/h",
+   "37.5 km/h"
+  ],
+  "answer": 1,
+  "explanation": "15 / 2.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-b1",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A does a job in 10 days and B in 15. Together they take",
+  "options": [
+   "6 days",
+   "12.5 days",
+   "5 days",
+   "8 days"
+  ],
+  "answer": 0,
+  "explanation": "150 / 25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-b2",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pipe fills a tank in 4 hours and a leak empties it in 12. With both, it fills in",
+  "options": [
+   "3 hours",
+   "8 hours",
+   "16 hours",
+   "6 hours"
+  ],
+  "answer": 3,
+  "explanation": "1/4 - 1/12 = 1/6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-b3",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "12 men finish a work in 20 days. To finish it in 16 days, the men needed are",
+  "options": [
+   "10",
+   "16",
+   "18",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "240 / 16.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-t1",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A and B together take 12 days; A alone takes 20. B alone takes",
+  "options": [
+   "8 days",
+   "32 days",
+   "30 days",
+   "24 days"
+  ],
+  "answer": 2,
+  "explanation": "1/12 - 1/20 = 1/30.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-t2",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A takes 6 days and B 12. For a joint job paying 900, A gets",
+  "options": [
+   "300",
+   "600",
+   "450",
+   "500"
+  ],
+  "answer": 1,
+  "explanation": "Work ratio 2 : 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-s1",
+  "topicId": "qa4-time-and-work",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A can do a job in 15 days. A works 5 days, then B finishes the rest in 8. B alone would take",
+  "options": [
+   "12 days",
+   "10 days",
+   "18 days",
+   "13 days"
+  ],
+  "answer": 0,
+  "explanation": "B does 2/3 in 8 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "id": "qa9-histogram-and-frequency-polygon",
+ "explanation": "## Basics\nA **histogram** shows grouped continuous data as touching bars. A **frequency polygon** joins the midpoints of the bar tops.\n\n## Going deeper\nClass mark = (lower + upper)/2. Bar area is proportional to frequency; with unequal widths use frequency density = frequency ÷ width. An **ogive** plots cumulative frequency and gives the median.\n\n## Example\nClasses 10-20, 20-30 have class marks 15, 25.\n\n## Important for the exam\n- Histogram bars have no gaps; bar charts do\n- Modal class has the highest density",
+ "revisionNote": "- Density = f/width",
+ "probableTypes": [
+  {
+   "type": "Read a value",
+   "example": "Total frequency of classes.",
+   "why": "Data reading."
+  },
+  {
+   "type": "Concept",
+   "example": "Which graph gives the median?",
+   "why": "Recall."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ga2-weeds",
+ "explanation": "## Basics\nA **weed** is a plant growing where it is not wanted. It competes for light, water, nutrients and space.\n\n## Going deeper\nControl: cultural (rotation, mulch), mechanical (hoeing), biological, chemical (herbicides). Herbicides are selective or non-selective, pre- or post-emergence.\n\n| Weed | Note |\n|---|---|\n| Phalaris minor | Mimics wheat |\n| Cyperus rotundus | Nut grass, \"world's worst weed\" |\n| Parthenium hysterophorus | Congress grass, causes allergy |\n| Echinochloa | Mimics rice |\n| Striga, Orobanche | Parasitic weeds |\n\n## Example\n2,4-D kills broad-leaved weeds in wheat and spares the crop.\n\n## Important for the exam\n- Atrazine is used in maize\n- Mexican beetle (Zygogramma) controls Parthenium",
+ "revisionNote": "- Phalaris in wheat; Echinochloa in rice",
+ "probableTypes": [
+  {
+   "type": "Mimic weed",
+   "example": "Which resembles wheat?",
+   "why": "Very common."
+  },
+  {
+   "type": "Herbicide use",
+   "example": "Selective for which weeds?",
+   "why": "Recall."
+  }
+ ]
+}

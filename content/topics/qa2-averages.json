@@ -1,0 +1,17 @@
+{
+ "id": "qa2-averages",
+ "explanation": "## Basics\n**Average** = sum of values ÷ number of values.\n\n## Going deeper\nSum = average × count, which solves most questions. A **weighted average** of groups is Σ(n×avg)/Σn. For equal distances at speeds x and y, average speed is 2xy/(x+y). The average of consecutive numbers is the middle value.\n\n## Example\nMarks 60, 70 and 80 average 70.\n\n## Important for the exam\n- Adding k to every value adds k to the average\n- New member = old average + new count × change in average",
+ "revisionNote": "- Sum = mean × n\n- Average speed over equal distances: 2xy/(x+y)",
+ "probableTypes": [
+  {
+   "type": "Added member",
+   "example": "Average rises when one joins; find their value.",
+   "why": "Very common."
+  },
+  {
+   "type": "Average speed",
+   "example": "Go and return at different speeds.",
+   "why": "Trap with simple mean."
+  }
+ ]
+}

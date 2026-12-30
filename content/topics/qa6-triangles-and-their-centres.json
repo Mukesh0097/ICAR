@@ -1,0 +1,17 @@
+{
+ "id": "qa6-triangles-and-their-centres",
+ "explanation": "## Basics\nA **triangle** has three sides and angles summing to 180°.\n\n## Going deeper\n| Centre | Meeting point of | Fact |\n|---|---|---|\n| Centroid | Medians | Divides each 2 : 1 from the vertex |\n| Incentre | Angle bisectors | Inradius r = Area/s |\n| Circumcentre | Perpendicular bisectors | R = abc/(4 × Area) |\n| Orthocentre | Altitudes | At the right angle in a right triangle |\n\n## Example\nIn a 3-4-5 triangle, r = 6/6 = 1 and R = 2.5.\n\n## Important for the exam\n- Equilateral: all four centres coincide\n- ∠BIC = 90° + A/2",
+ "revisionNote": "- Centroid 2:1\n- Right triangle: circumcentre at midpoint of hypotenuse",
+ "probableTypes": [
+  {
+   "type": "Which centre",
+   "example": "Point where medians meet.",
+   "why": "Recall."
+  },
+  {
+   "type": "Angle at centre",
+   "example": "Find ∠BIC.",
+   "why": "Formula."
+  }
+ ]
+}

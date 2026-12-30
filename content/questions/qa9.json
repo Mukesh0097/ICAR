@@ -1,0 +1,242 @@
+[
+ {
+  "id": "qa9-histogram-and-frequency-polygon-b1",
+  "topicId": "qa9-histogram-and-frequency-polygon",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The class mark of the interval 30-50 is",
+  "options": [
+   "20",
+   "40",
+   "30",
+   "80"
+  ],
+  "answer": 1,
+  "explanation": "(30 + 50) / 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-histogram-and-frequency-polygon-b2",
+  "topicId": "qa9-histogram-and-frequency-polygon",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a histogram with equal class widths, bar height represents",
+  "options": [
+   "frequency",
+   "class width",
+   "cumulative total",
+   "class mark"
+  ],
+  "answer": 0,
+  "explanation": "Area and height are proportional.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-histogram-and-frequency-polygon-b3",
+  "topicId": "qa9-histogram-and-frequency-polygon",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Frequencies of 0-10, 10-20, 20-30 are 5, 12, 8. The percentage of observations below 20 is",
+  "options": [
+   "68%",
+   "48%",
+   "32%",
+   "17%"
+  ],
+  "answer": 0,
+  "explanation": "17 of 25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-histogram-and-frequency-polygon-t1",
+  "topicId": "qa9-histogram-and-frequency-polygon",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A frequency polygon joins the",
+  "options": [
+   "lower class limits on the axis",
+   "cumulative frequencies",
+   "upper left corners",
+   "midpoints of the tops of histogram bars"
+  ],
+  "answer": 3,
+  "explanation": "Each point is (class mark, frequency).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-histogram-and-frequency-polygon-t2",
+  "topicId": "qa9-histogram-and-frequency-polygon",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The median can be read graphically from",
+  "options": [
+   "a pie chart",
+   "a pictogram",
+   "an ogive",
+   "a simple bar chart"
+  ],
+  "answer": 2,
+  "explanation": "It shows cumulative frequency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-histogram-and-frequency-polygon-s1",
+  "topicId": "qa9-histogram-and-frequency-polygon",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A class of width 20 has frequency 30 and a class of width 10 has 20. Which has the greater density?",
+  "options": [
+   "the class of width 20",
+   "the class of width 10",
+   "both are equal",
+   "it cannot be found"
+  ],
+  "answer": 1,
+  "explanation": "2.0 against 1.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-bar-diagram-and-pie-chart-b1",
+  "topicId": "qa9-bar-diagram-and-pie-chart",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a pie chart, a 20% share has a central angle of",
+  "options": [
+   "20 degrees",
+   "72 degrees",
+   "36 degrees",
+   "90 degrees"
+  ],
+  "answer": 1,
+  "explanation": "20 x 3.6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-bar-diagram-and-pie-chart-b2",
+  "topicId": "qa9-bar-diagram-and-pie-chart",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Total expenditure is 3600 and food has a 100 degree sector. Food costs",
+  "options": [
+   "1000",
+   "360",
+   "900",
+   "1200"
+  ],
+  "answer": 0,
+  "explanation": "3600 x 100/360.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-bar-diagram-and-pie-chart-b3",
+  "topicId": "qa9-bar-diagram-and-pie-chart",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Production bars show 40 tonnes in 2024 and 52 tonnes in 2025. The increase is",
+  "options": [
+   "12%",
+   "23%",
+   "25%",
+   "30%"
+  ],
+  "answer": 3,
+  "explanation": "12 / 40.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-bar-diagram-and-pie-chart-t1",
+  "topicId": "qa9-bar-diagram-and-pie-chart",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A sector of 54 degrees represents what percent of the total?",
+  "options": [
+   "54%",
+   "18%",
+   "15%",
+   "12%"
+  ],
+  "answer": 2,
+  "explanation": "54 / 3.6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-bar-diagram-and-pie-chart-t2",
+  "topicId": "qa9-bar-diagram-and-pie-chart",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sales over four years are 20, 30, 25 and 45. The average is",
+  "options": [
+   "25",
+   "35",
+   "30",
+   "120"
+  ],
+  "answer": 2,
+  "explanation": "120 / 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa9-bar-diagram-and-pie-chart-s1",
+  "topicId": "qa9-bar-diagram-and-pie-chart",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which chart best shows parts of a whole?",
+  "options": [
+   "frequency polygon",
+   "pie chart",
+   "scatter plot",
+   "ogive"
+  ],
+  "answer": 1,
+  "explanation": "Sectors add to the total.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

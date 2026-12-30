@@ -1,0 +1,122 @@
+[
+ {
+  "id": "gk1-environment-and-its-application-to-society-b1",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Montreal Protocol deals with",
+  "options": [
+   "wetlands",
+   "hazardous waste only",
+   "ozone depleting substances",
+   "endangered species trade"
+  ],
+  "answer": 2,
+  "explanation": "It phases out CFCs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-b2",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "World Environment Day is observed on",
+  "options": [
+   "22 April",
+   "5 June",
+   "16 September",
+   "22 March"
+  ],
+  "answer": 1,
+  "explanation": "22 April is Earth Day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-b3",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Ramsar Convention concerns",
+  "options": [
+   "wetlands",
+   "deserts",
+   "glaciers",
+   "forests only"
+  ],
+  "answer": 0,
+  "explanation": "Signed in 1971.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-t1",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Roughly what share of energy passes to the next trophic level?",
+  "options": [
+   "50%",
+   "90%",
+   "1%",
+   "10%"
+  ],
+  "answer": 3,
+  "explanation": "Lindeman's ten percent law.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-t2",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Environment (Protection) Act was passed in",
+  "options": [
+   "1972",
+   "1974",
+   "1981",
+   "1986"
+  ],
+  "answer": 3,
+  "explanation": "After the Bhopal disaster.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk1-environment-and-its-application-to-society-s1",
+  "topicId": "gk1-environment-and-its-application-to-society",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which gas protects life by absorbing ultraviolet radiation in the stratosphere?",
+  "options": [
+   "Methane",
+   "Nitrogen",
+   "Ozone",
+   "Carbon monoxide"
+  ],
+  "answer": 2,
+  "explanation": "The ozone layer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

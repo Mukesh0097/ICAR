@@ -1,0 +1,122 @@
+[
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-b1",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Food cooks faster in a pressure cooker because",
+  "options": [
+   "water boils at a lower temperature",
+   "the boiling point of water rises",
+   "steam has no heat",
+   "the pot is heavier"
+  ],
+  "answer": 1,
+  "explanation": "Higher pressure means hotter water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-b2",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Scurvy is caused by lack of vitamin",
+  "options": [
+   "C",
+   "A",
+   "D",
+   "K"
+  ],
+  "answer": 0,
+  "explanation": "Citrus fruits supply it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-b3",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The sky appears blue mainly due to",
+  "options": [
+   "reflection from oceans",
+   "blue gas in air",
+   "refraction in raindrops",
+   "scattering of light"
+  ],
+  "answer": 3,
+  "explanation": "Short wavelengths scatter most.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-t1",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Water stays cool in an earthen pot because of",
+  "options": [
+   "condensation",
+   "radiation from the sun",
+   "evaporation",
+   "sublimation"
+  ],
+  "answer": 2,
+  "explanation": "Water seeping out takes latent heat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-t2",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Sound cannot travel through",
+  "options": [
+   "steel",
+   "water",
+   "vacuum",
+   "air"
+  ],
+  "answer": 2,
+  "explanation": "It needs a medium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk3-everyday-observations-with-a-scientific-basis-s1",
+  "topicId": "gk3-everyday-observations-with-a-scientific-basis",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Rusting of iron is an example of",
+  "options": [
+   "sublimation",
+   "oxidation",
+   "distillation",
+   "neutralisation"
+  ],
+  "answer": 1,
+  "explanation": "Iron combines with oxygen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

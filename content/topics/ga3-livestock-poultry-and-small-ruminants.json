@@ -1,0 +1,17 @@
+{
+ "id": "ga3-livestock-poultry-and-small-ruminants",
+ "explanation": "## Basics\n**Livestock** are farm animals; **poultry** are domestic birds; **small ruminants** are sheep and goats.\n\n## Going deeper\n| Animal | Indian breeds |\n|---|---|\n| Milch cattle | Sahiwal, Gir, Red Sindhi |\n| Dual purpose | Tharparkar, Hariana |\n| Draught | Nagori, Amritmahal |\n| Buffalo | Murrah, Jaffarabadi, Mehsana |\n| Goat | Jamunapari, Beetal, Black Bengal |\n| Sheep | Marwari, Nellore |\n\nIndia is the largest milk producer. **Operation Flood** (1970) drove the White Revolution. Eggs hatch in 21 days (hen).\n\n## Example\nA landless family can raise goats, the \"poor man's cow\".\n\n## Important for the exam\n- Gestation: cow about 280 days, buffalo about 310, goat about 150\n- Broiler for meat, layer for eggs",
+ "revisionNote": "- Murrah: top dairy buffalo\n- Hen incubation 21 days",
+ "probableTypes": [
+  {
+   "type": "Breed type",
+   "example": "Which is a milch breed?",
+   "why": "Very common."
+  },
+  {
+   "type": "Durations",
+   "example": "Incubation or gestation.",
+   "why": "Recall."
+  }
+ ]
+}

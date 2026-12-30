@@ -1,6 +1,6 @@
 {
  "id": "it08-users-groups-networking-and-security",
- "explanation": "## Linux accounts\n`/etc/passwd` lists accounts, `/etc/shadow` password hashes, `/etc/group` groups. UID 0 is root. `useradd`, `usermod -aG`, `passwd`, `chown`, `chmod`. `sudo` runs one command with elevated rights.\n\n## Windows\nLocal users or Active Directory objects; organisational units; **Group Policy** applies settings centrally. NTFS permissions control file access.\n\n## Security\nKey-based SSH, firewall (ufw, firewalld, Windows Defender Firewall), patching, least privilege.",
+ "explanation": "## Basics\nA **user** account identifies a person or service; a **group** collects accounts to share permissions.\n\n## Linux accounts\n`/etc/passwd` lists accounts, `/etc/shadow` password hashes, `/etc/group` groups. UID 0 is root. `useradd`, `usermod -aG`, `passwd`, `chown`, `chmod`. `sudo` runs one command with elevated rights.\n\n## Windows\nLocal users or Active Directory objects; organisational units; **Group Policy** applies settings centrally. NTFS permissions control file access.\n\n## Security\nKey-based SSH, firewall (ufw, firewalld, Windows Defender Firewall), patching, least privilege.\n\n## Example\nAdding a new officer to the `accounts` group gives access to the shared folder at once.",
  "revisionNote": "- Hashes live in /etc/shadow\n- usermod -aG appends a supplementary group\n- Explicit deny generally overrides allow in NTFS",
  "probableTypes": [
   {

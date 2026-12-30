@@ -1,0 +1,17 @@
+{
+ "id": "ga1-soil-testing-and-fertility",
+ "explanation": "## Basics\n**Soil fertility** is the soil's ability to supply nutrients. A **soil test** measures them so fertiliser matches the need.\n\n## Going deeper\nSeventeen essential elements. Primary: N, P, K. Secondary: Ca, Mg, S. Micro: Fe, Mn, Zn, Cu, B, Mo, Cl, Ni. C, H, O come from air and water.\n\npH 7 is neutral. **Acid soils** are limed; **sodic (alkali) soils** get gypsum; **saline soils** are leached. Organic carbon indicates nitrogen status. The **Soil Health Card** scheme began in 2015.\n\n| Deficiency | Symptom or disease |\n|---|---|\n| Zinc | Khaira in rice |\n| Boron | Heart rot of sugar beet |\n| Molybdenum | Whiptail of cauliflower |\n| Nitrogen | Yellowing of older leaves |\n\n## Example\nUrea has 46% N, so 100 kg supplies 46 kg of nitrogen.\n\n## Important for the exam\n- DAP 18:46:0; muriate of potash 60% K2O",
+ "revisionNote": "- Lime for acid, gypsum for sodic\n- Khaira: zinc",
+ "probableTypes": [
+  {
+   "type": "Deficiency disease",
+   "example": "Khaira is due to which element?",
+   "why": "Very common."
+  },
+  {
+   "type": "Fertiliser content",
+   "example": "N in urea.",
+   "why": "Recall."
+  }
+ ]
+}

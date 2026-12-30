@@ -1,6 +1,6 @@
 {
  "id": "it06-net-jsp-and-php",
- "explanation": "## Server-side technologies\n| Technology | Language | Runs on |\n|---|---|---|\n| ASP.NET Core | C# | .NET runtime (CLR) |\n| JSP | Java | Servlet container such as Tomcat |\n| PHP | PHP | PHP interpreter with a web server |\n\n.NET compiles to **IL**, which the CLR compiles just in time. A JSP page is translated into a **servlet**. JSP tags: `<% %>` scriptlet, `<%= %>` expression, `<%! %>` declaration.\n\nPHP variables start with `$`; `.` concatenates; `$_GET`, `$_POST`, `$_SESSION` are superglobals. Use prepared statements against SQL injection.",
+ "explanation": "## Basics\n**Server-side scripting** runs code on the server and sends the result to the browser.\n\n## Server-side technologies\n| Technology | Language | Runs on |\n|---|---|---|\n| ASP.NET Core | C# | .NET runtime (CLR) |\n| JSP | Java | Servlet container such as Tomcat |\n| PHP | PHP | PHP interpreter with a web server |\n\n.NET compiles to **IL**, which the CLR compiles just in time. A JSP page is translated into a **servlet**. JSP tags: `<% %>` scriptlet, `<%= %>` expression, `<%! %>` declaration.\n\nPHP variables start with `$`; `.` concatenates; `$_GET`, `$_POST`, `$_SESSION` are superglobals. Use prepared statements against SQL injection.\n\n## Example\n`<?php echo \"Hello, \" . $name; ?>` builds a greeting on the server.",
  "revisionNote": "- JSP → servlet → bytecode\n- CLR provides garbage collection and type safety\n- Sessions are stored server side; cookies client side",
  "probableTypes": [
   {

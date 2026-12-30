@@ -1,0 +1,17 @@
+{
+ "id": "qa7-prism-cone-and-cylinder",
+ "explanation": "## Basics\n**Mensuration** measures area and volume of shapes. A **prism** has a uniform cross-section.\n\n## Going deeper\n| Solid | Volume | Curved or lateral area |\n|---|---|---|\n| Prism | base area × h | base perimeter × h |\n| Cylinder | πr²h | 2πrh |\n| Cone | πr²h/3 | πrl, l = √(r²+h²) |\n\n## Example\nA water drum r = 7 dm, h = 10 dm holds 1540 litres.\n\n## Important for the exam\n- 1 m³ = 1000 litres\n- Melting and recasting keeps volume",
+ "revisionNote": "- Cone = ⅓ cylinder\n- Total cylinder area 2πr(r+h)",
+ "probableTypes": [
+  {
+   "type": "Volume",
+   "example": "Capacity of a tank.",
+   "why": "Direct."
+  },
+  {
+   "type": "Recasting",
+   "example": "Number of cones from a cylinder.",
+   "why": "Volume equality."
+  }
+ ]
+}

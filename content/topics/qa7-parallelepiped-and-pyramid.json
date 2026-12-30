@@ -1,0 +1,17 @@
+{
+ "id": "qa7-parallelepiped-and-pyramid",
+ "explanation": "## Basics\nA **cuboid** is a rectangular parallelepiped with faces that are rectangles; a **cube** has all edges equal. A **pyramid** joins a polygon base to an apex.\n\n## Going deeper\nCuboid: V = lbh, area 2(lb+bh+hl), diagonal √(l²+b²+h²). Cube: V = a³, area 6a², diagonal a√3. Pyramid: V = base area × h/3; lateral area = ½ × base perimeter × slant height.\n\n## Example\nA 2×1×1.5 m tank holds 3000 litres.\n\n## Important for the exam\n- Four walls area = 2h(l+b)",
+ "revisionNote": "- Cube diagonal a√3\n- Pyramid ⅓Bh",
+ "probableTypes": [
+  {
+   "type": "Diagonal",
+   "example": "Longest rod in a room.",
+   "why": "Common."
+  },
+  {
+   "type": "Walls",
+   "example": "Area to be painted.",
+   "why": "Practical."
+  }
+ ]
+}

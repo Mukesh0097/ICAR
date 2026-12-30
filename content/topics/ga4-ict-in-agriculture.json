@@ -1,0 +1,17 @@
+{
+ "id": "ga4-ict-in-agriculture",
+ "explanation": "## Basics\n**ICT in agriculture** uses phones, internet, satellites and software to inform and support farming.\n\n## Going deeper\n| Service | Purpose |\n|---|---|\n| e-NAM (2016) | Online national agriculture market |\n| Kisan Call Centre | 1800-180-1551 |\n| mKisan | SMS advisories |\n| Meghdoot | Weather advice app |\n| Kisan Sarathi | ICAR-linked advisory platform |\n\n**Precision farming** uses GPS, GIS, remote sensing, sensors, drones and variable-rate application. The Digital Agriculture Mission was approved in 2024 with AgriStack.\n\n## Example\nA soil moisture sensor tells the pump when to stop.\n\n## Important for the exam\n- GIS maps and analyses; GPS locates\n- NDVI from satellite images shows crop health",
+ "revisionNote": "- e-NAM 2016; managed by SFAC",
+ "probableTypes": [
+  {
+   "type": "Platform purpose",
+   "example": "What is e-NAM?",
+   "why": "Very common."
+  },
+  {
+   "type": "Technology terms",
+   "example": "What does NDVI show?",
+   "why": "Recall."
+  }
+ ]
+}

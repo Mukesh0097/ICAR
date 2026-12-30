@@ -1,0 +1,17 @@
+{
+ "id": "ge3-sentence-arrangement-and-completion",
+ "explanation": "## Basics\nPut jumbled sentences in order, or fill a blank so the sentence makes sense.\n\n## Going deeper\nFor **para jumbles**: find the opener (names the subject, no pronoun), link pronouns to nouns, follow connectors (however, therefore) and time order. For **blanks**: decide the direction first (contrast or support), then grammar.\n\n## Example\n(P) He planted a seed. (Q) Days later it sprouted. (R) He watered it daily. Order: P R Q.\n\n## Important for the exam\n- \"Although\" and \"but\" mark contrast; do not use both together",
+ "revisionNote": "- Opener first; pronouns follow their nouns",
+ "probableTypes": [
+  {
+   "type": "Para jumble",
+   "example": "Arrange P Q R S.",
+   "why": "Standard."
+  },
+  {
+   "type": "Cloze",
+   "example": "Choose the word that fits.",
+   "why": "Standard."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "id": "it07-platforms-and-app-life-cycle",
- "explanation": "## Platforms\n| | Android | iOS |\n|---|---|---|\n| Kernel | Linux | XNU (Darwin) |\n| Languages | Kotlin, Java | Swift, Objective-C |\n| IDE | Android Studio | Xcode |\n| Package | APK, AAB | IPA |\n\n## Android\nComponents: **Activity**, **Service**, **BroadcastReceiver**, **ContentProvider**, declared in `AndroidManifest.xml`.\n\nActivity callbacks: onCreate, onStart, onResume, (running), onPause, onStop, onDestroy; onRestart when returning from stopped.\n\niOS states: not running, inactive, active, background, suspended.",
+ "explanation": "## Basics\nA **mobile platform** is the operating system and tools an app runs on. The **life cycle** is the states an app moves through.\n\n## Platforms\n| | Android | iOS |\n|---|---|---|\n| Kernel | Linux | XNU (Darwin) |\n| Languages | Kotlin, Java | Swift, Objective-C |\n| IDE | Android Studio | Xcode |\n| Package | APK, AAB | IPA |\n\n## Android\nComponents: **Activity**, **Service**, **BroadcastReceiver**, **ContentProvider**, declared in `AndroidManifest.xml`.\n\nActivity callbacks: onCreate, onStart, onResume, (running), onPause, onStop, onDestroy; onRestart when returning from stopped.\n\niOS states: not running, inactive, active, background, suspended.\n\n## Example\nWhen a call arrives, the open activity is paused and later resumed.",
  "revisionNote": "- onPause is called when focus is lost\n- Intent: message asking a component to act\n- Play Store uploads use AAB for new apps",
  "probableTypes": [
   {

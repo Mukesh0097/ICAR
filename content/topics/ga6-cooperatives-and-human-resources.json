@@ -1,0 +1,17 @@
+{
+ "id": "ga6-cooperatives-and-human-resources",
+ "explanation": "## Basics\nA **cooperative** is owned and run by its members for mutual benefit. **Human resource management** is managing people at work.\n\n## Going deeper\nIndia's first Cooperative Credit Societies Act: **1904**. The **97th Amendment (2011)** dealt with cooperatives. A separate **Ministry of Cooperation** was formed in 2021. Short-term credit is three tier: PACS (village), DCCB (district), StCB (state). Examples: AMUL, IFFCO, KRIBHCO, NAFED. UN International Years of Cooperatives: 2012 and 2025.\n\nHR functions: recruitment, selection, training, appraisal, compensation.\n\n## Example\nAMUL's village societies collect milk and share the profit with members.\n\n## Important for the exam\n- Principle: one member, one vote",
+ "revisionNote": "- 1904 Act; Ministry 2021; PACS-DCCB-StCB",
+ "probableTypes": [
+  {
+   "type": "Structure",
+   "example": "Village level credit society.",
+   "why": "Very common."
+  },
+  {
+   "type": "Year",
+   "example": "Ministry of Cooperation formed.",
+   "why": "Recall."
+  }
+ ]
+}

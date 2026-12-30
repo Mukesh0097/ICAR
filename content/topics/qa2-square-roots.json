@@ -1,0 +1,17 @@
+{
+ "id": "qa2-square-roots",
+ "explanation": "## Basics\nThe **square root** of n is the number which multiplied by itself gives n. √49 = 7.\n\n## Going deeper\nFind it by prime factorisation (pair the factors) or long division. √(ab) = √a √b. A perfect square never ends in 2, 3, 7 or 8.\n\n## Example\nA square field of 625 m² has side √625 = 25 m.\n\n## Important for the exam\n- √2 ≈ 1.414, √3 ≈ 1.732, √5 ≈ 2.236\n- Digits ending in 5: (n5)² = n(n+1) followed by 25",
+ "revisionNote": "- Pair prime factors\n- √(a/b) = √a/√b",
+ "probableTypes": [
+  {
+   "type": "Least multiplier",
+   "example": "Smallest number to make a perfect square.",
+   "why": "Factorisation item."
+  },
+  {
+   "type": "Nested root",
+   "example": "Evaluate √(a + √b).",
+   "why": "Work from inside."
+  }
+ ]
+}

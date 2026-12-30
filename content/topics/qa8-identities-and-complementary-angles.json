@@ -1,0 +1,17 @@
+{
+ "id": "qa8-identities-and-complementary-angles",
+ "explanation": "## Basics\nA trigonometric **identity** holds for all valid angles. **Complementary** angles add to 90°.\n\n## Going deeper\n- sin²θ + cos²θ = 1\n- 1 + tan²θ = sec²θ\n- 1 + cot²θ = cosec²θ\n- sin(90−θ) = cos θ, tan(90−θ) = cot θ\n\n## Example\nsin 20°/cos 70° = 1.\n\n## Important for the exam\n- If secθ + tanθ = x then secθ − tanθ = 1/x\n- tan1°·tan2°...tan89° = 1",
+ "revisionNote": "- Pair complementary angles",
+ "probableTypes": [
+  {
+   "type": "Simplify",
+   "example": "Use complements.",
+   "why": "Very common."
+  },
+  {
+   "type": "sec and tan",
+   "example": "Use the reciprocal relation.",
+   "why": "Shortcut."
+  }
+ ]
+}

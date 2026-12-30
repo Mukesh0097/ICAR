@@ -1,6 +1,6 @@
 {
  "id": "it10-generative-ai-llms-and-agents",
- "explanation": "## Generative AI\nCreates new text, images, audio or code. A **large language model** predicts the next token; a **token** is a piece of text.\n\n| Term | Meaning |\n|---|---|\n| Prompt | Input instruction |\n| Context window | Tokens the model can consider at once |\n| Temperature | Randomness of output |\n| Hallucination | Fluent but false output |\n| RAG | Retrieve documents and give them to the model |\n| Fine-tuning | Further training on specific data |\n\nAn **agent** uses a model to plan, call tools, observe results and continue toward a goal.",
+ "explanation": "## Basics\n**Generative AI** produces new content from patterns it has learned.\n\n## Generative AI\nCreates new text, images, audio or code. A **large language model** predicts the next token; a **token** is a piece of text.\n\n| Term | Meaning |\n|---|---|\n| Prompt | Input instruction |\n| Context window | Tokens the model can consider at once |\n| Temperature | Randomness of output |\n| Hallucination | Fluent but false output |\n| RAG | Retrieve documents and give them to the model |\n| Fine-tuning | Further training on specific data |\n\nAn **agent** uses a model to plan, call tools, observe results and continue toward a goal.\n\n## Example\nAsked to summarise a circular, an LLM writes the summary one token at a time.",
  "revisionNote": "- Lower temperature, more predictable output\n- RAG grounds answers without retraining\n- Prompt injection: untrusted text steering the model",
  "probableTypes": [
   {

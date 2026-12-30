@@ -1,0 +1,17 @@
+{
+ "id": "ga3-animal-breeding-cloning-and-health",
+ "explanation": "## Basics\n**Animal breeding** selects parents to improve the next generation. **Cloning** makes a genetically identical copy.\n\n## Going deeper\nMethods: inbreeding, outbreeding, crossbreeding. **Artificial insemination** spreads good sires widely; semen is stored in liquid nitrogen at −196 °C. NDRI Karnal produced the first cloned buffalo calf in 2009.\n\n| Disease | Type |\n|---|---|\n| Foot and mouth | Viral |\n| Haemorrhagic septicaemia | Bacterial |\n| Black quarter | Bacterial |\n| Mastitis | Udder inflammation |\n| Ranikhet (Newcastle) | Viral, poultry |\n| Lumpy skin | Viral, cattle |\n\n## Example\nVaccinating calves against FMD protects the whole herd.\n\n## Important for the exam\n- Dolly the sheep (1996): first mammal cloned from an adult cell\n- Zoonoses: rabies, brucellosis, anthrax",
+ "revisionNote": "- Liquid nitrogen −196 °C\n- FMD viral, HS bacterial",
+ "probableTypes": [
+  {
+   "type": "Disease type",
+   "example": "Which is viral?",
+   "why": "Very common."
+  },
+  {
+   "type": "Firsts",
+   "example": "First cloned mammal.",
+   "why": "Recall."
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-b1",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The bacterium that fixes nitrogen in legume root nodules is",
+  "options": [
+   "Azotobacter",
+   "Lactobacillus",
+   "Rhizobium",
+   "Xanthomonas"
+  ],
+  "answer": 2,
+  "explanation": "Azotobacter is free living.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-b2",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The most critical stage for irrigating wheat is",
+  "options": [
+   "maturity",
+   "crown root initiation",
+   "germination of weeds",
+   "harvest"
+  ],
+  "answer": 1,
+  "explanation": "About three weeks after sowing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-b3",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which crop is called the king of fodders?",
+  "options": [
+   "Berseem",
+   "Napier",
+   "Sorghum",
+   "Oat"
+  ],
+  "answer": 0,
+  "explanation": "It is a nutritious rabi legume.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-t1",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The International Year of Millets was",
+  "options": [
+   "2016",
+   "2020",
+   "2025",
+   "2023"
+  ],
+  "answer": 3,
+  "explanation": "India proposed it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-t2",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The largest pulse crop of India is",
+  "options": [
+   "pigeon pea",
+   "lentil",
+   "black gram",
+   "chickpea"
+  ],
+  "answer": 3,
+  "explanation": "Gram leads in area and output.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-cereals-pulses-oilseeds-and-forage-s1",
+  "topicId": "ga2-cereals-pulses-oilseeds-and-forage",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an oilseed crop?",
+  "options": [
+   "Lentil",
+   "Barley",
+   "Sesame",
+   "Jute"
+  ],
+  "answer": 2,
+  "explanation": "Lentil is a pulse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-b1",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The science of growing fruit is",
+  "options": [
+   "olericulture",
+   "pomology",
+   "floriculture",
+   "sericulture"
+  ],
+  "answer": 1,
+  "explanation": "Olericulture covers vegetables.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-b2",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mango hybrid Amrapali is a cross of",
+  "options": [
+   "Dashehari and Neelum",
+   "Neelum and Alphonso",
+   "Langra and Kesar",
+   "Dashehari and Chausa"
+  ],
+  "answer": 0,
+  "explanation": "It is dwarf and regular bearing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-b3",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Banana is usually multiplied by",
+  "options": [
+   "suckers",
+   "seeds",
+   "leaf cuttings",
+   "bulbs"
+  ],
+  "answer": 0,
+  "explanation": "Commercial bananas are seedless.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-t1",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which fruit is often called the apple of the tropics?",
+  "options": [
+   "Papaya",
+   "Litchi",
+   "Sapota",
+   "Guava"
+  ],
+  "answer": 3,
+  "explanation": "It is rich in vitamin C.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-t2",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Joining a single bud onto a rootstock is",
+  "options": [
+   "layering",
+   "pruning",
+   "budding",
+   "thinning"
+  ],
+  "answer": 2,
+  "explanation": "Grafting uses a shoot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-horticultural-crops-s1",
+  "topicId": "ga2-horticultural-crops",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Growing vegetables is called",
+  "options": [
+   "pomology",
+   "olericulture",
+   "apiculture",
+   "viticulture"
+  ],
+  "answer": 1,
+  "explanation": "Viticulture is grapes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-b1",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The tag colour of certified seed is",
+  "options": [
+   "white",
+   "blue",
+   "golden yellow",
+   "opal green"
+  ],
+  "answer": 1,
+  "explanation": "Foundation seed has a white tag.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-b2",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ability of a single cell to grow into a whole plant is",
+  "options": [
+   "totipotency",
+   "heterosis",
+   "dormancy",
+   "apomixis"
+  ],
+  "answer": 0,
+  "explanation": "It underlies tissue culture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-b3",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Virus-free planting material is commonly obtained by",
+  "options": [
+   "mass selection",
+   "grafting",
+   "polyploidy",
+   "meristem culture"
+  ],
+  "answer": 3,
+  "explanation": "Growing tips are usually free of virus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-t1",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Superiority of a hybrid over its parents is",
+  "options": [
+   "inbreeding depression",
+   "mutation",
+   "heterosis",
+   "linkage"
+  ],
+  "answer": 2,
+  "explanation": "Also called hybrid vigour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-t2",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The father of the Green Revolution in India is",
+  "options": [
+   "Verghese Kurien",
+   "B. P. Pal",
+   "M. S. Swaminathan",
+   "Hiralal Chaudhuri"
+  ],
+  "answer": 2,
+  "explanation": "Kurien led the White Revolution.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-plant-breeding-seed-production-and-tissue-culture-s1",
+  "topicId": "ga2-plant-breeding-seed-production-and-tissue-culture",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Foundation seed is produced from",
+  "options": [
+   "certified seed",
+   "breeder seed",
+   "grain",
+   "truthfully labelled seed"
+  ],
+  "answer": 1,
+  "explanation": "It is the next step in the chain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-b1",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Late blight of potato is caused by",
+  "options": [
+   "Phytophthora infestans",
+   "Puccinia",
+   "Ustilago",
+   "Xanthomonas"
+  ],
+  "answer": 0,
+  "explanation": "It caused the Irish famine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-b2",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Red rot is a serious disease of",
+  "options": [
+   "cotton",
+   "wheat",
+   "mustard",
+   "sugarcane"
+  ],
+  "answer": 3,
+  "explanation": "The split cane shows red tissue with white patches.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-b3",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Yellow vein mosaic of okra is transmitted by",
+  "options": [
+   "aphids of wheat",
+   "termites",
+   "honey bees",
+   "whitefly"
+  ],
+  "answer": 3,
+  "explanation": "The vector is Bemisia tabaci.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-t1",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Rust diseases of wheat are caused by",
+  "options": [
+   "bacteria",
+   "viruses",
+   "fungi",
+   "nematodes"
+  ],
+  "answer": 2,
+  "explanation": "The genus is Puccinia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-t2",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bacterial leaf blight of rice is caused by",
+  "options": [
+   "Pyricularia oryzae",
+   "Xanthomonas oryzae",
+   "Ustilago tritici",
+   "Alternaria"
+  ],
+  "answer": 1,
+  "explanation": "Pyricularia causes blast.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-major-crop-diseases-s1",
+  "topicId": "ga2-major-crop-diseases",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Loose smut of wheat is mainly carried",
+  "options": [
+   "inside the seed",
+   "by whitefly",
+   "in irrigation pipes",
+   "by birds only"
+  ],
+  "answer": 0,
+  "explanation": "So seed treatment with systemic fungicide works.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-b1",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which weed closely resembles wheat when young?",
+  "options": [
+   "Phalaris minor",
+   "Cyperus rotundus",
+   "Parthenium",
+   "Striga"
+  ],
+  "answer": 0,
+  "explanation": "It is also called gulli danda.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-b2",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "2,4-D mainly controls",
+  "options": [
+   "all grasses",
+   "fungi",
+   "nematodes",
+   "broad-leaved weeds"
+  ],
+  "answer": 3,
+  "explanation": "It is a selective auxin-type herbicide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-b3",
+  "topicId": "ga2-weeds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a parasitic weed?",
+  "options": [
+   "Echinochloa",
+   "Phalaris",
+   "Striga",
+   "Chenopodium"
+  ],
+  "answer": 2,
+  "explanation": "It attaches to host roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-t1",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Congress grass is the common name of",
+  "options": [
+   "Lantana",
+   "Parthenium",
+   "Cynodon",
+   "Cyperus"
+  ],
+  "answer": 1,
+  "explanation": "It causes skin and breathing allergy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-t2",
+  "topicId": "ga2-weeds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A herbicide applied before weeds appear is",
+  "options": [
+   "post-emergence",
+   "pre-emergence",
+   "a fumigant",
+   "a defoliant"
+  ],
+  "answer": 1,
+  "explanation": "The name refers to weed or crop emergence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga2-weeds-s1",
+  "topicId": "ga2-weeds",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Removing weeds with a hoe is",
+  "options": [
+   "mechanical control",
+   "biological control",
+   "chemical control",
+   "legal control"
+  ],
+  "answer": 0,
+  "explanation": "It uses physical force.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

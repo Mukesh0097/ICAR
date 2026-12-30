@@ -1,0 +1,17 @@
+{
+ "id": "ga2-cereals-pulses-oilseeds-and-forage",
+ "explanation": "## Basics\n**Cereals** are grain grasses; **pulses** are dry legume seeds rich in protein; **oilseeds** yield oil; **forage** feeds animals.\n\n## Going deeper\n| Crop | Note |\n|---|---|\n| Rice | Oryza sativa; staple of the east and south |\n| Wheat | Triticum aestivum; Green Revolution crop |\n| Chickpea | Largest Indian pulse |\n| Groundnut, mustard, soybean | Major oilseeds |\n| Berseem | Rabi fodder, \"king of fodders\" |\n\nPulses fix nitrogen through **Rhizobium** in root nodules. 2023 was the **International Year of Millets**.\n\n## Example\nGrowing moong after wheat adds nitrogen and an extra harvest.\n\n## Important for the exam\n- India is the largest producer and consumer of pulses\n- Crown root initiation is wheat's most critical irrigation stage",
+ "revisionNote": "- Rhizobium: symbiotic N fixation\n- Berseem: king of fodder",
+ "probableTypes": [
+  {
+   "type": "Critical stage",
+   "example": "Wheat irrigation stage.",
+   "why": "Very common."
+  },
+  {
+   "type": "Nicknames",
+   "example": "Which is king of fodders?",
+   "why": "Recall."
+  }
+ ]
+}

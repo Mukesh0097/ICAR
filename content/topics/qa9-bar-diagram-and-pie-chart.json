@@ -1,0 +1,17 @@
+{
+ "id": "qa9-bar-diagram-and-pie-chart",
+ "explanation": "## Basics\nA **bar diagram** compares categories by bar length. A **pie chart** shows parts of a whole as sectors.\n\n## Going deeper\nSector angle = value/total × 360°. 1% = 3.6°. Percentage change = (new − old)/old × 100.\n\n## Example\nA 25% share is a 90° sector.\n\n## Important for the exam\n- Read axis units before computing",
+ "revisionNote": "- 3.6° per 1%",
+ "probableTypes": [
+  {
+   "type": "Sector angle",
+   "example": "From a share.",
+   "why": "Very common."
+  },
+  {
+   "type": "Growth",
+   "example": "Percent change between bars.",
+   "why": "Data reading."
+  }
+ ]
+}

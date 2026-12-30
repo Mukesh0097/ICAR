@@ -1,0 +1,17 @@
+{
+ "id": "gk4-culture",
+ "explanation": "## Basics\n**Culture** covers arts, festivals, languages and ways of life.\n\n## Going deeper\n| Classical dance | State |\n|---|---|\n| Bharatanatyam | Tamil Nadu |\n| Kathakali, Mohiniyattam | Kerala |\n| Kuchipudi | Andhra Pradesh |\n| Odissi | Odisha |\n| Kathak | North India |\n| Manipuri | Manipur |\n| Sattriya | Assam |\n\nHarvest festivals: Pongal (Tamil Nadu), Bihu (Assam), Lohri and Baisakhi (Punjab), Onam (Kerala). The Eighth Schedule lists 22 languages. Neighbours: Losar (Tibetan new year), Vesak across Buddhist countries.\n\n## Example\nOnam's flower carpets welcome the legendary king Mahabali.\n\n## Important for the exam\n- Sangeet Natak Akademi recognises eight classical dances",
+ "revisionNote": "- 22 scheduled languages",
+ "probableTypes": [
+  {
+   "type": "Dance-state",
+   "example": "Sattriya belongs to?",
+   "why": "Very common."
+  },
+  {
+   "type": "Festival-state",
+   "example": "Bihu is from?",
+   "why": "Recall."
+  }
+ ]
+}

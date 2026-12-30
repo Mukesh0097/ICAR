@@ -1,0 +1,17 @@
+{
+ "id": "gk4-geography",
+ "explanation": "## Basics\nGeography studies the land, water, climate and people.\n\n## Going deeper\nIndia is the seventh largest country. The **Tropic of Cancer** crosses 8 states. Standard time uses 82.5° E (UTC+5:30). Longest river within India: Ganga. Highest peak held by India: Kangchenjunga. Largest state by area: Rajasthan.\n\n| Soil | Good for |\n|---|---|\n| Alluvial | Rice, wheat |\n| Black (regur) | Cotton |\n| Red | Millets, pulses |\n| Laterite | Tea, cashew |\n\nBoundaries: Radcliffe Line (Pakistan, Bangladesh), McMahon Line (China), Durand Line (Afghanistan-Pakistan). Longest land border: Bangladesh. Palk Strait separates India and Sri Lanka.\n\n## Example\nBlack soil holds water and cracks when dry, which suits rainfed cotton.\n\n## Important for the exam\n- Eight states on the Tropic: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram",
+ "revisionNote": "- 82.5° E; Rajasthan largest",
+ "probableTypes": [
+  {
+   "type": "Boundary lines",
+   "example": "Line between India and China.",
+   "why": "Very common."
+  },
+  {
+   "type": "Soil-crop",
+   "example": "Best soil for cotton.",
+   "why": "Recall."
+  }
+ ]
+}

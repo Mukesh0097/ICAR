@@ -1,0 +1,17 @@
+{
+ "id": "ga1-integrated-farming-systems-and-climate-change",
+ "explanation": "## Basics\nAn **integrated farming system** links crops, animals, fish and trees so that one's waste feeds another. **Climate change** is a long-term shift in temperature and weather.\n\n## Going deeper\nGreenhouse gases: CO2, methane (paddy fields, ruminants), nitrous oxide (fertilised soils). **Mitigation** cuts emissions; **adaptation** reduces harm. ICAR runs **NICRA** (2011) on climate resilient agriculture. Practices: alternate wetting and drying, zero tillage, stress-tolerant varieties, System of Rice Intensification.\n\nThe Paris Agreement (2015) aims to hold warming well below 2 °C and pursue 1.5 °C.\n\n## Example\nDuck droppings fertilise a fish pond; pond water irrigates vegetables.\n\n## Important for the exam\n- Kyoto Protocol 1997; Paris 2015\n- India's net zero target: 2070",
+ "revisionNote": "- Methane from rice and cattle; N2O from fertiliser\n- NICRA 2011",
+ "probableTypes": [
+  {
+   "type": "Gas source",
+   "example": "Main gas from paddy fields.",
+   "why": "Very common."
+  },
+  {
+   "type": "Agreements",
+   "example": "Year of Paris Agreement.",
+   "why": "Recall."
+  }
+ ]
+}

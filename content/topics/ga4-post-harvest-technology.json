@@ -1,0 +1,17 @@
+{
+ "id": "ga4-post-harvest-technology",
+ "explanation": "## Basics\n**Post-harvest technology** covers handling, storing and processing produce after harvest to cut losses and add value.\n\n## Going deeper\nSteps: cleaning, grading, drying, storage, processing, packaging. Cereals are stored near 12% moisture or lower. Methods: **blanching** (brief heat to stop enzymes), **pasteurisation**, freezing, drying, controlled atmosphere (low O2, high CO2), irradiation. Ripening: ethylene. Calcium carbide is banned for ripening.\n\nSchemes: PM Kisan SAMPADA, Agriculture Infrastructure Fund (2020).\n\n## Example\nTurning surplus tomatoes into puree saves a harvest that would rot.\n\n## Important for the exam\n- HTST pasteurisation: 72 °C for 15 seconds\n- CFTRI is at Mysuru (a CSIR lab); CIPHET at Ludhiana",
+ "revisionNote": "- Low moisture for grain; cold chain for perishables",
+ "probableTypes": [
+  {
+   "type": "Process terms",
+   "example": "What is blanching?",
+   "why": "Very common."
+  },
+  {
+   "type": "Temperatures",
+   "example": "HTST conditions.",
+   "why": "Recall."
+  }
+ ]
+}

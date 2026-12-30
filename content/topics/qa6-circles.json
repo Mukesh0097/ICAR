@@ -1,0 +1,17 @@
+{
+ "id": "qa6-circles",
+ "explanation": "## Basics\nA **circle** is all points at a fixed distance (radius) from the centre. A **chord** joins two points on it.\n\n## Going deeper\n- Perpendicular from the centre bisects a chord\n- Angle at the centre = 2 × angle at the circumference\n- Angle in a semicircle = 90°\n- Tangent ⟂ radius; two tangents from a point are equal\n- Cyclic quadrilateral: opposite angles sum to 180°\n- Intersecting chords: PA·PB = PC·PD\n\n## Example\nRadius 5, chord 8: distance from centre √(25−16) = 3.\n\n## Important for the exam\n- Circumference 2πr, area πr²",
+ "revisionNote": "- Centre angle = 2 × inscribed\n- Tangent² = external × whole secant",
+ "probableTypes": [
+  {
+   "type": "Chord distance",
+   "example": "Use Pythagoras.",
+   "why": "Common."
+  },
+  {
+   "type": "Angle theorems",
+   "example": "Find an angle.",
+   "why": "Very common."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ga1-agro-ecosystems-and-agro-meteorology",
+ "explanation": "## Basics\nAn **ecosystem** is living things interacting with their surroundings. An **agro-ecosystem** is one managed by people to produce food and fibre. **Agro-meteorology** studies how weather affects farming.\n\n## Going deeper\nAgro-ecosystems have low biodiversity, need outside inputs and export produce. The Planning Commission divided India into **15 agro-climatic zones**; ICAR-NBSS&LUP delineated **20 agro-ecological regions**.\n\nWeather elements: rainfall, temperature, humidity, wind, sunshine, evaporation. The south-west monsoon (June to September) brings most of India's rain.\n\n| Instrument | Measures |\n|---|---|\n| Rain gauge | Rainfall |\n| Anemometer | Wind speed |\n| Hygrometer, psychrometer | Humidity |\n| Lysimeter | Evapotranspiration |\n| Sunshine recorder | Bright sunshine hours |\n\n## Example\nWheat needs cool weather at grain filling; a March heat wave shrivels the grain.\n\n## Important for the exam\n- Kharif (monsoon), rabi (winter), zaid (summer)\n- India Meteorological Department was set up in 1875",
+ "revisionNote": "- 15 agro-climatic zones, 20 agro-ecological regions\n- Anemometer = wind; lysimeter = evapotranspiration",
+ "probableTypes": [
+  {
+   "type": "Instrument matching",
+   "example": "Which measures wind speed?",
+   "why": "Very common."
+  },
+  {
+   "type": "Zone counts",
+   "example": "Number of agro-climatic zones.",
+   "why": "Recall."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ga8-cgiar-and-international-research-centres",
+ "explanation": "## Basics\n**CGIAR** is a global partnership of agricultural research centres, founded in **1971**.\n\n## Going deeper\n| Centre | Focus | HQ |\n|---|---|---|\n| IRRI | Rice | Los Baños, Philippines |\n| CIMMYT | Maize and wheat | Mexico |\n| ICRISAT | Semi-arid tropics | Patancheru, Hyderabad |\n| ICARDA | Dry areas | Beirut, Lebanon |\n| IFPRI | Food policy | Washington DC |\n| ILRI | Livestock | Nairobi |\n| WorldFish | Fish | Penang, Malaysia |\n| CIP | Potato | Lima |\n\nRelated bodies: **FAO** (1945, Rome), **IFAD** (Rome), **WFP** (Rome). World Food Day is 16 October.\n\n## Example\nSemi-dwarf rice IR8 from IRRI raised Indian yields sharply.\n\n## Important for the exam\n- ICRISAT is the CGIAR centre headquartered in India\n- ICRISAT mandate crops: sorghum, pearl millet, chickpea, pigeon pea, groundnut",
+ "revisionNote": "- IRRI Philippines; CIMMYT Mexico; CIP Peru",
+ "probableTypes": [
+  {
+   "type": "HQ matching",
+   "example": "Where is CIMMYT?",
+   "why": "Very common."
+  },
+  {
+   "type": "Mandate",
+   "example": "ICRISAT crops.",
+   "why": "Recall."
+  }
+ ]
+}
