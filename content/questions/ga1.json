@@ -1,0 +1,482 @@
+[
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-b1",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Wind speed is measured by",
+  "options": [
+   "an anemometer",
+   "a barometer",
+   "a hygrometer",
+   "a lysimeter"
+  ],
+  "answer": 0,
+  "explanation": "A barometer measures pressure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-b2",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "How many agro-climatic zones did the Planning Commission identify?",
+  "options": [
+   "20",
+   "8",
+   "127",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Twenty is the number of agro-ecological regions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-b3",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A lysimeter is used to measure",
+  "options": [
+   "soil temperature",
+   "sunshine",
+   "evapotranspiration",
+   "wind direction"
+  ],
+  "answer": 2,
+  "explanation": "It tracks water entering and leaving a soil column.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-t1",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a rabi crop?",
+  "options": [
+   "Paddy",
+   "Wheat",
+   "Cotton",
+   "Pearl millet"
+  ],
+  "answer": 1,
+  "explanation": "It is sown in winter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-t2",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Compared with a natural ecosystem, an agro-ecosystem usually has",
+  "options": [
+   "no energy inputs",
+   "lower biodiversity",
+   "closed nutrient cycles",
+   "no human control"
+  ],
+  "answer": 1,
+  "explanation": "A few chosen species dominate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-s1",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Most of India's rainfall comes from the",
+  "options": [
+   "south-west monsoon",
+   "north-east monsoon",
+   "western disturbances",
+   "local thunderstorms"
+  ],
+  "answer": 0,
+  "explanation": "It runs from June to September.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-b1",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A system combining trees with pasture and livestock is",
+  "options": [
+   "agri-horticulture",
+   "aquaculture",
+   "sericulture",
+   "silvi-pasture"
+  ],
+  "answer": 3,
+  "explanation": "Silvi means trees.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-b2",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dry farming is practised where annual rainfall is below",
+  "options": [
+   "1150 mm",
+   "1500 mm",
+   "750 mm",
+   "2000 mm"
+  ],
+  "answer": 2,
+  "explanation": "This is the usual classification.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-b3",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Covering soil with crop residue to save moisture is",
+  "options": [
+   "puddling",
+   "harrowing",
+   "mulching",
+   "roguing"
+  ],
+  "answer": 2,
+  "explanation": "It reduces evaporation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-t1",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's National Agroforestry Policy was adopted in",
+  "options": [
+   "2007",
+   "2014",
+   "2000",
+   "2020"
+  ],
+  "answer": 1,
+  "explanation": "India was the first country with one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-t2",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICAR-CRIDA is located at",
+  "options": [
+   "Hyderabad",
+   "Jhansi",
+   "Karnal",
+   "Jodhpur"
+  ],
+  "answer": 0,
+  "explanation": "CAZRI is at Jodhpur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-s1",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ploughing along lines of equal elevation is",
+  "options": [
+   "strip burning",
+   "zero tillage",
+   "ratooning",
+   "contour farming"
+  ],
+  "answer": 3,
+  "explanation": "It slows runoff.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-b1",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The nitrogen content of urea is about",
+  "options": [
+   "18%",
+   "21%",
+   "60%",
+   "46%"
+  ],
+  "answer": 3,
+  "explanation": "Ammonium sulphate has about 21%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-b2",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Khaira disease of rice is caused by deficiency of",
+  "options": [
+   "boron",
+   "iron",
+   "zinc",
+   "potassium"
+  ],
+  "answer": 2,
+  "explanation": "It was identified in the Terai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-b3",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sodic soils are commonly reclaimed with",
+  "options": [
+   "lime",
+   "gypsum",
+   "urea",
+   "common salt"
+  ],
+  "answer": 1,
+  "explanation": "Calcium replaces exchangeable sodium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-t1",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Whiptail of cauliflower is due to deficiency of",
+  "options": [
+   "molybdenum",
+   "boron",
+   "manganese",
+   "copper"
+  ],
+  "answer": 0,
+  "explanation": "Leaf blades fail to develop.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-t2",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Soil Health Card scheme was launched in",
+  "options": [
+   "2015",
+   "2005",
+   "2010",
+   "2019"
+  ],
+  "answer": 0,
+  "explanation": "It gives nutrient status and advice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-s1",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a secondary plant nutrient?",
+  "options": [
+   "Nitrogen",
+   "Zinc",
+   "Potassium",
+   "Sulphur"
+  ],
+  "answer": 3,
+  "explanation": "Ca, Mg and S are secondary.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-b1",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The main greenhouse gas released from flooded rice fields is",
+  "options": [
+   "ozone",
+   "sulphur dioxide",
+   "methane",
+   "argon"
+  ],
+  "answer": 2,
+  "explanation": "It forms without oxygen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-b2",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICAR's project on climate resilient agriculture is",
+  "options": [
+   "NFSM",
+   "NICRA",
+   "RKVY",
+   "NHM"
+  ],
+  "answer": 1,
+  "explanation": "National Innovations in Climate Resilient Agriculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-b3",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Nitrous oxide emission from farms comes mainly from",
+  "options": [
+   "solar pumps",
+   "nitrogen fertilised soils",
+   "drip lines",
+   "seed drills"
+  ],
+  "answer": 1,
+  "explanation": "Microbes convert soil nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-t1",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India has announced a net zero emissions target year of",
+  "options": [
+   "2070",
+   "2050",
+   "2030",
+   "2100"
+  ],
+  "answer": 0,
+  "explanation": "Announced at COP26.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-t2",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Recycling one enterprise's waste as another's input is the principle of",
+  "options": [
+   "monocropping",
+   "shifting cultivation",
+   "plantation farming",
+   "integrated farming"
+  ],
+  "answer": 3,
+  "explanation": "It raises income and cuts waste.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-s1",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Actions that reduce greenhouse gas emissions are called",
+  "options": [
+   "adaptation",
+   "acclimatisation",
+   "mitigation",
+   "vernalisation"
+  ],
+  "answer": 2,
+  "explanation": "Adaptation deals with the effects.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "gk2-current-events-b1",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Government of India's official channel for press releases is",
+  "options": [
+   "UPSC",
+   "PIB",
+   "CAG",
+   "NSSO"
+  ],
+  "answer": 1,
+  "explanation": "Press Information Bureau.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-b2",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Economic Survey is presented by the",
+  "options": [
+   "Ministry of Finance",
+   "Election Commission",
+   "Reserve Bank of India",
+   "Supreme Court"
+  ],
+  "answer": 0,
+  "explanation": "It is tabled before the Union Budget.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-b3",
+  "topicId": "gk2-current-events",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "National Science Day in India is observed on",
+  "options": [
+   "28 February",
+   "11 May",
+   "15 October",
+   "14 November"
+  ],
+  "answer": 0,
+  "explanation": "It marks the Raman effect.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-t1",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "National Farmers' Day in India is observed on",
+  "options": [
+   "2 October",
+   "16 July",
+   "26 November",
+   "23 December"
+  ],
+  "answer": 3,
+  "explanation": "Birth anniversary of Chaudhary Charan Singh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-t2",
+  "topicId": "gk2-current-events",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Bharat Ratna is",
+  "options": [
+   "a gallantry award",
+   "a sports award",
+   "India's highest civilian award",
+   "a literary prize"
+  ],
+  "answer": 2,
+  "explanation": "Instituted in 1954.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk2-current-events-s1",
+  "topicId": "gk2-current-events",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Union Budget is presented in the",
+  "options": [
+   "Supreme Court",
+   "Parliament",
+   "Reserve Bank board",
+   "Finance Commission"
+  ],
+  "answer": 1,
+  "explanation": "In the Lok Sabha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

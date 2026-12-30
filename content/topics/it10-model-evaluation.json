@@ -1,6 +1,6 @@
 {
  "id": "it10-model-evaluation",
- "explanation": "## Confusion matrix\n| | Predicted positive | Predicted negative |\n|---|---|---|\n| Actual positive | TP | FN |\n| Actual negative | FP | TN |\n\nAccuracy = (TP+TN)/all. Precision = TP/(TP+FP). Recall = TP/(TP+FN). F1 = 2PR/(P+R). Regression uses MAE, MSE, RMSE, R².\n\n## Generalisation\n**Overfitting**: good on training, poor on new data. **Underfitting**: poor on both. Use train/validation/test splits and k-fold cross-validation.",
+ "explanation": "## Basics\n**Evaluation** measures how well a model works on data it has not seen.\n\n## Confusion matrix\n| | Predicted positive | Predicted negative |\n|---|---|---|\n| Actual positive | TP | FN |\n| Actual negative | FP | TN |\n\nAccuracy = (TP+TN)/all. Precision = TP/(TP+FP). Recall = TP/(TP+FN). F1 = 2PR/(P+R). Regression uses MAE, MSE, RMSE, R².\n\n## Generalisation\n**Overfitting**: good on training, poor on new data. **Underfitting**: poor on both. Use train/validation/test splits and k-fold cross-validation.\n\n## Example\nIf 95 of 100 plants are healthy, calling all of them healthy scores 95% accuracy and finds no disease.",
  "revisionNote": "- Accuracy misleads on imbalanced classes\n- Recall matters when misses are costly\n- Regularisation and more data reduce overfitting",
  "probableTypes": [
   {

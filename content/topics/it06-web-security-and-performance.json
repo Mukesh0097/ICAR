@@ -1,6 +1,6 @@
 {
  "id": "it06-web-security-and-performance",
- "explanation": "## Common attacks\n| Attack | What happens | Defence |\n|---|---|---|\n| SQL injection | Input changes a query | Prepared statements |\n| XSS | Attacker script runs in a victim's browser | Output encoding, CSP |\n| CSRF | A logged-in browser is tricked into a request | Anti-CSRF token, SameSite |\n\nCookie flags: `HttpOnly` (no script access), `Secure` (HTTPS only). OWASP Top 10 lists key risks.\n\n## Performance\nCaching, CDN, compression (gzip, Brotli), minification, lazy loading, fewer requests. Status codes: 200, 301, 404, 500.",
+ "explanation": "## Basics\n**Web security** protects sites and users; **performance** is how fast pages load and respond.\n\n## Common attacks\n| Attack | What happens | Defence |\n|---|---|---|\n| SQL injection | Input changes a query | Prepared statements |\n| XSS | Attacker script runs in a victim's browser | Output encoding, CSP |\n| CSRF | A logged-in browser is tricked into a request | Anti-CSRF token, SameSite |\n\nCookie flags: `HttpOnly` (no script access), `Secure` (HTTPS only). OWASP Top 10 lists key risks.\n\n## Performance\nCaching, CDN, compression (gzip, Brotli), minification, lazy loading, fewer requests. Status codes: 200, 301, 404, 500.\n\n## Example\nA comment box that displays raw input can run an attacker's script; encoding the output stops it.",
  "revisionNote": "- HTTPS = HTTP over TLS\n- HttpOnly limits cookie theft by XSS\n- 4xx client error, 5xx server error",
  "probableTypes": [
   {

@@ -1,0 +1,17 @@
+{
+ "id": "ga4-farm-machinery-agri-energy-and-ergonomics",
+ "explanation": "## Basics\n**Farm mechanisation** uses machines for field work. **Agri-energy** powers it. **Ergonomics** fits tools and work to the person.\n\n## Going deeper\n| Operation | Implement |\n|---|---|\n| Primary tillage | Mouldboard or disc plough |\n| Secondary tillage | Harrow, cultivator |\n| Sowing | Seed drill, planter |\n| Harvest and threshing | Combine |\n| Residue-sown wheat | Happy Seeder, Super Seeder |\n\n1 metric hp = 735.5 W. Renewable farm energy: solar pumps (**PM-KUSUM**, 2019), biogas (mostly methane). ICAR-CIAE is at Bhopal.\n\n## Example\nA long-handled weeder avoids squatting and back strain.\n\n## Important for the exam\n- Custom hiring centres give smallholders access to machines",
+ "revisionNote": "- Biogas: methane + CO2\n- CIAE Bhopal",
+ "probableTypes": [
+  {
+   "type": "Implement use",
+   "example": "Which does primary tillage?",
+   "why": "Very common."
+  },
+  {
+   "type": "Unit",
+   "example": "Watts in one horsepower.",
+   "why": "Recall."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ge1-error-spotting-and-sentence-correction",
+ "explanation": "## Basics\nThese questions test grammar: find the wrong part or choose the right form.\n\n## Going deeper\nCheck in this order:\n1. **Subject-verb agreement**: \"One of the boys *is* here.\"\n2. **Tense**: \"since\" and \"for\" take the perfect.\n3. **Articles**: *an* before a vowel sound (\"an hour\").\n4. **Prepositions**: \"married to\", \"good at\", \"die of\".\n5. **Uncountables**: information, furniture, advice take no plural.\n\n\"Neither A nor B\": the verb agrees with B.\n\n## Example\nWrong: \"He is working here since 2020.\" Right: \"He *has been* working here since 2020.\"\n\n## Important for the exam\n- \"No sooner ... than\"; \"hardly ... when\"\n- \"Each\" and \"every\" are singular",
+ "revisionNote": "- since = point of time; for = duration",
+ "probableTypes": [
+  {
+   "type": "Spot the error",
+   "example": "Which part is wrong?",
+   "why": "Standard format."
+  },
+  {
+   "type": "Fill the form",
+   "example": "Choose the correct verb.",
+   "why": "Standard."
+  }
+ ]
+}

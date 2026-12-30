@@ -1,0 +1,362 @@
+[
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-b1",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which implement is used for primary tillage?",
+  "options": [
+   "Seed drill",
+   "Mouldboard plough",
+   "Sprayer",
+   "Winnower"
+  ],
+  "answer": 1,
+  "explanation": "It breaks and inverts soil.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-b2",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The main combustible gas in biogas is",
+  "options": [
+   "methane",
+   "carbon dioxide",
+   "nitrogen",
+   "oxygen"
+  ],
+  "answer": 0,
+  "explanation": "Carbon dioxide does not burn.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-b3",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PM-KUSUM mainly promotes",
+  "options": [
+   "solar pumps and solar power on farms",
+   "crop insurance",
+   "soil testing",
+   "cold chains"
+  ],
+  "answer": 0,
+  "explanation": "It was launched in 2019.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-t1",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The science of designing work and tools to suit people is",
+  "options": [
+   "agronomics",
+   "economics",
+   "genomics",
+   "ergonomics"
+  ],
+  "answer": 3,
+  "explanation": "It reduces fatigue and injury.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-t2",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Happy Seeder sows wheat",
+  "options": [
+   "only after burning stubble",
+   "in flooded fields",
+   "into standing rice residue",
+   "from drones"
+  ],
+  "answer": 2,
+  "explanation": "It avoids stubble burning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-s1",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICAR's Central Institute of Agricultural Engineering is at",
+  "options": [
+   "Ludhiana",
+   "Bhopal",
+   "Pune",
+   "Coimbatore"
+  ],
+  "answer": 1,
+  "explanation": "CIPHET is at Ludhiana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-b1",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which gas is the natural fruit ripening hormone?",
+  "options": [
+   "Methane",
+   "Ethylene",
+   "Ammonia",
+   "Argon"
+  ],
+  "answer": 1,
+  "explanation": "It triggers ripening.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-b2",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HTST pasteurisation of milk uses about",
+  "options": [
+   "72 degrees C for 15 seconds",
+   "63 degrees C for 5 seconds",
+   "100 degrees C for 30 minutes",
+   "135 degrees C for 30 minutes"
+  ],
+  "answer": 0,
+  "explanation": "The batch method is 63 degrees for 30 minutes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-b3",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Brief heating of vegetables before freezing to stop enzyme action is",
+  "options": [
+   "curing",
+   "sulphuring",
+   "waxing",
+   "blanching"
+  ],
+  "answer": 3,
+  "explanation": "It protects colour and flavour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-t1",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "For safe storage, cereal grain moisture should be about",
+  "options": [
+   "25%",
+   "40%",
+   "12% or less",
+   "60%"
+  ],
+  "answer": 2,
+  "explanation": "Moisture invites mould and insects.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-t2",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A chemical banned for artificial fruit ripening is",
+  "options": [
+   "citric acid",
+   "common salt",
+   "calcium carbide",
+   "ascorbic acid"
+  ],
+  "answer": 2,
+  "explanation": "It releases acetylene with toxic impurities.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-s1",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICAR's institute for post-harvest engineering is at",
+  "options": [
+   "Mysuru",
+   "Ludhiana",
+   "Nagpur",
+   "Indore"
+  ],
+  "answer": 1,
+  "explanation": "It is ICAR-CIPHET.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-b1",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "e-NAM is",
+  "options": [
+   "an online trading platform for farm produce",
+   "a soil testing kit",
+   "a crop insurance scheme",
+   "a seed certification agency"
+  ],
+  "answer": 0,
+  "explanation": "It links mandis electronically.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-b2",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NDVI from satellite imagery mainly indicates",
+  "options": [
+   "soil depth",
+   "wind speed",
+   "market price",
+   "vegetation vigour"
+  ],
+  "answer": 3,
+  "explanation": "It compares near infrared and red reflectance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-b3",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "e-NAM was launched in",
+  "options": [
+   "2010",
+   "2020",
+   "2023",
+   "2016"
+  ],
+  "answer": 3,
+  "explanation": "April 2016.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-t1",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Applying inputs according to variation within a field is",
+  "options": [
+   "shifting cultivation",
+   "broadcasting",
+   "precision farming",
+   "monoculture"
+  ],
+  "answer": 2,
+  "explanation": "It uses location data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-t2",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Meghdoot is a mobile app for",
+  "options": [
+   "land registration",
+   "weather-based farm advisories",
+   "fertiliser sales",
+   "bank loans"
+  ],
+  "answer": 1,
+  "explanation": "From IMD and ICAR partners.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-s1",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "GPS is used in farming mainly to",
+  "options": [
+   "find positions",
+   "measure soil pH",
+   "store grain",
+   "breed cattle"
+  ],
+  "answer": 0,
+  "explanation": "It guides machines and sampling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

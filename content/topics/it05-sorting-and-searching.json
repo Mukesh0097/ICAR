@@ -1,6 +1,6 @@
 {
  "id": "it05-sorting-and-searching",
- "explanation": "## Sorting\n| Algorithm | Average | Worst | Stable | Extra space |\n|---|---|---|---|---|\n| Bubble | n² | n² | Yes | O(1) |\n| Selection | n² | n² | No | O(1) |\n| Insertion | n² | n² | Yes | O(1) |\n| Merge | n log n | n log n | Yes | O(n) |\n| Quick | n log n | n² | No | O(log n) average |\n| Heap | n log n | n log n | No | O(1) |\n\n## Searching\nLinear O(n). Binary O(log n) on sorted random-access data. Hashing O(1) average; collisions handled by chaining or open addressing.",
+ "explanation": "## Basics\n**Sorting** arranges items in order. **Searching** finds an item.\n\n## Sorting\n| Algorithm | Average | Worst | Stable | Extra space |\n|---|---|---|---|---|\n| Bubble | n² | n² | Yes | O(1) |\n| Selection | n² | n² | No | O(1) |\n| Insertion | n² | n² | Yes | O(1) |\n| Merge | n log n | n log n | Yes | O(n) |\n| Quick | n log n | n² | No | O(log n) average |\n| Heap | n log n | n log n | No | O(1) |\n\n## Searching\nLinear O(n). Binary O(log n) on sorted random-access data. Hashing O(1) average; collisions handled by chaining or open addressing.\n\n## Example\nLooking up a word in a dictionary by halving the pages is binary search.",
  "revisionNote": "- Nearly sorted data: insertion sort is near O(n)\n- Comparison sorts need Ω(n log n)\n- Counting and radix sort are not comparison sorts",
  "probableTypes": [
   {

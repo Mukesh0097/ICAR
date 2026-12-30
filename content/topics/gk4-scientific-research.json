@@ -1,0 +1,17 @@
+{
+ "id": "gk4-scientific-research",
+ "explanation": "## Basics\nScientific research is organised inquiry; India runs it through national bodies.\n\n## Going deeper\n| Body | Field |\n|---|---|\n| ISRO (1969) | Space |\n| DRDO (1958) | Defence |\n| CSIR (1942) | Industrial research |\n| ICMR | Medical |\n| ICAR | Agriculture |\n| BARC | Atomic |\n\nMilestones: Aryabhata satellite (1975), Mangalyaan reached Mars orbit (2014), **Chandrayaan-3** landed near the lunar south pole on 23 August 2023, Aditya-L1 studies the Sun. C.V. Raman won the Nobel Prize in physics in 1930.\n\n## Example\nSatellite images help estimate crop area before harvest.\n\n## Important for the exam\n- National Space Day: 23 August",
+ "revisionNote": "- ISRO 1969; Chandrayaan-3 2023",
+ "probableTypes": [
+  {
+   "type": "Organisation field",
+   "example": "Which body handles defence research?",
+   "why": "Common."
+  },
+  {
+   "type": "Missions",
+   "example": "Year of a landing.",
+   "why": "Recall."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "id": "it03-sql-and-pl-sql",
- "explanation": "## SQL groups\n| Group | Commands |\n|---|---|\n| DDL | CREATE, ALTER, DROP, TRUNCATE |\n| DML | INSERT, UPDATE, DELETE, SELECT |\n| DCL | GRANT, REVOKE |\n| TCL | COMMIT, ROLLBACK, SAVEPOINT |\n\nLogical order: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY. `WHERE` filters rows; `HAVING` filters groups. `NULL` needs `IS NULL`. `COUNT(*)` counts rows; `COUNT(col)` skips nulls.\n\n## PL/SQL\nBlock: `DECLARE`, `BEGIN`, `EXCEPTION`, `END`. Procedures, functions (return a value), triggers (fire on events), cursors (row-by-row).",
+ "explanation": "## Basics\n**SQL** is the standard language for relational databases. **PL/SQL** adds procedural code in Oracle.\n\n## SQL groups\n| Group | Commands |\n|---|---|\n| DDL | CREATE, ALTER, DROP, TRUNCATE |\n| DML | INSERT, UPDATE, DELETE, SELECT |\n| DCL | GRANT, REVOKE |\n| TCL | COMMIT, ROLLBACK, SAVEPOINT |\n\nLogical order: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY. `WHERE` filters rows; `HAVING` filters groups. `NULL` needs `IS NULL`. `COUNT(*)` counts rows; `COUNT(col)` skips nulls.\n\n## PL/SQL\nBlock: `DECLARE`, `BEGIN`, `EXCEPTION`, `END`. Procedures, functions (return a value), triggers (fire on events), cursors (row-by-row).\n\n## Example\n`SELECT dept, COUNT(*) FROM emp GROUP BY dept;` counts staff in each department.",
  "revisionNote": "- TRUNCATE is DDL; DELETE can have WHERE\n- UNION removes duplicates; UNION ALL keeps them\n- LIKE: % any string, _ one character\n- Only BEGIN and END are mandatory in a PL/SQL block",
  "probableTypes": [
   {

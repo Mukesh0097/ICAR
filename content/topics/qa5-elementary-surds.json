@@ -1,0 +1,17 @@
+{
+ "id": "qa5-elementary-surds",
+ "explanation": "## Basics\nA **surd** is an irrational root of a rational number, such as √2.\n\n## Going deeper\nLike surds add: 2√3 + 5√3 = 7√3. To **rationalise** 1/(√a − √b), multiply by the conjugate √a + √b. Compare surds of different order by raising to a common power.\n\n## Example\n√50 = 5√2.\n\n## Important for the exam\n- (√a+√b)(√a−√b) = a−b\n- a^(m/n) = n-th root of a^m",
+ "revisionNote": "- Simplify, then combine\n- Conjugate removes the root",
+ "probableTypes": [
+  {
+   "type": "Rationalise",
+   "example": "Simplify 1/(√5−2).",
+   "why": "Common."
+  },
+  {
+   "type": "Comparison",
+   "example": "Which surd is greatest?",
+   "why": "Common power."
+  }
+ ]
+}

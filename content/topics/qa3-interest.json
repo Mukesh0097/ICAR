@@ -1,0 +1,17 @@
+{
+ "id": "qa3-interest",
+ "explanation": "## Basics\n**Interest** is the charge for using money. **Simple interest** is on the principal only; **compound interest** is also on earlier interest.\n\n## Going deeper\nSI = PRT/100. CI amount = P(1 + R/100)^T. Half yearly: rate R/2 and 2T periods. For 2 years, CI − SI = P(R/100)².\n\n## Example\n₹1000 at 10% for 2 years: SI = ₹200; CI = ₹210.\n\n## Important for the exam\n- Money doubles at SI when R×T = 100\n- Rule of 72 estimates doubling at CI",
+ "revisionNote": "- SI = PRT/100\n- A = P(1+R/100)^T\n- Difference for 2 years = P(R/100)²",
+ "probableTypes": [
+  {
+   "type": "CI minus SI",
+   "example": "Find principal from the difference.",
+   "why": "Formula item."
+  },
+  {
+   "type": "Doubling time",
+   "example": "Rate at which money doubles in n years.",
+   "why": "Quick."
+  }
+ ]
+}

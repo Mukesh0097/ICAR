@@ -1,0 +1,17 @@
+{
+ "id": "ga3-freshwater-and-marine-fisheries",
+ "explanation": "## Basics\n**Fisheries** covers catching and farming fish. **Inland** fisheries use fresh or brackish water; **marine** use the sea.\n\n## Going deeper\nIndian major carps: **catla** (surface feeder), **rohu** (column), **mrigal** (bottom). Composite culture stocks them with exotic carps to use every layer. **Induced breeding** by pituitary injection was pioneered by Hiralal Chaudhuri. The increase in fish output is the **Blue Revolution**; PMMSY started in 2020.\n\nIndia is the second largest fish producer after China. Its exclusive economic zone extends 200 nautical miles.\n\n## Example\nThree carps in one pond eat at three depths, so they do not compete.\n\n## Important for the exam\n- Hilsa migrates from sea to river (anadromous)\n- CMFRI is at Kochi, CIFA at Bhubaneswar",
+ "revisionNote": "- Catla surface, rohu column, mrigal bottom",
+ "probableTypes": [
+  {
+   "type": "Feeding zone",
+   "example": "Bottom feeder carp.",
+   "why": "Very common."
+  },
+  {
+   "type": "Institute",
+   "example": "Where is CMFRI?",
+   "why": "Recall."
+  }
+ ]
+}

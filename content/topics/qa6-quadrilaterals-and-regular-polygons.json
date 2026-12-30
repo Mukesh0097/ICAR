@@ -1,0 +1,17 @@
+{
+ "id": "qa6-quadrilaterals-and-regular-polygons",
+ "explanation": "## Basics\nA **quadrilateral** has four sides; its angles sum to 360°. A **regular** polygon has equal sides and angles.\n\n## Going deeper\n| Shape | Area | Diagonals |\n|---|---|---|\n| Parallelogram | base × height | Bisect each other |\n| Rhombus | d1 d2/2 | Bisect at right angles |\n| Rectangle | l × b | Equal |\n| Square | a² | Equal, perpendicular |\n| Trapezium | (a+b)h/2 | |\n\nn-gon: interior sum (n−2)180°, each exterior 360°/n, diagonals n(n−3)/2.\n\n## Example\nA hexagon's interior angle is 120°.\n\n## Important for the exam\n- Regular hexagon area = (3√3/2)a²",
+ "revisionNote": "- Exterior = 360/n\n- Diagonals n(n−3)/2",
+ "probableTypes": [
+  {
+   "type": "Number of sides",
+   "example": "From an interior angle.",
+   "why": "Common."
+  },
+  {
+   "type": "Area",
+   "example": "Rhombus from diagonals.",
+   "why": "Direct."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ga3-beekeeping",
+ "explanation": "## Basics\n**Apiculture** is the keeping of honey bees for honey, wax and pollination.\n\n## Going deeper\n| Species | Note |\n|---|---|\n| Apis dorsata | Rock bee, wild, large |\n| Apis florea | Little bee, wild |\n| Apis cerana indica | Indian hive bee |\n| Apis mellifera | Italian bee, high yield |\n\nA colony has one **queen**, many sterile female **workers** and some male **drones**. Workers communicate by the waggle dance (Karl von Frisch).\n\n## Example\nHives in a mustard field raise both honey and seed yield.\n\n## Important for the exam\n- National Beekeeping and Honey Mission; \"Sweet Revolution\"\n- Drones develop from unfertilised eggs",
+ "revisionNote": "- Two species are commonly hived: cerana and mellifera",
+ "probableTypes": [
+  {
+   "type": "Species",
+   "example": "Which bee is wild?",
+   "why": "Recall."
+  },
+  {
+   "type": "Castes",
+   "example": "Origin of drones.",
+   "why": "Very common."
+  }
+ ]
+}

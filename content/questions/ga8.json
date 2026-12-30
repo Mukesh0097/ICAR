@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ga8-cgiar-and-international-research-centres-b1",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The headquarters of IRRI is in",
+  "options": [
+   "the Philippines",
+   "Mexico",
+   "Peru",
+   "Kenya"
+  ],
+  "answer": 0,
+  "explanation": "At Los Baños.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-b2",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The CGIAR centre headquartered near Hyderabad is",
+  "options": [
+   "ICARDA",
+   "ILRI",
+   "IFPRI",
+   "ICRISAT"
+  ],
+  "answer": 3,
+  "explanation": "At Patancheru.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-b3",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CIMMYT works mainly on",
+  "options": [
+   "rice",
+   "potato",
+   "fish",
+   "maize and wheat"
+  ],
+  "answer": 3,
+  "explanation": "It is based in Mexico.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-t1",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The headquarters of FAO is in",
+  "options": [
+   "Geneva",
+   "New York",
+   "Rome",
+   "Paris"
+  ],
+  "answer": 2,
+  "explanation": "FAO was founded in 1945.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-t2",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT a mandate crop of ICRISAT?",
+  "options": [
+   "Sorghum",
+   "Wheat",
+   "Chickpea",
+   "Groundnut"
+  ],
+  "answer": 1,
+  "explanation": "Wheat belongs with CIMMYT.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-s1",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "World Food Day is observed on",
+  "options": [
+   "16 October",
+   "5 June",
+   "22 April",
+   "16 July"
+  ],
+  "answer": 0,
+  "explanation": "FAO's founding day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

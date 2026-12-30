@@ -1,0 +1,482 @@
+[
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-b1",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which livestock disease is caused by a virus?",
+  "options": [
+   "Black quarter",
+   "Haemorrhagic septicaemia",
+   "Anthrax",
+   "Foot and mouth disease"
+  ],
+  "answer": 3,
+  "explanation": "The others are bacterial.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-b2",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Frozen semen is stored in",
+  "options": [
+   "liquid oxygen",
+   "dry ice at 0 degrees",
+   "liquid nitrogen",
+   "formalin"
+  ],
+  "answer": 2,
+  "explanation": "It holds at -196 degrees Celsius.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-b3",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dolly, the first mammal cloned from an adult cell, was a",
+  "options": [
+   "cow",
+   "buffalo",
+   "sheep",
+   "goat"
+  ],
+  "answer": 2,
+  "explanation": "She was born in 1996.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-t1",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's institute that produced the first cloned buffalo calf is",
+  "options": [
+   "IVRI, Izatnagar",
+   "NDRI, Karnal",
+   "CIRG, Makhdoom",
+   "NBAGR, Karnal"
+  ],
+  "answer": 1,
+  "explanation": "The work was reported in 2009.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-t2",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Ranikhet disease affects",
+  "options": [
+   "poultry",
+   "sheep",
+   "fish",
+   "honey bees"
+  ],
+  "answer": 0,
+  "explanation": "Also called Newcastle disease.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-s1",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A disease that passes from animals to humans is a",
+  "options": [
+   "mycosis",
+   "necrosis",
+   "parthenosis",
+   "zoonosis"
+  ],
+  "answer": 3,
+  "explanation": "Rabies is an example.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-b1",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a milch breed of cattle?",
+  "options": [
+   "Nagori",
+   "Amritmahal",
+   "Hallikar",
+   "Sahiwal"
+  ],
+  "answer": 3,
+  "explanation": "The others are draught breeds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-b2",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The incubation period of a hen's egg is",
+  "options": [
+   "28 days",
+   "18 days",
+   "21 days",
+   "35 days"
+  ],
+  "answer": 2,
+  "explanation": "Duck eggs take about 28.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-b3",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Jamunapari is a breed of",
+  "options": [
+   "sheep",
+   "goat",
+   "buffalo",
+   "pig"
+  ],
+  "answer": 1,
+  "explanation": "It comes from Uttar Pradesh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-t1",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The man known for India's White Revolution is",
+  "options": [
+   "Verghese Kurien",
+   "M. S. Swaminathan",
+   "Sam Pitroda",
+   "Arun Krishnan"
+  ],
+  "answer": 0,
+  "explanation": "He led Operation Flood.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-t2",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average gestation period of a goat is about",
+  "options": [
+   "150 days",
+   "280 days",
+   "310 days",
+   "114 days"
+  ],
+  "answer": 0,
+  "explanation": "114 days is the pig.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-s1",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Murrah is a famous breed of",
+  "options": [
+   "cattle",
+   "camel",
+   "horse",
+   "buffalo"
+  ],
+  "answer": 3,
+  "explanation": "It is from Haryana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-b1",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The rearing of honey bees is called",
+  "options": [
+   "sericulture",
+   "lac culture",
+   "apiculture",
+   "vermiculture"
+  ],
+  "answer": 2,
+  "explanation": "Apis is the bee genus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-b2",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Drones develop from",
+  "options": [
+   "fertilised eggs fed royal jelly",
+   "unfertilised eggs",
+   "worker pupae",
+   "old queens"
+  ],
+  "answer": 1,
+  "explanation": "This is haplodiploidy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-b3",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The rock bee is",
+  "options": [
+   "Apis florea",
+   "Apis dorsata",
+   "Apis mellifera",
+   "Apis cerana"
+  ],
+  "answer": 1,
+  "explanation": "It builds large open combs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-t1",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which bee species was introduced to India for high honey yield?",
+  "options": [
+   "Apis mellifera",
+   "Apis dorsata",
+   "Apis florea",
+   "Apis cerana indica"
+  ],
+  "answer": 0,
+  "explanation": "The Italian bee.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-t2",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The waggle dance of bees tells nestmates the",
+  "options": [
+   "age of the queen",
+   "weight of the hive",
+   "time of swarming only",
+   "direction and distance of food"
+  ],
+  "answer": 3,
+  "explanation": "Von Frisch decoded it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-s1",
+  "topicId": "ga3-beekeeping",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The only fertile female in a normal colony is the",
+  "options": [
+   "worker",
+   "drone",
+   "queen",
+   "scout"
+  ],
+  "answer": 2,
+  "explanation": "She lays all the eggs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-b1",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which Indian major carp is mainly a bottom feeder?",
+  "options": [
+   "Catla",
+   "Rohu",
+   "Mrigal",
+   "Silver carp"
+  ],
+  "answer": 2,
+  "explanation": "Catla feeds at the surface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-b2",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Marine Fisheries Research Institute is at",
+  "options": [
+   "Barrackpore",
+   "Kochi",
+   "Mumbai",
+   "Chennai"
+  ],
+  "answer": 1,
+  "explanation": "CIFRI is at Barrackpore.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-b3",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Blue Revolution refers to increased production of",
+  "options": [
+   "fish",
+   "milk",
+   "oilseeds",
+   "eggs"
+  ],
+  "answer": 0,
+  "explanation": "White is milk, yellow is oilseeds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-t1",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A fish that moves from the sea into rivers to spawn, like hilsa, is",
+  "options": [
+   "catadromous",
+   "sedentary",
+   "demersal",
+   "anadromous"
+  ],
+  "answer": 3,
+  "explanation": "Catadromous fish do the reverse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-t2",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PM Matsya Sampada Yojana was launched in",
+  "options": [
+   "2015",
+   "2017",
+   "2023",
+   "2020"
+  ],
+  "answer": 3,
+  "explanation": "It targets fisheries growth.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-s1",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An exclusive economic zone extends from the baseline up to",
+  "options": [
+   "12 nautical miles",
+   "24 nautical miles",
+   "200 nautical miles",
+   "500 nautical miles"
+  ],
+  "answer": 2,
+  "explanation": "Territorial waters reach 12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

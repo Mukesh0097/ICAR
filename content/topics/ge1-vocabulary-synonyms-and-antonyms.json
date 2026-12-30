@@ -1,0 +1,17 @@
+{
+ "id": "ge1-vocabulary-synonyms-and-antonyms",
+ "explanation": "## Basics\nA **synonym** means nearly the same; an **antonym** means the opposite.\n\n## Going deeper\nUse roots: *bene* (good), *mal* (bad), *chron* (time), *bio* (life). Prefixes un-, in-, dis- often reverse meaning. Read the whole option list before choosing.\n\n| Word | Synonym | Antonym |\n|---|---|---|\n| Abundant | Plentiful | Scarce |\n| Candid | Frank | Evasive |\n| Diligent | Hardworking | Lazy |\n| Arid | Dry | Humid |\n| Augment | Increase | Reduce |\n\n## Example\n*Benevolent* (kind) against *malevolent* (spiteful).\n\n## Important for the exam\n- Note whether the question asks for synonym or antonym",
+ "revisionNote": "- Learn words in pairs",
+ "probableTypes": [
+  {
+   "type": "Synonym",
+   "example": "Closest meaning.",
+   "why": "Standard."
+  },
+  {
+   "type": "Antonym",
+   "example": "Opposite meaning.",
+   "why": "Standard."
+  }
+ ]
+}

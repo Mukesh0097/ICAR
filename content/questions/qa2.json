@@ -1,0 +1,362 @@
+[
+ {
+  "id": "qa2-ratio-and-proportion-b1",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "1200 rupees are divided in the ratio 3 : 5. The larger share is",
+  "options": [
+   "450",
+   "750",
+   "720",
+   "600"
+  ],
+  "answer": 1,
+  "explanation": "1200 x 5/8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-b2",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a : b = 2 : 3 and b : c = 4 : 5, then a : b : c is",
+  "options": [
+   "8 : 12 : 15",
+   "2 : 3 : 5",
+   "2 : 4 : 5",
+   "6 : 12 : 15"
+  ],
+  "answer": 0,
+  "explanation": "Make b equal to 12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-b3",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mean proportional between 4 and 25 is",
+  "options": [
+   "14.5",
+   "12",
+   "100",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Square root of 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-t1",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers are in the ratio 3 : 4. Adding 5 to each makes it 4 : 5. The smaller number is",
+  "options": [
+   "20",
+   "12",
+   "15",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "(3x+5)/(4x+5) = 4/5 gives x = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-t2",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The fourth proportional to 3, 6 and 9 is",
+  "options": [
+   "12",
+   "15",
+   "18",
+   "27"
+  ],
+  "answer": 2,
+  "explanation": "3 : 6 = 9 : 18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-s1",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If 8 workers need 15 days for a job, 12 workers at the same rate need",
+  "options": [
+   "22.5 days",
+   "10 days",
+   "12 days",
+   "9 days"
+  ],
+  "answer": 1,
+  "explanation": "Inverse proportion: 8 x 15 / 12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-b1",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The square root of 1764 is",
+  "options": [
+   "42",
+   "38",
+   "48",
+   "52"
+  ],
+  "answer": 0,
+  "explanation": "42 x 42 = 1764.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-b2",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest number by which 180 must be multiplied to get a perfect square is",
+  "options": [
+   "2",
+   "3",
+   "10",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "180 = 2^2 x 3^2 x 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-b3",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of √(31 + √(21 + √16)) is",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "√16 = 4, √25 = 5, √36 = 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-t1",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The square root of 0.0081 is",
+  "options": [
+   "0.9",
+   "0.009",
+   "0.09",
+   "0.0009"
+  ],
+  "answer": 2,
+  "explanation": "0.09 squared is 0.0081.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-t2",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which cannot be a perfect square?",
+  "options": [
+   "1024",
+   "1027",
+   "1089",
+   "1156"
+  ],
+  "answer": 1,
+  "explanation": "No square ends in 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-s1",
+  "topicId": "qa2-square-roots",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "75 squared equals",
+  "options": [
+   "5625",
+   "4925",
+   "5525",
+   "7525"
+  ],
+  "answer": 0,
+  "explanation": "7 x 8 = 56, then 25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-b1",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of the first five even natural numbers is",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "2, 4, 6, 8, 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-b2",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average age of 20 students is 15 years. A teacher joins and it becomes 16. The teacher's age is",
+  "options": [
+   "35",
+   "31",
+   "21",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "21 x 16 - 20 x 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-b3",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A car goes at 40 km/h and returns over the same road at 60 km/h. Its average speed is",
+  "options": [
+   "50 km/h",
+   "52 km/h",
+   "48 km/h",
+   "45 km/h"
+  ],
+  "answer": 2,
+  "explanation": "2 x 40 x 60 / 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-t1",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "30 boys average 50 marks and 20 girls average 60. The class average is",
+  "options": [
+   "55",
+   "54",
+   "56",
+   "52"
+  ],
+  "answer": 1,
+  "explanation": "(1500 + 1200) / 50.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-t2",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average of five numbers is 27. Removing one makes it 25. The removed number is",
+  "options": [
+   "27",
+   "35",
+   "25",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "135 - 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-s1",
+  "topicId": "qa2-averages",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average of 7 consecutive integers is 20. The largest is",
+  "options": [
+   "23",
+   "26",
+   "22",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "The middle one is 20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

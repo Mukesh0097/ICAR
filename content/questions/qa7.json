@@ -1,0 +1,362 @@
+[
+ {
+  "id": "qa7-prism-cone-and-cylinder-b1",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cylinder of radius 7 and height 10 (pi = 22/7) is",
+  "options": [
+   "1540",
+   "440",
+   "1078",
+   "4620"
+  ],
+  "answer": 0,
+  "explanation": "154 x 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-b2",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slant height of a cone with radius 5 and height 12 is",
+  "options": [
+   "17",
+   "11",
+   "15",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "√(25 + 144).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-b3",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many cones of the same radius and height equal one cylinder in volume?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "A cone is one third.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-t1",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The curved surface of a cylinder of radius 14 and height 5 (pi = 22/7) is",
+  "options": [
+   "220",
+   "3080",
+   "440",
+   "880"
+  ],
+  "answer": 2,
+  "explanation": "2 x 22/7 x 14 x 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-t2",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If the radius of a cylinder doubles and height is unchanged, the volume becomes",
+  "options": [
+   "2 times",
+   "4 times",
+   "8 times",
+   "3 times"
+  ],
+  "answer": 1,
+  "explanation": "Volume varies with radius squared.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-s1",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A prism has base area 20 and height 9. Its volume is",
+  "options": [
+   "180",
+   "60",
+   "90",
+   "29"
+  ],
+  "answer": 0,
+  "explanation": "20 x 9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-b1",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The surface area of a sphere of radius 7 (pi = 22/7) is",
+  "options": [
+   "616",
+   "154",
+   "462",
+   "1437"
+  ],
+  "answer": 0,
+  "explanation": "4 x 154.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-b2",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many balls of radius 1 can be cast from a ball of radius 4?",
+  "options": [
+   "16",
+   "4",
+   "12",
+   "64"
+  ],
+  "answer": 3,
+  "explanation": "Ratio of radii cubed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-b3",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a solid hemisphere of radius r is",
+  "options": [
+   "2πr^2",
+   "4πr^2",
+   "3πr^2",
+   "πr^2"
+  ],
+  "answer": 2,
+  "explanation": "Curved plus flat face.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-t1",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a sphere's radius increases by 10%, its surface area increases by",
+  "options": [
+   "10%",
+   "21%",
+   "20%",
+   "33.1%"
+  ],
+  "answer": 1,
+  "explanation": "1.1 squared is 1.21.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-t2",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two spheres have radii in ratio 1 : 3. Their volumes are in ratio",
+  "options": [
+   "1 : 9",
+   "1 : 27",
+   "1 : 3",
+   "1 : 81"
+  ],
+  "answer": 1,
+  "explanation": "Cube the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-s1",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a hemisphere of radius 3 is",
+  "options": [
+   "18π",
+   "36π",
+   "27π",
+   "9π"
+  ],
+  "answer": 0,
+  "explanation": "2π x 27 / 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-b1",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The longest rod that fits in a 12 x 4 x 3 room is",
+  "options": [
+   "19",
+   "12.6",
+   "15",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "√(144 + 16 + 9).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-b2",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The total surface area of a cube of edge 5 is",
+  "options": [
+   "125",
+   "100",
+   "150",
+   "75"
+  ],
+  "answer": 2,
+  "explanation": "6 x 25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-b3",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A square pyramid has base side 6 and height 10. Its volume is",
+  "options": [
+   "360",
+   "180",
+   "120",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "36 x 10 / 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-t1",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of the four walls of a room 5 x 4 x 3 is",
+  "options": [
+   "60",
+   "54",
+   "94",
+   "27"
+  ],
+  "answer": 1,
+  "explanation": "2 x 3 x 9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-t2",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a cube's edge doubles, its volume becomes",
+  "options": [
+   "8 times",
+   "2 times",
+   "4 times",
+   "6 times"
+  ],
+  "answer": 0,
+  "explanation": "2 cubed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-s1",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A tank 2 m x 1 m x 1.5 m holds how many litres?",
+  "options": [
+   "300",
+   "4500",
+   "30000",
+   "3000"
+  ],
+  "answer": 3,
+  "explanation": "3 cubic metres.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "id": "qa3-discount",
+ "explanation": "## Basics\n**Marked price (MP)** is the list price. **Discount** is the reduction from it. SP = MP − discount.\n\n## Going deeper\nDiscount % is on MP. Successive discounts a% and b% equal a + b − ab/100. Markup is measured over CP.\n\n## Example\nA ₹500 bag at 20% off sells for ₹400.\n\n## Important for the exam\n- SP = MP(1 − d/100)\n- Marking up then discounting by the same percent always loses",
+ "revisionNote": "- Single equivalent = a + b − ab/100",
+ "probableTypes": [
+  {
+   "type": "Successive discount",
+   "example": "Equivalent of two discounts.",
+   "why": "Very common."
+  },
+  {
+   "type": "Markup and discount",
+   "example": "Net profit percent.",
+   "why": "Two-step."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "id": "it06-content-management-systems",
- "explanation": "## What a CMS does\nLets non-programmers create, edit and publish content, separating **content** from **presentation**.\n\n| CMS | Written in | Extended by |\n|---|---|---|\n| WordPress | PHP | Themes, plugins |\n| Joomla | PHP | Extensions |\n| Drupal | PHP | Modules |\n\nA **headless** CMS stores content and serves it through an API, with a separate front end. Government sites in India follow the GIGW guidelines.",
+ "explanation": "## Basics\nA **content management system (CMS)** lets people publish web content without writing code.\n\n## What a CMS does\nLets non-programmers create, edit and publish content, separating **content** from **presentation**.\n\n| CMS | Written in | Extended by |\n|---|---|---|\n| WordPress | PHP | Themes, plugins |\n| Joomla | PHP | Extensions |\n| Drupal | PHP | Modules |\n\nA **headless** CMS stores content and serves it through an API, with a separate front end. Government sites in India follow the GIGW guidelines.\n\n## Example\nAn institute's staff post a tender notice from a WordPress dashboard.",
  "revisionNote": "- Theme: appearance. Plugin or module: function\n- WordPress default database: MySQL or MariaDB\n- Role-based access: administrator, editor, author\n- Keep core, themes and plugins updated",
  "probableTypes": [
   {

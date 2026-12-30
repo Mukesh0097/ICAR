@@ -1,0 +1,242 @@
+[
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-b1",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "One of my friends is a doctor.",
+   "One of my friend is a doctor.",
+   "One of my friends are a doctor.",
+   "One of my friend are a doctor."
+  ],
+  "answer": 0,
+  "explanation": "\"One of\" takes a plural noun and a singular verb.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-b2",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "No sooner had he left",
+  "options": [
+   "when it began to rain",
+   "then it began to rain",
+   "that it began to rain",
+   "than it began to rain"
+  ],
+  "answer": 3,
+  "explanation": "\"No sooner\" pairs with \"than\".",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-b3",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Neither the manager nor the clerks ___ present.",
+  "options": [
+   "was",
+   "is",
+   "were",
+   "has been"
+  ],
+  "answer": 2,
+  "explanation": "The verb agrees with the nearer subject, \"clerks\".",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-t1",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "She gave me ___ useful advice.",
+  "options": [
+   "an",
+   "some",
+   "many",
+   "a few"
+  ],
+  "answer": 1,
+  "explanation": "Advice is uncountable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-t2",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "He has been ill ___ Monday.",
+  "options": [
+   "for",
+   "since",
+   "from",
+   "by"
+  ],
+  "answer": 1,
+  "explanation": "Monday is a point of time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-s1",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "I waited for ___ hour.",
+  "options": [
+   "an",
+   "a",
+   "the few",
+   "no article"
+  ],
+  "answer": 0,
+  "explanation": "\"Hour\" begins with a vowel sound.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-b1",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Synonym of ABUNDANT:",
+  "options": [
+   "scarce",
+   "costly",
+   "empty",
+   "plentiful"
+  ],
+  "answer": 3,
+  "explanation": "Both mean in large quantity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-b2",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Antonym of DILIGENT:",
+  "options": [
+   "careful",
+   "busy",
+   "lazy",
+   "sincere"
+  ],
+  "answer": 2,
+  "explanation": "Diligent means hardworking.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-b3",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of CANDID:",
+  "options": [
+   "sweet",
+   "secretive",
+   "frank",
+   "clever"
+  ],
+  "answer": 2,
+  "explanation": "Open and honest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-t1",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of AUGMENT:",
+  "options": [
+   "enlarge",
+   "diminish",
+   "argue",
+   "assist"
+  ],
+  "answer": 1,
+  "explanation": "Augment means increase.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-t2",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Synonym of EPHEMERAL:",
+  "options": [
+   "short-lived",
+   "eternal",
+   "heavy",
+   "shallow"
+  ],
+  "answer": 0,
+  "explanation": "Lasting a very short time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-s1",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of BENEVOLENT:",
+  "options": [
+   "generous",
+   "humble",
+   "cheerful",
+   "malevolent"
+  ],
+  "answer": 3,
+  "explanation": "Mal means bad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

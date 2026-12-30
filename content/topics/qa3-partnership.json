@@ -1,0 +1,17 @@
+{
+ "id": "qa3-partnership",
+ "explanation": "## Basics\nA **partnership** is a business run by two or more people who share profit and loss.\n\n## Going deeper\nProfit is shared in the ratio of **capital × time**. A working partner may first take a salary or a percentage; the rest is split by the ratio.\n\n## Example\nA puts ₹2000 for 12 months, B ₹3000 for 8 months: 24000 : 24000, so they share equally.\n\n## Important for the exam\n- Recompute capital-months when money is added or withdrawn",
+ "revisionNote": "- Share ∝ investment × time",
+ "probableTypes": [
+  {
+   "type": "Time-weighted share",
+   "example": "One partner joins late.",
+   "why": "Standard."
+  },
+  {
+   "type": "Working partner",
+   "example": "Deduct salary first.",
+   "why": "Two-step."
+  }
+ ]
+}

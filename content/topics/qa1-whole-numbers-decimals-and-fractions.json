@@ -1,0 +1,17 @@
+{
+ "id": "qa1-whole-numbers-decimals-and-fractions",
+ "explanation": "## Basics\n**Natural numbers** start at 1; **whole numbers** add 0; **integers** add negatives. A **fraction** p/q is a part of a whole. A **decimal** is a fraction whose denominator is a power of 10.\n\n## Going deeper\nA proper fraction is less than 1; an improper one is at least 1. A decimal either terminates or recurs. p/q in lowest terms terminates only if q has no prime factor other than 2 and 5.\n\nTo turn a recurring decimal into a fraction: 0.(36) = 36/99 = 4/11.\n\n## Example\nHalf a roti plus a quarter roti: 1/2 + 1/4 = 2/4 + 1/4 = 3/4.\n\n## Important for the exam\n- Order of operations: BODMAS\n- To compare a/b and c/d, compare a×d with c×b",
+ "revisionNote": "- 0.(ab) = ab/99\n- Terminates only if denominator = 2^m × 5^n\n- LCM of fractions = LCM of numerators / HCF of denominators",
+ "probableTypes": [
+  {
+   "type": "Recurring decimal",
+   "example": "Express 0.272727... as a fraction.",
+   "why": "Direct conversion."
+  },
+  {
+   "type": "Largest fraction",
+   "example": "Which of four fractions is largest?",
+   "why": "Tests quick comparison."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "id": "it05-object-oriented-programming",
- "explanation": "## Pillars\n**Encapsulation** (bundle and hide data), **abstraction** (expose essentials), **inheritance** (reuse), **polymorphism** (one interface, many forms).\n\n| Polymorphism | Resolved | Example |\n|---|---|---|\n| Overloading | Compile time | Same name, different parameters |\n| Overriding | Run time | Subclass redefines a method |\n\nC++ run-time polymorphism needs **virtual** functions. An abstract class has a pure virtual or abstract method and cannot be instantiated.",
+ "explanation": "## Basics\n**Object-oriented programming** builds software from **objects**, which hold data and behaviour. A **class** is their blueprint.\n\n## Pillars\n**Encapsulation** (bundle and hide data), **abstraction** (expose essentials), **inheritance** (reuse), **polymorphism** (one interface, many forms).\n\n| Polymorphism | Resolved | Example |\n|---|---|---|\n| Overloading | Compile time | Same name, different parameters |\n| Overriding | Run time | Subclass redefines a method |\n\nC++ run-time polymorphism needs **virtual** functions. An abstract class has a pure virtual or abstract method and cannot be instantiated.\n\n## Example\n`Car` is a class; your particular car is an object.",
  "revisionNote": "- Overloading cannot differ by return type alone\n- Constructors run base first; destructors derived first\n- Java: single class inheritance, multiple interfaces\n- Composition is \"has a\"; inheritance is \"is a\"",
  "probableTypes": [
   {

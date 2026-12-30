@@ -1,0 +1,17 @@
+{
+ "id": "qa8-heights-and-distances",
+ "explanation": "## Basics\nThe **angle of elevation** is measured up from the horizontal; **depression** is measured down.\n\n## Going deeper\nDraw the right triangle and use tan = height/distance. For 30-60-90 the sides are 1 : √3 : 2; for 45° height equals distance.\n\n## Example\nFrom 30 m away, a top seen at 45° is 30 m above eye level.\n\n## Important for the exam\n- Angle of depression equals the elevation from the other end",
+ "revisionNote": "- h = d tanθ",
+ "probableTypes": [
+  {
+   "type": "Tower height",
+   "example": "From distance and angle.",
+   "why": "Standard."
+  },
+  {
+   "type": "Ladder",
+   "example": "Length from angle.",
+   "why": "cos."
+  }
+ ]
+}

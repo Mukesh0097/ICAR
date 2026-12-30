@@ -1,0 +1,17 @@
+{
+ "id": "ga2-plant-breeding-seed-production-and-tissue-culture",
+ "explanation": "## Basics\n**Plant breeding** improves crops genetically. **Seed production** multiplies good varieties. **Tissue culture** grows plants from cells or tissues in sterile media.\n\n## Going deeper\nMethods: introduction, selection, hybridisation, mutation, polyploidy, biotechnology. **Heterosis** is hybrid superiority.\n\n| Seed class | Tag colour |\n|---|---|\n| Nucleus, Breeder | Golden yellow (breeder) |\n| Foundation | White |\n| Certified | Blue |\n| Truthfully labelled | Opal green |\n\n**Totipotency** lets one cell form a whole plant. Meristem culture gives virus-free plants.\n\n## Example\nDwarf wheat from Norman Borlaug's programme drove the Green Revolution; M.S. Swaminathan led it in India.\n\n## Important for the exam\n- Chain: nucleus → breeder → foundation → certified\n- Golden Rice carries beta carotene",
+ "revisionNote": "- Tags: breeder golden yellow, foundation white, certified blue",
+ "probableTypes": [
+  {
+   "type": "Tag colour",
+   "example": "Colour of certified seed tag.",
+   "why": "Very common."
+  },
+  {
+   "type": "Terminology",
+   "example": "Meaning of totipotency.",
+   "why": "Recall."
+  }
+ ]
+}

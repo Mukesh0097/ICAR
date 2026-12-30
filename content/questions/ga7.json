@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-b1",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "On a pesticide label a red triangle means",
+  "options": [
+   "slightly toxic",
+   "extremely toxic",
+   "moderately toxic",
+   "non-toxic"
+  ],
+  "answer": 1,
+  "explanation": "Green is the least.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-b2",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Insecticides Act was passed in",
+  "options": [
+   "1968",
+   "1914",
+   "1986",
+   "2003"
+  ],
+  "answer": 0,
+  "explanation": "Its rules date from 1971.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-b3",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The certificate stating that a plant consignment is free of pests is a",
+  "options": [
+   "purity certificate",
+   "certificate of origin",
+   "fumigation licence",
+   "phytosanitary certificate"
+  ],
+  "answer": 3,
+  "explanation": "Issued by the exporting country's plant protection authority.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-t1",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Destructive Insects and Pests Act dates from",
+  "options": [
+   "1954",
+   "1968",
+   "1914",
+   "2001"
+  ],
+  "answer": 2,
+  "explanation": "India's basic quarantine law.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-t2",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Quarantine of imported germplasm for research is handled by",
+  "options": [
+   "NDRI",
+   "CIBRC",
+   "NBPGR",
+   "APEDA"
+  ],
+  "answer": 2,
+  "explanation": "National Bureau of Plant Genetic Resources.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-s1",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A green triangle on a pesticide container indicates",
+  "options": [
+   "extreme toxicity",
+   "slight toxicity",
+   "high toxicity",
+   "a banned product"
+  ],
+  "answer": 1,
+  "explanation": "It is the lowest category.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

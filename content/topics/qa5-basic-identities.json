@@ -1,0 +1,17 @@
+{
+ "id": "qa5-basic-identities",
+ "explanation": "## Basics\nAn **identity** is an equation true for every value.\n\n## Going deeper\n- (a±b)² = a² ± 2ab + b²\n- a² − b² = (a+b)(a−b)\n- a³ ± b³ = (a±b)(a² ∓ ab + b²)\n- (a+b+c)² = a²+b²+c² + 2(ab+bc+ca)\n\nIf x + 1/x = k then x² + 1/x² = k² − 2 and x³ + 1/x³ = k³ − 3k. If a+b+c = 0 then a³+b³+c³ = 3abc.\n\n## Example\n99² = (100−1)² = 9801.\n\n## Important for the exam\n- The x + 1/x family is asked repeatedly",
+ "revisionNote": "- x²+1/x² = k²−2\n- a+b+c=0 ⇒ Σa³ = 3abc",
+ "probableTypes": [
+  {
+   "type": "Reciprocal powers",
+   "example": "Given x+1/x, find higher powers.",
+   "why": "Very common."
+  },
+  {
+   "type": "Fast arithmetic",
+   "example": "Use a²−b² to compute.",
+   "why": "Speed."
+  }
+ ]
+}

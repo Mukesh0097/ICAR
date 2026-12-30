@@ -1,0 +1,242 @@
+[
+ {
+  "id": "ga5-agribusiness-and-socio-economics-b1",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NABARD was established in",
+  "options": [
+   "1982",
+   "1969",
+   "1975",
+   "1991"
+  ],
+  "answer": 0,
+  "explanation": "On the Shivaraman Committee's advice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-b2",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The statement that the share of income spent on food falls as income rises is",
+  "options": [
+   "Say's law",
+   "Gresham's law",
+   "Okun's law",
+   "Engel's law"
+  ],
+  "answer": 3,
+  "explanation": "A consumption pattern.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-b3",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A marginal farmer holds",
+  "options": [
+   "1 to 2 hectares",
+   "2 to 4 hectares",
+   "less than 1 hectare",
+   "more than 10 hectares"
+  ],
+  "answer": 2,
+  "explanation": "Small is 1 to 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-t1",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kisan Credit Card scheme started in",
+  "options": [
+   "1988",
+   "1998",
+   "2006",
+   "2014"
+  ],
+  "answer": 1,
+  "explanation": "It gives timely crop credit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-t2",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Adding more fertiliser raises yield by ever smaller amounts. This shows",
+  "options": [
+   "increasing returns",
+   "diminishing returns",
+   "the law of demand",
+   "economies of scope"
+  ],
+  "answer": 1,
+  "explanation": "One input varies, others are fixed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-s1",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "FPO stands for",
+  "options": [
+   "Farmer Producer Organisation",
+   "Food Price Order",
+   "Farm Product Office",
+   "Field Production Output"
+  ],
+  "answer": 0,
+  "explanation": "A collective of producers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-b1",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "MSP is recommended by the",
+  "options": [
+   "NABARD",
+   "FCI",
+   "NITI Aayog",
+   "CACP"
+  ],
+  "answer": 3,
+  "explanation": "Commission for Agricultural Costs and Prices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-b2",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The farmer's premium for kharif food crops under PMFBY is",
+  "options": [
+   "1.5%",
+   "5%",
+   "2%",
+   "10%"
+  ],
+  "answer": 2,
+  "explanation": "Rabi is 1.5 percent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-b3",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price fixed for sugarcane by the central government is called",
+  "options": [
+   "Minimum Export Price",
+   "Issue Price",
+   "Fair and Remunerative Price",
+   "Floor Rent"
+  ],
+  "answer": 2,
+  "explanation": "Mills must pay at least this.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-t1",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PM-KISAN gives an eligible family per year",
+  "options": [
+   "2000 rupees",
+   "6000 rupees",
+   "10000 rupees",
+   "12000 rupees"
+  ],
+  "answer": 1,
+  "explanation": "Three instalments of 2000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-t2",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PMFBY was launched in",
+  "options": [
+   "2016",
+   "2014",
+   "2019",
+   "2021"
+  ],
+  "answer": 0,
+  "explanation": "It replaced earlier insurance schemes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-s1",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of mandated crops for which MSP is announced is",
+  "options": [
+   "14",
+   "30",
+   "7",
+   "22"
+  ],
+  "answer": 3,
+  "explanation": "They include cereals, pulses, oilseeds and commercial crops.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

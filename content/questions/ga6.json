@@ -1,0 +1,482 @@
+[
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-b1",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "ICAR was established in",
+  "options": [
+   "1905",
+   "1947",
+   "1965",
+   "1929"
+  ],
+  "answer": 3,
+  "explanation": "1905 is when IARI began at Pusa.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-b2",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The President of the ICAR Society is the",
+  "options": [
+   "Prime Minister",
+   "Director General of ICAR",
+   "Union Agriculture Minister",
+   "President of India"
+  ],
+  "answer": 2,
+  "explanation": "The Director General heads it administratively.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-b3",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NAARM is located at",
+  "options": [
+   "New Delhi",
+   "Hyderabad",
+   "Karnal",
+   "Bengaluru"
+  ],
+  "answer": 1,
+  "explanation": "It trains research managers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-t1",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's first agricultural university was set up at",
+  "options": [
+   "Pantnagar",
+   "Ludhiana",
+   "Coimbatore",
+   "Hisar"
+  ],
+  "answer": 0,
+  "explanation": "In 1960, on the land grant model.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-t2",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICAR functions under",
+  "options": [
+   "the Department of Agricultural Research and Education",
+   "the Department of Science and Technology",
+   "the Ministry of Education",
+   "NITI Aayog"
+  ],
+  "answer": 0,
+  "explanation": "DARE is in the agriculture ministry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-s1",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Recruitment of scientists for ICAR is handled by",
+  "options": [
+   "SSC",
+   "IBPS",
+   "NTA only",
+   "ASRB"
+  ],
+  "answer": 3,
+  "explanation": "Agricultural Scientists Recruitment Board.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-b1",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The first Krishi Vigyan Kendra was set up at",
+  "options": [
+   "Pune",
+   "Ludhiana",
+   "Puducherry",
+   "Karnal"
+  ],
+  "answer": 2,
+  "explanation": "In 1974.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-b2",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NABARD's SHG-Bank Linkage Programme began in",
+  "options": [
+   "1982",
+   "1992",
+   "2004",
+   "2011"
+  ],
+  "answer": 1,
+  "explanation": "It started as a pilot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-b3",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A self help group usually has",
+  "options": [
+   "2 to 4 members",
+   "10 to 20 members",
+   "100 to 200 members",
+   "over 1000 members"
+  ],
+  "answer": 1,
+  "explanation": "Small size supports mutual trust.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-t1",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "KVKs are coordinated zonally by",
+  "options": [
+   "ATARIs",
+   "CACP",
+   "FCI",
+   "APEDA"
+  ],
+  "answer": 0,
+  "explanation": "Agricultural Technology Application Research Institutes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-t2",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A demonstration of a proven technology on farmers' fields under scientists' supervision is a",
+  "options": [
+   "laboratory trial",
+   "germination test",
+   "census",
+   "front line demonstration"
+  ],
+  "answer": 3,
+  "explanation": "A core KVK activity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-s1",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ATMA stands for Agricultural Technology",
+  "options": [
+   "Marketing Authority",
+   "Mission Agency for Trade",
+   "Management Agency",
+   "Monitoring Association"
+  ],
+  "answer": 2,
+  "explanation": "It works at district level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-b1",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The village level institution in short-term cooperative credit is",
+  "options": [
+   "DCCB",
+   "StCB",
+   "PACS",
+   "NABARD"
+  ],
+  "answer": 2,
+  "explanation": "Primary Agricultural Credit Society.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-b2",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first Cooperative Credit Societies Act in India was passed in",
+  "options": [
+   "1912",
+   "1904",
+   "1935",
+   "1951"
+  ],
+  "answer": 1,
+  "explanation": "The 1912 Act widened it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-b3",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Union Ministry of Cooperation was created in",
+  "options": [
+   "2021",
+   "2011",
+   "2015",
+   "2024"
+  ],
+  "answer": 0,
+  "explanation": "July 2021.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-t1",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a cooperative, voting is usually",
+  "options": [
+   "by share capital",
+   "by land owned",
+   "by seniority only",
+   "one member, one vote"
+  ],
+  "answer": 3,
+  "explanation": "Democratic control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-t2",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Judging how well an employee has performed is",
+  "options": [
+   "recruitment",
+   "induction",
+   "job rotation",
+   "performance appraisal"
+  ],
+  "answer": 3,
+  "explanation": "It informs training and reward.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-s1",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IFFCO is a cooperative that mainly produces",
+  "options": [
+   "tractors",
+   "vaccines",
+   "fertilisers",
+   "textiles"
+  ],
+  "answer": 2,
+  "explanation": "Indian Farmers Fertiliser Cooperative.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-b1",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The school structure under NEP 2020 is",
+  "options": [
+   "10+2",
+   "5+3+3+4",
+   "8+4",
+   "5+5+2"
+  ],
+  "answer": 1,
+  "explanation": "It replaces 10+2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-b2",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NEP 2020 targets a higher education GER of 50% by",
+  "options": [
+   "2035",
+   "2025",
+   "2030",
+   "2047"
+  ],
+  "answer": 0,
+  "explanation": "School universalisation is by 2030.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-b3",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The committee that drafted NEP 2020 was chaired by",
+  "options": [
+   "K. Kasturirangan",
+   "D. S. Kothari",
+   "Yash Pal",
+   "M. S. Swaminathan"
+  ],
+  "answer": 0,
+  "explanation": "Kothari chaired the 1964 commission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-t1",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NEP 2020 recommends public spending on education of",
+  "options": [
+   "2% of GDP",
+   "10% of GDP",
+   "15% of GDP",
+   "6% of GDP"
+  ],
+  "answer": 3,
+  "explanation": "A long-standing goal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-t2",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NEP 2020 replaced the National Policy on Education of",
+  "options": [
+   "1968",
+   "1992",
+   "1986",
+   "2005"
+  ],
+  "answer": 2,
+  "explanation": "The 1986 policy was revised in 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-s1",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The digital store of a student's academic credits is the",
+  "options": [
+   "National Test Agency",
+   "Academic Bank of Credits",
+   "SWAYAM",
+   "DigiYatra"
+  ],
+  "answer": 1,
+  "explanation": "It supports multiple entry and exit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

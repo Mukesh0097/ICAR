@@ -1,6 +1,6 @@
 {
  "id": "it09-relational-and-nosql-databases-and-modelling",
- "explanation": "## Relational and NoSQL\nRelational: fixed schema, SQL, ACID. NoSQL: flexible schema, horizontal scaling, often eventual consistency (BASE).\n\n| NoSQL type | Example |\n|---|---|\n| Document | MongoDB |\n| Key-value | Redis |\n| Column family | Cassandra |\n| Graph | Neo4j |\n\n## ER modelling\nEntities (rectangles), attributes (ellipses), relationships (diamonds). A weak entity depends on an owner. A many-to-many relationship needs a separate table.",
+ "explanation": "## Basics\nA **database** is an organised collection of data. **NoSQL** covers non-relational kinds.\n\n## Relational and NoSQL\nRelational: fixed schema, SQL, ACID. NoSQL: flexible schema, horizontal scaling, often eventual consistency (BASE).\n\n| NoSQL type | Example |\n|---|---|\n| Document | MongoDB |\n| Key-value | Redis |\n| Column family | Cassandra |\n| Graph | Neo4j |\n\n## ER modelling\nEntities (rectangles), attributes (ellipses), relationships (diamonds). A weak entity depends on an owner. A many-to-many relationship needs a separate table.\n\n## Example\nStudent marks suit tables; a product catalogue with varying fields suits documents.",
  "revisionNote": "- MongoDB stores BSON documents in collections\n- Sharding = horizontal partitioning across servers\n- 1:N: foreign key on the N side",
  "probableTypes": [
   {

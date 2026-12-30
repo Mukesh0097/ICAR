@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ge3-sentence-arrangement-and-completion-b1",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Although he was tired, ___",
+  "options": [
+   "but he kept working",
+   "so he kept working",
+   "he kept working",
+   "because he kept working"
+  ],
+  "answer": 2,
+  "explanation": "\"Although\" already marks the contrast.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-b2",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: It was then harvested. Q: The farmer sowed wheat. R: The crop grew through winter.",
+  "options": [
+   "PQR",
+   "QRP",
+   "RPQ",
+   "QPR"
+  ],
+  "answer": 1,
+  "explanation": "Sowing, growth, then harvest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-b3",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The road was closed; ___, we took another route.",
+  "options": [
+   "however",
+   "therefore",
+   "although",
+   "unless"
+  ],
+  "answer": 1,
+  "explanation": "The second clause is a result.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-t1",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: However, it is costly. Q: Drip irrigation saves water. R: So subsidies help farmers adopt it.",
+  "options": [
+   "QPR",
+   "PQR",
+   "RQP",
+   "QRP"
+  ],
+  "answer": 0,
+  "explanation": "Claim, contrast, then consequence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-t2",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "He will not pass ___ he works hard.",
+  "options": [
+   "if",
+   "because",
+   "so",
+   "unless"
+  ],
+  "answer": 3,
+  "explanation": "\"Unless\" means if not.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-s1",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The harder you practise, ___ you become.",
+  "options": [
+   "better",
+   "the best",
+   "the better",
+   "more better"
+  ],
+  "answer": 2,
+  "explanation": "The correlative form is \"the ..., the ...\".",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

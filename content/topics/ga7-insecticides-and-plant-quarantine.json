@@ -1,0 +1,17 @@
+{
+ "id": "ga7-insecticides-and-plant-quarantine",
+ "explanation": "## Basics\nAn **insecticide law** controls which pesticides may be made and sold. **Plant quarantine** stops pests entering with plant material.\n\n## Going deeper\n**Insecticides Act, 1968** (rules 1971): registration by the **Central Insecticides Board and Registration Committee**, licensing and inspection. Toxicity label triangles:\n\n| Colour | Toxicity |\n|---|---|\n| Red | Extremely toxic |\n| Yellow | Highly toxic |\n| Blue | Moderately toxic |\n| Green | Slightly toxic |\n\nQuarantine: **Destructive Insects and Pests Act, 1914**; **Plant Quarantine (Regulation of Import into India) Order, 2003**. A **phytosanitary certificate** accompanies consignments. NBPGR handles germplasm quarantine. A Pesticides Management Bill has been proposed to replace the 1968 Act; check its current status.\n\n## Example\nImported seed is inspected before release so that a foreign weed does not spread.\n\n## Important for the exam\n- International Plant Protection Convention, under FAO",
+ "revisionNote": "- DIP Act 1914; Insecticides Act 1968; PQ Order 2003\n- Red is the most toxic",
+ "probableTypes": [
+  {
+   "type": "Label colour",
+   "example": "Most toxic triangle.",
+   "why": "Very common."
+  },
+  {
+   "type": "Law year",
+   "example": "Year of the Insecticides Act.",
+   "why": "Recall."
+  }
+ ]
+}

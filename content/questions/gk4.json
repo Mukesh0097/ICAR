@@ -1,0 +1,602 @@
+[
+ {
+  "id": "gk4-history-b1",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The first battle of Panipat was fought in",
+  "options": [
+   "1526",
+   "1556",
+   "1761",
+   "1757"
+  ],
+  "answer": 0,
+  "explanation": "Babur defeated Ibrahim Lodi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-b2",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Gandhi's Champaran satyagraha concerned",
+  "options": [
+   "salt tax",
+   "mill workers",
+   "temple entry",
+   "indigo cultivators"
+  ],
+  "answer": 3,
+  "explanation": "In 1917.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-b3",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Indian National Congress was founded in",
+  "options": [
+   "1857",
+   "1905",
+   "1920",
+   "1885"
+  ],
+  "answer": 3,
+  "explanation": "A. O. Hume helped found it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-t1",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which event came first?",
+  "options": [
+   "Revolt of 1857",
+   "Partition of Bengal",
+   "Battle of Plassey",
+   "Dandi March"
+  ],
+  "answer": 2,
+  "explanation": "1757.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-t2",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Mauryan emperor who embraced Buddhism after the Kalinga war was",
+  "options": [
+   "Chandragupta",
+   "Ashoka",
+   "Bindusara",
+   "Harsha"
+  ],
+  "answer": 1,
+  "explanation": "His edicts record it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-s1",
+  "topicId": "gk4-history",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Bangladesh became independent in",
+  "options": [
+   "1971",
+   "1947",
+   "1965",
+   "1985"
+  ],
+  "answer": 0,
+  "explanation": "After the Liberation War.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-b1",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Sattriya is a classical dance of",
+  "options": [
+   "Assam",
+   "Manipur",
+   "Odisha",
+   "Kerala"
+  ],
+  "answer": 0,
+  "explanation": "It grew in Vaishnavite monasteries.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-b2",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Pongal is chiefly celebrated in",
+  "options": [
+   "Punjab",
+   "Assam",
+   "Gujarat",
+   "Tamil Nadu"
+  ],
+  "answer": 3,
+  "explanation": "A harvest festival.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-b3",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of languages in the Eighth Schedule is",
+  "options": [
+   "18",
+   "14",
+   "22",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "Since the 92nd Amendment.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-t1",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mohiniyattam belongs to",
+  "options": [
+   "Karnataka",
+   "Kerala",
+   "Andhra Pradesh",
+   "West Bengal"
+  ],
+  "answer": 1,
+  "explanation": "Alongside Kathakali.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-t2",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Bihu is the major festival of",
+  "options": [
+   "Bihar",
+   "Assam",
+   "Sikkim",
+   "Goa"
+  ],
+  "answer": 1,
+  "explanation": "There are three Bihus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-s1",
+  "topicId": "gk4-culture",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kuchipudi takes its name from a village in",
+  "options": [
+   "Andhra Pradesh",
+   "Tamil Nadu",
+   "Odisha",
+   "Maharashtra"
+  ],
+  "answer": 0,
+  "explanation": "A dance drama tradition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-b1",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Indian Standard Time is based on the meridian",
+  "options": [
+   "75 degrees east",
+   "90 degrees east",
+   "68 degrees east",
+   "82.5 degrees east"
+  ],
+  "answer": 3,
+  "explanation": "It passes near Mirzapur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-b2",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Black soil is especially suited to",
+  "options": [
+   "tea",
+   "jute",
+   "cotton",
+   "apple"
+  ],
+  "answer": 2,
+  "explanation": "It is called regur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-b3",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The boundary line between India and China in the eastern sector is the",
+  "options": [
+   "Radcliffe Line",
+   "Durand Line",
+   "McMahon Line",
+   "Maginot Line"
+  ],
+  "answer": 2,
+  "explanation": "Drawn in 1914.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-t1",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India shares its longest land border with",
+  "options": [
+   "China",
+   "Bangladesh",
+   "Pakistan",
+   "Nepal"
+  ],
+  "answer": 1,
+  "explanation": "About 4,096 km.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-t2",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The strait between India and Sri Lanka is the",
+  "options": [
+   "Palk Strait",
+   "Malacca Strait",
+   "Hormuz Strait",
+   "Bering Strait"
+  ],
+  "answer": 0,
+  "explanation": "It joins the Bay of Bengal to the Gulf of Mannar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-s1",
+  "topicId": "gk4-geography",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Tropic of Cancer passes through how many Indian states?",
+  "options": [
+   "6",
+   "9",
+   "7",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "From Gujarat to Mizoram.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-b1",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The rate at which the RBI lends short-term funds to banks is the",
+  "options": [
+   "reverse repo rate",
+   "income tax rate",
+   "exchange rate",
+   "repo rate"
+  ],
+  "answer": 3,
+  "explanation": "Against government securities.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-b2",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "GST came into effect in India in",
+  "options": [
+   "2015",
+   "2019",
+   "2017",
+   "2005"
+  ],
+  "answer": 2,
+  "explanation": "On 1 July.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-b3",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NITI Aayog replaced the",
+  "options": [
+   "Finance Commission",
+   "Planning Commission",
+   "Election Commission",
+   "National Development Bank"
+  ],
+  "answer": 1,
+  "explanation": "In January 2015.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-t1",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The SAARC secretariat is at",
+  "options": [
+   "Kathmandu",
+   "Dhaka",
+   "Colombo",
+   "New Delhi"
+  ],
+  "answer": 0,
+  "explanation": "SAARC began in 1985.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-t2",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Panchayati Raj institutions received constitutional status through the amendment number",
+  "options": [
+   "73",
+   "42",
+   "44",
+   "86"
+  ],
+  "answer": 0,
+  "explanation": "The 74th covers municipalities.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-s1",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Finance Commission is set up under Article",
+  "options": [
+   "324",
+   "356",
+   "112",
+   "280"
+  ],
+  "answer": 3,
+  "explanation": "Article 112 is the budget.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-b1",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Chandrayaan-3 landed on the Moon in",
+  "options": [
+   "2019",
+   "2021",
+   "2023",
+   "2025"
+  ],
+  "answer": 2,
+  "explanation": "On 23 August.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-b2",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "India's first satellite was",
+  "options": [
+   "Bhaskara",
+   "Aryabhata",
+   "Rohini",
+   "INSAT-1"
+  ],
+  "answer": 1,
+  "explanation": "Launched in 1975.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-b3",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Aditya-L1 is designed to study the",
+  "options": [
+   "Mars",
+   "Sun",
+   "Venus",
+   "oceans"
+  ],
+  "answer": 1,
+  "explanation": "It orbits the first Lagrange point.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-t1",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "C. V. Raman received the Nobel Prize for work on",
+  "options": [
+   "scattering of light",
+   "radioactivity",
+   "the structure of DNA",
+   "superconductivity"
+  ],
+  "answer": 0,
+  "explanation": "The Raman effect.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-t2",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which organisation is responsible for industrial research?",
+  "options": [
+   "ICMR",
+   "ICAR",
+   "ISRO",
+   "CSIR"
+  ],
+  "answer": 3,
+  "explanation": "Council of Scientific and Industrial Research.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-s1",
+  "topicId": "gk4-scientific-research",
+  "pool": "subject-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mangalyaan entered Mars orbit in",
+  "options": [
+   "2008",
+   "2017",
+   "2014",
+   "2020"
+  ],
+  "answer": 2,
+  "explanation": "On the first attempt.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

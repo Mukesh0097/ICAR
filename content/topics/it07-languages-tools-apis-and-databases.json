@@ -1,6 +1,6 @@
 {
  "id": "it07-languages-tools-apis-and-databases",
- "explanation": "## Languages and tools\nKotlin (preferred for Android), Java, Swift. Gradle builds Android apps; **ADB** talks to devices; emulators and simulators test without hardware.\n\n## APIs\n**REST** uses HTTP verbs on resources: GET (read), POST (create), PUT (replace), PATCH (partial update), DELETE. JSON is the usual format. **SOAP** is an XML protocol. **GraphQL** lets the client name the fields.\n\n## Storage\nSQLite (embedded, relational), Room (Android layer over SQLite), Core Data (Apple), SharedPreferences or DataStore for small key-value data, Firebase for cloud data.",
+ "explanation": "## Basics\nAn **API** is a defined way for programs to talk to each other.\n\n## Languages and tools\nKotlin (preferred for Android), Java, Swift. Gradle builds Android apps; **ADB** talks to devices; emulators and simulators test without hardware.\n\n## APIs\n**REST** uses HTTP verbs on resources: GET (read), POST (create), PUT (replace), PATCH (partial update), DELETE. JSON is the usual format. **SOAP** is an XML protocol. **GraphQL** lets the client name the fields.\n\n## Storage\nSQLite (embedded, relational), Room (Android layer over SQLite), Core Data (Apple), SharedPreferences or DataStore for small key-value data, Firebase for cloud data.\n\n## Example\nA weather app sends GET to a forecast API and shows the JSON reply.",
  "revisionNote": "- GET, PUT, DELETE are idempotent; POST is not\n- 201 Created, 401 unauthorised, 403 forbidden\n- SQLite needs no server",
  "probableTypes": [
   {

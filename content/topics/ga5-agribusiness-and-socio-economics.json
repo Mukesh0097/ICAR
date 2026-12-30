@@ -1,0 +1,17 @@
+{
+ "id": "ga5-agribusiness-and-socio-economics",
+ "explanation": "## Basics\n**Agribusiness** covers inputs, farming, processing and marketing. **Agricultural economics** studies how scarce resources are used in farming.\n\n## Going deeper\nThe **law of demand**: other things equal, demand falls as price rises. **Law of diminishing returns**: extra units of one input eventually add less. **Engel's law**: the food share of spending falls as income rises.\n\n| Institution | Role |\n|---|---|\n| NABARD (1982) | Apex bank for rural credit |\n| NAFED | Cooperative marketing |\n| FPO | Farmers' collective business |\n\nOperational holdings: marginal below 1 ha, small 1 to 2 ha. About 86% of holdings are small or marginal (Agriculture Census 2015-16). The Kisan Credit Card began in 1998.\n\n## Example\n100 small growers in an FPO buy seed in bulk at a lower price.\n\n## Important for the exam\n- Agriculture employs a far larger share of workers than its share of GVA",
+ "revisionNote": "- NABARD 1982; KCC 1998\n- Marginal < 1 ha",
+ "probableTypes": [
+  {
+   "type": "Laws",
+   "example": "Name the law from its statement.",
+   "why": "Very common."
+  },
+  {
+   "type": "Institutions",
+   "example": "Year of NABARD.",
+   "why": "Recall."
+  }
+ ]
+}
