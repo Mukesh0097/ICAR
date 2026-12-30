@@ -1,7 +1,7 @@
 {
  "id": "qa3-discount",
- "explanation": "## Basics\n**Marked price (MP)** is the list price. **Discount** is the reduction from it. SP = MP − discount.\n\n## Going deeper\nDiscount % is on MP. Successive discounts a% and b% equal a + b − ab/100. Markup is measured over CP.\n\n## Example\nA ₹500 bag at 20% off sells for ₹400.\n\n## Important for the exam\n- SP = MP(1 − d/100)\n- Marking up then discounting by the same percent always loses",
- "revisionNote": "- Single equivalent = a + b − ab/100",
+ "explanation": "## Basics\n**Marked price (MP)** is the list price. **Discount** is a reduction on MP. SP = MP − discount = MP(100 − d)/100.\n\n## 1. Successive discounts\nd1 and d2 equal a single discount of d1 + d2 − d1d2/100. Order does not matter.\n\n## 2. Mark-up and discount\nProfit % = m − d − md/100, where m is the mark-up on CP and d the discount.\n\nTo earn p% after d% discount: MP/CP = (100 + p)/(100 − d).\n\n## 3. Free items\nBuy x get y free is a discount of y/(x+y) × 100.\n\n## Worked examples\n1. **MP ₹1200, discount 15%.** SP = **₹1020**.\n2. **20% and 10% successive.** 20 + 10 − 2 = **28%**.\n3. **Mark up 40%, discount 25%.** 40 − 25 − 10 = **5% profit**.\n4. **Buy 3 get 1 free** = 1/4 = **25%** discount.",
+ "revisionNote": "- Discount on MP\n- d1+d2−d1d2/100\n- MP/CP = (100+p)/(100−d)",
  "probableTypes": [
   {
    "type": "Successive discount",

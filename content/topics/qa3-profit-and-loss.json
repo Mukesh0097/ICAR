@@ -1,7 +1,7 @@
 {
  "id": "qa3-profit-and-loss",
- "explanation": "## Basics\n**Cost price (CP)** is what is paid; **selling price (SP)** what is received. Profit = SP − CP.\n\n## Going deeper\nProfit % and loss % are on CP. SP = CP(100 + P%)/100. Selling two articles at the same price, one at x% profit and one at x% loss, gives a loss of (x/10)²%.\n\n## Example\nA crate bought for ₹200 and sold for ₹250 gives 25% profit.\n\n## Important for the exam\n- A false weight gains error/(true − error) × 100\n- Buy x get y changes the effective price",
- "revisionNote": "- Profit% = profit/CP × 100\n- Same SP, ±x%: loss (x²/100)%",
+ "explanation": "## Basics\n**Cost price (CP)** is what you pay, **selling price (SP)** what you receive. Profit = SP − CP; loss = CP − SP. **Percentages are on CP** unless stated.\n\n## 1. Formulae\n- Profit % = profit/CP × 100\n- SP = CP × (100 ± p)/100\n- CP = SP × 100/(100 ± p)\n\n## 2. Two sales\nTwo articles sold at the same SP, one at x% gain and one at x% loss: always a **loss of x²/100 %**.\n\n## 3. Articles count\nIf CP of x articles = SP of y articles, profit % = (x − y)/y × 100.\n\n## 4. False weight\nSelling at cost but giving less: gain % = error/(true − error) × 100.\n\n## Worked examples\n1. **CP ₹600, SP ₹750.** Profit 150 on 600 = **25%**.\n2. **SP ₹880 at 12% loss.** CP = 880 × 100/88 = **₹1000**.\n3. **Two chairs sold at ₹990 each, 10% gain and 10% loss.** Net loss **1%**.\n4. **A shopkeeper uses 900 g for 1 kg.** Gain = 100/900 = **11.11%**.",
+ "revisionNote": "- % on CP\n- Same SP, ±x%: loss x²/100\n- False weight: error/(true−error)",
  "probableTypes": [
   {
    "type": "Find CP",

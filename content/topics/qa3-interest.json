@@ -1,7 +1,7 @@
 {
  "id": "qa3-interest",
- "explanation": "## Basics\n**Interest** is the charge for using money. **Simple interest** is on the principal only; **compound interest** is also on earlier interest.\n\n## Going deeper\nSI = PRT/100. CI amount = P(1 + R/100)^T. Half yearly: rate R/2 and 2T periods. For 2 years, CI − SI = P(R/100)².\n\n## Example\n₹1000 at 10% for 2 years: SI = ₹200; CI = ₹210.\n\n## Important for the exam\n- Money doubles at SI when R×T = 100\n- Rule of 72 estimates doubling at CI",
- "revisionNote": "- SI = PRT/100\n- A = P(1+R/100)^T\n- Difference for 2 years = P(R/100)²",
+ "explanation": "## Basics\n**Principal (P)**, **rate (R% a year)**, **time (T years)**. **Simple interest** SI = PRT/100, on the principal only. **Compound interest** adds interest to principal: A = P(1 + R/100)ᵀ, CI = A − P.\n\n## 1. Other periods\nHalf-yearly: rate R/2, periods 2T. Quarterly: R/4, 4T.\n\n## 2. CI − SI\n- 2 years: P(R/100)²\n- 3 years: P(R/100)²(3 + R/100)\n\n## 3. Doubling\nAt SI a sum doubles in 100/R years. At CI, if it doubles in n years it becomes 4 times in 2n and 8 times in 3n.\n\n## 4. Rule of 72\nDoubling time at compound interest ≈ 72/R years.\n\n## Worked examples\n1. **SI on ₹5000 at 8% for 3 years** = 5000×8×3/100 = **₹1200**.\n2. **CI on ₹8000 at 5% for 2 years** = 8000×1.1025 − 8000 = **₹820**.\n3. **CI − SI for 2 years on ₹10,000 at 6%** = 10000×0.0036 = **₹36**.\n4. **A sum becomes 3 times at SI in 16 years.** Interest = 2P, so R = 200/16 = **12.5%**.",
+ "revisionNote": "- SI = PRT/100\n- A = P(1+R/100)^T\n- CI−SI (2 yr) = P(R/100)²",
  "probableTypes": [
   {
    "type": "CI minus SI",

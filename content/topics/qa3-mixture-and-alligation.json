@@ -1,7 +1,7 @@
 {
  "id": "qa3-mixture-and-alligation",
- "explanation": "## Basics\nA **mixture** combines two or more ingredients. **Alligation** is a shortcut for the ratio in which to mix them to get a desired mean value.\n\n## Going deeper\nCheaper : dearer = (dearer − mean) : (mean − cheaper). For repeated replacement of x from V, n times, original left = V(1 − x/V)^n.\n\n## Example\nMix ₹20 and ₹30 grain to get ₹24: ratio 6 : 4 = 3 : 2.\n\n## Important for the exam\n- Works for price, percentage, speed and average",
- "revisionNote": "- Cross differences give the ratio\n- Left after n replacements: V(1−x/V)^n",
+ "explanation": "## Basics\n**Alligation** finds the ratio in which two ingredients must be mixed to get a given mean.\n\n## 1. Rule\nQuantity of cheaper : dearer = (dearer − mean) : (mean − cheaper).\n\n```text\n cheaper c        dearer d\n         \\       /\n           mean m\n         /       \\\n     d − m       m − c\n```\n\n## 2. Replacement\nFrom V litres, x litres are removed and replaced with water n times: liquid left = V(1 − x/V)ⁿ.\n\n## 3. Adding water\nIf only water is added, the quantity of the other liquid is unchanged; use that.\n\n## Worked examples\n1. **Rice at ₹30 and ₹45 to get ₹35.** Ratio (45−35):(35−30) = **2:1**.\n2. **40 L milk, 4 L replaced twice.** 40 × 0.9² = **32.4 L** milk.\n3. **60 L with milk:water 2:1; add water to make 1:1.** Milk 40, water 20, so add **20 L**.\n4. **Selling milk mixed with water at cost price gives 25% gain.** Water:milk = **1:4**.",
+ "revisionNote": "- (d−m):(m−c)\n- V(1−x/V)^n\n- Unchanged component is the key",
  "probableTypes": [
   {
    "type": "Mixing ratio",
