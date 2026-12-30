@@ -13,7 +13,7 @@
    "1995"
   ],
   "answer": 0,
-  "explanation": "The answer is 1971.",
+  "explanation": "The Consultative Group on International Agricultural Research was formed in 1971.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "Montpellier"
   ],
   "answer": 3,
-  "explanation": "The answer is Montpellier.",
+  "explanation": "The CGIAR System Organization is based at Montpellier in France.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "China"
   ],
   "answer": 2,
-  "explanation": "The answer is Philippines.",
+  "explanation": "The International Rice Research Institute is at Los Baños in the Philippines.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "2000"
   ],
   "answer": 1,
-  "explanation": "The answer is 1960.",
+  "explanation": "IRRI was founded in 1960.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "livestock"
   ],
   "answer": 1,
-  "explanation": "The answer is maize and wheat.",
+  "explanation": "CIMMYT is the International Maize and Wheat Improvement Center.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "India"
   ],
   "answer": 0,
-  "explanation": "The answer is Mexico.",
+  "explanation": "CIMMYT is based at Texcoco near Mexico City.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "Patancheru, Hyderabad"
   ],
   "answer": 3,
-  "explanation": "The answer is Patancheru, Hyderabad.",
+  "explanation": "ICRISAT is at Patancheru near Hyderabad.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "1995"
   ],
   "answer": 2,
-  "explanation": "The answer is 1972.",
+  "explanation": "ICRISAT was set up in 1972.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "Groundnut"
   ],
   "answer": 2,
-  "explanation": "The answer is Potato.",
+  "explanation": "ICRISAT's crops include sorghum, pearl and finger millet, chickpea, pigeon pea and groundnut; potato belongs to CIP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "tea"
   ],
   "answer": 1,
-  "explanation": "The answer is agriculture in dry areas.",
+  "explanation": "The International Center for Agricultural Research in the Dry Areas works on dryland farming.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "Cali"
   ],
   "answer": 0,
-  "explanation": "The answer is Lima.",
+  "explanation": "The International Potato Center is at Lima in Peru.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "Ibadan, Nigeria"
   ],
   "answer": 3,
-  "explanation": "The answer is Ibadan, Nigeria.",
+  "explanation": "The International Institute of Tropical Agriculture is at Ibadan.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "livestock"
   ],
   "answer": 3,
-  "explanation": "The answer is livestock.",
+  "explanation": "The International Livestock Research Institute works on livestock.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "Manila"
   ],
   "answer": 2,
-  "explanation": "The answer is Nairobi.",
+  "explanation": "ILRI has headquarters in Nairobi, with a campus in Addis Ababa.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "Rome"
   ],
   "answer": 1,
-  "explanation": "The answer is Washington DC.",
+  "explanation": "The International Food Policy Research Institute is in Washington DC.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "Bangkok"
   ],
   "answer": 0,
-  "explanation": "The answer is Colombo.",
+  "explanation": "The International Water Management Institute is at Colombo.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "Oslo"
   ],
   "answer": 0,
-  "explanation": "The answer is Penang, Malaysia.",
+  "explanation": "WorldFish is at Penang.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "Rome"
   ],
   "answer": 3,
-  "explanation": "The answer is Rome.",
+  "explanation": "The Food and Agriculture Organization is in Rome.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "1995"
   ],
   "answer": 2,
-  "explanation": "The answer is 1945.",
+  "explanation": "FAO was founded on 16 October 1945.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "7 April"
   ],
   "answer": 1,
-  "explanation": "The answer is 16 October.",
+  "explanation": "16 October marks FAO's founding day.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "Nairobi"
   ],
   "answer": 1,
-  "explanation": "The answer is Rome.",
+  "explanation": "The International Fund for Agricultural Development is in Rome.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "1999"
   ],
   "answer": 0,
-  "explanation": "The answer is 2020.",
+  "explanation": "The World Food Programme received the 2020 Nobel Peace Prize for fighting hunger.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "1995"
   ],
   "answer": 3,
-  "explanation": "The answer is 1995.",
+  "explanation": "The World Trade Organization began on 1 January 1995.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "IARI alone"
   ],
   "answer": 2,
-  "explanation": "The answer is IRRI.",
+  "explanation": "IRRI released IR8, a semi-dwarf high yielding rice, in 1966.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "Pasteur"
   ],
   "answer": 2,
-  "explanation": "The answer is Norman Borlaug.",
+  "explanation": "Borlaug bred semi-dwarf rust resistant wheats at the Mexico programme.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "1998"
   ],
   "answer": 1,
-  "explanation": "The answer is 1970.",
+  "explanation": "Borlaug received the Peace Prize in 1970.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "Finland"
   ],
   "answer": 0,
-  "explanation": "The answer is Norway.",
+  "explanation": "The vault is in the permafrost of Svalbard, a Norwegian archipelago.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "M. S. Swaminathan"
   ],
   "answer": 3,
-  "explanation": "The answer is M. S. Swaminathan.",
+  "explanation": "M. S. Swaminathan was the first World Food Prize laureate.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "22 March"
   ],
   "answer": 3,
-  "explanation": "The answer is 22 March.",
+  "explanation": "World Water Day falls on 22 March.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "potato"
   ],
   "answer": 2,
-  "explanation": "The answer is forestry and agroforestry.",
+  "explanation": "The merged Center for International Forestry Research and World Agroforestry work on forests and trees.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -613,7 +613,7 @@
    "South Africa"
   ],
   "answer": 1,
-  "explanation": "The answer is Côte d'Ivoire.",
+  "explanation": "AfricaRice has its headquarters in Côte d'Ivoire.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -633,7 +633,7 @@
    "WIPO"
   ],
   "answer": 0,
-  "explanation": "The answer is FAO.",
+  "explanation": "The Codex Commission is a joint FAO and WHO body.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -653,7 +653,7 @@
    "Brussels"
   ],
   "answer": 0,
-  "explanation": "The answer is Geneva.",
+  "explanation": "WIPO is in Geneva.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -673,7 +673,7 @@
    "1989"
   ],
   "answer": 3,
-  "explanation": "The answer is 1989.",
+  "explanation": "Kurien was honoured in 1989 for the dairy cooperative movement.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -693,7 +693,7 @@
    "SDG 6"
   ],
   "answer": 2,
-  "explanation": "The answer is SDG 2.",
+  "explanation": "SDG 2 is to end hunger and improve nutrition.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -713,7 +713,7 @@
    "2020"
   ],
   "answer": 1,
-  "explanation": "The answer is 2015.",
+  "explanation": "The 17 goals were adopted in September 2015, to be met by 2030.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -733,7 +733,7 @@
    "CIP"
   ],
   "answer": 1,
-  "explanation": "The answer is IFPRI.",
+  "explanation": "IFPRI researches food and agriculture policy.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
