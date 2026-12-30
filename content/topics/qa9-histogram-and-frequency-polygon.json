@@ -1,7 +1,7 @@
 {
  "id": "qa9-histogram-and-frequency-polygon",
- "explanation": "## Basics\nA **histogram** shows grouped continuous data as touching bars. A **frequency polygon** joins the midpoints of the bar tops.\n\n## Going deeper\nClass mark = (lower + upper)/2. Bar area is proportional to frequency; with unequal widths use frequency density = frequency ÷ width. An **ogive** plots cumulative frequency and gives the median.\n\n## Example\nClasses 10-20, 20-30 have class marks 15, 25.\n\n## Important for the exam\n- Histogram bars have no gaps; bar charts do\n- Modal class has the highest density",
- "revisionNote": "- Density = f/width",
+ "explanation": "## Basics\nA **frequency distribution** groups data into class intervals. Class mark = (lower + upper)/2; class width = upper − lower.\n\n## Histogram\nAdjacent rectangles (no gaps) whose **areas** are proportional to frequency. With unequal widths, plot **frequency density** = frequency/width. The tallest bar gives the **modal class**.\n\n## Frequency polygon\nJoin the points (class mark, frequency) with straight lines, closing it on the x-axis at the empty classes on either side; its area equals that of the histogram.\n\n## Ogive\nCumulative frequency curve, used to find the median.\n\n## Worked examples\n1. **Class 20–30:** mark **25**, width **10**.\n2. **Frequency 24 in a class of width 8:** density **3**.\n3. **Frequencies 5, 8, 12, 5:** total **30**, third class is modal.\n4. **Inclusive classes 10–19, 20–29** become 9.5–19.5, 19.5–29.5.",
+ "revisionNote": "- No gaps in histogram\n- Area ∝ frequency\n- Polygon joins class marks",
  "probableTypes": [
   {
    "type": "Read a value",
