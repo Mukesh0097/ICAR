@@ -1,7 +1,7 @@
 {
  "id": "ge3-sentence-arrangement-and-completion",
- "explanation": "## Basics\nPut jumbled sentences in order, or fill a blank so the sentence makes sense.\n\n## Going deeper\nFor **para jumbles**: find the opener (names the subject, no pronoun), link pronouns to nouns, follow connectors (however, therefore) and time order. For **blanks**: decide the direction first (contrast or support), then grammar.\n\n## Example\n(P) He planted a seed. (Q) Days later it sprouted. (R) He watered it daily. Order: P R Q.\n\n## Important for the exam\n- \"Although\" and \"but\" mark contrast; do not use both together",
- "revisionNote": "- Opener first; pronouns follow their nouns",
+ "explanation": "## Basics\nPut jumbled parts in order, or fill a blank so the sentence makes sense.\n\n## Para jumbles\nFind the **opener** (introduces the subject, no pronoun or connector), then **pairs** (pronoun to noun, article *a* before *the*, cause before effect, time order), then the **conclusion** (*thus, therefore, finally*).\n\n## Sentence completion\nRead the clue words: contrast (*although, but, yet, however*), cause (*because, since*), result (*so, therefore*), condition (*if, unless*), addition (*moreover, besides*), purpose (*so that, in order to*). Check grammar: tense, preposition and collocation (*make a decision, do homework, take a risk*).\n\n## Collocations\nheavy rain, strong tea, commit a mistake, pay attention, raise a question, keep a promise, draw a conclusion.",
+ "revisionNote": "- Opener has no pronoun\n- Use connectors to pick the word",
  "probableTypes": [
   {
    "type": "Para jumble",

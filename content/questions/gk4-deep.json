@@ -1,0 +1,5162 @@
+[
+ {
+  "id": "gk4-history-d1",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Great Bath is found at",
+  "options": [
+   "Mohenjo-daro",
+   "Harappa",
+   "Lothal",
+   "Kalibangan"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Mohenjo-daro.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d2",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An ancient dockyard was found at",
+  "options": [
+   "Banawali",
+   "Ropar",
+   "Rakhigarhi",
+   "Lothal"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Lothal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d3",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Gautama Buddha gave the first sermon at",
+  "options": [
+   "Bodh Gaya",
+   "Lumbini",
+   "Sarnath",
+   "Kushinagar"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Sarnath.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d4",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which Tirthankara was Mahavira?",
+  "options": [
+   "1st",
+   "24th",
+   "12th",
+   "23rd"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 24th.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d5",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The founder of the Maurya empire was",
+  "options": [
+   "Ashoka",
+   "Chandragupta Maurya",
+   "Bindusara",
+   "Pushyamitra"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Chandragupta Maurya.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d6",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arthashastra is attributed to",
+  "options": [
+   "Kautilya",
+   "Kalidasa",
+   "Megasthenes",
+   "Banabhatta"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Kautilya.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d7",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Gupta period astronomer who wrote Aryabhatiya was",
+  "options": [
+   "Varahamihira",
+   "Charaka",
+   "Sushruta",
+   "Aryabhata"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Aryabhata.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d8",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The court poet of Harsha was",
+  "options": [
+   "Kalidasa",
+   "Amir Khusrau",
+   "Banabhatta",
+   "Abul Fazl"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Banabhatta.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d9",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first Delhi Sultan of the Slave dynasty was",
+  "options": [
+   "Iltutmish",
+   "Balban",
+   "Qutb-ud-din Aibak",
+   "Razia"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Qutb-ud-din Aibak.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d10",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Market control measures are associated with",
+  "options": [
+   "Firuz Tughlaq",
+   "Alauddin Khalji",
+   "Sikandar Lodi",
+   "Akbar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Alauddin Khalji.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d11",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The capital was moved to Daulatabad by",
+  "options": [
+   "Muhammad bin Tughlaq",
+   "Balban",
+   "Iltutmish",
+   "Babur"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Muhammad bin Tughlaq.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d12",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Vijayanagara empire was founded in",
+  "options": [
+   "1206",
+   "1526",
+   "1674",
+   "1336"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1336.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d13",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Grand Trunk Road is associated with",
+  "options": [
+   "Humayun",
+   "Jahangir",
+   "Aurangzeb",
+   "Sher Shah Suri"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Sher Shah Suri.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d14",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Akbar's revenue minister was",
+  "options": [
+   "Birbal",
+   "Man Singh",
+   "Todar Mal",
+   "Tansen"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Todar Mal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d15",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Taj Mahal was built by",
+  "options": [
+   "Akbar",
+   "Shah Jahan",
+   "Jahangir",
+   "Aurangzeb"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Shah Jahan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d16",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Shivaji was crowned in",
+  "options": [
+   "1674",
+   "1630",
+   "1707",
+   "1761"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1674.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d17",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Battle of Plassey was fought in",
+  "options": [
+   "1757",
+   "1764",
+   "1526",
+   "1857"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1757.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d18",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Permanent Settlement was introduced by",
+  "options": [
+   "Dalhousie",
+   "Curzon",
+   "Ripon",
+   "Cornwallis"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Cornwallis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d19",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sati was abolished in 1829 during the time of",
+  "options": [
+   "Cornwallis",
+   "Dalhousie",
+   "William Bentinck",
+   "Canning"
+  ],
+  "answer": 2,
+  "explanation": "The answer is William Bentinck.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d20",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Doctrine of Lapse is linked to",
+  "options": [
+   "Lord Ripon",
+   "Lord Dalhousie",
+   "Lord Lytton",
+   "Lord Curzon"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Lord Dalhousie.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d21",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The immediate spark of the 1857 revolt was",
+  "options": [
+   "a famine only",
+   "greased cartridges",
+   "the Partition of Bengal",
+   "salt tax"
+  ],
+  "answer": 1,
+  "explanation": "The answer is greased cartridges.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d22",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first president of the Indian National Congress was",
+  "options": [
+   "W. C. Bonnerjee",
+   "A. O. Hume",
+   "Dadabhai Naoroji",
+   "Gokhale"
+  ],
+  "answer": 0,
+  "explanation": "The answer is W. C. Bonnerjee.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d23",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Partition of Bengal was carried out in 1905 by",
+  "options": [
+   "Minto",
+   "Hardinge",
+   "Chelmsford",
+   "Curzon"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Curzon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d24",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Jallianwala Bagh massacre took place in",
+  "options": [
+   "1905",
+   "1930",
+   "1919",
+   "1942"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1919.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d25",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Non-Cooperation was withdrawn after the incident at",
+  "options": [
+   "Kakori",
+   "Dandi",
+   "Chauri Chaura",
+   "Bardoli"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Chauri Chaura.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d26",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Purna Swaraj resolution was passed at the Congress session of",
+  "options": [
+   "Surat 1907",
+   "Lahore 1929",
+   "Lucknow 1916",
+   "Karachi 1931"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Lahore 1929.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d27",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Dandi March began in",
+  "options": [
+   "1930",
+   "1919",
+   "1922",
+   "1942"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1930.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d28",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Poona Pact was between Gandhi and",
+  "options": [
+   "Jinnah",
+   "Irwin",
+   "Nehru",
+   "B. R. Ambedkar"
+  ],
+  "answer": 3,
+  "explanation": "The answer is B. R. Ambedkar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d29",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slogan Do or Die belongs to the",
+  "options": [
+   "Swadeshi movement",
+   "Home Rule movement",
+   "Khilafat movement",
+   "Quit India movement"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Quit India movement.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d30",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Indian National Army was revived and led by",
+  "options": [
+   "Bhagat Singh",
+   "Rash Behari as sole leader after 1945",
+   "Subhas Chandra Bose",
+   "Tilak"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Subhas Chandra Bose.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d31",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Constitution of India came into force on",
+  "options": [
+   "15 August 1947",
+   "26 January 1950",
+   "26 November 1949",
+   "2 October 1950"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 26 January 1950.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d32",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Constitution was adopted on",
+  "options": [
+   "26 November 1949",
+   "26 January 1950",
+   "15 August 1947",
+   "9 December 1946"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 26 November 1949.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d33",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The 1857 revolt had wide support in north India.\nReason (R): Many groups had grievances against Company rule.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Multiple causes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d34",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Gandhi suspended Non-Cooperation in 1922.\nReason (R): Violence broke out at Chauri Chaura.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Non-violence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d35",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Plassey preceded Buxar.\n2. The Harappans were mainly nomads with no towns.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Plassey preceded Buxar. The Harappan civilisation had planned drainage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d36",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Ashoka was the founder of the Gupta dynasty.\n2. The INC was founded in 1885.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Ashoka spread dhamma after the Kalinga war. The INC was founded in 1885.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d37",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The Simon Commission had no Indian member.\n2. Quit India began in 1942.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: The Simon Commission had no Indian member. Quit India began in 1942.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d38",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Sher Shah built the Taj Mahal.\n2. Company rule continued until 1947.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Sher Shah introduced the silver rupiya. Crown rule followed the 1857 revolt.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d39",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Plassey, (Q) Buxar, (R) First Panipat with (1) 1526, (2) 1757, (3) 1764.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Plassey: 1757; Buxar: 1764; First Panipat: 1526",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d40",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Permanent Settlement, (Q) Doctrine of Lapse, (R) Partition of Bengal with (1) Dalhousie, (2) Curzon, (3) Cornwallis.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Permanent Settlement: Cornwallis; Doctrine of Lapse: Dalhousie; Partition of Bengal: Curzon",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d41",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Champaran, (Q) Dandi, (R) Quit India with (1) 1930, (2) 1917, (3) 1942.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Champaran: 1917; Dandi: 1930; Quit India: 1942",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d42",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Harappans were mainly nomads with no towns.",
+   "Plassey preceded Buxar.",
+   "Ashoka was the founder of the Gupta dynasty.",
+   "The INC was founded in 1906."
+  ],
+  "answer": 1,
+  "explanation": "Plassey preceded Buxar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d43",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Harappan civilisation had planned drainage.",
+   "Ashoka was the founder of the Gupta dynasty.",
+   "The INC was founded in 1906.",
+   "The Simon Commission was made up only of Indians."
+  ],
+  "answer": 0,
+  "explanation": "The Harappan civilisation had planned drainage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d44",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The INC was founded in 1906.",
+   "The Simon Commission was made up only of Indians.",
+   "Quit India began in 1920.",
+   "Ashoka spread dhamma after the Kalinga war."
+  ],
+  "answer": 3,
+  "explanation": "Ashoka spread dhamma after the Kalinga war.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d45",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Simon Commission was made up only of Indians.",
+   "Quit India began in 1920.",
+   "Sher Shah built the Taj Mahal.",
+   "The INC was founded in 1885."
+  ],
+  "answer": 3,
+  "explanation": "The INC was founded in 1885.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d46",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Quit India began in 1920.",
+   "Sher Shah built the Taj Mahal.",
+   "The Simon Commission had no Indian member.",
+   "Company rule continued until 1947."
+  ],
+  "answer": 2,
+  "explanation": "The Simon Commission had no Indian member.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d47",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sher Shah built the Taj Mahal.",
+   "Quit India began in 1942.",
+   "Company rule continued until 1947.",
+   "Buxar was fought before Plassey."
+  ],
+  "answer": 1,
+  "explanation": "Quit India began in 1942.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d48",
+  "topicId": "gk4-history",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sher Shah introduced the silver rupiya.",
+   "Company rule continued until 1947.",
+   "Buxar was fought before Plassey.",
+   "The Harappans were mainly nomads with no towns."
+  ],
+  "answer": 0,
+  "explanation": "Sher Shah introduced the silver rupiya.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d49",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Crown rule followed the 1857 revolt.",
+   "Buxar was fought before Plassey.",
+   "The Harappans were mainly nomads with no towns.",
+   "Ashoka was the founder of the Gupta dynasty."
+  ],
+  "answer": 0,
+  "explanation": "Crown rule followed the 1857 revolt.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d50",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The Harappan civilisation had planned drainage.",
+   "Ashoka spread dhamma after the Kalinga war.",
+   "The INC was founded in 1885.",
+   "Buxar was fought before Plassey."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Plassey preceded Buxar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d51",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The INC was founded in 1885.",
+   "The Simon Commission had no Indian member.",
+   "Ashoka was the founder of the Gupta dynasty.",
+   "Quit India began in 1942."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Ashoka spread dhamma after the Kalinga war.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d52",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Quit India began in 1942.",
+   "The Simon Commission was made up only of Indians.",
+   "Sher Shah introduced the silver rupiya.",
+   "Crown rule followed the 1857 revolt."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The Simon Commission had no Indian member.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-history-d53",
+  "topicId": "gk4-history",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Crown rule followed the 1857 revolt.",
+   "Sher Shah built the Taj Mahal.",
+   "Plassey preceded Buxar.",
+   "The Harappan civilisation had planned drainage."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Sher Shah introduced the silver rupiya.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d1",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's rank by area in the world is",
+  "options": [
+   "seventh",
+   "third",
+   "second",
+   "tenth"
+  ],
+  "answer": 0,
+  "explanation": "The answer is seventh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d2",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The largest state of India by area is",
+  "options": [
+   "Madhya Pradesh",
+   "Maharashtra",
+   "Uttar Pradesh",
+   "Rajasthan"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Rajasthan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d3",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest state by area is",
+  "options": [
+   "Sikkim",
+   "Tripura",
+   "Goa",
+   "Kerala"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Goa.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d4",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The highest peak in India (undisputed in Indian territory on the Nepal border) is",
+  "options": [
+   "Nanda Devi",
+   "Anai Mudi",
+   "Kangchenjunga",
+   "Kamet"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Kangchenjunga.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d5",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The highest peak in South India is",
+  "options": [
+   "Doddabetta",
+   "Anai Mudi",
+   "Mahendragiri",
+   "Kalsubai"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Anai Mudi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d6",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The longest river of peninsular India is",
+  "options": [
+   "Godavari",
+   "Krishna",
+   "Narmada",
+   "Kaveri"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Godavari.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d7",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which river flows westward into the Arabian Sea?",
+  "options": [
+   "Godavari",
+   "Krishna",
+   "Mahanadi",
+   "Narmada"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Narmada.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d8",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Hirakud dam is on the",
+  "options": [
+   "Ganga",
+   "Narmada",
+   "Kaveri",
+   "Mahanadi"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Mahanadi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d9",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Bhakra dam is on the",
+  "options": [
+   "Beas only",
+   "Yamuna",
+   "Sutlej",
+   "Chenab"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Sutlej.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d10",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Sardar Sarovar dam is on the",
+  "options": [
+   "Tapi",
+   "Narmada",
+   "Sabarmati",
+   "Godavari"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Narmada.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d11",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Tehri dam is built on the",
+  "options": [
+   "Bhagirathi",
+   "Alaknanda",
+   "Gandak",
+   "Kosi"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Bhagirathi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d12",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The soil best suited to cotton is",
+  "options": [
+   "black soil",
+   "alluvial",
+   "laterite",
+   "desert soil"
+  ],
+  "answer": 0,
+  "explanation": "The answer is black soil.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d13",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Laterite soil forms mainly due to",
+  "options": [
+   "wind deposition",
+   "glaciation",
+   "volcanic ash only",
+   "intense leaching"
+  ],
+  "answer": 3,
+  "explanation": "The answer is intense leaching.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d14",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The most widespread soil group in India is",
+  "options": [
+   "black",
+   "red",
+   "alluvial",
+   "laterite"
+  ],
+  "answer": 2,
+  "explanation": "The answer is alluvial.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d15",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The south-west monsoon typically reaches Kerala around",
+  "options": [
+   "1 April",
+   "1 June",
+   "1 August",
+   "1 October"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1 June.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d16",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The state receiving major rain from the north-east monsoon is",
+  "options": [
+   "Gujarat",
+   "Tamil Nadu",
+   "Punjab",
+   "Assam"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Tamil Nadu.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d17",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The longitude of India's standard meridian is",
+  "options": [
+   "82.5° E",
+   "68° E",
+   "97.5° E",
+   "90° W"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 82.5° E.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d18",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A difference of 15° longitude equals a time difference of",
+  "options": [
+   "15 hours",
+   "4 minutes",
+   "30 minutes",
+   "1 hour"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1 hour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d19",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Indian Standard Time is ahead of GMT by",
+  "options": [
+   "4 hours",
+   "6 hours 30 minutes",
+   "5 hours 30 minutes",
+   "3 hours"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 5 hours 30 minutes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d20",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Andaman and Nicobar Islands are separated by the",
+  "options": [
+   "Eight Degree Channel",
+   "Palk Strait",
+   "Ten Degree Channel",
+   "Duncan passage of Lakshadweep"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Ten Degree Channel.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d21",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Eight Degree Channel separates Lakshadweep (Minicoy) from the",
+  "options": [
+   "Sri Lanka",
+   "Maldives",
+   "Andaman",
+   "Myanmar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Maldives.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d22",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Thar desert lies mainly in",
+  "options": [
+   "Rajasthan",
+   "Gujarat only",
+   "Haryana",
+   "Punjab"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Rajasthan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d23",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Sundarbans are formed in the delta of the",
+  "options": [
+   "Godavari",
+   "Kaveri",
+   "Indus",
+   "Ganga and Brahmaputra"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Ganga and Brahmaputra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d24",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Chilika lake is in",
+  "options": [
+   "Andhra Pradesh",
+   "Kerala",
+   "Tamil Nadu",
+   "Odisha"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Odisha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d25",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Wular lake is in",
+  "options": [
+   "Himachal",
+   "Sikkim",
+   "Jammu and Kashmir",
+   "Uttarakhand"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Jammu and Kashmir.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d26",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The largest ocean is the",
+  "options": [
+   "Atlantic",
+   "Pacific",
+   "Indian",
+   "Arctic"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Pacific.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d27",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The longest river usually named in the world is the",
+  "options": [
+   "Nile",
+   "Amazon's tributary Negro",
+   "Yangtze",
+   "Mississippi"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Nile.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d28",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The largest hot desert is the",
+  "options": [
+   "Sahara",
+   "Gobi",
+   "Kalahari",
+   "Atacama"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Sahara.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d29",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which line divides the earth into northern and southern hemispheres?",
+  "options": [
+   "Prime meridian",
+   "Tropic of Capricorn",
+   "Arctic Circle",
+   "Equator"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Equator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d30",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Western Ghats are also called",
+  "options": [
+   "Satpura",
+   "Vindhya",
+   "Sahyadri",
+   "Shivalik"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Sahyadri.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d31",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Coromandel coast gets rain in winter.\nReason (R): The north-east monsoon picks moisture over the Bay of Bengal.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Retreating monsoon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d32",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Peninsular rivers are mostly seasonal.\nReason (R): They depend mainly on monsoon rain.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "No glacier feed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d33",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The Himalayas are young fold mountains.\n2. Narmada flows into the Bay of Bengal.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: The Himalayas are young fold mountains. Narmada flows west.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d34",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Tropic of Cancer crosses Kerala.\n2. The Aravallis are very old.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Tropic of Cancer crosses Mizoram. The Aravallis are very old.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d35",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Black soil holds moisture well.\n2. Rabi crops are sown in winter.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Black soil holds moisture well. Rabi crops are sown in winter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d36",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Chilika is a freshwater lake in Punjab.\n2. India lies mostly in the southern hemisphere.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Chilika is in Odisha. India lies north of the equator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d37",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Godavari, (Q) Narmada, (R) Ganga with (1) Himalayan, (2) east flowing, (3) west flowing.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Godavari: east flowing; Narmada: west flowing; Ganga: Himalayan",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d38",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Hirakud, (Q) Bhakra, (R) Tehri with (1) Sutlej, (2) Bhagirathi, (3) Mahanadi.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Hirakud: Mahanadi; Bhakra: Sutlej; Tehri: Bhagirathi",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d39",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Black soil, (Q) Alluvial, (R) Laterite with (1) northern plains, (2) cotton, (3) leaching.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "Black soil: cotton; Alluvial: northern plains; Laterite: leaching",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d40",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Narmada flows into the Bay of Bengal.",
+   "Tropic of Cancer crosses Kerala.",
+   "The Aravallis are the youngest range in India.",
+   "The Himalayas are young fold mountains."
+  ],
+  "answer": 3,
+  "explanation": "The Himalayas are young fold mountains.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d41",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Tropic of Cancer crosses Kerala.",
+   "The Aravallis are the youngest range in India.",
+   "Narmada flows west.",
+   "Black soil cannot retain any moisture."
+  ],
+  "answer": 2,
+  "explanation": "Narmada flows west.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d42",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Aravallis are the youngest range in India.",
+   "Tropic of Cancer crosses Mizoram.",
+   "Black soil cannot retain any moisture.",
+   "Rabi crops are sown with the onset of monsoon."
+  ],
+  "answer": 1,
+  "explanation": "Tropic of Cancer crosses Mizoram.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d43",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Aravallis are very old.",
+   "Black soil cannot retain any moisture.",
+   "Rabi crops are sown with the onset of monsoon.",
+   "Chilika is a freshwater lake in Punjab."
+  ],
+  "answer": 0,
+  "explanation": "The Aravallis are very old.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d44",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Black soil holds moisture well.",
+   "Rabi crops are sown with the onset of monsoon.",
+   "Chilika is a freshwater lake in Punjab.",
+   "India lies mostly in the southern hemisphere."
+  ],
+  "answer": 0,
+  "explanation": "Black soil holds moisture well.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d45",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Chilika is a freshwater lake in Punjab.",
+   "India lies mostly in the southern hemisphere.",
+   "The Himalayas are the oldest block mountains in India.",
+   "Rabi crops are sown in winter."
+  ],
+  "answer": 3,
+  "explanation": "Rabi crops are sown in winter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d46",
+  "topicId": "gk4-geography",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "India lies mostly in the southern hemisphere.",
+   "The Himalayas are the oldest block mountains in India.",
+   "Chilika is in Odisha.",
+   "Narmada flows into the Bay of Bengal."
+  ],
+  "answer": 2,
+  "explanation": "Chilika is in Odisha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d47",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Himalayas are the oldest block mountains in India.",
+   "India lies north of the equator.",
+   "Narmada flows into the Bay of Bengal.",
+   "Tropic of Cancer crosses Kerala."
+  ],
+  "answer": 1,
+  "explanation": "India lies north of the equator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d48",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Narmada flows west.",
+   "The Himalayas are the oldest block mountains in India.",
+   "Tropic of Cancer crosses Mizoram.",
+   "The Aravallis are very old."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The Himalayas are young fold mountains.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d49",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Tropic of Cancer crosses Kerala.",
+   "The Aravallis are very old.",
+   "Black soil holds moisture well.",
+   "Rabi crops are sown in winter."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Tropic of Cancer crosses Mizoram.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d50",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Rabi crops are sown in winter.",
+   "Chilika is in Odisha.",
+   "India lies north of the equator.",
+   "Black soil cannot retain any moisture."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Black soil holds moisture well.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-geography-d51",
+  "topicId": "gk4-geography",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "India lies north of the equator.",
+   "The Himalayas are young fold mountains.",
+   "Chilika is a freshwater lake in Punjab.",
+   "Narmada flows west."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Chilika is in Odisha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d1",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bharatanatyam belongs to",
+  "options": [
+   "Kerala",
+   "Odisha",
+   "Tamil Nadu",
+   "Punjab"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Tamil Nadu.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d2",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kathakali is associated with",
+  "options": [
+   "Karnataka",
+   "Kerala",
+   "Assam",
+   "Gujarat"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Kerala.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d3",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Odissi originated in",
+  "options": [
+   "Odisha",
+   "Bihar",
+   "West Bengal",
+   "Manipur"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Odisha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d4",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kathak is mainly associated with",
+  "options": [
+   "the Andaman islands",
+   "Meghalaya",
+   "Lakshadweep",
+   "north India"
+  ],
+  "answer": 3,
+  "explanation": "The answer is north India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d5",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Garba is a folk dance of",
+  "options": [
+   "Punjab",
+   "Assam",
+   "Goa",
+   "Gujarat"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Gujarat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d6",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ghoomar belongs to",
+  "options": [
+   "Haryana only",
+   "Kerala",
+   "Rajasthan",
+   "Nagaland"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Rajasthan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d7",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Lavani is a form from",
+  "options": [
+   "Tamil Nadu",
+   "Maharashtra",
+   "Sikkim",
+   "Tripura"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Maharashtra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d8",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bhangra is from",
+  "options": [
+   "Punjab",
+   "Gujarat",
+   "Odisha",
+   "Manipur"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Punjab.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d9",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ustad Bismillah Khan was a maestro of the",
+  "options": [
+   "shehnai",
+   "sitar",
+   "tabla",
+   "flute"
+  ],
+  "answer": 0,
+  "explanation": "The answer is shehnai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d10",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Pt. Ravi Shankar is famous for the",
+  "options": [
+   "veena",
+   "santoor",
+   "sarod",
+   "sitar"
+  ],
+  "answer": 3,
+  "explanation": "The answer is sitar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d11",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Pt. Hariprasad Chaurasia is noted for the",
+  "options": [
+   "violin",
+   "tabla",
+   "flute",
+   "shehnai"
+  ],
+  "answer": 2,
+  "explanation": "The answer is flute.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d12",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Pt. Shivkumar Sharma popularised the",
+  "options": [
+   "sitar",
+   "santoor",
+   "sarangi",
+   "mridangam"
+  ],
+  "answer": 1,
+  "explanation": "The answer is santoor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d13",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Onam is celebrated chiefly in",
+  "options": [
+   "Karnataka",
+   "Kerala",
+   "Bihar",
+   "Haryana"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Kerala.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d14",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Lohri is associated with",
+  "options": [
+   "Punjab",
+   "Odisha",
+   "Goa",
+   "Assam"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Punjab.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d15",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Hornbill Festival is held in",
+  "options": [
+   "Mizoram",
+   "Sikkim",
+   "Manipur",
+   "Nagaland"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Nagaland.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d16",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Madhubani painting comes from",
+  "options": [
+   "Rajasthan",
+   "Maharashtra",
+   "Bihar",
+   "Kashmir"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Bihar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d17",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Warli painting is from",
+  "options": [
+   "Odisha",
+   "Tripura",
+   "Maharashtra",
+   "Haryana"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Maharashtra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d18",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Pattachitra is a traditional art of",
+  "options": [
+   "Punjab",
+   "Odisha",
+   "Himachal",
+   "Goa"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Odisha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d19",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Konark Sun Temple is in",
+  "options": [
+   "Odisha",
+   "Tamil Nadu",
+   "Gujarat",
+   "Madhya Pradesh"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Odisha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d20",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Khajuraho temples are in",
+  "options": [
+   "Rajasthan",
+   "Uttar Pradesh",
+   "Bihar",
+   "Madhya Pradesh"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Madhya Pradesh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d21",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Ajanta caves are famous for",
+  "options": [
+   "Mughal gardens",
+   "Sikh frescoes only",
+   "colonial forts",
+   "Buddhist paintings"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Buddhist paintings.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d22",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ruins of Hampi belong to the empire of",
+  "options": [
+   "Maurya",
+   "Gupta",
+   "Vijayanagara",
+   "Chola only"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Vijayanagara.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d23",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The great stupa at Sanchi is associated with",
+  "options": [
+   "Akbar",
+   "Ashoka",
+   "Shivaji",
+   "Harsha alone"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Ashoka.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d24",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Dravida style refers to temple architecture of",
+  "options": [
+   "south India",
+   "north India",
+   "Kashmir",
+   "Bengal"
+  ],
+  "answer": 0,
+  "explanation": "The answer is south India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d25",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Ramayana is attributed to",
+  "options": [
+   "Valmiki",
+   "Vyasa",
+   "Kalidasa",
+   "Tulsidas in Sanskrit"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Valmiki.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d26",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The author of Vande Mataram was",
+  "options": [
+   "Tagore",
+   "Iqbal",
+   "Premchand",
+   "Bankim Chandra Chatterjee"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Bankim Chandra Chatterjee.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d27",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first Indian Nobel laureate was",
+  "options": [
+   "C. V. Raman",
+   "Amartya Sen",
+   "Rabindranath Tagore",
+   "Mother Teresa"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Rabindranath Tagore.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d28",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "India's national aquatic animal is the",
+  "options": [
+   "whale shark",
+   "river dolphin",
+   "crocodile",
+   "turtle"
+  ],
+  "answer": 1,
+  "explanation": "The answer is river dolphin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d29",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's national tree is the",
+  "options": [
+   "peepal",
+   "banyan",
+   "neem",
+   "mango"
+  ],
+  "answer": 1,
+  "explanation": "The answer is banyan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d30",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "India's national bird is the",
+  "options": [
+   "peacock",
+   "sparrow",
+   "eagle",
+   "parrot"
+  ],
+  "answer": 0,
+  "explanation": "The answer is peacock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d31",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The highest literary honour called the Jnanpith is given for",
+  "options": [
+   "films",
+   "sports",
+   "science",
+   "Indian language literature"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Indian language literature.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d32",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Many Indian festivals fall at harvest time.\nReason (R): Communities celebrate the new crop.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Agrarian roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d33",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Ajanta caves are a World Heritage site.\nReason (R): They hold outstanding Buddhist art.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Heritage value.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d34",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Sattriya is from Assam.\n2. Kuchipudi is from Punjab.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Sattriya is from Assam. Kuchipudi is from Andhra Pradesh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d35",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Bankim wrote Jana Gana Mana.\n2. The Eighth Schedule lists 22 languages.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Tagore wrote Jana Gana Mana. The Eighth Schedule lists 22 languages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d36",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Bihu is a festival of Assam.\n2. Ellora has Buddhist, Hindu and Jain caves.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Bihu is a festival of Assam. Ellora has Buddhist, Hindu and Jain caves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d37",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Carnatic music is linked to Kashmir alone.\n2. The lion is India's national animal today.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Carnatic music is linked to south India. The tiger is India's national animal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d38",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Bharatanatyam, (Q) Mohiniyattam, (R) Odissi with (1) Odisha, (2) Tamil Nadu, (3) Kerala.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Bharatanatyam: Tamil Nadu; Mohiniyattam: Kerala; Odissi: Odisha",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d39",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Madhubani, (Q) Warli, (R) Pattachitra with (1) Maharashtra, (2) Odisha, (3) Bihar.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Madhubani: Bihar; Warli: Maharashtra; Pattachitra: Odisha",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d40",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Sitar, (Q) Shehnai, (R) Tabla with (1) Bismillah Khan, (2) Ravi Shankar, (3) Zakir Hussain.",
+  "options": [
+   "P-2, Q-1, R-3",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Sitar: Ravi Shankar; Shehnai: Bismillah Khan; Tabla: Zakir Hussain",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d41",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sattriya is from Assam.",
+   "Kuchipudi is from Punjab.",
+   "Bankim wrote Jana Gana Mana.",
+   "The Eighth Schedule lists 14 languages today."
+  ],
+  "answer": 0,
+  "explanation": "Sattriya is from Assam.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d42",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Bankim wrote Jana Gana Mana.",
+   "The Eighth Schedule lists 14 languages today.",
+   "Bihu is a festival of Rajasthan.",
+   "Kuchipudi is from Andhra Pradesh."
+  ],
+  "answer": 3,
+  "explanation": "Kuchipudi is from Andhra Pradesh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d43",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Eighth Schedule lists 14 languages today.",
+   "Bihu is a festival of Rajasthan.",
+   "Tagore wrote Jana Gana Mana.",
+   "Ellora has only Christian rock churches."
+  ],
+  "answer": 2,
+  "explanation": "Tagore wrote Jana Gana Mana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d44",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Bihu is a festival of Rajasthan.",
+   "The Eighth Schedule lists 22 languages.",
+   "Ellora has only Christian rock churches.",
+   "Carnatic music is linked to Kashmir alone."
+  ],
+  "answer": 1,
+  "explanation": "The Eighth Schedule lists 22 languages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d45",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Ellora has only Christian rock churches.",
+   "Bihu is a festival of Assam.",
+   "Carnatic music is linked to Kashmir alone.",
+   "The lion is India's national animal today."
+  ],
+  "answer": 1,
+  "explanation": "Bihu is a festival of Assam.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d46",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Ellora has Buddhist, Hindu and Jain caves.",
+   "Carnatic music is linked to Kashmir alone.",
+   "The lion is India's national animal today.",
+   "Sattriya is from Gujarat."
+  ],
+  "answer": 0,
+  "explanation": "Ellora has Buddhist, Hindu and Jain caves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d47",
+  "topicId": "gk4-culture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The lion is India's national animal today.",
+   "Sattriya is from Gujarat.",
+   "Kuchipudi is from Punjab.",
+   "Carnatic music is linked to south India."
+  ],
+  "answer": 3,
+  "explanation": "Carnatic music is linked to south India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d48",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sattriya is from Gujarat.",
+   "Kuchipudi is from Punjab.",
+   "The tiger is India's national animal.",
+   "Bankim wrote Jana Gana Mana."
+  ],
+  "answer": 2,
+  "explanation": "The tiger is India's national animal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d49",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Kuchipudi is from Andhra Pradesh.",
+   "Tagore wrote Jana Gana Mana.",
+   "Sattriya is from Gujarat.",
+   "The Eighth Schedule lists 22 languages."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Sattriya is from Assam.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d50",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The Eighth Schedule lists 22 languages.",
+   "Bankim wrote Jana Gana Mana.",
+   "Bihu is a festival of Assam.",
+   "Ellora has Buddhist, Hindu and Jain caves."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Tagore wrote Jana Gana Mana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d51",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Bihu is a festival of Rajasthan.",
+   "Ellora has Buddhist, Hindu and Jain caves.",
+   "Carnatic music is linked to south India.",
+   "The tiger is India's national animal."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Bihu is a festival of Assam.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-culture-d52",
+  "topicId": "gk4-culture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The tiger is India's national animal.",
+   "Sattriya is from Assam.",
+   "Kuchipudi is from Andhra Pradesh.",
+   "Carnatic music is linked to Kashmir alone."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Carnatic music is linked to south India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d1",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The full form of GDP is",
+  "options": [
+   "General Domestic Production",
+   "Gross Development Plan",
+   "Grand Domestic Price",
+   "Gross Domestic Product"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Gross Domestic Product.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d2",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The central bank of India is the",
+  "options": [
+   "State Bank of India",
+   "SEBI",
+   "Reserve Bank of India",
+   "NABARD"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Reserve Bank of India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d3",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The RBI was established in",
+  "options": [
+   "1947",
+   "1935",
+   "1955",
+   "1969"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1935.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d4",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The rate at which RBI absorbs money from banks against securities is the",
+  "options": [
+   "reverse repo rate",
+   "repo rate",
+   "bank rate on deposits of public",
+   "SLR"
+  ],
+  "answer": 0,
+  "explanation": "The answer is reverse repo rate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d5",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The share of deposits banks must keep as cash with RBI is",
+  "options": [
+   "CRR",
+   "SLR",
+   "repo",
+   "PLR"
+  ],
+  "answer": 0,
+  "explanation": "The answer is CRR.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d6",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Raising the repo rate is generally meant to",
+  "options": [
+   "raise inflation",
+   "print currency",
+   "cut GST",
+   "control inflation"
+  ],
+  "answer": 3,
+  "explanation": "The answer is control inflation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d7",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "India's inflation target is",
+  "options": [
+   "10%",
+   "0%",
+   "4% with a band of ±2%",
+   "8% with no band"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 4% with a band of ±2%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d8",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The major nationalisation of 14 banks happened in",
+  "options": [
+   "1951",
+   "1969",
+   "1991",
+   "2008"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1969.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d9",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The regulator of the securities market is",
+  "options": [
+   "IRDAI",
+   "SEBI",
+   "TRAI",
+   "RBI"
+  ],
+  "answer": 1,
+  "explanation": "The answer is SEBI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d10",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The regulator of insurance is",
+  "options": [
+   "IRDAI",
+   "SEBI",
+   "PFRDA",
+   "NABARD"
+  ],
+  "answer": 0,
+  "explanation": "The answer is IRDAI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d11",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The annual financial statement is mentioned in Article",
+  "options": [
+   "280",
+   "370",
+   "21",
+   "112"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 112.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d12",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Finance Commission is constituted every",
+  "options": [
+   "year",
+   "ten years",
+   "five years",
+   "two years"
+  ],
+  "answer": 2,
+  "explanation": "The answer is five years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d13",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The GST Council is under Article",
+  "options": [
+   "112",
+   "324",
+   "279A",
+   "148"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 279A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d14",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The amendment that introduced GST was the",
+  "options": [
+   "73rd",
+   "101st",
+   "44th",
+   "97th"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 101st.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d15",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a direct tax?",
+  "options": [
+   "Income tax",
+   "GST",
+   "Customs duty",
+   "Excise on fuel"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Income tax.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d16",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an indirect tax?",
+  "options": [
+   "Corporation tax",
+   "Wealth tax",
+   "Income tax",
+   "GST"
+  ],
+  "answer": 3,
+  "explanation": "The answer is GST.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d17",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Total expenditure minus total receipts other than borrowing is the",
+  "options": [
+   "revenue surplus",
+   "trade deficit",
+   "current account",
+   "fiscal deficit"
+  ],
+  "answer": 3,
+  "explanation": "The answer is fiscal deficit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d18",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first Five Year Plan began in",
+  "options": [
+   "1947",
+   "1956",
+   "1951",
+   "1966"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1951.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d19",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first plan gave priority to",
+  "options": [
+   "heavy industry",
+   "agriculture",
+   "services",
+   "space"
+  ],
+  "answer": 1,
+  "explanation": "The answer is agriculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d20",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The second plan followed the model of",
+  "options": [
+   "Mahalanobis",
+   "Gadgil",
+   "Rao-Manmohan",
+   "Keynes only"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Mahalanobis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d21",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The economic reforms of liberalisation started in",
+  "options": [
+   "1991",
+   "1969",
+   "1980",
+   "2004"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1991.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d22",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The largest contributor to India's GVA is the",
+  "options": [
+   "agriculture",
+   "mining",
+   "construction alone",
+   "services sector"
+  ],
+  "answer": 3,
+  "explanation": "The answer is services sector.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d23",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fundamental Rights are contained in Part",
+  "options": [
+   "IV",
+   "IX",
+   "III",
+   "XI"
+  ],
+  "answer": 2,
+  "explanation": "The answer is III.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d24",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Directive Principles are in Part",
+  "options": [
+   "III",
+   "IV",
+   "V",
+   "II"
+  ],
+  "answer": 1,
+  "explanation": "The answer is IV.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d25",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Election Commission is under Article",
+  "options": [
+   "280",
+   "324",
+   "148",
+   "360"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 324.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d26",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Comptroller and Auditor General is under Article",
+  "options": [
+   "148",
+   "324",
+   "112",
+   "263"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 148.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d27",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Money Bill can be introduced only in the",
+  "options": [
+   "Rajya Sabha",
+   "state council",
+   "Supreme Court",
+   "Lok Sabha"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Lok Sabha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d28",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The minimum age to vote in India is",
+  "options": [
+   "21",
+   "25",
+   "18",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d29",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum strength fixed for the Rajya Sabha is",
+  "options": [
+   "545",
+   "552",
+   "250",
+   "100"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 250.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d30",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The President's term is",
+  "options": [
+   "six years",
+   "five years",
+   "four years",
+   "seven years"
+  ],
+  "answer": 1,
+  "explanation": "The answer is five years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d31",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The RBI raises rates when inflation is high.\nReason (R): Costlier credit reduces demand.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Monetary transmission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d32",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): GDP per capita is used to compare living standards.\nReason (R): It divides output by population.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "explanation": "It is an average and ignores distribution.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d33",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. CRR is kept with the RBI as cash.\n2. GST began on 1 April 2010.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "1 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: CRR is kept with the RBI as cash. GST began on 1 July 2017.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d34",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. NITI Aayog is a constitutional body under Article 280.\n2. Rajya Sabha is a permanent house.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: NITI Aayog replaced the Planning Commission. Rajya Sabha is a permanent house.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d35",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Income tax is a direct tax.\n2. The fiscal deficit indicates borrowing need.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Income tax is a direct tax. The fiscal deficit indicates borrowing need.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d36",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. SEBI prints currency notes of all denominations.\n2. Panchayats got constitutional status by the 42nd Amendment.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: SEBI regulates capital markets. Panchayats got constitutional status by the 73rd Amendment.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d37",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Repo, (Q) Reverse repo, (R) CRR with (1) cash reserve, (2) RBI lending, (3) RBI borrowing.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Repo: RBI lending; Reverse repo: RBI borrowing; CRR: cash reserve",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d38",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) SEBI, (Q) IRDAI, (R) TRAI with (1) insurance, (2) telecom, (3) securities.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "SEBI: securities; IRDAI: insurance; TRAI: telecom",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d39",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Art 112, (Q) Art 280, (R) Art 324 with (1) Finance Commission, (2) Budget, (3) Election Commission.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Art 112: Budget; Art 280: Finance Commission; Art 324: Election Commission",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d40",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "GST began on 1 April 2010.",
+   "CRR is kept with the RBI as cash.",
+   "NITI Aayog is a constitutional body under Article 280.",
+   "Rajya Sabha is dissolved every five years."
+  ],
+  "answer": 1,
+  "explanation": "CRR is kept with the RBI as cash.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d41",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NITI Aayog is a constitutional body under Article 280.",
+   "GST began on 1 July 2017.",
+   "Rajya Sabha is dissolved every five years.",
+   "Income tax is an indirect tax."
+  ],
+  "answer": 1,
+  "explanation": "GST began on 1 July 2017.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d42",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NITI Aayog replaced the Planning Commission.",
+   "Rajya Sabha is dissolved every five years.",
+   "Income tax is an indirect tax.",
+   "A fiscal deficit means receipts exceed spending."
+  ],
+  "answer": 0,
+  "explanation": "NITI Aayog replaced the Planning Commission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d43",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Income tax is an indirect tax.",
+   "A fiscal deficit means receipts exceed spending.",
+   "SEBI prints currency notes of all denominations.",
+   "Rajya Sabha is a permanent house."
+  ],
+  "answer": 3,
+  "explanation": "Rajya Sabha is a permanent house.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d44",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "A fiscal deficit means receipts exceed spending.",
+   "SEBI prints currency notes of all denominations.",
+   "Income tax is a direct tax.",
+   "Panchayats got constitutional status by the 42nd Amendment."
+  ],
+  "answer": 2,
+  "explanation": "Income tax is a direct tax.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d45",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "SEBI prints currency notes of all denominations.",
+   "Panchayats got constitutional status by the 42nd Amendment.",
+   "The fiscal deficit indicates borrowing need.",
+   "CRR is invested by banks in shares."
+  ],
+  "answer": 2,
+  "explanation": "The fiscal deficit indicates borrowing need.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d46",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Panchayats got constitutional status by the 42nd Amendment.",
+   "SEBI regulates capital markets.",
+   "CRR is invested by banks in shares.",
+   "GST began on 1 April 2010."
+  ],
+  "answer": 1,
+  "explanation": "SEBI regulates capital markets.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d47",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Panchayats got constitutional status by the 73rd Amendment.",
+   "CRR is invested by banks in shares.",
+   "GST began on 1 April 2010.",
+   "NITI Aayog is a constitutional body under Article 280."
+  ],
+  "answer": 0,
+  "explanation": "Panchayats got constitutional status by the 73rd Amendment.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d48",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "GST began on 1 July 2017.",
+   "NITI Aayog replaced the Planning Commission.",
+   "Rajya Sabha is a permanent house.",
+   "CRR is invested by banks in shares."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: CRR is kept with the RBI as cash.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d49",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Rajya Sabha is a permanent house.",
+   "Income tax is a direct tax.",
+   "The fiscal deficit indicates borrowing need.",
+   "NITI Aayog is a constitutional body under Article 280."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: NITI Aayog replaced the Planning Commission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d50",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The fiscal deficit indicates borrowing need.",
+   "SEBI regulates capital markets.",
+   "Income tax is an indirect tax.",
+   "Panchayats got constitutional status by the 73rd Amendment."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Income tax is a direct tax.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-economy-and-policy-d51",
+  "topicId": "gk4-economy-and-policy",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Panchayats got constitutional status by the 73rd Amendment.",
+   "SEBI prints currency notes of all denominations.",
+   "CRR is kept with the RBI as cash.",
+   "GST began on 1 July 2017."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: SEBI regulates capital markets.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d1",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ISRO was established in",
+  "options": [
+   "1969",
+   "1958",
+   "1975",
+   "1947"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1969.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d2",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DRDO was formed in",
+  "options": [
+   "1958",
+   "1942",
+   "1969",
+   "1986"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1958.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d3",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CSIR was established in",
+  "options": [
+   "1911",
+   "1954",
+   "1972",
+   "1942"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1942.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d4",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The father of the Indian space programme is",
+  "options": [
+   "Homi Bhabha",
+   "Kalam",
+   "Vikram Sarabhai",
+   "Raman"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Vikram Sarabhai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d5",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The father of the Indian nuclear programme is",
+  "options": [
+   "Sarabhai",
+   "Homi J. Bhabha",
+   "S. N. Bose",
+   "Saha"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Homi J. Bhabha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d6",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Raman effect was discovered on",
+  "options": [
+   "5 June 1930",
+   "28 February 1928",
+   "2 October 1925",
+   "15 August 1928"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 28 February 1928.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d7",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "C. V. Raman received the Nobel Prize in",
+  "options": [
+   "1930",
+   "1928",
+   "1968",
+   "1913"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1930.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d8",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Har Gobind Khorana received the Nobel Prize for",
+  "options": [
+   "X-rays",
+   "black holes",
+   "economics",
+   "work on the genetic code"
+  ],
+  "answer": 3,
+  "explanation": "The answer is work on the genetic code.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d9",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Indian physicist honoured in Bose-Einstein statistics is",
+  "options": [
+   "J. C. Bose",
+   "Meghnad Saha",
+   "S. N. Bose",
+   "Ramanujan"
+  ],
+  "answer": 2,
+  "explanation": "The answer is S. N. Bose.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d10",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The launch centre of ISRO is at",
+  "options": [
+   "Thumba only for satellites",
+   "Trombay",
+   "Sriharikota",
+   "Pokhran"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Sriharikota.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d11",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's first nuclear test took place in",
+  "options": [
+   "1998",
+   "1974",
+   "1962",
+   "1980"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1974.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d12",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Chandrayaan-1 was launched in",
+  "options": [
+   "2008",
+   "2003",
+   "2014",
+   "2019"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2008.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d13",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mars Orbiter Mission was launched in",
+  "options": [
+   "2008",
+   "2017",
+   "2021",
+   "2013"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2013.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d14",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "National Space Day is celebrated on",
+  "options": [
+   "28 February",
+   "11 May",
+   "14 November",
+   "23 August"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 23 August.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d15",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "National Technology Day is observed on",
+  "options": [
+   "28 February",
+   "5 June",
+   "11 May",
+   "23 August"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 11 May.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d16",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The solar observatory mission of India is",
+  "options": [
+   "Astrosat only",
+   "Aditya-L1",
+   "Gaganyaan",
+   "Mangalyaan"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Aditya-L1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d17",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's human spaceflight programme is",
+  "options": [
+   "Gaganyaan",
+   "Chandrayaan",
+   "Aditya",
+   "NavIC"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Gaganyaan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d18",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The vehicle known as India's heaviest launcher is",
+  "options": [
+   "LVM3",
+   "SLV-3",
+   "PSLV",
+   "ASLV"
+  ],
+  "answer": 0,
+  "explanation": "The answer is LVM3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d19",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The atomic research centre at Trombay is",
+  "options": [
+   "TIFR",
+   "IISc",
+   "ISAC",
+   "BARC"
+  ],
+  "answer": 3,
+  "explanation": "The answer is BARC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d20",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The national body funding research set up in 2023 is",
+  "options": [
+   "CSIR",
+   "UGC",
+   "ANRF",
+   "NAAC"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ANRF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d21",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Indian Meteorological Department was set up in",
+  "options": [
+   "1947",
+   "1875",
+   "1905",
+   "1969"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1875.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d22",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The body for medical research is",
+  "options": [
+   "ICAR",
+   "ICMR",
+   "CSIR",
+   "DRDO"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ICMR.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d23",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Department of Biotechnology was set up in",
+  "options": [
+   "1986",
+   "1975",
+   "1995",
+   "2005"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1986.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d24",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The control in an experiment is used to",
+  "options": [
+   "increase error",
+   "replace replication",
+   "fix the result",
+   "give a basis for comparison"
+  ],
+  "answer": 3,
+  "explanation": "The answer is give a basis for comparison.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d25",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Repeating treatments in experiments is",
+  "options": [
+   "randomisation",
+   "blocking only",
+   "replication",
+   "sampling bias"
+  ],
+  "answer": 2,
+  "explanation": "The answer is replication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d26",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A testable tentative explanation is a",
+  "options": [
+   "law",
+   "fact",
+   "hypothesis",
+   "conclusion"
+  ],
+  "answer": 2,
+  "explanation": "The answer is hypothesis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d27",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The exclusive right given for an invention is a",
+  "options": [
+   "copyright",
+   "patent",
+   "trademark",
+   "GI tag"
+  ],
+  "answer": 1,
+  "explanation": "The answer is patent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d28",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The period of a patent in India is",
+  "options": [
+   "20 years",
+   "10 years",
+   "50 years",
+   "5 years"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 20 years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d29",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is basic research?",
+  "options": [
+   "Designing a better sprayer for sale",
+   "Testing a fertiliser dose for farmers",
+   "Improving a pump",
+   "Studying how a gene works out of curiosity"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Studying how a gene works out of curiosity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d30",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The institute of fundamental research in Mumbai is",
+  "options": [
+   "IARI",
+   "IVRI",
+   "NDRI",
+   "TIFR"
+  ],
+  "answer": 3,
+  "explanation": "The answer is TIFR.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d31",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Experiments use a control group.\nReason (R): It shows what happens without the treatment.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Comparison.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d32",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Sriharikota suits launches.\nReason (R): Its east coast location lets rockets fly over the sea.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Safety and earth's rotation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d33",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. ISRO was founded in 1969.\n2. National Science Day marks the first satellite launch.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: ISRO was founded in 1969. National Science Day marks the Raman effect.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d34",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Chandrayaan-3 landed on Mars.\n2. Sriharikota is in Andhra Pradesh.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Chandrayaan-3 made a soft landing on the Moon. Sriharikota is in Andhra Pradesh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d35",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. DRDO works on defence technology.\n2. Replication helps estimate experimental error.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: DRDO works on defence technology. Replication helps estimate experimental error.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d36",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. INSAT-1A was India's first satellite.\n2. Vikram Sarabhai discovered the Raman effect.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Aryabhata was India's first satellite. Homi Bhabha led India's early atomic programme.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d37",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) CSIR, (Q) ICMR, (R) DRDO with (1) defence, (2) industrial research, (3) medical research.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "CSIR: industrial research; ICMR: medical research; DRDO: defence",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d38",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Sarabhai, (Q) Bhabha, (R) Swaminathan with (1) atomic energy, (2) Green Revolution, (3) space.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Sarabhai: space; Bhabha: atomic energy; Swaminathan: Green Revolution",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d39",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Aryabhata, (Q) Chandrayaan-1, (R) Aditya-L1 with (1) 2008, (2) 1975, (3) 2023.",
+  "options": [
+   "P-2, Q-1, R-3",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Aryabhata: 1975; Chandrayaan-1: 2008; Aditya-L1: 2023",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d40",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "National Science Day marks the first satellite launch.",
+   "Chandrayaan-3 landed on Mars.",
+   "Sriharikota is in Kerala.",
+   "ISRO was founded in 1969."
+  ],
+  "answer": 3,
+  "explanation": "ISRO was founded in 1969.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d41",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Chandrayaan-3 landed on Mars.",
+   "Sriharikota is in Kerala.",
+   "National Science Day marks the Raman effect.",
+   "DRDO works on crop insurance."
+  ],
+  "answer": 2,
+  "explanation": "National Science Day marks the Raman effect.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d42",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sriharikota is in Kerala.",
+   "DRDO works on crop insurance.",
+   "Chandrayaan-3 made a soft landing on the Moon.",
+   "Replication removes the need for a control."
+  ],
+  "answer": 2,
+  "explanation": "Chandrayaan-3 made a soft landing on the Moon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d43",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "DRDO works on crop insurance.",
+   "Sriharikota is in Andhra Pradesh.",
+   "Replication removes the need for a control.",
+   "INSAT-1A was India's first satellite."
+  ],
+  "answer": 1,
+  "explanation": "Sriharikota is in Andhra Pradesh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d44",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "DRDO works on defence technology.",
+   "Replication removes the need for a control.",
+   "INSAT-1A was India's first satellite.",
+   "Vikram Sarabhai discovered the Raman effect."
+  ],
+  "answer": 0,
+  "explanation": "DRDO works on defence technology.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d45",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "INSAT-1A was India's first satellite.",
+   "Vikram Sarabhai discovered the Raman effect.",
+   "ISRO was founded in 1990.",
+   "Replication helps estimate experimental error."
+  ],
+  "answer": 3,
+  "explanation": "Replication helps estimate experimental error.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d46",
+  "topicId": "gk4-scientific-research",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Vikram Sarabhai discovered the Raman effect.",
+   "ISRO was founded in 1990.",
+   "National Science Day marks the first satellite launch.",
+   "Aryabhata was India's first satellite."
+  ],
+  "answer": 3,
+  "explanation": "Aryabhata was India's first satellite.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d47",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "ISRO was founded in 1990.",
+   "National Science Day marks the first satellite launch.",
+   "Homi Bhabha led India's early atomic programme.",
+   "Chandrayaan-3 landed on Mars."
+  ],
+  "answer": 2,
+  "explanation": "Homi Bhabha led India's early atomic programme.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d48",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "National Science Day marks the Raman effect.",
+   "ISRO was founded in 1990.",
+   "Chandrayaan-3 made a soft landing on the Moon.",
+   "Sriharikota is in Andhra Pradesh."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: ISRO was founded in 1969.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d49",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Chandrayaan-3 landed on Mars.",
+   "Sriharikota is in Andhra Pradesh.",
+   "DRDO works on defence technology.",
+   "Replication helps estimate experimental error."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Chandrayaan-3 made a soft landing on the Moon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d50",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "DRDO works on crop insurance.",
+   "Replication helps estimate experimental error.",
+   "Aryabhata was India's first satellite.",
+   "Homi Bhabha led India's early atomic programme."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: DRDO works on defence technology.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "gk4-scientific-research-d51",
+  "topicId": "gk4-scientific-research",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Homi Bhabha led India's early atomic programme.",
+   "ISRO was founded in 1969.",
+   "National Science Day marks the Raman effect.",
+   "INSAT-1A was India's first satellite."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Aryabhata was India's first satellite.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d1",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CGIAR was founded in",
+  "options": [
+   "1971",
+   "1945",
+   "1960",
+   "1995"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1971.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d2",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CGIAR's system organisation is headquartered in",
+  "options": [
+   "Rome",
+   "Geneva",
+   "New York",
+   "Montpellier"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Montpellier.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d3",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IRRI is located in the",
+  "options": [
+   "Indonesia",
+   "Thailand",
+   "Philippines",
+   "China"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Philippines.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d4",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IRRI was established in",
+  "options": [
+   "1945",
+   "1960",
+   "1980",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1960.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d5",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "CIMMYT works mainly on",
+  "options": [
+   "potato",
+   "maize and wheat",
+   "fish",
+   "livestock"
+  ],
+  "answer": 1,
+  "explanation": "The answer is maize and wheat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d6",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CIMMYT is headquartered in",
+  "options": [
+   "Mexico",
+   "Peru",
+   "Kenya",
+   "India"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Mexico.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d7",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "ICRISAT is headquartered at",
+  "options": [
+   "New Delhi",
+   "Colombo",
+   "Nairobi",
+   "Patancheru, Hyderabad"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Patancheru, Hyderabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d8",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICRISAT was established in",
+  "options": [
+   "1960",
+   "1985",
+   "1972",
+   "1995"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1972.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d9",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT an ICRISAT mandate crop?",
+  "options": [
+   "Sorghum",
+   "Chickpea",
+   "Potato",
+   "Groundnut"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Potato.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d10",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "ICARDA focuses on",
+  "options": [
+   "forests of the Amazon",
+   "agriculture in dry areas",
+   "marine fish",
+   "tea"
+  ],
+  "answer": 1,
+  "explanation": "The answer is agriculture in dry areas.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d11",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The International Potato Center (CIP) is in",
+  "options": [
+   "Lima",
+   "Nairobi",
+   "Ibadan",
+   "Cali"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Lima.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d12",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IITA is in",
+  "options": [
+   "Accra, Ghana",
+   "Addis Ababa",
+   "Dakar",
+   "Ibadan, Nigeria"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Ibadan, Nigeria.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d13",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ILRI works on",
+  "options": [
+   "rice",
+   "water",
+   "food policy",
+   "livestock"
+  ],
+  "answer": 3,
+  "explanation": "The answer is livestock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d14",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "ILRI is headquartered in",
+  "options": [
+   "Lima",
+   "Rome",
+   "Nairobi",
+   "Manila"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Nairobi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d15",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "IFPRI is headquartered in",
+  "options": [
+   "London",
+   "Washington DC",
+   "Paris",
+   "Rome"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Washington DC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d16",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IWMI is headquartered in",
+  "options": [
+   "Colombo",
+   "Dhaka",
+   "Kathmandu",
+   "Bangkok"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Colombo.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d17",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "WorldFish is headquartered in",
+  "options": [
+   "Penang, Malaysia",
+   "Kochi",
+   "Jakarta",
+   "Oslo"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Penang, Malaysia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d18",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "FAO is headquartered in",
+  "options": [
+   "Geneva",
+   "Paris",
+   "Vienna",
+   "Rome"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Rome.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d19",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "FAO was founded in",
+  "options": [
+   "1950",
+   "1971",
+   "1945",
+   "1995"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1945.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d20",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "World Food Day is observed on",
+  "options": [
+   "22 March",
+   "16 October",
+   "5 December",
+   "7 April"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 16 October.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d21",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "IFAD is headquartered in",
+  "options": [
+   "New York",
+   "Rome",
+   "Geneva",
+   "Nairobi"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Rome.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d22",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The World Food Programme won the Nobel Peace Prize in",
+  "options": [
+   "2020",
+   "2007",
+   "2014",
+   "1999"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2020.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d23",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The WTO was established in",
+  "options": [
+   "1947",
+   "1971",
+   "2001",
+   "1995"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1995.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d24",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IR8, the miracle rice, was developed by",
+  "options": [
+   "CIMMYT",
+   "ICRISAT",
+   "IRRI",
+   "IARI alone"
+  ],
+  "answer": 2,
+  "explanation": "The answer is IRRI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d25",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The semi-dwarf wheats of the Green Revolution are linked to",
+  "options": [
+   "Mendel",
+   "Darwin",
+   "Norman Borlaug",
+   "Pasteur"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Norman Borlaug.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d26",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Borlaug received the Nobel Peace Prize in",
+  "options": [
+   "1962",
+   "1970",
+   "1980",
+   "1998"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1970.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d27",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Svalbard Global Seed Vault is in",
+  "options": [
+   "Norway",
+   "Iceland",
+   "Canada",
+   "Finland"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Norway.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d28",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The first World Food Prize (1987) went to",
+  "options": [
+   "Verghese Kurien",
+   "Norman Borlaug",
+   "Amartya Sen",
+   "M. S. Swaminathan"
+  ],
+  "answer": 3,
+  "explanation": "The answer is M. S. Swaminathan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d29",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "World Water Day is observed on",
+  "options": [
+   "16 October",
+   "22 April",
+   "2 February",
+   "22 March"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 22 March.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d30",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "CIFOR-ICRAF works on",
+  "options": [
+   "rice genetics",
+   "dairy",
+   "forestry and agroforestry",
+   "potato"
+  ],
+  "answer": 2,
+  "explanation": "The answer is forestry and agroforestry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d31",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "AfricaRice is headquartered in",
+  "options": [
+   "Kenya",
+   "Côte d'Ivoire",
+   "Egypt",
+   "South Africa"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Côte d'Ivoire.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d32",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The parent organisation of the Codex along with WHO is",
+  "options": [
+   "FAO",
+   "IMF",
+   "ILO",
+   "WIPO"
+  ],
+  "answer": 0,
+  "explanation": "The answer is FAO.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d33",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The World Intellectual Property Organization is in",
+  "options": [
+   "Geneva",
+   "Rome",
+   "Vienna",
+   "Brussels"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Geneva.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d34",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Verghese Kurien received the World Food Prize in",
+  "options": [
+   "1970",
+   "2010",
+   "2020",
+   "1989"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1989.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d35",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The UN Sustainable Development Goal on zero hunger is",
+  "options": [
+   "SDG 1",
+   "SDG 13",
+   "SDG 2",
+   "SDG 6"
+  ],
+  "answer": 2,
+  "explanation": "The answer is SDG 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d36",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Sustainable Development Goals were adopted in",
+  "options": [
+   "2000",
+   "2015",
+   "2010",
+   "2020"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2015.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d37",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which centre works primarily on food policy research?",
+  "options": [
+   "IWMI",
+   "IFPRI",
+   "IITA",
+   "CIP"
+  ],
+  "answer": 1,
+  "explanation": "The answer is IFPRI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d38",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): CGIAR centres matter to India.\nReason (R): India draws germplasm and collaborates with them.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Shared research.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d39",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): ICRISAT focuses on dryland crops.\nReason (R): Semi-arid tropics depend on sorghum, millets and pulses.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Mandate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d40",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. IRRI is in the Philippines.\n2. CIMMYT works on livestock vaccines.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: IRRI is in the Philippines. CIMMYT works on maize and wheat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d41",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. ICRISAT is at Cuttack.\n2. CGIAR was formed in 1971.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: ICRISAT is at Patancheru. CGIAR was formed in 1971.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d42",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. ILRI is in Nairobi.\n2. WFP received the 2020 Nobel Peace Prize.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: ILRI is in Nairobi. WFP received the 2020 Nobel Peace Prize.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d43",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. SDG 2 is about clean energy.\n2. The Svalbard vault stores frozen fish for food.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: SDG 2 aims at zero hunger. The Svalbard vault stores seeds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d44",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) IRRI, (Q) CIMMYT, (R) CIP with (1) potato, (2) rice, (3) maize and wheat.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "IRRI: rice; CIMMYT: maize and wheat; CIP: potato",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d45",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) ICARDA, (Q) ILRI, (R) IWMI with (1) livestock, (2) water management, (3) dry areas.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "ICARDA: dry areas; ILRI: livestock; IWMI: water management",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d46",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) IITA, (Q) IFPRI, (R) FAO with (1) Washington DC, (2) Ibadan, (3) Rome.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "IITA: Ibadan; IFPRI: Washington DC; FAO: Rome",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d47",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) FAO, (Q) CGIAR, (R) WTO with (1) 1945, (2) 1995, (3) 1971.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "FAO: 1945; CGIAR: 1971; WTO: 1995",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d48",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "IRRI is in the Philippines.",
+   "CIMMYT works on livestock vaccines.",
+   "ICRISAT is at Cuttack.",
+   "CGIAR was formed in 1945."
+  ],
+  "answer": 0,
+  "explanation": "IRRI is in the Philippines.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d49",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "CIMMYT works on maize and wheat.",
+   "ICRISAT is at Cuttack.",
+   "CGIAR was formed in 1945.",
+   "ILRI is in Lima."
+  ],
+  "answer": 0,
+  "explanation": "CIMMYT works on maize and wheat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d50",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "CGIAR was formed in 1945.",
+   "ILRI is in Lima.",
+   "FAO received the 2020 Nobel Peace Prize.",
+   "ICRISAT is at Patancheru."
+  ],
+  "answer": 3,
+  "explanation": "ICRISAT is at Patancheru.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d51",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "ILRI is in Lima.",
+   "FAO received the 2020 Nobel Peace Prize.",
+   "CGIAR was formed in 1971.",
+   "SDG 2 is about clean energy."
+  ],
+  "answer": 2,
+  "explanation": "CGIAR was formed in 1971.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d52",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "FAO received the 2020 Nobel Peace Prize.",
+   "ILRI is in Nairobi.",
+   "SDG 2 is about clean energy.",
+   "The Svalbard vault stores frozen fish for food."
+  ],
+  "answer": 1,
+  "explanation": "ILRI is in Nairobi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d53",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "SDG 2 is about clean energy.",
+   "WFP received the 2020 Nobel Peace Prize.",
+   "The Svalbard vault stores frozen fish for food.",
+   "IRRI is in Mexico."
+  ],
+  "answer": 1,
+  "explanation": "WFP received the 2020 Nobel Peace Prize.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d54",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "SDG 2 aims at zero hunger.",
+   "The Svalbard vault stores frozen fish for food.",
+   "IRRI is in Mexico.",
+   "CIMMYT works on livestock vaccines."
+  ],
+  "answer": 0,
+  "explanation": "SDG 2 aims at zero hunger.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d55",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "IRRI is in Mexico.",
+   "CIMMYT works on livestock vaccines.",
+   "ICRISAT is at Cuttack.",
+   "The Svalbard vault stores seeds."
+  ],
+  "answer": 3,
+  "explanation": "The Svalbard vault stores seeds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d56",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "CIMMYT works on maize and wheat.",
+   "ICRISAT is at Patancheru.",
+   "IRRI is in Mexico.",
+   "CGIAR was formed in 1971."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: IRRI is in the Philippines.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d57",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "CGIAR was formed in 1971.",
+   "ILRI is in Nairobi.",
+   "ICRISAT is at Cuttack.",
+   "WFP received the 2020 Nobel Peace Prize."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: ICRISAT is at Patancheru.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d58",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "WFP received the 2020 Nobel Peace Prize.",
+   "ILRI is in Lima.",
+   "SDG 2 aims at zero hunger.",
+   "The Svalbard vault stores seeds."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: ILRI is in Nairobi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga8-cgiar-and-international-research-centres-d59",
+  "topicId": "ga8-cgiar-and-international-research-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "SDG 2 is about clean energy.",
+   "The Svalbard vault stores seeds.",
+   "IRRI is in the Philippines.",
+   "CIMMYT works on maize and wheat."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: SDG 2 aims at zero hunger.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

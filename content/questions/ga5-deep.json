@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d1",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "When the price of a commodity rises, other things equal, quantity demanded",
+  "options": [
+   "falls",
+   "rises",
+   "is unchanged always",
+   "becomes zero"
+  ],
+  "answer": 0,
+  "explanation": "The answer is falls.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d2",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The demand for staple food grains is generally",
+  "options": [
+   "perfectly elastic",
+   "unit elastic always",
+   "highly elastic",
+   "price inelastic"
+  ],
+  "answer": 3,
+  "explanation": "The answer is price inelastic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d3",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If price rises 10% and quantity demanded falls 5%, elasticity (magnitude) is",
+  "options": [
+   "2.0",
+   "5.0",
+   "0.5",
+   "0.05"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 0.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d4",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If price falls 20% and demand rises 40%, elasticity (magnitude) is",
+  "options": [
+   "0.5",
+   "2.0",
+   "20",
+   "1.0"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2.0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d5",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The cobweb theorem explains",
+  "options": [
+   "insect webs",
+   "price-output cycles due to production lag",
+   "soil structure",
+   "genetic linkage"
+  ],
+  "answer": 1,
+  "explanation": "The answer is price-output cycles due to production lag.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d6",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of the best alternative given up is",
+  "options": [
+   "opportunity cost",
+   "sunk cost",
+   "fixed cost",
+   "imputed subsidy"
+  ],
+  "answer": 0,
+  "explanation": "The answer is opportunity cost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d7",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which is a fixed cost?",
+  "options": [
+   "Seed",
+   "Fertiliser",
+   "Hired casual labour",
+   "Land revenue on owned land"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Land revenue on owned land.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d8",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a variable cost?",
+  "options": [
+   "Depreciation of building",
+   "Land rent fixed by lease in advance",
+   "Fertiliser",
+   "Insurance on a shed"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Fertiliser.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d9",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fixed cost 2,000 and variable cost 3,000 for 100 quintals give average cost per quintal of",
+  "options": [
+   "20",
+   "30",
+   "50",
+   "500"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 50.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d10",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "If total cost rises from 5,000 to 5,600 when output rises from 100 to 120 units, marginal cost per unit is",
+  "options": [
+   "600",
+   "30",
+   "46.7",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 30.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d11",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Profit is maximised where",
+  "options": [
+   "marginal cost equals marginal revenue",
+   "total cost is zero",
+   "average cost is highest",
+   "output is maximum always"
+  ],
+  "answer": 0,
+  "explanation": "The answer is marginal cost equals marginal revenue.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d12",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Comparative advantage was explained by",
+  "options": [
+   "Adam Smith's butcher",
+   "Malthus",
+   "Keynes",
+   "David Ricardo"
+  ],
+  "answer": 3,
+  "explanation": "The answer is David Ricardo.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d13",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The CACP cost A2 includes",
+  "options": [
+   "only land value",
+   "only family labour",
+   "only profit",
+   "actual paid-out expenses"
+  ],
+  "answer": 3,
+  "explanation": "The answer is actual paid-out expenses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d14",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "C2 cost includes",
+  "options": [
+   "only seed cost",
+   "only paid wages",
+   "A2+FL plus imputed rent and interest on own land and capital",
+   "export duty"
+  ],
+  "answer": 2,
+  "explanation": "The answer is A2+FL plus imputed rent and interest on own land and capital.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d15",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NABARD was set up on the recommendation of the",
+  "options": [
+   "Sarkaria Commission",
+   "Shivaraman Committee",
+   "Kothari Commission",
+   "Mandal Commission"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Shivaraman Committee.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d16",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Regional Rural Banks were established in",
+  "options": [
+   "1975",
+   "1955",
+   "1982",
+   "1998"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1975.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d17",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kisan Credit Card scheme was introduced in",
+  "options": [
+   "1998",
+   "1975",
+   "2015",
+   "2005"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1998.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d18",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A crop loan is usually classified as",
+  "options": [
+   "long term credit",
+   "venture capital",
+   "equity",
+   "short term credit"
+  ],
+  "answer": 3,
+  "explanation": "The answer is short term credit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d19",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Loans repayable beyond five years are",
+  "options": [
+   "short term",
+   "crop loans",
+   "long term",
+   "day loans"
+  ],
+  "answer": 2,
+  "explanation": "The answer is long term.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d20",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The three Rs of credit are returns, repayment capacity and",
+  "options": [
+   "rainfall",
+   "risk bearing ability",
+   "rent",
+   "rotation"
+  ],
+  "answer": 1,
+  "explanation": "The answer is risk bearing ability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d21",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The apex cooperative marketing body for farm produce is",
+  "options": [
+   "NABARD",
+   "NAFED",
+   "NDDB",
+   "FCI only"
+  ],
+  "answer": 1,
+  "explanation": "The answer is NAFED.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d22",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The scheme to form 10,000 FPOs was launched in",
+  "options": [
+   "2020",
+   "2010",
+   "2000",
+   "2024"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2020.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d23",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A small holding in India is",
+  "options": [
+   "below 1 ha",
+   "4 to 10 ha",
+   "above 10 ha",
+   "1 to 2 ha"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1 to 2 ha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d24",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A semi-medium holding is",
+  "options": [
+   "below 1 ha",
+   "1 to 2 ha",
+   "2 to 4 ha",
+   "above 10 ha"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 2 to 4 ha.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d25",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The share of small and marginal holdings in India is about",
+  "options": [
+   "26%",
+   "46%",
+   "86%",
+   "99%"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 86%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d26",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The difference between the price paid by the consumer and received by the producer is the",
+  "options": [
+   "subsidy",
+   "marketing margin",
+   "premium of insurance",
+   "rent"
+  ],
+  "answer": 1,
+  "explanation": "The answer is marketing margin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d27",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Contract farming involves",
+  "options": [
+   "a prior agreement to buy produce on set terms",
+   "government ownership of land",
+   "selling only at APMC",
+   "no price agreement"
+  ],
+  "answer": 0,
+  "explanation": "The answer is a prior agreement to buy produce on set terms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d28",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The first stage of the production function with rising average product is",
+  "options": [
+   "stage III",
+   "stage II end",
+   "none",
+   "stage I"
+  ],
+  "answer": 3,
+  "explanation": "The answer is stage I.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d29",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The rational stage of production for a producer is",
+  "options": [
+   "stage I",
+   "stage III",
+   "before stage I",
+   "stage II"
+  ],
+  "answer": 3,
+  "explanation": "The answer is stage II.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d30",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Marginal product is zero when total product is",
+  "options": [
+   "zero only",
+   "falling steeply",
+   "at its maximum",
+   "rising fastest"
+  ],
+  "answer": 2,
+  "explanation": "The answer is at its maximum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d31",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Farm incomes can fall in a bumper harvest.\nReason (R): Demand for food is inelastic.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Prices drop sharply.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d32",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Short term credit is needed for seed and fertiliser.\nReason (R): These inputs are used within one season.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Matches the cycle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d33",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Food's share in expenditure falls as income rises.\n2. NABARD was established in 1969.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Food's share in expenditure falls as income rises. NABARD was established in 1982.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d34",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Marginal holdings are above 4 hectares.\n2. Opportunity cost matters in choosing enterprises.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Marginal holdings are below 1 hectare. Opportunity cost matters in choosing enterprises.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d35",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Agriculture faces price risk and yield risk.\n2. FPOs help farmers gain bargaining power.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Agriculture faces price risk and yield risk. FPOs help farmers gain bargaining power.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d36",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Supply usually falls when price rises.\n2. The rational producer operates in stage III.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Supply usually rises with price. The rational producer operates in stage II.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d37",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Engel, (Q) Ricardo, (R) Cobweb with (1) price cycles, (2) food share, (3) comparative advantage.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Engel: food share; Ricardo: comparative advantage; Cobweb: price cycles",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d38",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) NABARD, (Q) RRB, (R) KCC with (1) 1975, (2) 1998, (3) 1982.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "NABARD: 1982; RRB: 1975; KCC: 1998",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d39",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Marginal, (Q) Small, (R) Large with (1) 1 to 2 ha, (2) below 1 ha, (3) above 10 ha.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "Marginal: below 1 ha; Small: 1 to 2 ha; Large: above 10 ha",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d40",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NABARD was established in 1969.",
+   "Marginal holdings are above 4 hectares.",
+   "Food's share in expenditure falls as income rises.",
+   "Opportunity cost is always zero for family labour."
+  ],
+  "answer": 2,
+  "explanation": "Food's share in expenditure falls as income rises.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d41",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Marginal holdings are above 4 hectares.",
+   "Opportunity cost is always zero for family labour.",
+   "NABARD was established in 1982.",
+   "Farm income is free of risk."
+  ],
+  "answer": 2,
+  "explanation": "NABARD was established in 1982.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d42",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Opportunity cost is always zero for family labour.",
+   "Marginal holdings are below 1 hectare.",
+   "Farm income is free of risk.",
+   "FPOs ban members from selling jointly."
+  ],
+  "answer": 1,
+  "explanation": "Marginal holdings are below 1 hectare.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d43",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Opportunity cost matters in choosing enterprises.",
+   "Farm income is free of risk.",
+   "FPOs ban members from selling jointly.",
+   "Supply usually falls when price rises."
+  ],
+  "answer": 0,
+  "explanation": "Opportunity cost matters in choosing enterprises.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d44",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "FPOs ban members from selling jointly.",
+   "Supply usually falls when price rises.",
+   "The rational producer operates in stage III.",
+   "Agriculture faces price risk and yield risk."
+  ],
+  "answer": 3,
+  "explanation": "Agriculture faces price risk and yield risk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d45",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Supply usually falls when price rises.",
+   "The rational producer operates in stage III.",
+   "Engel's law says food's share rises with income.",
+   "FPOs help farmers gain bargaining power."
+  ],
+  "answer": 3,
+  "explanation": "FPOs help farmers gain bargaining power.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d46",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The rational producer operates in stage III.",
+   "Engel's law says food's share rises with income.",
+   "Supply usually rises with price.",
+   "NABARD was established in 1969."
+  ],
+  "answer": 2,
+  "explanation": "Supply usually rises with price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d47",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Engel's law says food's share rises with income.",
+   "The rational producer operates in stage II.",
+   "NABARD was established in 1969.",
+   "Marginal holdings are above 4 hectares."
+  ],
+  "answer": 1,
+  "explanation": "The rational producer operates in stage II.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d48",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Engel's law says food's share rises with income.",
+   "NABARD was established in 1982.",
+   "Marginal holdings are below 1 hectare.",
+   "Opportunity cost matters in choosing enterprises."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Food's share in expenditure falls as income rises.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d49",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Marginal holdings are above 4 hectares.",
+   "Opportunity cost matters in choosing enterprises.",
+   "Agriculture faces price risk and yield risk.",
+   "FPOs help farmers gain bargaining power."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Marginal holdings are below 1 hectare.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d50",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "FPOs help farmers gain bargaining power.",
+   "Supply usually rises with price.",
+   "The rational producer operates in stage II.",
+   "Farm income is free of risk."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Agriculture faces price risk and yield risk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-agribusiness-and-socio-economics-d51",
+  "topicId": "ga5-agribusiness-and-socio-economics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The rational producer operates in stage II.",
+   "Food's share in expenditure falls as income rises.",
+   "Supply usually falls when price rises.",
+   "NABARD was established in 1982."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Supply usually rises with price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d1",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The CACP was originally set up in 1965 as the",
+  "options": [
+   "Food Corporation",
+   "Agricultural Prices Commission",
+   "Planning Commission",
+   "Finance Commission"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Agricultural Prices Commission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d2",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MSP is finally approved by the",
+  "options": [
+   "Reserve Bank",
+   "Cabinet Committee on Economic Affairs",
+   "Supreme Court",
+   "state mandi board"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Cabinet Committee on Economic Affairs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d3",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MSP is normally announced",
+  "options": [
+   "before the sowing season",
+   "after harvest only",
+   "once in ten years",
+   "at the time of export"
+  ],
+  "answer": 0,
+  "explanation": "The answer is before the sowing season.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d4",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is among the crops with MSP?",
+  "options": [
+   "Potato",
+   "Onion",
+   "Tomato",
+   "Ragi"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Ragi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d5",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which of these does NOT have MSP?",
+  "options": [
+   "Wheat",
+   "Gram",
+   "Onion",
+   "Groundnut"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Onion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d6",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of kharif crops with MSP is",
+  "options": [
+   "6",
+   "22",
+   "14",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 14.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d7",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The number of rabi crops with MSP is",
+  "options": [
+   "14",
+   "6",
+   "22",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d8",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The commercial crops with MSP besides the season lists are jute and",
+  "options": [
+   "copra",
+   "tea",
+   "rubber",
+   "coffee"
+  ],
+  "answer": 0,
+  "explanation": "The answer is copra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d9",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Since 2018-19 MSP is set at least at what multiple of cost?",
+  "options": [
+   "1 time",
+   "3 times",
+   "0.5 times",
+   "1.5 times"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1.5 times.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d10",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "If the cost of production is ₹2,000 per quintal, an MSP at 1.5 times is",
+  "options": [
+   "₹2,500",
+   "₹3,500",
+   "₹4,000",
+   "₹3,000"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ₹3,000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d11",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "FCI was established in",
+  "options": [
+   "1951",
+   "1975",
+   "1965",
+   "1982"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1965.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d12",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Stocks held to meet shortages and stabilise prices are",
+  "options": [
+   "dead stocks",
+   "buffer stocks",
+   "margin money",
+   "seed lots"
+  ],
+  "answer": 1,
+  "explanation": "The answer is buffer stocks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d13",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Food Security Act was passed in",
+  "options": [
+   "2013",
+   "2003",
+   "2009",
+   "2019"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2013.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d14",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PM-AASHA was launched in",
+  "options": [
+   "2018",
+   "2008",
+   "2013",
+   "2022"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2018.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d15",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "PMFBY premium for rabi food grains paid by the farmer is",
+  "options": [
+   "2%",
+   "5%",
+   "10%",
+   "1.5%"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1.5%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d16",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PMFBY premium for annual horticulture crops is",
+  "options": [
+   "2%",
+   "1.5%",
+   "5%",
+   "0.5%"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 5%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d17",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A farmer insures ₹50,000 of kharif paddy under PMFBY; their premium at 2% is",
+  "options": [
+   "₹500",
+   "₹1,000",
+   "₹2,500",
+   "₹5,000"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ₹1,000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d18",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A rabi wheat sum insured is ₹40,000; the farmer's premium at 1.5% is",
+  "options": [
+   "₹400",
+   "₹600",
+   "₹800",
+   "₹2,000"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ₹600.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d19",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A horticulture sum insured of ₹1,00,000 gives a farmer premium of",
+  "options": [
+   "₹5,000",
+   "₹2,000",
+   "₹1,500",
+   "₹10,000"
+  ],
+  "answer": 0,
+  "explanation": "The answer is ₹5,000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d20",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The remaining premium in PMFBY is shared by",
+  "options": [
+   "banks alone",
+   "traders",
+   "the farmer's neighbours",
+   "central and state governments"
+  ],
+  "answer": 3,
+  "explanation": "The answer is central and state governments.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d21",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PMFBY post-harvest losses are covered for up to",
+  "options": [
+   "1 day",
+   "90 days",
+   "14 days",
+   "1 year"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 14 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d22",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Since 2020 PMFBY for loanee farmers is",
+  "options": [
+   "compulsory",
+   "banned",
+   "voluntary",
+   "only for orchards"
+  ],
+  "answer": 2,
+  "explanation": "The answer is voluntary.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d23",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Weather based crop insurance pays on",
+  "options": [
+   "actual yield measured plot by plot",
+   "weather parameters crossing triggers",
+   "market price alone",
+   "land size"
+  ],
+  "answer": 1,
+  "explanation": "The answer is weather parameters crossing triggers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d24",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PM-KISAN is paid in",
+  "options": [
+   "three instalments",
+   "one lump sum",
+   "monthly",
+   "five instalments"
+  ],
+  "answer": 0,
+  "explanation": "The answer is three instalments.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d25",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The annual PM-KISAN amount is",
+  "options": [
+   "₹2,000",
+   "₹12,000",
+   "₹500",
+   "₹6,000"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ₹6,000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d26",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PM Kisan Maan Dhan Yojana provides",
+  "options": [
+   "free tractors",
+   "seed loans",
+   "fishing nets",
+   "pension to small and marginal farmers"
+  ],
+  "answer": 3,
+  "explanation": "The answer is pension to small and marginal farmers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d27",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price for sugarcane declared by the centre is FRP, meaning",
+  "options": [
+   "Fixed Rental Price",
+   "Farm Retail Price",
+   "Fair and Remunerative Price",
+   "Final Reserve Price"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Fair and Remunerative Price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d28",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The higher sugarcane price sometimes announced by states is",
+  "options": [
+   "MSP of wheat",
+   "State Advised Price",
+   "export parity",
+   "FRP of jute"
+  ],
+  "answer": 1,
+  "explanation": "The answer is State Advised Price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d29",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price at which FCI issues grain to PDS is the",
+  "options": [
+   "central issue price",
+   "MSP",
+   "wholesale index",
+   "retail price"
+  ],
+  "answer": 0,
+  "explanation": "The answer is central issue price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d30",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The price at which government buys grain for stocks is the",
+  "options": [
+   "procurement price",
+   "issue price",
+   "ceiling price",
+   "parity price"
+  ],
+  "answer": 0,
+  "explanation": "The answer is procurement price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d31",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): MSP protects farmers from price crashes.\nReason (R): Government agencies can buy at MSP.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Floor price.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d32",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Index insurance pays quickly.\nReason (R): It does not need plot by plot loss assessment.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Weather triggers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d33",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. MSP is recommended by CACP.\n2. PMFBY began in 2001.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: MSP is recommended by CACP. PMFBY began in kharif 2016.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d34",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Sugarcane gets an MSP among the 22 crops.\n2. FCI procures and stores food grain.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Sugarcane gets an FRP. FCI procures and stores food grain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d35",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The National Food Security Act was passed in 2013.\n2. Copra is covered by MSP.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: The National Food Security Act was passed in 2013. Copra is covered by MSP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d36",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The kharif PMFBY farmer premium is 25%.\n2. PM-KISAN is paid only in fertiliser.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: The kharif PMFBY farmer premium is 2%. PM-KISAN is paid directly to bank accounts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d37",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) CACP, (Q) FCI, (R) NABARD with (1) rural credit, (2) price recommendation, (3) procurement and storage.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "CACP: price recommendation; FCI: procurement and storage; NABARD: rural credit",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d38",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Kharif premium, (Q) Rabi premium, (R) Horticulture premium with (1) 1.5%, (2) 5%, (3) 2%.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Kharif premium: 2%; Rabi premium: 1.5%; Horticulture premium: 5%",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d39",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) PMFBY, (Q) PM-KISAN, (R) NFSA with (1) 2019, (2) 2016, (3) 2013.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "PMFBY: 2016; PM-KISAN: 2019; NFSA: 2013",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d40",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "MSP is recommended by CACP.",
+   "PMFBY began in 2001.",
+   "Sugarcane gets an MSP among the 22 crops.",
+   "FCI recommends MSP."
+  ],
+  "answer": 0,
+  "explanation": "MSP is recommended by CACP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d41",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Sugarcane gets an MSP among the 22 crops.",
+   "FCI recommends MSP.",
+   "The National Food Security Act was passed in 1995.",
+   "PMFBY began in kharif 2016."
+  ],
+  "answer": 3,
+  "explanation": "PMFBY began in kharif 2016.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d42",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "FCI recommends MSP.",
+   "The National Food Security Act was passed in 1995.",
+   "Tomato is covered by MSP.",
+   "Sugarcane gets an FRP."
+  ],
+  "answer": 3,
+  "explanation": "Sugarcane gets an FRP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d43",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The National Food Security Act was passed in 1995.",
+   "Tomato is covered by MSP.",
+   "FCI procures and stores food grain.",
+   "The kharif PMFBY farmer premium is 25%."
+  ],
+  "answer": 2,
+  "explanation": "FCI procures and stores food grain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d44",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Tomato is covered by MSP.",
+   "The National Food Security Act was passed in 2013.",
+   "The kharif PMFBY farmer premium is 25%.",
+   "PM-KISAN is paid only in fertiliser."
+  ],
+  "answer": 1,
+  "explanation": "The National Food Security Act was passed in 2013.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d45",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Copra is covered by MSP.",
+   "The kharif PMFBY farmer premium is 25%.",
+   "PM-KISAN is paid only in fertiliser.",
+   "MSP is fixed by NABARD."
+  ],
+  "answer": 0,
+  "explanation": "Copra is covered by MSP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d46",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The kharif PMFBY farmer premium is 2%.",
+   "PM-KISAN is paid only in fertiliser.",
+   "MSP is fixed by NABARD.",
+   "PMFBY began in 2001."
+  ],
+  "answer": 0,
+  "explanation": "The kharif PMFBY farmer premium is 2%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d47",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "MSP is fixed by NABARD.",
+   "PMFBY began in 2001.",
+   "Sugarcane gets an MSP among the 22 crops.",
+   "PM-KISAN is paid directly to bank accounts."
+  ],
+  "answer": 3,
+  "explanation": "PM-KISAN is paid directly to bank accounts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d48",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "PMFBY began in kharif 2016.",
+   "Sugarcane gets an FRP.",
+   "MSP is fixed by NABARD.",
+   "FCI procures and stores food grain."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: MSP is recommended by CACP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d49",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "FCI procures and stores food grain.",
+   "Sugarcane gets an MSP among the 22 crops.",
+   "The National Food Security Act was passed in 2013.",
+   "Copra is covered by MSP."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Sugarcane gets an FRP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d50",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Copra is covered by MSP.",
+   "The National Food Security Act was passed in 1995.",
+   "The kharif PMFBY farmer premium is 2%.",
+   "PM-KISAN is paid directly to bank accounts."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The National Food Security Act was passed in 2013.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga5-price-policy-and-crop-insurance-d51",
+  "topicId": "ga5-price-policy-and-crop-insurance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The kharif PMFBY farmer premium is 25%.",
+   "PM-KISAN is paid directly to bank accounts.",
+   "MSP is recommended by CACP.",
+   "PMFBY began in kharif 2016."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: The kharif PMFBY farmer premium is 2%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

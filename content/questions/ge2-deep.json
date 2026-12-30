@@ -1,0 +1,1062 @@
+[
+ {
+  "id": "ge2-reading-comprehension-d1",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Drip irrigation delivers water near the roots, so less is lost to evaporation. Its main drawback is the initial cost.\" The passage says the drawback is",
+  "options": [
+   "high evaporation",
+   "poor yield",
+   "water wastage",
+   "the initial cost"
+  ],
+  "answer": 3,
+  "explanation": "The answer is the initial cost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d2",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Drip irrigation places water near roots and reduces evaporation.\" Why is less water lost?",
+  "options": [
+   "It is sprayed in the air",
+   "Fields are flooded",
+   "It is applied near the roots",
+   "Plants drink less"
+  ],
+  "answer": 2,
+  "explanation": "The answer is It is applied near the roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d3",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Earthworms burrow through soil, letting in air and water. Their casts are rich in nutrients.\" According to the passage, burrows mainly",
+  "options": [
+   "compact the soil",
+   "remove nutrients",
+   "let in air and water",
+   "kill roots"
+  ],
+  "answer": 2,
+  "explanation": "The answer is let in air and water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d4",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Earthworms mix soil and their casts are rich in nutrients.\" It can be inferred that earthworms are",
+  "options": [
+   "harmful pests",
+   "helpful to soil",
+   "useless",
+   "poisonous"
+  ],
+  "answer": 1,
+  "explanation": "The answer is helpful to soil.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d5",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Honey bees are declining in some places because of pesticides and loss of flowers. Since many crops need pollination, this matters.\" The writer's concern is",
+  "options": [
+   "effect on crop pollination",
+   "the taste of honey",
+   "the price of wax",
+   "bee stings"
+  ],
+  "answer": 0,
+  "explanation": "The answer is effect on crop pollination.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d6",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Seeds stored with high moisture respire faster, heat up and attract moulds. Farmers should dry them well.\" The main advice is to",
+  "options": [
+   "store seeds wet",
+   "add moulds",
+   "heat seeds to boiling",
+   "dry seeds before storage"
+  ],
+  "answer": 3,
+  "explanation": "The answer is dry seeds before storage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d7",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"Seeds with high moisture respire faster and attract moulds.\" Here 'moulds' means",
+  "options": [
+   "containers",
+   "shapes",
+   "insects only",
+   "fungi"
+  ],
+  "answer": 3,
+  "explanation": "The answer is fungi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d8",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The library was closed for repairs; consequently, students studied in the canteen.\" Consequently signals",
+  "options": [
+   "a contrast",
+   "an example",
+   "a result",
+   "a condition"
+  ],
+  "answer": 2,
+  "explanation": "The answer is a result.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d9",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Although the scheme was popular, its funds were limited. Therefore only a few villages benefited.\" Why did few benefit?",
+  "options": [
+   "Unpopularity",
+   "Limited funds",
+   "Poor weather",
+   "Lack of villages"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Limited funds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d10",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Mobile phones now bring weather forecasts to farmers, yet those without network access gain little.\" The word 'yet' introduces",
+  "options": [
+   "a limitation",
+   "a cause",
+   "a list",
+   "a repetition"
+  ],
+  "answer": 0,
+  "explanation": "The answer is a limitation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d11",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"A forest is more than trees. It holds soil, stores water and shelters countless creatures.\" The central idea is that forests",
+  "options": [
+   "serve many functions",
+   "are only timber",
+   "contain only trees",
+   "harm water"
+  ],
+  "answer": 0,
+  "explanation": "The answer is serve many functions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d12",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Plastic is cheap and durable, but the very durability that makes it useful makes it a pollution problem.\" The irony is that",
+  "options": [
+   "it is expensive",
+   "it rots quickly",
+   "it cannot be used",
+   "its strength causes harm"
+  ],
+  "answer": 3,
+  "explanation": "The answer is its strength causes harm.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d13",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Early rising helps some people work better, but sleep needs differ.\" The tone is",
+  "options": [
+   "angry",
+   "mocking",
+   "balanced",
+   "despairing"
+  ],
+  "answer": 2,
+  "explanation": "The answer is balanced.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d14",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"Unless we protect rivers now, the next generation will inherit drains.\" The tone is",
+  "options": [
+   "cheerful",
+   "cautionary",
+   "indifferent",
+   "humorous"
+  ],
+  "answer": 1,
+  "explanation": "The answer is cautionary.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d15",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Scientists tested the new variety for three seasons before recommending it.\" It implies the recommendation was",
+  "options": [
+   "made without evidence",
+   "based on repeated trials",
+   "made after one day",
+   "a guess"
+  ],
+  "answer": 1,
+  "explanation": "The answer is based on repeated trials.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d16",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Literacy among women has risen steadily, and with it, child nutrition has improved.\" The passage suggests",
+  "options": [
+   "the two are associated",
+   "literacy reduces nutrition",
+   "nutrition causes literacy only",
+   "no connection"
+  ],
+  "answer": 0,
+  "explanation": "The answer is the two are associated.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d17",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Compost returns organic matter to the soil. Over years the soil holds more water.\" The benefit described appears",
+  "options": [
+   "instantly",
+   "never",
+   "only in one day",
+   "over time"
+  ],
+  "answer": 3,
+  "explanation": "The answer is over time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d18",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The museum is free on Mondays; on other days adults pay while children enter free.\" On Tuesday an adult",
+  "options": [
+   "enters free",
+   "is not allowed",
+   "must pay",
+   "pays only for children"
+  ],
+  "answer": 2,
+  "explanation": "The answer is must pay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d19",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The museum is free on Mondays; on other days children enter free.\" On Friday a child",
+  "options": [
+   "must pay",
+   "pays half",
+   "enters free",
+   "cannot enter"
+  ],
+  "answer": 2,
+  "explanation": "The answer is enters free.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d20",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Antibiotics fight bacteria, not viruses. Taking them for a common cold is therefore of no use.\" The cold is implied to be",
+  "options": [
+   "bacterial",
+   "viral",
+   "fungal",
+   "allergic"
+  ],
+  "answer": 1,
+  "explanation": "The answer is viral.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d21",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"Over-pumping has lowered the water table, so wells that once flowed now stand dry.\" The cause of dry wells is",
+  "options": [
+   "over-pumping",
+   "heavy rain",
+   "new wells",
+   "cold weather"
+  ],
+  "answer": 0,
+  "explanation": "The answer is over-pumping.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d22",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The speaker praised the villagers' effort but warned that one good harvest does not end poverty.\" The speaker's view is",
+  "options": [
+   "pure criticism",
+   "unlimited optimism",
+   "indifference",
+   "praise with caution"
+  ],
+  "answer": 3,
+  "explanation": "The answer is praise with caution.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d23",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Unlike wheat, rice usually needs standing water in its early growth.\" The word 'unlike' signals",
+  "options": [
+   "cause",
+   "sequence",
+   "condition",
+   "contrast"
+  ],
+  "answer": 3,
+  "explanation": "The answer is contrast.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d24",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"She had barely finished when the lights went out.\" This means the lights went out",
+  "options": [
+   "long before she began",
+   "a day later",
+   "just as she finished",
+   "while she had not started"
+  ],
+  "answer": 2,
+  "explanation": "The answer is just as she finished.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d25",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Few attended the meeting.\" The speaker suggests attendance was",
+  "options": [
+   "high",
+   "low",
+   "full",
+   "exact"
+  ],
+  "answer": 1,
+  "explanation": "The answer is low.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d26",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"A few attended the meeting.\" This means",
+  "options": [
+   "some did attend",
+   "nobody attended",
+   "everyone attended",
+   "the meeting was cancelled"
+  ],
+  "answer": 0,
+  "explanation": "The answer is some did attend.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d27",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The proposal was shelved.\" Shelved here means",
+  "options": [
+   "postponed or set aside",
+   "placed on a rack",
+   "approved",
+   "printed"
+  ],
+  "answer": 0,
+  "explanation": "The answer is postponed or set aside.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d28",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"He weathered the crisis with patience.\" Weathered means",
+  "options": [
+   "forecast",
+   "created",
+   "ignored",
+   "came through"
+  ],
+  "answer": 3,
+  "explanation": "The answer is came through.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d29",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The evidence is thin.\" Thin means",
+  "options": [
+   "narrow in width",
+   "strong",
+   "weak",
+   "colourful"
+  ],
+  "answer": 2,
+  "explanation": "The answer is weak.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d30",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Prices soared after the flood.\" Soared means",
+  "options": [
+   "fell slightly",
+   "rose sharply",
+   "stayed flat",
+   "vanished"
+  ],
+  "answer": 1,
+  "explanation": "The answer is rose sharply.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d31",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"The findings are preliminary.\" It means the findings are",
+  "options": [
+   "proven beyond doubt",
+   "not yet final",
+   "secret",
+   "old"
+  ],
+  "answer": 1,
+  "explanation": "The answer is not yet final.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d32",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Without soil tests, farmers may apply fertiliser they do not need, wasting money and polluting streams.\" One harm mentioned is",
+  "options": [
+   "polluting streams",
+   "better yields",
+   "cheaper inputs",
+   "cleaner water"
+  ],
+  "answer": 0,
+  "explanation": "The answer is polluting streams.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d33",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Without soil tests, farmers may apply fertiliser they do not need.\" The writer recommends implicitly",
+  "options": [
+   "using more fertiliser",
+   "stopping farming",
+   "ignoring soil",
+   "testing the soil"
+  ],
+  "answer": 3,
+  "explanation": "The answer is testing the soil.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d34",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Vaccination protects not only the child but also those around, by cutting the spread of disease.\" The passage stresses",
+  "options": [
+   "cost of vaccines",
+   "side effects",
+   "community benefit",
+   "only personal gain"
+  ],
+  "answer": 2,
+  "explanation": "The answer is community benefit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d35",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"Traditional seeds yield less but often survive drought better.\" A trade-off mentioned is between",
+  "options": [
+   "price and colour",
+   "size and taste",
+   "yield and hardiness",
+   "water and light"
+  ],
+  "answer": 2,
+  "explanation": "The answer is yield and hardiness.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d36",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Traditional seeds often survive drought better.\" A farmer in a dry tract might prefer them for",
+  "options": [
+   "maximum yield",
+   "reliability",
+   "colour",
+   "faster sale"
+  ],
+  "answer": 1,
+  "explanation": "The answer is reliability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d37",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Reading widely builds vocabulary more surely than memorising lists, because words are seen in use.\" The reason given is that",
+  "options": [
+   "words are seen in context",
+   "lists are longer",
+   "reading is faster",
+   "memory is useless"
+  ],
+  "answer": 0,
+  "explanation": "The answer is words are seen in context.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d38",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Many people blame technology for loneliness; the writer argues that how we use it matters more.\" The writer believes",
+  "options": [
+   "technology is always bad",
+   "loneliness is imaginary",
+   "phones should be banned",
+   "use matters more than the tool"
+  ],
+  "answer": 3,
+  "explanation": "The answer is use matters more than the tool.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d39",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Glaciers feed several north Indian rivers even in summer.\" Hence these rivers",
+  "options": [
+   "dry up in summer",
+   "depend only on rain",
+   "are seasonal drains",
+   "flow through the dry season"
+  ],
+  "answer": 3,
+  "explanation": "The answer is flow through the dry season.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d40",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"The committee's report, though lengthy, offered little that was new.\" The writer finds the report",
+  "options": [
+   "brief and fresh",
+   "revolutionary",
+   "not very original",
+   "too short"
+  ],
+  "answer": 2,
+  "explanation": "The answer is not very original.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d41",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Every branch of the bank except the one in town remains open.\" The town branch is",
+  "options": [
+   "open",
+   "closed",
+   "the only open one",
+   "new"
+  ],
+  "answer": 1,
+  "explanation": "The answer is closed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d42",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"The road is safe only in daylight.\" At night the road is",
+  "options": [
+   "not safe",
+   "safer",
+   "closed by law",
+   "well lit"
+  ],
+  "answer": 0,
+  "explanation": "The answer is not safe.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d43",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Iron-rich foods help prevent anaemia, but vitamin C helps the body absorb that iron.\" The passage says vitamin C",
+  "options": [
+   "aids iron absorption",
+   "causes anaemia",
+   "replaces iron",
+   "blocks iron"
+  ],
+  "answer": 0,
+  "explanation": "The answer is aids iron absorption.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d44",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Reading the questions first can save time.\nReason (R): It tells the reader what to look for.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Focused reading.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d45",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): An option true in real life may still be wrong.\nReason (R): Answers must be supported by the passage.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Scope.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d46",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Inference answers must follow from the passage.\n2. 'However' signals a result.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Inference answers must follow from the passage. Words like 'however' signal contrast.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d47",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Options with 'always' are usually correct.\n2. The main idea covers the whole passage.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Extreme options need care. The main idea covers the whole passage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d48",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Inference answers must follow from the passage.",
+   "'However' signals a result.",
+   "Options with 'always' are usually correct.",
+   "The main idea is always one minor detail."
+  ],
+  "answer": 0,
+  "explanation": "Inference answers must follow from the passage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d49",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Options with 'always' are usually correct.",
+   "The main idea is always one minor detail.",
+   "Inference answers may rely on any outside fact.",
+   "Words like 'however' signal contrast."
+  ],
+  "answer": 3,
+  "explanation": "Words like 'however' signal contrast.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d50",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The main idea is always one minor detail.",
+   "Inference answers may rely on any outside fact.",
+   "Extreme options need care.",
+   "'However' signals a result."
+  ],
+  "answer": 2,
+  "explanation": "Extreme options need care.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d51",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Inference answers may rely on any outside fact.",
+   "'However' signals a result.",
+   "The main idea covers the whole passage.",
+   "Options with 'always' are usually correct."
+  ],
+  "answer": 2,
+  "explanation": "The main idea covers the whole passage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d52",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Words like 'however' signal contrast.",
+   "Inference answers may rely on any outside fact.",
+   "Extreme options need care.",
+   "The main idea covers the whole passage."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Inference answers must follow from the passage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge2-reading-comprehension-d53",
+  "topicId": "ge2-reading-comprehension",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Options with 'always' are usually correct.",
+   "The main idea covers the whole passage.",
+   "Inference answers must follow from the passage.",
+   "Words like 'however' signal contrast."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Extreme options need care.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

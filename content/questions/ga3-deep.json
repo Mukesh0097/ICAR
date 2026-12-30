@@ -1,0 +1,5362 @@
+[
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d1",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a milch breed of indigenous cattle?",
+  "options": [
+   "Sahiwal",
+   "Hallikar",
+   "Nagori",
+   "Amritmahal"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Sahiwal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d2",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a draught breed?",
+  "options": [
+   "Sahiwal",
+   "Red Sindhi",
+   "Jersey",
+   "Hallikar"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Hallikar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d3",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Tharparkar is classed as",
+  "options": [
+   "pure meat",
+   "egg type",
+   "dual purpose",
+   "wool type"
+  ],
+  "answer": 2,
+  "explanation": "The answer is dual purpose.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d4",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The home tract of Gir cattle is",
+  "options": [
+   "Kerala",
+   "Gujarat",
+   "Assam",
+   "Punjab"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Gujarat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d5",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which exotic breed gives the highest milk yield?",
+  "options": [
+   "Jersey",
+   "Holstein Friesian",
+   "Brown Swiss",
+   "Ayrshire"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Holstein Friesian.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d6",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Jersey milk is known for",
+  "options": [
+   "high fat percentage",
+   "very low fat",
+   "no lactose",
+   "black colour"
+  ],
+  "answer": 0,
+  "explanation": "The answer is high fat percentage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d7",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Karan Fries was developed at",
+  "options": [
+   "IVRI Izatnagar",
+   "CIRB Hisar",
+   "CARI Izatnagar",
+   "NDRI Karnal"
+  ],
+  "answer": 3,
+  "explanation": "The answer is NDRI Karnal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d8",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The buffalo breed with tightly curled horns is",
+  "options": [
+   "Surti",
+   "Jaffarabadi",
+   "Murrah",
+   "Bhadawari"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Murrah.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d9",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The heaviest Indian buffalo breed is",
+  "options": [
+   "Surti",
+   "Bhadawari",
+   "Jaffarabadi",
+   "Pandharpuri"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Jaffarabadi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d10",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which buffalo is known for very high milk fat?",
+  "options": [
+   "Nili Ravi",
+   "Bhadawari",
+   "Mehsana",
+   "Murrah"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Bhadawari.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d11",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a prolific meat goat breed?",
+  "options": [
+   "Black Bengal",
+   "Jamunapari",
+   "Changthangi",
+   "Beetal for wool"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Black Bengal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d12",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The tallest Indian dairy goat is",
+  "options": [
+   "Barbari",
+   "Black Bengal",
+   "Osmanabadi",
+   "Jamunapari"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Jamunapari.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d13",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Pashmina is obtained from",
+  "options": [
+   "Merino sheep",
+   "Angora rabbit",
+   "Bactrian cattle",
+   "Changthangi goats"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Changthangi goats.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d14",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The best known egg-laying breed is",
+  "options": [
+   "Cornish",
+   "Aseel",
+   "White Leghorn",
+   "Plymouth Rock"
+  ],
+  "answer": 2,
+  "explanation": "The answer is White Leghorn.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d15",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Kadaknath is noted for its",
+  "options": [
+   "very large eggs of 100 g",
+   "black meat",
+   "long wool",
+   "milk"
+  ],
+  "answer": 1,
+  "explanation": "The answer is black meat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d16",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kadaknath belongs to",
+  "options": [
+   "Madhya Pradesh",
+   "Kerala",
+   "Punjab",
+   "Nagaland"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Madhya Pradesh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d17",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The gestation period of a cow is about",
+  "options": [
+   "280 days",
+   "150 days",
+   "114 days",
+   "340 days"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 280 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d18",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The gestation period of a buffalo is about",
+  "options": [
+   "280 days",
+   "150 days",
+   "63 days",
+   "310 days"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 310 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d19",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The gestation period of a goat is about",
+  "options": [
+   "280 days",
+   "114 days",
+   "150 days",
+   "31 days"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 150 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d20",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The gestation period of a sow is about",
+  "options": [
+   "150 days",
+   "114 days",
+   "210 days",
+   "280 days"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 114 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d21",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The estrous cycle of a cow lasts about",
+  "options": [
+   "7 days",
+   "21 days",
+   "45 days",
+   "90 days"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 21 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d22",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A standard lactation length is taken as",
+  "options": [
+   "305 days",
+   "365 days",
+   "200 days",
+   "100 days"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 305 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d23",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first milk rich in antibodies is",
+  "options": [
+   "whey",
+   "skim milk",
+   "ghee",
+   "colostrum"
+  ],
+  "answer": 3,
+  "explanation": "The answer is colostrum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d24",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Frozen semen is stored at",
+  "options": [
+   "4 °C in water",
+   "−20 °C in ice",
+   "−196 °C in liquid nitrogen",
+   "37 °C"
+  ],
+  "answer": 2,
+  "explanation": "The answer is −196 °C in liquid nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d25",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The White Revolution is associated with",
+  "options": [
+   "M. S. Swaminathan",
+   "Hiralal Chaudhary",
+   "Verghese Kurien",
+   "Norman Borlaug"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Verghese Kurien.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d26",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Operation Flood was launched in",
+  "options": [
+   "1955",
+   "1970",
+   "1985",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1970.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d27",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Dairy Research Institute is at",
+  "options": [
+   "Karnal",
+   "Anand",
+   "Izatnagar",
+   "Hisar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Karnal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d28",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Central Institute for Research on Buffaloes is at",
+  "options": [
+   "Makhdoom",
+   "Avikanagar",
+   "Bikaner",
+   "Hisar"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Hisar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d29",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Institute for Research on Goats is at",
+  "options": [
+   "Hisar",
+   "Karnal",
+   "Meerut",
+   "Makhdoom"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Makhdoom.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d30",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Central Sheep and Wool Research Institute is at",
+  "options": [
+   "Makhdoom",
+   "Hisar",
+   "Avikanagar",
+   "Nagpur"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Avikanagar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d31",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Indigenous cattle tolerate heat better than most exotic cattle.\nReason (R): They are adapted to tropical conditions.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Adaptation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d32",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Crossbreeding raises milk yield.\nReason (R): It combines exotic yield with local hardiness.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Complementary traits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d33",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The feed given to an animal in 24 hours is its",
+  "options": [
+   "ration",
+   "diet plan of a week",
+   "concentrate",
+   "roughage"
+  ],
+  "answer": 0,
+  "explanation": "The answer is ration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d34",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A ration supplying all nutrients in proper amounts is",
+  "options": [
+   "maintenance only",
+   "emergency",
+   "starvation",
+   "balanced"
+  ],
+  "answer": 3,
+  "explanation": "The answer is balanced.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d35",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ration that just keeps body weight constant is the",
+  "options": [
+   "production ration",
+   "fattening ration",
+   "maintenance ration",
+   "flushing ration"
+  ],
+  "answer": 2,
+  "explanation": "The answer is maintenance ration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d36",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Roughages contain crude fibre",
+  "options": [
+   "below 5%",
+   "above 18%",
+   "exactly 1%",
+   "of zero"
+  ],
+  "answer": 1,
+  "explanation": "The answer is above 18%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d37",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is a concentrate?",
+  "options": [
+   "Wheat straw",
+   "Mustard oil cake",
+   "Green maize",
+   "Hay"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Mustard oil cake.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d38",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a roughage?",
+  "options": [
+   "Paddy straw",
+   "Groundnut cake",
+   "Maize grain",
+   "Wheat bran"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Paddy straw.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d39",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TDN stands for",
+  "options": [
+   "total dry nitrogen",
+   "true digestible nitrate",
+   "total dietary need",
+   "total digestible nutrients"
+  ],
+  "answer": 3,
+  "explanation": "The answer is total digestible nutrients.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d40",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fat provides how many times the energy of carbohydrate?",
+  "options": [
+   "1",
+   "5",
+   "2.25",
+   "0.5"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 2.25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d41",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The true stomach of a ruminant is the",
+  "options": [
+   "rumen",
+   "omasum",
+   "abomasum",
+   "reticulum"
+  ],
+  "answer": 2,
+  "explanation": "The answer is abomasum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d42",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The largest compartment of the adult ruminant stomach is the",
+  "options": [
+   "reticulum",
+   "rumen",
+   "omasum",
+   "abomasum"
+  ],
+  "answer": 1,
+  "explanation": "The answer is rumen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d43",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The honeycomb stomach is the",
+  "options": [
+   "reticulum",
+   "rumen",
+   "abomasum",
+   "omasum"
+  ],
+  "answer": 0,
+  "explanation": "The answer is reticulum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d44",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which compartment has many leaf-like folds?",
+  "options": [
+   "Rumen",
+   "Reticulum",
+   "Abomasum",
+   "Omasum"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Omasum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d45",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main energy product of rumen fermentation is",
+  "options": [
+   "free glucose",
+   "amino acid tablets",
+   "ethanol only",
+   "volatile fatty acids"
+  ],
+  "answer": 3,
+  "explanation": "The answer is volatile fatty acids.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d46",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Urea in ruminant feed serves as a source of",
+  "options": [
+   "energy",
+   "fibre",
+   "non-protein nitrogen",
+   "calcium"
+  ],
+  "answer": 2,
+  "explanation": "The answer is non-protein nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d47",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Too much urea causes",
+  "options": [
+   "rickets",
+   "ammonia toxicity",
+   "goitre",
+   "night blindness"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ammonia toxicity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d48",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rumen microbes synthesise",
+  "options": [
+   "B complex vitamins and vitamin K",
+   "vitamin D from darkness",
+   "no vitamins",
+   "only vitamin A"
+  ],
+  "answer": 0,
+  "explanation": "The answer is B complex vitamins and vitamin K.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d49",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Night blindness is due to deficiency of vitamin",
+  "options": [
+   "A",
+   "D",
+   "C",
+   "K"
+  ],
+  "answer": 0,
+  "explanation": "The answer is A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d50",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rickets in young animals is linked to deficiency of",
+  "options": [
+   "vitamin A",
+   "iron",
+   "sodium",
+   "vitamin D"
+  ],
+  "answer": 3,
+  "explanation": "The answer is vitamin D.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d51",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Depraved appetite (pica) is often due to deficiency of",
+  "options": [
+   "fat",
+   "water",
+   "phosphorus",
+   "vitamin C"
+  ],
+  "answer": 2,
+  "explanation": "The answer is phosphorus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d52",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Goitre is due to deficiency of",
+  "options": [
+   "zinc",
+   "iodine",
+   "cobalt",
+   "manganese"
+  ],
+  "answer": 1,
+  "explanation": "The answer is iodine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d53",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Piglet anaemia is due to lack of",
+  "options": [
+   "iodine",
+   "iron",
+   "calcium",
+   "selenium"
+  ],
+  "answer": 1,
+  "explanation": "The answer is iron.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d54",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cobalt is needed by ruminants to make vitamin",
+  "options": [
+   "B12",
+   "A",
+   "C",
+   "E"
+  ],
+  "answer": 0,
+  "explanation": "The answer is B12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d55",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "White muscle disease is associated with deficiency of",
+  "options": [
+   "sodium",
+   "chlorine",
+   "potassium",
+   "selenium and vitamin E"
+  ],
+  "answer": 3,
+  "explanation": "The answer is selenium and vitamin E.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d56",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dry matter intake of dairy cattle is roughly",
+  "options": [
+   "10 to 15% of body weight",
+   "0.2% of body weight",
+   "2.5 to 3% of body weight",
+   "25% of body weight"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 2.5 to 3% of body weight.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d57",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The ICAR National Institute of Animal Nutrition and Physiology is at",
+  "options": [
+   "Karnal",
+   "Izatnagar",
+   "Bengaluru",
+   "Anand"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Bengaluru.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d58",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Protein protected from rumen breakdown is called",
+  "options": [
+   "crude fibre",
+   "bypass protein",
+   "ash",
+   "silage"
+  ],
+  "answer": 1,
+  "explanation": "The answer is bypass protein.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d59",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ash in feed analysis represents",
+  "options": [
+   "mineral matter",
+   "fat",
+   "protein",
+   "water"
+  ],
+  "answer": 0,
+  "explanation": "The answer is mineral matter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d60",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Crude protein is estimated as nitrogen multiplied by",
+  "options": [
+   "2.25",
+   "4",
+   "9",
+   "6.25"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 6.25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d61",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kjeldahl method estimates",
+  "options": [
+   "fat",
+   "fibre",
+   "moisture",
+   "nitrogen"
+  ],
+  "answer": 3,
+  "explanation": "The answer is nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d62",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Soxhlet apparatus is used to estimate",
+  "options": [
+   "nitrogen",
+   "ash",
+   "fat (ether extract)",
+   "water"
+  ],
+  "answer": 2,
+  "explanation": "The answer is fat (ether extract).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d63",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Ruminants can digest cellulose.\nReason (R): Their rumen microbes produce cellulase.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Symbiosis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d64",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Urea feeding needs a ready energy source.\nReason (R): Microbes need energy to build protein from ammonia.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Synchrony.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d65",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. India is the largest producer of milk in the world.\n2. Nagori is a famous high-yield milch breed.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: India is the largest producer of milk in the world. Sahiwal is a milch breed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d66",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Buffalo gestation is shorter than that of the sow.\n2. Murrah is associated with Haryana.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Buffalo gestation is longer than that of cattle. Murrah is associated with Haryana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d67",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Jersey is noted for high fat milk.\n2. White Leghorn is an egg breed.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Jersey is noted for high fat milk. White Leghorn is an egg breed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d68",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Colostrum should be withheld from newborn calves.\n2. Bos taurus is the Indian humped cattle.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Colostrum provides passive immunity. Bos indicus cattle have a hump.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d69",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Rumen microbes can use urea.\n2. Straws are protein-rich concentrates.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Rumen microbes can use urea. Oil cakes are concentrates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d70",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The rumen secretes gastric juice like a true stomach.\n2. Fat is more energy dense than carbohydrate.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: The abomasum is the true stomach. Fat is more energy dense than carbohydrate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d71",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Vitamin A deficiency causes night blindness.\n2. Iron deficiency causes piglet anaemia.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Vitamin A deficiency causes night blindness. Iron deficiency causes piglet anaemia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d72",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Crude protein = nitrogen × 9.\n2. Roughages are low in fibre.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Crude protein = nitrogen × 6.25. Roughages are high in fibre.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d73",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Sahiwal, (Q) Hallikar, (R) Murrah with (1) buffalo, (2) milch cattle, (3) draught cattle.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Sahiwal: milch cattle; Hallikar: draught cattle; Murrah: buffalo",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d74",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) NDRI, (Q) CIRB, (R) CIRG with (1) Hisar, (2) Makhdoom, (3) Karnal.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "NDRI: Karnal; CIRB: Hisar; CIRG: Makhdoom",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d75",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Cow, (Q) Buffalo, (R) Sow with (1) 310 days, (2) 280 days, (3) 114 days.",
+  "options": [
+   "P-2, Q-1, R-3",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Cow: 280 days; Buffalo: 310 days; Sow: 114 days",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d76",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Jamunapari, (Q) Chokla, (R) Aseel with (1) goat, (2) poultry, (3) sheep.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Jamunapari: goat; Chokla: sheep; Aseel: poultry",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d77",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Rumen, (Q) Abomasum, (R) Omasum with (1) many leaves, (2) fermentation, (3) true stomach.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Rumen: fermentation; Abomasum: true stomach; Omasum: many leaves",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d78",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Kjeldahl, (Q) Soxhlet, (R) Muffle furnace with (1) fat, (2) ash, (3) nitrogen.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Kjeldahl: nitrogen; Soxhlet: fat; Muffle furnace: ash",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d79",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Iodine, (Q) Iron, (R) Vitamin D with (1) anaemia, (2) goitre, (3) rickets.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Iodine: goitre; Iron: anaemia; Vitamin D: rickets",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d80",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Straw, (Q) Oil cake, (R) Silage with (1) roughage, (2) fermented fodder, (3) concentrate.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Straw: roughage; Oil cake: concentrate; Silage: fermented fodder",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d81",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "India is the largest producer of milk in the world.",
+   "Nagori is a famous high-yield milch breed.",
+   "Buffalo gestation is shorter than that of the sow.",
+   "Murrah is a sheep breed of Kashmir."
+  ],
+  "answer": 0,
+  "explanation": "India is the largest producer of milk in the world.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d82",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Buffalo gestation is shorter than that of the sow.",
+   "Murrah is a sheep breed of Kashmir.",
+   "Jersey is a meat breed of goat.",
+   "Sahiwal is a milch breed."
+  ],
+  "answer": 3,
+  "explanation": "Sahiwal is a milch breed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d83",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Murrah is a sheep breed of Kashmir.",
+   "Jersey is a meat breed of goat.",
+   "Buffalo gestation is longer than that of cattle.",
+   "White Leghorn is a draught breed of cattle."
+  ],
+  "answer": 2,
+  "explanation": "Buffalo gestation is longer than that of cattle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d84",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Jersey is a meat breed of goat.",
+   "Murrah is associated with Haryana.",
+   "White Leghorn is a draught breed of cattle.",
+   "Colostrum should be withheld from newborn calves."
+  ],
+  "answer": 1,
+  "explanation": "Murrah is associated with Haryana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d85",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "White Leghorn is a draught breed of cattle.",
+   "Jersey is noted for high fat milk.",
+   "Colostrum should be withheld from newborn calves.",
+   "Bos taurus is the Indian humped cattle."
+  ],
+  "answer": 1,
+  "explanation": "Jersey is noted for high fat milk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d86",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "White Leghorn is an egg breed.",
+   "Colostrum should be withheld from newborn calves.",
+   "Bos taurus is the Indian humped cattle.",
+   "Poultry depend mainly on urea for protein."
+  ],
+  "answer": 0,
+  "explanation": "White Leghorn is an egg breed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d87",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Bos taurus is the Indian humped cattle.",
+   "Poultry depend mainly on urea for protein.",
+   "Straws are protein-rich concentrates.",
+   "Colostrum provides passive immunity."
+  ],
+  "answer": 3,
+  "explanation": "Colostrum provides passive immunity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d88",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Poultry depend mainly on urea for protein.",
+   "Straws are protein-rich concentrates.",
+   "Bos indicus cattle have a hump.",
+   "The rumen secretes gastric juice like a true stomach."
+  ],
+  "answer": 2,
+  "explanation": "Bos indicus cattle have a hump.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d89",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Straws are protein-rich concentrates.",
+   "The rumen secretes gastric juice like a true stomach.",
+   "Rumen microbes can use urea.",
+   "Carbohydrate gives 2.25 times more energy than fat."
+  ],
+  "answer": 2,
+  "explanation": "Rumen microbes can use urea.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d90",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The rumen secretes gastric juice like a true stomach.",
+   "Oil cakes are concentrates.",
+   "Carbohydrate gives 2.25 times more energy than fat.",
+   "Vitamin C deficiency causes goitre."
+  ],
+  "answer": 1,
+  "explanation": "Oil cakes are concentrates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d91",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The abomasum is the true stomach.",
+   "Carbohydrate gives 2.25 times more energy than fat.",
+   "Vitamin C deficiency causes goitre.",
+   "Iron excess is the usual cause of piglet anaemia."
+  ],
+  "answer": 0,
+  "explanation": "The abomasum is the true stomach.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d92",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Vitamin C deficiency causes goitre.",
+   "Iron excess is the usual cause of piglet anaemia.",
+   "Crude protein = nitrogen × 9.",
+   "Fat is more energy dense than carbohydrate."
+  ],
+  "answer": 3,
+  "explanation": "Fat is more energy dense than carbohydrate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d93",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Iron excess is the usual cause of piglet anaemia.",
+   "Crude protein = nitrogen × 9.",
+   "Roughages are low in fibre.",
+   "Vitamin A deficiency causes night blindness."
+  ],
+  "answer": 3,
+  "explanation": "Vitamin A deficiency causes night blindness.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d94",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Crude protein = nitrogen × 9.",
+   "Roughages are low in fibre.",
+   "Iron deficiency causes piglet anaemia.",
+   "India produces less milk than any other country."
+  ],
+  "answer": 2,
+  "explanation": "Iron deficiency causes piglet anaemia.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d95",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Roughages are low in fibre.",
+   "Crude protein = nitrogen × 6.25.",
+   "India produces less milk than any other country.",
+   "Nagori is a famous high-yield milch breed."
+  ],
+  "answer": 1,
+  "explanation": "Crude protein = nitrogen × 6.25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d96",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Roughages are high in fibre.",
+   "India produces less milk than any other country.",
+   "Nagori is a famous high-yield milch breed.",
+   "Buffalo gestation is shorter than that of the sow."
+  ],
+  "answer": 0,
+  "explanation": "Roughages are high in fibre.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d97",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "India produces less milk than any other country.",
+   "Sahiwal is a milch breed.",
+   "Buffalo gestation is longer than that of cattle.",
+   "Murrah is associated with Haryana."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: India is the largest producer of milk in the world.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d98",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Murrah is associated with Haryana.",
+   "Jersey is noted for high fat milk.",
+   "White Leghorn is an egg breed.",
+   "Buffalo gestation is shorter than that of the sow."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Buffalo gestation is longer than that of cattle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d99",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "White Leghorn is an egg breed.",
+   "Colostrum provides passive immunity.",
+   "Jersey is a meat breed of goat.",
+   "Bos indicus cattle have a hump."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Jersey is noted for high fat milk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d100",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Bos indicus cattle have a hump.",
+   "Colostrum should be withheld from newborn calves.",
+   "Rumen microbes can use urea.",
+   "Oil cakes are concentrates."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Colostrum provides passive immunity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d101",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Oil cakes are concentrates.",
+   "Poultry depend mainly on urea for protein.",
+   "The abomasum is the true stomach.",
+   "Fat is more energy dense than carbohydrate."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Rumen microbes can use urea.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d102",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The rumen secretes gastric juice like a true stomach.",
+   "Fat is more energy dense than carbohydrate.",
+   "Vitamin A deficiency causes night blindness.",
+   "Iron deficiency causes piglet anaemia."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: The abomasum is the true stomach.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d103",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Iron deficiency causes piglet anaemia.",
+   "Crude protein = nitrogen × 6.25.",
+   "Roughages are high in fibre.",
+   "Vitamin C deficiency causes goitre."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Vitamin A deficiency causes night blindness.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-livestock-poultry-and-small-ruminants-d104",
+  "topicId": "ga3-livestock-poultry-and-small-ruminants",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Roughages are high in fibre.",
+   "India is the largest producer of milk in the world.",
+   "Crude protein = nitrogen × 9.",
+   "Sahiwal is a milch breed."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Crude protein = nitrogen × 6.25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d1",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Foot and mouth disease is caused by a",
+  "options": [
+   "bacterium",
+   "protozoan",
+   "virus",
+   "fungus"
+  ],
+  "answer": 2,
+  "explanation": "The answer is virus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d2",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which animal disease was declared eradicated globally in 2011?",
+  "options": [
+   "FMD",
+   "Rinderpest",
+   "Anthrax",
+   "Rabies"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Rinderpest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d3",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Anthrax is caused by",
+  "options": [
+   "Bacillus anthracis",
+   "Brucella abortus",
+   "Pasteurella multocida",
+   "Eimeria"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Bacillus anthracis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d4",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Haemorrhagic septicaemia is caused by",
+  "options": [
+   "Clostridium chauvoei",
+   "Mycobacterium bovis",
+   "Trypanosoma",
+   "Pasteurella multocida"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Pasteurella multocida.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d5",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Black quarter is caused by",
+  "options": [
+   "Bacillus anthracis",
+   "Brucella",
+   "a virus",
+   "Clostridium chauvoei"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Clostridium chauvoei.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d6",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Brucellosis mainly causes",
+  "options": [
+   "blindness",
+   "skin nodules",
+   "abortion",
+   "lameness only from hoof"
+  ],
+  "answer": 2,
+  "explanation": "The answer is abortion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d7",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Lumpy skin disease is caused by a",
+  "options": [
+   "spirochaete",
+   "capripox virus",
+   "tick",
+   "fungus"
+  ],
+  "answer": 1,
+  "explanation": "The answer is capripox virus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d8",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PPR chiefly affects",
+  "options": [
+   "goats and sheep",
+   "poultry",
+   "fish",
+   "horses"
+  ],
+  "answer": 0,
+  "explanation": "The answer is goats and sheep.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d9",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ranikhet disease affects",
+  "options": [
+   "poultry",
+   "cattle",
+   "pigs",
+   "camels"
+  ],
+  "answer": 0,
+  "explanation": "The answer is poultry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d10",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Coccidiosis in poultry is caused by",
+  "options": [
+   "Salmonella",
+   "Newcastle virus",
+   "Aspergillus",
+   "Eimeria"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Eimeria.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d11",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Surra is caused by",
+  "options": [
+   "Theileria annulata",
+   "Babesia",
+   "Trypanosoma evansi",
+   "Anaplasma"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Trypanosoma evansi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d12",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Theileriosis is mainly transmitted by",
+  "options": [
+   "mosquitoes",
+   "ticks",
+   "houseflies only",
+   "snails"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ticks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d13",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Surra is spread by",
+  "options": [
+   "aphids",
+   "tabanid flies",
+   "ticks only",
+   "fleas"
+  ],
+  "answer": 1,
+  "explanation": "The answer is tabanid flies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d14",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Milk fever is due to deficiency of",
+  "options": [
+   "calcium",
+   "iron",
+   "iodine",
+   "copper"
+  ],
+  "answer": 0,
+  "explanation": "The answer is calcium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d15",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Ketosis in dairy cows relates to",
+  "options": [
+   "excess calcium",
+   "virus infection",
+   "excess water",
+   "energy (glucose) deficiency"
+  ],
+  "answer": 3,
+  "explanation": "The answer is energy (glucose) deficiency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d16",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bloat is the accumulation of gas in the",
+  "options": [
+   "lungs",
+   "udder",
+   "rumen",
+   "bladder"
+  ],
+  "answer": 2,
+  "explanation": "The answer is rumen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d17",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mastitis is inflammation of the",
+  "options": [
+   "hoof",
+   "eye",
+   "udder",
+   "liver"
+  ],
+  "answer": 2,
+  "explanation": "The answer is udder.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d18",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The California Mastitis Test is used to detect",
+  "options": [
+   "pregnancy",
+   "subclinical mastitis",
+   "rabies",
+   "TB"
+  ],
+  "answer": 1,
+  "explanation": "The answer is subclinical mastitis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d19",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rabies affects mainly the",
+  "options": [
+   "nervous system",
+   "skeleton",
+   "skin only",
+   "stomach only"
+  ],
+  "answer": 0,
+  "explanation": "The answer is nervous system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d20",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The vaccine against rabies was developed by",
+  "options": [
+   "Edward Jenner",
+   "Robert Koch",
+   "Alexander Fleming",
+   "Louis Pasteur"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Louis Pasteur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d21",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The first vaccine (smallpox) was developed by",
+  "options": [
+   "Pasteur",
+   "Salk",
+   "Koch",
+   "Edward Jenner"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Edward Jenner.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d22",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Animal Disease Control Programme of 2019 targets FMD and",
+  "options": [
+   "rabies",
+   "surra",
+   "brucellosis",
+   "coccidiosis"
+  ],
+  "answer": 2,
+  "explanation": "The answer is brucellosis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d23",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ICAR institute for veterinary research is at",
+  "options": [
+   "Hisar",
+   "Izatnagar",
+   "Anand",
+   "Avikanagar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Izatnagar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d24",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Institute of High Security Animal Diseases is at",
+  "options": [
+   "Bhopal",
+   "Pune",
+   "Bengaluru",
+   "Guwahati"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Bhopal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d25",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which disease is zoonotic?",
+  "options": [
+   "Brucellosis",
+   "Black quarter",
+   "Ranikhet's severe form in crops",
+   "Bloat"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Brucellosis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d26",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a metabolic disorder rather than an infection?",
+  "options": [
+   "Anthrax",
+   "FMD",
+   "PPR",
+   "Milk fever"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Milk fever.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d27",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Liver fluke disease spreads through",
+  "options": [
+   "ticks",
+   "mosquitoes",
+   "snails",
+   "dogs' bites"
+  ],
+  "answer": 2,
+  "explanation": "The answer is snails.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d28",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The causative agent of liver fluke in cattle is",
+  "options": [
+   "Ascaris",
+   "Fasciola",
+   "Taenia",
+   "Haemonchus"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Fasciola.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d29",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Tuberculosis in cattle is caused by",
+  "options": [
+   "Vibrio",
+   "Mycobacterium bovis",
+   "Leptospira",
+   "Listeria"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Mycobacterium bovis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d30",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Bird flu is caused by",
+  "options": [
+   "an influenza virus",
+   "a bacterium",
+   "a protozoan",
+   "a mite"
+  ],
+  "answer": 0,
+  "explanation": "The answer is an influenza virus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d31",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Carcasses of anthrax cases should not be opened.\nReason (R): Exposure to air allows spores to form and contaminate soil.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Control of spread.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d32",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Vaccination before the monsoon helps against haemorrhagic septicaemia.\nReason (R): Outbreaks are common in the rainy season.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Timing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d33",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mating of closely related animals is",
+  "options": [
+   "outcrossing",
+   "crossbreeding",
+   "inbreeding",
+   "grading up"
+  ],
+  "answer": 2,
+  "explanation": "The answer is inbreeding.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d34",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Continued use of purebred sires on non-descript females is",
+  "options": [
+   "inbreeding",
+   "grading up",
+   "line breeding only",
+   "species hybridisation"
+  ],
+  "answer": 1,
+  "explanation": "The answer is grading up.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d35",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A mule is produced by crossing",
+  "options": [
+   "a male donkey and a female horse",
+   "a male horse and a female donkey",
+   "a bull and a buffalo",
+   "a ram and a doe"
+  ],
+  "answer": 0,
+  "explanation": "The answer is a male donkey and a female horse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d36",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dolly the sheep was produced by",
+  "options": [
+   "artificial insemination",
+   "natural mating",
+   "anther culture",
+   "somatic cell nuclear transfer"
+  ],
+  "answer": 3,
+  "explanation": "The answer is somatic cell nuclear transfer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d37",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The institute that produced the first cloned buffalo calf in India is",
+  "options": [
+   "CARI Izatnagar",
+   "CSWRI Avikanagar",
+   "CIBA Chennai",
+   "NDRI Karnal"
+  ],
+  "answer": 3,
+  "explanation": "The answer is NDRI Karnal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d38",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MOET stands for",
+  "options": [
+   "milk output and energy total",
+   "male offspring estimation test",
+   "multiple ovulation and embryo transfer",
+   "mineral oxide and enzyme therapy"
+  ],
+  "answer": 2,
+  "explanation": "The answer is multiple ovulation and embryo transfer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d39",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main advantage of artificial insemination is",
+  "options": [
+   "no need for semen testing",
+   "wide use of superior sires",
+   "increase in inbreeding by design",
+   "faster gestation"
+  ],
+  "answer": 1,
+  "explanation": "The answer is wide use of superior sires.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d40",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Inbreeding depression is associated with",
+  "options": [
+   "increased homozygosity",
+   "increased heterozygosity",
+   "more hybrid vigour",
+   "higher ploidy"
+  ],
+  "answer": 0,
+  "explanation": "The answer is increased homozygosity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d41",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. FMD is a viral disease.\n2. Rinderpest is still widespread in India.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: FMD is a viral disease. Rinderpest has been eradicated globally.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d42",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Milk fever is a viral fever spread by milk.\n2. Rabies is zoonotic.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Milk fever is linked to low blood calcium. Rabies is zoonotic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d43",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Ticks transmit theileriosis.\n2. Anthrax forms resistant spores.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Ticks transmit theileriosis. Anthrax forms resistant spores.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d44",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Brucellosis is a nutritional deficiency.\n2. Coccidiosis is caused by a fungus in cattle horns.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Brucellosis causes abortion. Coccidiosis is a protozoan disease of poultry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d45",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Dolly was cloned by nuclear transfer.\n2. Grading up uses only non-descript sires.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Dolly was cloned by nuclear transfer. Grading up uses purebred sires.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d46",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Anthrax, (Q) FMD, (R) Surra with (1) Trypanosoma, (2) Bacillus, (3) virus.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Anthrax: Bacillus; FMD: virus; Surra: Trypanosoma",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d47",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Milk fever, (Q) Ketosis, (R) Bloat with (1) energy deficit, (2) rumen gas, (3) calcium.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Milk fever: calcium; Ketosis: energy deficit; Bloat: rumen gas",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d48",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Ranikhet, (Q) PPR, (R) Mastitis with (1) goats, (2) poultry, (3) udder.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Ranikhet: poultry; PPR: goats; Mastitis: udder",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d49",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Haemorrhagic septicaemia, (Q) Black quarter, (R) Tuberculosis with (1) Pasteurella, (2) Mycobacterium, (3) Clostridium.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Haemorrhagic septicaemia: Pasteurella; Black quarter: Clostridium; Tuberculosis: Mycobacterium",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d50",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Rinderpest is still widespread in India.",
+   "FMD is a viral disease.",
+   "Milk fever is a viral fever spread by milk.",
+   "Rabies cannot infect humans."
+  ],
+  "answer": 1,
+  "explanation": "FMD is a viral disease.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d51",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Rinderpest has been eradicated globally.",
+   "Milk fever is a viral fever spread by milk.",
+   "Rabies cannot infect humans.",
+   "Ticks transmit foot and mouth disease as the only route."
+  ],
+  "answer": 0,
+  "explanation": "Rinderpest has been eradicated globally.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d52",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Rabies cannot infect humans.",
+   "Ticks transmit foot and mouth disease as the only route.",
+   "Anthrax is caused by a virus.",
+   "Milk fever is linked to low blood calcium."
+  ],
+  "answer": 3,
+  "explanation": "Milk fever is linked to low blood calcium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d53",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Ticks transmit foot and mouth disease as the only route.",
+   "Anthrax is caused by a virus.",
+   "Brucellosis is a nutritional deficiency.",
+   "Rabies is zoonotic."
+  ],
+  "answer": 3,
+  "explanation": "Rabies is zoonotic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d54",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Anthrax is caused by a virus.",
+   "Brucellosis is a nutritional deficiency.",
+   "Ticks transmit theileriosis.",
+   "Coccidiosis is caused by a fungus in cattle horns."
+  ],
+  "answer": 2,
+  "explanation": "Ticks transmit theileriosis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d55",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Brucellosis is a nutritional deficiency.",
+   "Anthrax forms resistant spores.",
+   "Coccidiosis is caused by a fungus in cattle horns.",
+   "Dolly was produced by anther culture."
+  ],
+  "answer": 1,
+  "explanation": "Anthrax forms resistant spores.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d56",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Brucellosis causes abortion.",
+   "Coccidiosis is caused by a fungus in cattle horns.",
+   "Dolly was produced by anther culture.",
+   "Grading up uses only non-descript sires."
+  ],
+  "answer": 0,
+  "explanation": "Brucellosis causes abortion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d57",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Coccidiosis is a protozoan disease of poultry.",
+   "Dolly was produced by anther culture.",
+   "Grading up uses only non-descript sires.",
+   "FMD is a protozoan disease."
+  ],
+  "answer": 0,
+  "explanation": "Coccidiosis is a protozoan disease of poultry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d58",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Grading up uses only non-descript sires.",
+   "FMD is a protozoan disease.",
+   "Rinderpest is still widespread in India.",
+   "Dolly was cloned by nuclear transfer."
+  ],
+  "answer": 3,
+  "explanation": "Dolly was cloned by nuclear transfer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d59",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "FMD is a protozoan disease.",
+   "Rinderpest is still widespread in India.",
+   "Grading up uses purebred sires.",
+   "Milk fever is a viral fever spread by milk."
+  ],
+  "answer": 2,
+  "explanation": "Grading up uses purebred sires.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d60",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Rinderpest has been eradicated globally.",
+   "FMD is a protozoan disease.",
+   "Milk fever is linked to low blood calcium.",
+   "Rabies is zoonotic."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: FMD is a viral disease.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d61",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Rabies is zoonotic.",
+   "Milk fever is a viral fever spread by milk.",
+   "Ticks transmit theileriosis.",
+   "Anthrax forms resistant spores."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Milk fever is linked to low blood calcium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d62",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Ticks transmit foot and mouth disease as the only route.",
+   "Anthrax forms resistant spores.",
+   "Brucellosis causes abortion.",
+   "Coccidiosis is a protozoan disease of poultry."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Ticks transmit theileriosis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d63",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Coccidiosis is a protozoan disease of poultry.",
+   "Dolly was cloned by nuclear transfer.",
+   "Grading up uses purebred sires.",
+   "Brucellosis is a nutritional deficiency."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Brucellosis causes abortion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-animal-breeding-cloning-and-health-d64",
+  "topicId": "ga3-animal-breeding-cloning-and-health",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Grading up uses purebred sires.",
+   "FMD is a viral disease.",
+   "Dolly was produced by anther culture.",
+   "Rinderpest has been eradicated globally."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Dolly was cloned by nuclear transfer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d1",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The farming of fish is called",
+  "options": [
+   "sericulture",
+   "apiculture",
+   "pisciculture",
+   "vermiculture"
+  ],
+  "answer": 2,
+  "explanation": "The answer is pisciculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d2",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Farming of marine organisms in sea water is",
+  "options": [
+   "viticulture",
+   "mariculture",
+   "olericulture",
+   "silviculture"
+  ],
+  "answer": 1,
+  "explanation": "The answer is mariculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d3",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Blue Revolution relates to",
+  "options": [
+   "fish production",
+   "oilseeds",
+   "milk",
+   "food grain"
+  ],
+  "answer": 0,
+  "explanation": "The answer is fish production.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d4",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a surface feeding Indian major carp?",
+  "options": [
+   "Mrigal",
+   "Rohu",
+   "Common carp",
+   "Catla"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Catla.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d5",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Rohu feeds mainly in the",
+  "options": [
+   "bottom mud only",
+   "surface only",
+   "land",
+   "column (middle) layer"
+  ],
+  "answer": 3,
+  "explanation": "The answer is column (middle) layer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d6",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mrigal is a",
+  "options": [
+   "surface feeder",
+   "predator of surface birds",
+   "bottom feeder",
+   "plankton filter at surface"
+  ],
+  "answer": 2,
+  "explanation": "The answer is bottom feeder.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d7",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which exotic carp eats aquatic weeds?",
+  "options": [
+   "Silver carp",
+   "Grass carp",
+   "Common carp",
+   "Catla"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Grass carp.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d8",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Silver carp feeds mainly on",
+  "options": [
+   "phytoplankton",
+   "weeds only",
+   "snails",
+   "small fish"
+  ],
+  "answer": 0,
+  "explanation": "The answer is phytoplankton.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d9",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Stocking several species with different feeding habits is",
+  "options": [
+   "composite fish culture",
+   "monoculture",
+   "cage-free hatching",
+   "integrated dairy"
+  ],
+  "answer": 0,
+  "explanation": "The answer is composite fish culture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d10",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Induced breeding by pituitary extract is called",
+  "options": [
+   "hybridisation",
+   "pisciculture",
+   "vernalisation",
+   "hypophysation"
+  ],
+  "answer": 3,
+  "explanation": "The answer is hypophysation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d11",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Induced breeding of Indian major carps was first achieved in 1957 by",
+  "options": [
+   "Kurien",
+   "Swaminathan",
+   "Hiralal Chaudhary and Alikunhi",
+   "Borlaug"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Hiralal Chaudhary and Alikunhi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d12",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The young fish stage after spawn is",
+  "options": [
+   "fingerling",
+   "fry",
+   "adult",
+   "brooder"
+  ],
+  "answer": 1,
+  "explanation": "The answer is fry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d13",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The stage about finger length, ready for stocking grow-out ponds, is",
+  "options": [
+   "egg",
+   "fingerling",
+   "spawn",
+   "larva in egg"
+  ],
+  "answer": 1,
+  "explanation": "The answer is fingerling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d14",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which is an air-breathing fish?",
+  "options": [
+   "Magur",
+   "Catla",
+   "Rohu",
+   "Silver carp"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Magur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d15",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Hilsa migrates from sea to river to breed, so it is",
+  "options": [
+   "catadromous",
+   "resident",
+   "sessile",
+   "anadromous"
+  ],
+  "answer": 3,
+  "explanation": "The answer is anadromous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d16",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The eel that moves from rivers to sea to breed is",
+  "options": [
+   "anadromous",
+   "amphidromous only",
+   "catadromous",
+   "benthic only"
+  ],
+  "answer": 2,
+  "explanation": "The answer is catadromous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d17",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The most farmed shrimp in India now is",
+  "options": [
+   "Macrobrachium only",
+   "Artemia",
+   "Litopenaeus vannamei",
+   "krill"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Litopenaeus vannamei.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d18",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The suitable pH range for carp ponds is about",
+  "options": [
+   "3 to 4",
+   "7.5 to 8.5",
+   "10.5 to 12",
+   "5 to 5.5"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 7.5 to 8.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d19",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dissolved oxygen in a fish pond should preferably be",
+  "options": [
+   "above 5 mg/L",
+   "zero",
+   "below 1 mg/L",
+   "above 500 mg/L"
+  ],
+  "answer": 0,
+  "explanation": "The answer is above 5 mg/L.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d20",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Lime is applied to ponds mainly to",
+  "options": [
+   "add protein",
+   "remove oxygen",
+   "colour water",
+   "correct acidity and disinfect"
+  ],
+  "answer": 3,
+  "explanation": "The answer is correct acidity and disinfect.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d21",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Pradhan Mantri Matsya Sampada Yojana was launched in",
+  "options": [
+   "2014",
+   "2008",
+   "2024",
+   "2020"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2020.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d22",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CMFRI, the marine fisheries institute, has its headquarters at",
+  "options": [
+   "Mumbai",
+   "Chennai",
+   "Kochi",
+   "Barrackpore"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Kochi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d23",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Institute of Freshwater Aquaculture is at",
+  "options": [
+   "Kochi",
+   "Bhubaneswar",
+   "Mumbai",
+   "Cuttack"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Bhubaneswar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d24",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Inland Fisheries Research Institute is at",
+  "options": [
+   "Barrackpore",
+   "Chennai",
+   "Kochi",
+   "Hyderabad"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Barrackpore.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d25",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Central Institute of Fisheries Education is at",
+  "options": [
+   "Mumbai",
+   "Barrackpore",
+   "Chennai",
+   "Bhubaneswar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Mumbai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d26",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Institute of Brackishwater Aquaculture is at",
+  "options": [
+   "Kochi",
+   "Mumbai",
+   "Puri",
+   "Chennai"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Chennai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d27",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The study of fish is",
+  "options": [
+   "ornithology",
+   "entomology",
+   "ichthyology",
+   "herpetology"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ichthyology.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d28",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fish liver oil is a rich source of vitamins",
+  "options": [
+   "C and K",
+   "A and D",
+   "B12 and C only",
+   "E and C"
+  ],
+  "answer": 1,
+  "explanation": "The answer is A and D.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d29",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The breathing organ of most fish is the",
+  "options": [
+   "lungs",
+   "gills",
+   "trachea",
+   "skin only"
+  ],
+  "answer": 1,
+  "explanation": "The answer is gills.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d30",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Biofloc technology mainly uses",
+  "options": [
+   "microbial flocs to recycle nitrogen",
+   "open sea cages",
+   "dry soil",
+   "electricity to catch fish"
+  ],
+  "answer": 0,
+  "explanation": "The answer is microbial flocs to recycle nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d31",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Carp species are stocked together.\nReason (R): They use different food zones and so compete little.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Niche separation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d32",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Dissolved oxygen in ponds is often lowest before dawn.\nReason (R): Respiration continues at night while photosynthesis stops.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Diel cycle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d33",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Catla is a surface feeder.\n2. Composite culture stocks only one species.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Catla is a surface feeder. Composite culture uses all water layers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d34",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Grass carp is a strict predator of carps.\n2. Hilsa is anadromous.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Grass carp eats aquatic vegetation. Hilsa is anadromous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d35",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Liming helps to correct acidic pond water.\n2. PMMSY was launched in 2020.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Liming helps to correct acidic pond water. PMMSY was launched in 2020.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d36",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. CMFRI is at Barrackpore.\n2. India has no inland fisheries.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: CMFRI is at Kochi. India is a leading aquaculture producer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d37",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Catla, (Q) Rohu, (R) Mrigal with (1) bottom, (2) surface, (3) column.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Catla: surface; Rohu: column; Mrigal: bottom",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d38",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) CMFRI, (Q) CIFA, (R) CIFRI with (1) Bhubaneswar, (2) Barrackpore, (3) Kochi.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "CMFRI: Kochi; CIFA: Bhubaneswar; CIFRI: Barrackpore",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d39",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Grass carp, (Q) Silver carp, (R) Common carp with (1) phytoplankton, (2) weeds, (3) bottom detritus.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Grass carp: weeds; Silver carp: phytoplankton; Common carp: bottom detritus",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d40",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Ichthyology, (Q) Ornithology, (R) Entomology with (1) fish, (2) insects, (3) birds.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Ichthyology: fish; Ornithology: birds; Entomology: insects",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d41",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Catla is a surface feeder.",
+   "Composite culture stocks only one species.",
+   "Grass carp is a strict predator of carps.",
+   "Hilsa is a freshwater fish that never enters the sea."
+  ],
+  "answer": 0,
+  "explanation": "Catla is a surface feeder.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d42",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Grass carp is a strict predator of carps.",
+   "Hilsa is a freshwater fish that never enters the sea.",
+   "Liming is done to increase acidity.",
+   "Composite culture uses all water layers."
+  ],
+  "answer": 3,
+  "explanation": "Composite culture uses all water layers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d43",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Hilsa is a freshwater fish that never enters the sea.",
+   "Liming is done to increase acidity.",
+   "Grass carp eats aquatic vegetation.",
+   "PMMSY is a dairy scheme of 1970."
+  ],
+  "answer": 2,
+  "explanation": "Grass carp eats aquatic vegetation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d44",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Liming is done to increase acidity.",
+   "Hilsa is anadromous.",
+   "PMMSY is a dairy scheme of 1970.",
+   "CMFRI is at Barrackpore."
+  ],
+  "answer": 1,
+  "explanation": "Hilsa is anadromous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d45",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "PMMSY is a dairy scheme of 1970.",
+   "Liming helps to correct acidic pond water.",
+   "CMFRI is at Barrackpore.",
+   "India has no inland fisheries."
+  ],
+  "answer": 1,
+  "explanation": "Liming helps to correct acidic pond water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d46",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "PMMSY was launched in 2020.",
+   "CMFRI is at Barrackpore.",
+   "India has no inland fisheries.",
+   "Catla is a bottom feeder."
+  ],
+  "answer": 0,
+  "explanation": "PMMSY was launched in 2020.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d47",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "India has no inland fisheries.",
+   "Catla is a bottom feeder.",
+   "Composite culture stocks only one species.",
+   "CMFRI is at Kochi."
+  ],
+  "answer": 3,
+  "explanation": "CMFRI is at Kochi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d48",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Catla is a bottom feeder.",
+   "Composite culture stocks only one species.",
+   "India is a leading aquaculture producer.",
+   "Grass carp is a strict predator of carps."
+  ],
+  "answer": 2,
+  "explanation": "India is a leading aquaculture producer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d49",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Composite culture uses all water layers.",
+   "Grass carp eats aquatic vegetation.",
+   "Catla is a bottom feeder.",
+   "Hilsa is anadromous."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Catla is a surface feeder.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d50",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Hilsa is anadromous.",
+   "Grass carp is a strict predator of carps.",
+   "Liming helps to correct acidic pond water.",
+   "PMMSY was launched in 2020."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Grass carp eats aquatic vegetation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d51",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Liming is done to increase acidity.",
+   "PMMSY was launched in 2020.",
+   "CMFRI is at Kochi.",
+   "India is a leading aquaculture producer."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Liming helps to correct acidic pond water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-freshwater-and-marine-fisheries-d52",
+  "topicId": "ga3-freshwater-and-marine-fisheries",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "India is a leading aquaculture producer.",
+   "Catla is a surface feeder.",
+   "Composite culture uses all water layers.",
+   "CMFRI is at Barrackpore."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: CMFRI is at Kochi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d1",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The rearing of honey bees is",
+  "options": [
+   "sericulture",
+   "pisciculture",
+   "lac culture",
+   "apiculture"
+  ],
+  "answer": 3,
+  "explanation": "The answer is apiculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d2",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is called the rock bee?",
+  "options": [
+   "Apis florea",
+   "Apis cerana",
+   "Apis dorsata",
+   "Apis mellifera"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Apis dorsata.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d3",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The little bee is",
+  "options": [
+   "Apis dorsata",
+   "Apis florea",
+   "Apis mellifera",
+   "Trigona"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Apis florea.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d4",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Italian bee belongs to",
+  "options": [
+   "Apis mellifera",
+   "Apis cerana",
+   "Apis dorsata",
+   "Apis florea"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Apis mellifera.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d5",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Indian hive bee is",
+  "options": [
+   "Apis cerana indica",
+   "Apis dorsata",
+   "Apis florea",
+   "Bombus"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Apis cerana indica.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d6",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Drones develop from",
+  "options": [
+   "fertilised eggs",
+   "royal jelly only",
+   "pupae of workers",
+   "unfertilised eggs"
+  ],
+  "answer": 3,
+  "explanation": "The answer is unfertilised eggs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d7",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Workers in a honey bee colony are",
+  "options": [
+   "fertile males",
+   "queens in waiting with wings only",
+   "sterile females",
+   "haploid males"
+  ],
+  "answer": 2,
+  "explanation": "The answer is sterile females.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d8",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The queen is raised mainly on",
+  "options": [
+   "wax",
+   "royal jelly",
+   "pollen only",
+   "water"
+  ],
+  "answer": 1,
+  "explanation": "The answer is royal jelly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d9",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The developmental period of a worker bee is about",
+  "options": [
+   "16 days",
+   "21 days",
+   "24 days",
+   "40 days"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 21 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d10",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The developmental period of a queen is about",
+  "options": [
+   "16 days",
+   "21 days",
+   "24 days",
+   "30 days"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 16 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d11",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The developmental period of a drone is about",
+  "options": [
+   "16 days",
+   "21 days",
+   "10 days",
+   "24 days"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 24 days.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d12",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The waggle dance was decoded by",
+  "options": [
+   "Langstroth",
+   "Mendel",
+   "Karl von Frisch",
+   "Huber only"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Karl von Frisch.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d13",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The movable frame hive was developed by",
+  "options": [
+   "Karl von Frisch",
+   "Pasteur",
+   "L. L. Langstroth",
+   "Charles Darwin"
+  ],
+  "answer": 2,
+  "explanation": "The answer is L. L. Langstroth.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d14",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Bee space is about",
+  "options": [
+   "5 cm",
+   "1 cm",
+   "10 cm",
+   "0.01 mm"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1 cm.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d15",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Honey is mainly made of",
+  "options": [
+   "fructose and glucose",
+   "starch and protein",
+   "cellulose",
+   "fats"
+  ],
+  "answer": 0,
+  "explanation": "The answer is fructose and glucose.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d16",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Beeswax is secreted by",
+  "options": [
+   "the queen's ovary",
+   "drones",
+   "flowers",
+   "glands of worker bees"
+  ],
+  "answer": 3,
+  "explanation": "The answer is glands of worker bees.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d17",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Propolis is",
+  "options": [
+   "a bee disease",
+   "queen food",
+   "a type of honey comb mite",
+   "bee glue collected from plant resins"
+  ],
+  "answer": 3,
+  "explanation": "The answer is bee glue collected from plant resins.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d18",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A serious external mite pest of bees is",
+  "options": [
+   "Tetranychus",
+   "Sarcoptes",
+   "Varroa",
+   "Ixodes"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Varroa.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d19",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "American foulbrood is caused by a",
+  "options": [
+   "virus",
+   "bacterium",
+   "fungus",
+   "mite"
+  ],
+  "answer": 1,
+  "explanation": "The answer is bacterium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d20",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Sacbrood is caused by a",
+  "options": [
+   "virus",
+   "bacterium",
+   "protozoan",
+   "nematode"
+  ],
+  "answer": 0,
+  "explanation": "The answer is virus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d21",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Division of a colony with the old queen leaving is",
+  "options": [
+   "swarming",
+   "absconding",
+   "robbing",
+   "supersedure"
+  ],
+  "answer": 0,
+  "explanation": "The answer is swarming.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d22",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Leaving of the entire colony from its hive is",
+  "options": [
+   "swarming",
+   "fanning",
+   "drifting",
+   "absconding"
+  ],
+  "answer": 3,
+  "explanation": "The answer is absconding.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d23",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The device used to take honey without destroying the comb is the",
+  "options": [
+   "autoclave",
+   "incubator",
+   "centrifugal extractor",
+   "winnower"
+  ],
+  "answer": 2,
+  "explanation": "The answer is centrifugal extractor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d24",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "World Bee Day is observed on",
+  "options": [
+   "22 April",
+   "20 May",
+   "5 June",
+   "16 October"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 20 May.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d25",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The most important benefit of bees to crops is",
+  "options": [
+   "nitrogen fixation",
+   "pollination",
+   "weed control",
+   "soil aeration"
+  ],
+  "answer": 1,
+  "explanation": "The answer is pollination.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d26",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which crop benefits greatly from bee pollination?",
+  "options": [
+   "Sunflower",
+   "Wheat",
+   "Rice",
+   "Potato tuber yield"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Sunflower.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d27",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Beekeeping raises the yield of many crops.\nReason (R): Bees transfer pollen between flowers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Pollination service.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d28",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Smoke is used while handling a hive.\nReason (R): It calms the bees and reduces stinging.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Behaviour.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d29",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Drones are haploid.\n2. Apis dorsata is easily kept in Langstroth hives.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Drones are haploid. Apis mellifera is widely reared for its high honey yield.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d30",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The waggle dance is used to kill wasps.\n2. Bees help in cross pollination.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: The waggle dance conveys direction and distance. Bees help in cross pollination.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d31",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Royal jelly is secreted by young workers.\n2. Wax moth damages stored and weak combs.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Royal jelly is secreted by young workers. Wax moth damages stored and weak combs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d32",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Bees need no food in dearth periods.\n2. The Langstroth hive is a fixed clay pot with no frames.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Sugar syrup may be fed in dearth periods. The Langstroth hive has movable frames.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d33",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Queen, (Q) Worker, (R) Drone with (1) mating, (2) egg laying, (3) foraging and comb building.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Queen: egg laying; Worker: foraging and comb building; Drone: mating",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d34",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Apis dorsata, (Q) Apis florea, (R) Apis mellifera with (1) little bee, (2) Italian bee, (3) rock bee.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Apis dorsata: rock bee; Apis florea: little bee; Apis mellifera: Italian bee",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d35",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Varroa, (Q) American foulbrood, (R) Sacbrood with (1) bacterium, (2) mite, (3) virus.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Varroa: mite; American foulbrood: bacterium; Sacbrood: virus",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d36",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Queen, (Q) Worker, (R) Drone with (1) 16 days, (2) 24 days, (3) 21 days.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Queen: 16 days; Worker: 21 days; Drone: 24 days",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d37",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Drones are haploid.",
+   "Apis dorsata is easily kept in Langstroth hives.",
+   "The waggle dance is used to kill wasps.",
+   "Bees only reduce crop yields."
+  ],
+  "answer": 0,
+  "explanation": "Drones are haploid.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d38",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The waggle dance is used to kill wasps.",
+   "Bees only reduce crop yields.",
+   "Royal jelly is collected from tree bark.",
+   "Apis mellifera is widely reared for its high honey yield."
+  ],
+  "answer": 3,
+  "explanation": "Apis mellifera is widely reared for its high honey yield.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d39",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Bees only reduce crop yields.",
+   "Royal jelly is collected from tree bark.",
+   "The waggle dance conveys direction and distance.",
+   "Wax moth is a source of honey."
+  ],
+  "answer": 2,
+  "explanation": "The waggle dance conveys direction and distance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d40",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Royal jelly is collected from tree bark.",
+   "Bees help in cross pollination.",
+   "Wax moth is a source of honey.",
+   "Bees need no food in dearth periods."
+  ],
+  "answer": 1,
+  "explanation": "Bees help in cross pollination.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d41",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Wax moth is a source of honey.",
+   "Royal jelly is secreted by young workers.",
+   "Bees need no food in dearth periods.",
+   "The Langstroth hive is a fixed clay pot with no frames."
+  ],
+  "answer": 1,
+  "explanation": "Royal jelly is secreted by young workers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d42",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Wax moth damages stored and weak combs.",
+   "Bees need no food in dearth periods.",
+   "The Langstroth hive is a fixed clay pot with no frames.",
+   "Worker bees are haploid males."
+  ],
+  "answer": 0,
+  "explanation": "Wax moth damages stored and weak combs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d43",
+  "topicId": "ga3-beekeeping",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Langstroth hive is a fixed clay pot with no frames.",
+   "Worker bees are haploid males.",
+   "Apis dorsata is easily kept in Langstroth hives.",
+   "Sugar syrup may be fed in dearth periods."
+  ],
+  "answer": 3,
+  "explanation": "Sugar syrup may be fed in dearth periods.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d44",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Worker bees are haploid males.",
+   "Apis dorsata is easily kept in Langstroth hives.",
+   "The Langstroth hive has movable frames.",
+   "The waggle dance is used to kill wasps."
+  ],
+  "answer": 2,
+  "explanation": "The Langstroth hive has movable frames.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d45",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Apis mellifera is widely reared for its high honey yield.",
+   "The waggle dance conveys direction and distance.",
+   "Worker bees are haploid males.",
+   "Bees help in cross pollination."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Drones are haploid.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d46",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Bees help in cross pollination.",
+   "The waggle dance is used to kill wasps.",
+   "Royal jelly is secreted by young workers.",
+   "Wax moth damages stored and weak combs."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The waggle dance conveys direction and distance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d47",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Royal jelly is collected from tree bark.",
+   "Wax moth damages stored and weak combs.",
+   "Sugar syrup may be fed in dearth periods.",
+   "The Langstroth hive has movable frames."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Royal jelly is secreted by young workers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga3-beekeeping-d48",
+  "topicId": "ga3-beekeeping",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The Langstroth hive has movable frames.",
+   "Drones are haploid.",
+   "Apis mellifera is widely reared for its high honey yield.",
+   "Bees need no food in dearth periods."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Sugar syrup may be fed in dearth periods.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

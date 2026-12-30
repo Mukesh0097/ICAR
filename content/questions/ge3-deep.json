@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d1",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: Then he watered the field. Q: First the farmer ploughed it. R: Finally he harvested the crop. S: After sowing, he added manure.",
+  "options": [
+   "P-Q-R-S",
+   "R-S-P-Q",
+   "S-Q-P-R",
+   "Q-S-P-R"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Q-S-P-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d2",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: This made the roads muddy. Q: It rained all night. R: So the buses were late.",
+  "options": [
+   "P-Q-R",
+   "R-Q-P",
+   "Q-R-P",
+   "Q-P-R"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Q-P-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d3",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: Rice is a staple food. Q: It is grown in wet fields. R: These fields need plenty of water.",
+  "options": [
+   "Q-P-R",
+   "R-P-Q",
+   "P-Q-R",
+   "R-Q-P"
+  ],
+  "answer": 2,
+  "explanation": "The answer is P-Q-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d4",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: He switched on the pump. Q: Water began to flow. R: The tank slowly filled.",
+  "options": [
+   "Q-P-R",
+   "P-Q-R",
+   "R-Q-P",
+   "P-R-Q"
+  ],
+  "answer": 1,
+  "explanation": "The answer is P-Q-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d5",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Arrange: P: However, many still lack access. Q: Internet use has grown rapidly. R: Better networks can close this gap.",
+  "options": [
+   "Q-P-R",
+   "P-Q-R",
+   "R-P-Q",
+   "Q-R-P"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Q-P-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d6",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: Finally, the parcel reached her. Q: She ordered a book online. R: The seller packed and shipped it.",
+  "options": [
+   "Q-R-P",
+   "P-Q-R",
+   "R-P-Q",
+   "Q-P-R"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Q-R-P.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d7",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Arrange: P: As a result, yields fell. Q: Pests attacked the crop. R: The farmer had not monitored the field.",
+  "options": [
+   "P-Q-R",
+   "Q-P-R",
+   "P-R-Q",
+   "R-Q-P"
+  ],
+  "answer": 3,
+  "explanation": "The answer is R-Q-P.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d8",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: The seed germinates. Q: The seed absorbs water. R: A shoot grows up.",
+  "options": [
+   "P-Q-R",
+   "R-P-Q",
+   "Q-P-R",
+   "R-Q-P"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Q-P-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d9",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: It has since spread to many villages. Q: A small group started saving together. R: Today they run a shop.",
+  "options": [
+   "R-Q-P",
+   "Q-P-R",
+   "P-R-Q",
+   "R-P-Q"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Q-P-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d10",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Arrange: P: Trees hold the soil. Q: When they are cut, rain washes it away. R: This silts up rivers.",
+  "options": [
+   "Q-P-R",
+   "P-Q-R",
+   "R-Q-P",
+   "P-R-Q"
+  ],
+  "answer": 1,
+  "explanation": "The answer is P-Q-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d11",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: Then the milk is chilled. Q: Milk is collected from farmers. R: Finally it is packed and sold. S: Next it is pasteurised.",
+  "options": [
+   "Q-P-S-R",
+   "P-Q-R-S",
+   "R-S-P-Q",
+   "S-P-Q-R"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Q-P-S-R.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d12",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: P: He was therefore promoted. Q: Ravi worked sincerely for years. R: His officers noticed this.",
+  "options": [
+   "P-Q-R",
+   "R-P-Q",
+   "R-Q-P",
+   "Q-R-P"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Q-R-P.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d13",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the best word: Although he was ill, he ___ to work.",
+  "options": [
+   "refused to go because",
+   "stayed home and",
+   "went",
+   "was unable"
+  ],
+  "answer": 2,
+  "explanation": "The answer is went.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d14",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Choose the best word: She studied hard ___ she might pass.",
+  "options": [
+   "because of",
+   "although",
+   "so that",
+   "unless"
+  ],
+  "answer": 2,
+  "explanation": "The answer is so that.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d15",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Choose the best word: ___ the heavy rain, the match continued.",
+  "options": [
+   "Because of",
+   "Despite",
+   "Due to",
+   "Unless"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Despite.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d16",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the best word: He did not come ___ he was busy.",
+  "options": [
+   "because",
+   "although",
+   "unless",
+   "lest"
+  ],
+  "answer": 0,
+  "explanation": "The answer is because.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d17",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the best word: We shall not start ___ the guests arrive.",
+  "options": [
+   "since",
+   "because of",
+   "while",
+   "until"
+  ],
+  "answer": 3,
+  "explanation": "The answer is until.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d18",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the best word: ___ you hurry, you will miss the bus.",
+  "options": [
+   "If",
+   "Because",
+   "Since when",
+   "Unless"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Unless.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d19",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the best word: The work was tiring; ___, it was satisfying.",
+  "options": [
+   "therefore",
+   "because",
+   "nevertheless",
+   "so"
+  ],
+  "answer": 2,
+  "explanation": "The answer is nevertheless.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d20",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Choose the best word: The road is narrow; ___, it is crowded.",
+  "options": [
+   "however",
+   "moreover",
+   "although",
+   "unless"
+  ],
+  "answer": 1,
+  "explanation": "The answer is moreover.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d21",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Choose the best word: He is rich, ___ he is unhappy.",
+  "options": [
+   "yet",
+   "so",
+   "because",
+   "or else"
+  ],
+  "answer": 0,
+  "explanation": "The answer is yet.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d22",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the best word: The harvest failed ___ lack of rain.",
+  "options": [
+   "owing to",
+   "despite",
+   "in spite",
+   "although"
+  ],
+  "answer": 0,
+  "explanation": "The answer is owing to.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d23",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The doctor advised him to ___ smoking.",
+  "options": [
+   "give in",
+   "give away",
+   "give out",
+   "give up"
+  ],
+  "answer": 3,
+  "explanation": "The answer is give up.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d24",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The meeting was ___ off due to the strike.",
+  "options": [
+   "taken",
+   "put in",
+   "called",
+   "given"
+  ],
+  "answer": 2,
+  "explanation": "The answer is called.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d25",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: Please ___ attention to the instructions.",
+  "options": [
+   "give a",
+   "pay",
+   "make",
+   "do"
+  ],
+  "answer": 1,
+  "explanation": "The answer is pay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d26",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: He ___ a serious mistake in the accounts.",
+  "options": [
+   "did",
+   "committed",
+   "performed",
+   "took"
+  ],
+  "answer": 1,
+  "explanation": "The answer is committed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d27",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: We must ___ a decision today.",
+  "options": [
+   "make",
+   "do",
+   "build",
+   "put"
+  ],
+  "answer": 0,
+  "explanation": "The answer is make.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d28",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fill in: The children ___ their homework after school.",
+  "options": [
+   "make",
+   "take",
+   "give",
+   "do"
+  ],
+  "answer": 3,
+  "explanation": "The answer is do.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d29",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: She always ___ her promise.",
+  "options": [
+   "holds up",
+   "puts",
+   "keeps",
+   "does"
+  ],
+  "answer": 2,
+  "explanation": "The answer is keeps.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d30",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: It was raining ___, so we stayed indoors.",
+  "options": [
+   "strongly",
+   "thickly",
+   "heavily",
+   "deeply"
+  ],
+  "answer": 2,
+  "explanation": "The answer is heavily.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d31",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The speaker ___ an important question.",
+  "options": [
+   "rose",
+   "raised",
+   "arose",
+   "aroused"
+  ],
+  "answer": 1,
+  "explanation": "The answer is raised.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d32",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The sun ___ in the east.",
+  "options": [
+   "rises",
+   "raises",
+   "arises",
+   "raise"
+  ],
+  "answer": 0,
+  "explanation": "The answer is rises.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d33",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The fire was ___ by the firemen.",
+  "options": [
+   "put off",
+   "put on",
+   "put up",
+   "put out"
+  ],
+  "answer": 3,
+  "explanation": "The answer is put out.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d34",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: He could not ___ up with the noise.",
+  "options": [
+   "come",
+   "keep from",
+   "look",
+   "put"
+  ],
+  "answer": 3,
+  "explanation": "The answer is put.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d35",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: The police are looking ___ the matter.",
+  "options": [
+   "after all",
+   "up to",
+   "into",
+   "over at"
+  ],
+  "answer": 2,
+  "explanation": "The answer is into.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d36",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The new manager will take ___ from Monday.",
+  "options": [
+   "off",
+   "over",
+   "up of",
+   "in"
+  ],
+  "answer": 1,
+  "explanation": "The answer is over.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d37",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The farmer was ___ with joy at the good crop.",
+  "options": [
+   "overwhelmed",
+   "overlooked",
+   "overtaken",
+   "overthrown"
+  ],
+  "answer": 0,
+  "explanation": "The answer is overwhelmed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d38",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: Our team has ___ a good start.",
+  "options": [
+   "made",
+   "done",
+   "taken on",
+   "raised"
+  ],
+  "answer": 0,
+  "explanation": "The answer is made.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d39",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The price of onions has ___ sharply.",
+  "options": [
+   "raised",
+   "arisen",
+   "roused",
+   "risen"
+  ],
+  "answer": 3,
+  "explanation": "The answer is risen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d40",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: He is too weak ___ walk.",
+  "options": [
+   "so",
+   "that",
+   "to",
+   "for"
+  ],
+  "answer": 2,
+  "explanation": "The answer is to.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d41",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The box was so heavy ___ he could not lift it.",
+  "options": [
+   "to",
+   "that",
+   "than",
+   "as if"
+  ],
+  "answer": 1,
+  "explanation": "The answer is that.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d42",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fill in: The more you practise, the ___ you become.",
+  "options": [
+   "best",
+   "better",
+   "good",
+   "well"
+  ],
+  "answer": 1,
+  "explanation": "The answer is better.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d43",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: Not only did he sing, ___ he also danced.",
+  "options": [
+   "but",
+   "and yet",
+   "so",
+   "or"
+  ],
+  "answer": 0,
+  "explanation": "The answer is but.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d44",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: I would rather walk ___ take the bus.",
+  "options": [
+   "to",
+   "then",
+   "from",
+   "than"
+  ],
+  "answer": 3,
+  "explanation": "The answer is than.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d45",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: She has been working here ___ she graduated.",
+  "options": [
+   "for",
+   "from then",
+   "since",
+   "until"
+  ],
+  "answer": 2,
+  "explanation": "The answer is since.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d46",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): 'Therefore' often marks a concluding sentence.\nReason (R): It introduces a result of earlier statements.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Logic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d47",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Spotting pairs helps solve jumbles.\nReason (R): Linked sentences cut the number of possible orders.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Elimination.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d48",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The opening sentence usually introduces the subject.\n2. 'Despite' is followed by 'of'.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: The opening sentence usually introduces the subject. 'Despite' is followed by a noun or gerund.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d49",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. 'Unless' means even though.\n2. A pronoun should follow the noun it refers to in a jumble.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: 'Unless' means if not. A pronoun should follow the noun it refers to in a jumble.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d50",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Make, (Q) Do, (R) Pay with (1) attention, (2) a decision, (3) homework.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Make: a decision; Do: homework; Pay: attention",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d51",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Contrast, (Q) Result, (R) Addition with (1) therefore, (2) moreover, (3) however.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Contrast: however; Result: therefore; Addition: moreover",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d52",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Give up, (Q) Call off, (R) Put out with (1) cancel, (2) quit, (3) extinguish.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Give up: quit; Call off: cancel; Put out: extinguish",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d53",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The opening sentence usually introduces the subject.",
+   "'Despite' is followed by 'of'.",
+   "'Unless' means even though.",
+   "A pronoun should open a para jumble."
+  ],
+  "answer": 0,
+  "explanation": "The opening sentence usually introduces the subject.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d54",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "'Despite' is followed by a noun or gerund.",
+   "'Unless' means even though.",
+   "A pronoun should open a para jumble.",
+   "The opening sentence usually begins with 'therefore'."
+  ],
+  "answer": 0,
+  "explanation": "'Despite' is followed by a noun or gerund.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d55",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "A pronoun should open a para jumble.",
+   "The opening sentence usually begins with 'therefore'.",
+   "'Despite' is followed by 'of'.",
+   "'Unless' means if not."
+  ],
+  "answer": 3,
+  "explanation": "'Unless' means if not.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d56",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The opening sentence usually begins with 'therefore'.",
+   "'Despite' is followed by 'of'.",
+   "A pronoun should follow the noun it refers to in a jumble.",
+   "'Unless' means even though."
+  ],
+  "answer": 2,
+  "explanation": "A pronoun should follow the noun it refers to in a jumble.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d57",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "'Despite' is followed by a noun or gerund.",
+   "The opening sentence usually begins with 'therefore'.",
+   "'Unless' means if not.",
+   "A pronoun should follow the noun it refers to in a jumble."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The opening sentence usually introduces the subject.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge3-sentence-arrangement-and-completion-d58",
+  "topicId": "ge3-sentence-arrangement-and-completion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "A pronoun should follow the noun it refers to in a jumble.",
+   "'Unless' means even though.",
+   "The opening sentence usually introduces the subject.",
+   "'Despite' is followed by a noun or gerund."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: 'Unless' means if not.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

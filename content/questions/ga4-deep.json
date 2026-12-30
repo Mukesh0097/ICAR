@@ -1,0 +1,2942 @@
+[
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d1",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which plough inverts the furrow slice most completely?",
+  "options": [
+   "Mouldboard plough",
+   "Chisel plough",
+   "Cultivator",
+   "Harrow"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Mouldboard plough.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d2",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The disc plough is preferred for",
+  "options": [
+   "puddled rice only",
+   "flower pots",
+   "seed treatment",
+   "hard, dry, stony or stumpy land"
+  ],
+  "answer": 3,
+  "explanation": "The answer is hard, dry, stony or stumpy land.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d3",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A harrow is used mainly for",
+  "options": [
+   "primary breaking of virgin land",
+   "harvesting",
+   "secondary tillage",
+   "spraying"
+  ],
+  "answer": 2,
+  "explanation": "The answer is secondary tillage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d4",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The machine that reaps, threshes and cleans in one operation is a",
+  "options": [
+   "reaper only",
+   "combine harvester",
+   "winnower",
+   "seed drill"
+  ],
+  "answer": 1,
+  "explanation": "The answer is combine harvester.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d5",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A seed drill",
+  "options": [
+   "broadcasts fertiliser from aircraft",
+   "places seed at a set depth in rows",
+   "threshes grain",
+   "lifts water"
+  ],
+  "answer": 1,
+  "explanation": "The answer is places seed at a set depth in rows.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d6",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The cono weeder is mainly used in",
+  "options": [
+   "wetland rice",
+   "orchards on slopes",
+   "wheat storage",
+   "poultry sheds"
+  ],
+  "answer": 0,
+  "explanation": "The answer is wetland rice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d7",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The three point linkage of tractors was developed by",
+  "options": [
+   "James Watt",
+   "Rudolf Diesel",
+   "John Deere only",
+   "Harry Ferguson"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Harry Ferguson.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d8",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PTO stands for",
+  "options": [
+   "pull tension output",
+   "primary tillage operator",
+   "power take off",
+   "pump transfer outlet"
+  ],
+  "answer": 2,
+  "explanation": "The answer is power take off.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d9",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Most farm tractors use",
+  "options": [
+   "petrol two stroke engines",
+   "steam engines",
+   "diesel engines",
+   "gas turbines"
+  ],
+  "answer": 2,
+  "explanation": "The answer is diesel engines.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d10",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The theoretical field capacity (ha/h) of a 2 m implement at 5 km/h is",
+  "options": [
+   "0.1",
+   "1.0",
+   "10",
+   "2.5"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1.0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d11",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With 2 m width, 5 km/h and 80% efficiency, effective field capacity is",
+  "options": [
+   "0.8 ha/h",
+   "8 ha/h",
+   "0.08 ha/h",
+   "1.25 ha/h"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 0.8 ha/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d12",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With 1.5 m width, 4 km/h and 75% efficiency, field capacity is",
+  "options": [
+   "4.5 ha/h",
+   "0.6 ha/h",
+   "0.3 ha/h",
+   "0.45 ha/h"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 0.45 ha/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d13",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "One horsepower equals about",
+  "options": [
+   "1.5 kW",
+   "7.46 kW",
+   "0.1 kW",
+   "0.746 kW"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 0.746 kW.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d14",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The force required to pull an implement is",
+  "options": [
+   "torque of pump",
+   "yield",
+   "draft",
+   "slip"
+  ],
+  "answer": 2,
+  "explanation": "The answer is draft.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d15",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Drawbar power equals draft multiplied by",
+  "options": [
+   "width",
+   "speed",
+   "depth squared",
+   "mass of soil"
+  ],
+  "answer": 1,
+  "explanation": "The answer is speed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d16",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which irrigation method gives the highest application efficiency?",
+  "options": [
+   "Drip",
+   "Flood",
+   "Furrow",
+   "Border strip"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Drip.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d17",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A submersible pump is placed",
+  "options": [
+   "under water inside the well",
+   "on the roof",
+   "in the tractor",
+   "in the canal gate"
+  ],
+  "answer": 0,
+  "explanation": "The answer is under water inside the well.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d18",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The fixed dome biogas plant widely used in India is the",
+  "options": [
+   "KVIC floating drum",
+   "silo",
+   "gobar pit open",
+   "Deenbandhu model"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Deenbandhu model.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d19",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The floating drum biogas design is associated with",
+  "options": [
+   "ICRISAT",
+   "NABARD only",
+   "KVIC",
+   "CGIAR"
+  ],
+  "answer": 2,
+  "explanation": "The answer is KVIC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d20",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The share of methane in biogas is about",
+  "options": [
+   "5%",
+   "55 to 65%",
+   "99%",
+   "15%"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 55 to 65%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d21",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PM-KUSUM was launched in",
+  "options": [
+   "2001",
+   "2019",
+   "2010",
+   "2023"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2019.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d22",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main raw material for ethanol blending in India historically has been",
+  "options": [
+   "sugarcane molasses",
+   "coal",
+   "cotton lint",
+   "rock salt"
+  ],
+  "answer": 0,
+  "explanation": "The answer is sugarcane molasses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d23",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Workload of a farm worker can be estimated from",
+  "options": [
+   "plant height",
+   "soil pH",
+   "seed rate",
+   "heart rate and oxygen consumption"
+  ],
+  "answer": 3,
+  "explanation": "The answer is heart rate and oxygen consumption.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d24",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A useful safety feature on a PTO shaft is a",
+  "options": [
+   "mirror",
+   "sieve",
+   "guard",
+   "nozzle"
+  ],
+  "answer": 2,
+  "explanation": "The answer is guard.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d25",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Drudgery of women in weeding is reduced by",
+  "options": [
+   "heavier sickles without handles",
+   "longer hours",
+   "ergonomic wheel hoes",
+   "removing rest breaks"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ergonomic wheel hoes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d26",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The implement used for breaking a hard pan below plough depth is the",
+  "options": [
+   "rotary duster",
+   "chisel plough or subsoiler",
+   "winnower",
+   "seed drill"
+  ],
+  "answer": 1,
+  "explanation": "The answer is chisel plough or subsoiler.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d27",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A rotavator is driven by the tractor's",
+  "options": [
+   "PTO",
+   "horn",
+   "headlight",
+   "radiator"
+  ],
+  "answer": 0,
+  "explanation": "The answer is PTO.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d28",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Winnowing separates",
+  "options": [
+   "oil from seed",
+   "soil from stones by magnets",
+   "weeds from pumps",
+   "grain from chaff"
+  ],
+  "answer": 3,
+  "explanation": "The answer is grain from chaff.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d29",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Combine harvesting reduces field losses in time.\nReason (R): It completes harvest quickly.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Timeliness.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d30",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Guards are fitted on threshers.\nReason (R): They reduce hand injuries.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Safety.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d31",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Mouldboard ploughing is primary tillage.\n2. Biogas needs vigorous aeration to form.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Mouldboard ploughing is primary tillage. Biogas is produced by anaerobic digestion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d32",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Flood irrigation has higher efficiency than drip.\n2. Field efficiency is less than 100% because of turns and stops.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Drip irrigation saves water. Field efficiency is less than 100% because of turns and stops.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d33",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Ferguson developed the three point hitch.\n2. PM-KUSUM supports solar pumps.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Ferguson developed the three point hitch. PM-KUSUM supports solar pumps.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d34",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Ergonomics ignores the user of a tool.\n2. A seed drill threshes grain.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Ergonomics aims to reduce drudgery and injury. A combine harvester threshes as it harvests.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d35",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Mouldboard plough, (Q) Harrow, (R) Seed drill with (1) sowing, (2) primary tillage, (3) secondary tillage.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Mouldboard plough: primary tillage; Harrow: secondary tillage; Seed drill: sowing",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d36",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Cono weeder, (Q) Thresher, (R) Sprayer with (1) separating grain, (2) plant protection, (3) rice weeding.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Cono weeder: rice weeding; Thresher: separating grain; Sprayer: plant protection",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d37",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) KVIC, (Q) Deenbandhu, (R) PM-KUSUM with (1) fixed dome, (2) floating drum, (3) solar pumps.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "KVIC: floating drum; Deenbandhu: fixed dome; PM-KUSUM: solar pumps",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d38",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Mouldboard ploughing is primary tillage.",
+   "Biogas needs vigorous aeration to form.",
+   "Flood irrigation has higher efficiency than drip.",
+   "Field efficiency is always 100%."
+  ],
+  "answer": 0,
+  "explanation": "Mouldboard ploughing is primary tillage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d39",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Flood irrigation has higher efficiency than drip.",
+   "Field efficiency is always 100%.",
+   "James Watt developed the three point hitch for tractors.",
+   "Biogas is produced by anaerobic digestion."
+  ],
+  "answer": 3,
+  "explanation": "Biogas is produced by anaerobic digestion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d40",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Field efficiency is always 100%.",
+   "James Watt developed the three point hitch for tractors.",
+   "Drip irrigation saves water.",
+   "PM-KUSUM is a fisheries insurance scheme."
+  ],
+  "answer": 2,
+  "explanation": "Drip irrigation saves water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d41",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "James Watt developed the three point hitch for tractors.",
+   "PM-KUSUM is a fisheries insurance scheme.",
+   "Field efficiency is less than 100% because of turns and stops.",
+   "Ergonomics ignores the user of a tool."
+  ],
+  "answer": 2,
+  "explanation": "Field efficiency is less than 100% because of turns and stops.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d42",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "PM-KUSUM is a fisheries insurance scheme.",
+   "Ferguson developed the three point hitch.",
+   "Ergonomics ignores the user of a tool.",
+   "A seed drill threshes grain."
+  ],
+  "answer": 1,
+  "explanation": "Ferguson developed the three point hitch.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d43",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "PM-KUSUM supports solar pumps.",
+   "Ergonomics ignores the user of a tool.",
+   "A seed drill threshes grain.",
+   "Harrowing is the usual first operation on virgin land."
+  ],
+  "answer": 0,
+  "explanation": "PM-KUSUM supports solar pumps.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d44",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "A seed drill threshes grain.",
+   "Harrowing is the usual first operation on virgin land.",
+   "Biogas needs vigorous aeration to form.",
+   "Ergonomics aims to reduce drudgery and injury."
+  ],
+  "answer": 3,
+  "explanation": "Ergonomics aims to reduce drudgery and injury.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d45",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Harrowing is the usual first operation on virgin land.",
+   "Biogas needs vigorous aeration to form.",
+   "Flood irrigation has higher efficiency than drip.",
+   "A combine harvester threshes as it harvests."
+  ],
+  "answer": 3,
+  "explanation": "A combine harvester threshes as it harvests.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d46",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Biogas is produced by anaerobic digestion.",
+   "Drip irrigation saves water.",
+   "Harrowing is the usual first operation on virgin land.",
+   "Field efficiency is less than 100% because of turns and stops."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Mouldboard ploughing is primary tillage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d47",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Field efficiency is less than 100% because of turns and stops.",
+   "Flood irrigation has higher efficiency than drip.",
+   "Ferguson developed the three point hitch.",
+   "PM-KUSUM supports solar pumps."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Drip irrigation saves water.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d48",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "James Watt developed the three point hitch for tractors.",
+   "PM-KUSUM supports solar pumps.",
+   "Ergonomics aims to reduce drudgery and injury.",
+   "A combine harvester threshes as it harvests."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Ferguson developed the three point hitch.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-farm-machinery-agri-energy-and-ergonomics-d49",
+  "topicId": "ga4-farm-machinery-agri-energy-and-ergonomics",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Ergonomics ignores the user of a tool.",
+   "A combine harvester threshes as it harvests.",
+   "Mouldboard ploughing is primary tillage.",
+   "Biogas is produced by anaerobic digestion."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Ergonomics aims to reduce drudgery and injury.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d1",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kisan Call Centre was launched in",
+  "options": [
+   "2010",
+   "2016",
+   "1995",
+   "2004"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2004.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d2",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kisan Call Centre toll-free number is",
+  "options": [
+   "100",
+   "108",
+   "1800-180-1551",
+   "1098"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1800-180-1551.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d3",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "AGMARKNET mainly provides",
+  "options": [
+   "rainfall forecasts only",
+   "market prices and arrivals",
+   "animal breeds",
+   "loan sanctions"
+  ],
+  "answer": 1,
+  "explanation": "The answer is market prices and arrivals.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d4",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "mKisan is used to send",
+  "options": [
+   "seeds by post",
+   "SMS advisories to farmers",
+   "fertiliser bags",
+   "tractors"
+  ],
+  "answer": 1,
+  "explanation": "The answer is SMS advisories to farmers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d5",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "India's regional satellite navigation system is",
+  "options": [
+   "NavIC",
+   "Galileo",
+   "GLONASS",
+   "BeiDou"
+  ],
+  "answer": 0,
+  "explanation": "The answer is NavIC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d6",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "GIS stands for",
+  "options": [
+   "General Irrigation Service",
+   "Global Insurance Scheme",
+   "Grain Inspection Standard",
+   "Geographic Information System"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Geographic Information System.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d7",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The NDVI formula is",
+  "options": [
+   "(Red − NIR)/(NIR)",
+   "NIR × Red",
+   "(NIR − Red)/(NIR + Red)",
+   "(NIR + Red)/(NIR − Red)"
+  ],
+  "answer": 2,
+  "explanation": "The answer is (NIR − Red)/(NIR + Red).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d8",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NDVI ranges from",
+  "options": [
+   "0 to 100",
+   "1 to 10",
+   "−1 to +1",
+   "−100 to +100"
+  ],
+  "answer": 2,
+  "explanation": "The answer is −1 to +1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d9",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If NIR reflectance is 0.6 and red is 0.2, NDVI is",
+  "options": [
+   "0.4",
+   "0.5",
+   "0.8",
+   "3.0"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 0.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d10",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "If NIR is 0.5 and red is 0.1, NDVI is about",
+  "options": [
+   "0.67",
+   "0.4",
+   "0.2",
+   "5.0"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 0.67.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d11",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Observing the earth without physical contact is",
+  "options": [
+   "grid soil digging",
+   "pot culture",
+   "titration",
+   "remote sensing"
+  ],
+  "answer": 3,
+  "explanation": "The answer is remote sensing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d12",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An expert system is",
+  "options": [
+   "a senior officer",
+   "a soil test tube",
+   "a type of seed",
+   "software that mimics a specialist's advice"
+  ],
+  "answer": 3,
+  "explanation": "The answer is software that mimics a specialist's advice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d13",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IoT in farming refers to",
+  "options": [
+   "imported organic tea",
+   "irrigation of trees",
+   "networked sensors and devices",
+   "integrated oil trade"
+  ],
+  "answer": 2,
+  "explanation": "The answer is networked sensors and devices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d14",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Digital Agriculture Mission was approved in",
+  "options": [
+   "2010",
+   "2024",
+   "2016",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2024.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d15",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "AgriStack aims mainly to create",
+  "options": [
+   "digital farmer and land records",
+   "a new fertiliser",
+   "seed banks only",
+   "cold storages"
+  ],
+  "answer": 0,
+  "explanation": "The answer is digital farmer and land records.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d16",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kisan Drones are mainly promoted for",
+  "options": [
+   "spraying and survey",
+   "ploughing",
+   "threshing",
+   "milking"
+  ],
+  "answer": 0,
+  "explanation": "The answer is spraying and survey.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d17",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Variable rate technology is part of",
+  "options": [
+   "broadcasting",
+   "shifting cultivation",
+   "mixed farming",
+   "precision farming"
+  ],
+  "answer": 3,
+  "explanation": "The answer is precision farming.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d18",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Soil moisture sensors help to",
+  "options": [
+   "breed cattle",
+   "store grain",
+   "schedule irrigation",
+   "grade eggs"
+  ],
+  "answer": 2,
+  "explanation": "The answer is schedule irrigation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d19",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The permanent part of a computer's memory is",
+  "options": [
+   "RAM",
+   "ROM",
+   "cache only",
+   "register only"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ROM.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d20",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is an operating system?",
+  "options": [
+   "MS Word",
+   "Linux",
+   "Chrome",
+   "Excel"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Linux.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d21",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A spreadsheet is best for",
+  "options": [
+   "tabular calculation",
+   "editing photos",
+   "driving a tractor",
+   "antivirus only"
+  ],
+  "answer": 0,
+  "explanation": "The answer is tabular calculation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d22",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which device is an input device?",
+  "options": [
+   "Monitor",
+   "Printer",
+   "Speaker",
+   "Keyboard"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Keyboard.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d23",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "One byte equals",
+  "options": [
+   "4 bits",
+   "16 bits",
+   "8 bits",
+   "2 bits"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 8 bits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d24",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The network connecting computers worldwide is the",
+  "options": [
+   "intranet of one office",
+   "LAN of one room",
+   "internet",
+   "Bluetooth pair"
+  ],
+  "answer": 2,
+  "explanation": "The answer is internet.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d25",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The National e-Governance Plan in Agriculture aims to",
+  "options": [
+   "replace all KVKs with shops",
+   "give farmers timely information through ICT",
+   "ban mobile phones",
+   "stop mandis"
+  ],
+  "answer": 1,
+  "explanation": "The answer is give farmers timely information through ICT.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d26",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Village level service centres that deliver digital government services are",
+  "options": [
+   "Common Service Centres",
+   "cold stores",
+   "tube wells",
+   "seed farms"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Common Service Centres.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d27",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is used to forecast crop yield over large areas?",
+  "options": [
+   "Sickle count",
+   "Seed tetrazolium",
+   "Pitfall trap",
+   "Satellite remote sensing"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Satellite remote sensing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d28",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The agency of the Government of India responsible for weather forecasting is",
+  "options": [
+   "ICAR",
+   "FCI",
+   "NABARD",
+   "IMD"
+  ],
+  "answer": 3,
+  "explanation": "The answer is IMD.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d29",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ISRO's earth observation satellites series used for resources is",
+  "options": [
+   "Chandrayaan",
+   "Gaganyaan",
+   "Resourcesat (IRS)",
+   "Aditya"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Resourcesat (IRS).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d30",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Crop insurance yield estimation increasingly uses",
+  "options": [
+   "only verbal reports",
+   "technology such as remote sensing and apps",
+   "dice",
+   "planetary positions"
+  ],
+  "answer": 1,
+  "explanation": "The answer is technology such as remote sensing and apps.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d31",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Remote sensing can detect crop stress early.\nReason (R): Stressed leaves reflect light differently.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Spectral signature.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d32",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Precision farming can lower input cost.\nReason (R): Inputs are applied only where and as much as needed.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Efficiency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d33",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. e-NAM is an online trading portal for farm produce.\n2. NDVI is highest for bare water.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "1 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: e-NAM is an online trading portal for farm produce. NDVI is high for healthy green vegetation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d34",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. GPS measures soil nitrogen directly.\n2. GIS analyses spatial data layers.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: GPS gives location. GIS analyses spatial data layers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d35",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Meghdoot gives weather based agro advisories.\n2. Kisan Call Centre uses a toll-free number.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Meghdoot gives weather based agro advisories. Kisan Call Centre uses a toll-free number.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d36",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Drones cannot be used in agriculture at all.\n2. NavIC is developed by Russia.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Drones can spray pesticides. NavIC is developed by India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d37",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) e-NAM, (Q) Kisan Call Centre, (R) Digital Agriculture Mission with (1) 2024, (2) 2016, (3) 2004.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "e-NAM: 2016; Kisan Call Centre: 2004; Digital Agriculture Mission: 2024",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d38",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) GPS, (Q) GIS, (R) Remote sensing with (1) spatial analysis, (2) observation from a distance, (3) location.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "GPS: location; GIS: spatial analysis; Remote sensing: observation from a distance",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d39",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Meghdoot, (Q) AGMARKNET, (R) mKisan with (1) market prices, (2) weather advisory, (3) SMS.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Meghdoot: weather advisory; AGMARKNET: market prices; mKisan: SMS",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d40",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NDVI is highest for bare water.",
+   "GPS measures soil nitrogen directly.",
+   "e-NAM is an online trading portal for farm produce.",
+   "GIS is a kind of irrigation pipe."
+  ],
+  "answer": 2,
+  "explanation": "e-NAM is an online trading portal for farm produce.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d41",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "GPS measures soil nitrogen directly.",
+   "NDVI is high for healthy green vegetation.",
+   "GIS is a kind of irrigation pipe.",
+   "Meghdoot is a loan scheme."
+  ],
+  "answer": 1,
+  "explanation": "NDVI is high for healthy green vegetation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d42",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "GPS gives location.",
+   "GIS is a kind of irrigation pipe.",
+   "Meghdoot is a loan scheme.",
+   "Kisan Call Centre charges farmers per minute as a private premium line."
+  ],
+  "answer": 0,
+  "explanation": "GPS gives location.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d43",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Meghdoot is a loan scheme.",
+   "Kisan Call Centre charges farmers per minute as a private premium line.",
+   "Drones cannot be used in agriculture at all.",
+   "GIS analyses spatial data layers."
+  ],
+  "answer": 3,
+  "explanation": "GIS analyses spatial data layers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d44",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Kisan Call Centre charges farmers per minute as a private premium line.",
+   "Drones cannot be used in agriculture at all.",
+   "NavIC is developed by Russia.",
+   "Meghdoot gives weather based agro advisories."
+  ],
+  "answer": 3,
+  "explanation": "Meghdoot gives weather based agro advisories.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d45",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Drones cannot be used in agriculture at all.",
+   "NavIC is developed by Russia.",
+   "Kisan Call Centre uses a toll-free number.",
+   "e-NAM is a seed variety."
+  ],
+  "answer": 2,
+  "explanation": "Kisan Call Centre uses a toll-free number.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d46",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NavIC is developed by Russia.",
+   "Drones can spray pesticides.",
+   "e-NAM is a seed variety.",
+   "NDVI is highest for bare water."
+  ],
+  "answer": 1,
+  "explanation": "Drones can spray pesticides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d47",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NavIC is developed by India.",
+   "e-NAM is a seed variety.",
+   "NDVI is highest for bare water.",
+   "GPS measures soil nitrogen directly."
+  ],
+  "answer": 0,
+  "explanation": "NavIC is developed by India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d48",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "e-NAM is a seed variety.",
+   "NDVI is high for healthy green vegetation.",
+   "GPS gives location.",
+   "GIS analyses spatial data layers."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: e-NAM is an online trading portal for farm produce.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d49",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "GIS analyses spatial data layers.",
+   "Meghdoot gives weather based agro advisories.",
+   "Kisan Call Centre uses a toll-free number.",
+   "GPS measures soil nitrogen directly."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: GPS gives location.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d50",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Kisan Call Centre uses a toll-free number.",
+   "Drones can spray pesticides.",
+   "Meghdoot is a loan scheme.",
+   "NavIC is developed by India."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Meghdoot gives weather based agro advisories.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-ict-in-agriculture-d51",
+  "topicId": "ga4-ict-in-agriculture",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "NavIC is developed by India.",
+   "Drones cannot be used in agriculture at all.",
+   "e-NAM is an online trading portal for farm produce.",
+   "NDVI is high for healthy green vegetation."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Drones can spray pesticides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d1",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a climacteric fruit?",
+  "options": [
+   "Grape",
+   "Banana",
+   "Pineapple",
+   "Litchi"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Banana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d2",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is non-climacteric?",
+  "options": [
+   "Citrus",
+   "Mango",
+   "Papaya",
+   "Tomato"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Citrus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d3",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ripening hormone is",
+  "options": [
+   "auxin",
+   "gibberellin",
+   "abscisic acid in all fruits",
+   "ethylene"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ethylene.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d4",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The permitted agent for releasing ethylene for ripening is",
+  "options": [
+   "calcium carbide",
+   "arsenic",
+   "ethephon",
+   "formalin"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ethephon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d5",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "LTLT pasteurisation is",
+  "options": [
+   "72 °C for 15 seconds",
+   "135 °C for 2 seconds",
+   "63 °C for 30 minutes",
+   "100 °C for 1 hour"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 63 °C for 30 minutes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d6",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Parboiling is applied to",
+  "options": [
+   "wheat flour",
+   "paddy",
+   "milk",
+   "oil"
+  ],
+  "answer": 1,
+  "explanation": "The answer is paddy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d7",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Parboiling improves",
+  "options": [
+   "head rice yield and vitamin retention",
+   "moisture to 40% permanently",
+   "the seed germination",
+   "pest multiplication"
+  ],
+  "answer": 0,
+  "explanation": "The answer is head rice yield and vitamin retention.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d8",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The safe moisture for storing oilseeds is about",
+  "options": [
+   "20%",
+   "30%",
+   "1%",
+   "8 to 9%"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 8 to 9%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d9",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The rice weevil is",
+  "options": [
+   "Trogoderma granarium",
+   "Helicoverpa armigera",
+   "Nilaparvata lugens",
+   "Sitophilus oryzae"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Sitophilus oryzae.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d10",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The khapra beetle is",
+  "options": [
+   "Sitophilus oryzae",
+   "Rhyzopertha dominica",
+   "Trogoderma granarium",
+   "Callosobruchus"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Trogoderma granarium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d11",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The pulse beetle belongs to",
+  "options": [
+   "Sitophilus",
+   "Callosobruchus",
+   "Trogoderma",
+   "Tribolium only of flour"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Callosobruchus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d12",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The common grain fumigant releasing phosphine is",
+  "options": [
+   "aluminium phosphide",
+   "zinc sulphate",
+   "urea",
+   "lime"
+  ],
+  "answer": 0,
+  "explanation": "The answer is aluminium phosphide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d13",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CAP storage means",
+  "options": [
+   "cover and plinth",
+   "cold air pipe",
+   "crop advisory programme",
+   "certified agri produce"
+  ],
+  "answer": 0,
+  "explanation": "The answer is cover and plinth.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d14",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The bacterium of chief concern in canned low acid food is",
+  "options": [
+   "Lactobacillus",
+   "Rhizobium",
+   "Acetobacter",
+   "Clostridium botulinum"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Clostridium botulinum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d15",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Removing field heat soon after harvest is",
+  "options": [
+   "blanching",
+   "curing of meat",
+   "pre-cooling",
+   "sintering"
+  ],
+  "answer": 2,
+  "explanation": "The answer is pre-cooling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d16",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Curing of potatoes and onions helps to",
+  "options": [
+   "raise respiration forever",
+   "heal wounds and dry outer layers",
+   "cause sprouting",
+   "add sugar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is heal wounds and dry outer layers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d17",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The abbreviation FSSAI expands to",
+  "options": [
+   "Farm Seed Storage Agency of India",
+   "Food Safety and Standards Authority of India",
+   "Food Supply Scheme Association",
+   "Fertiliser Standards Society"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Food Safety and Standards Authority of India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d18",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Food Safety and Standards Act was passed in",
+  "options": [
+   "2006",
+   "1954",
+   "1986",
+   "2013"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2006.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d19",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "AGMARK is a",
+  "options": [
+   "pesticide",
+   "seed tag colour",
+   "tractor brand",
+   "quality certification mark for farm produce"
+  ],
+  "answer": 3,
+  "explanation": "The answer is quality certification mark for farm produce.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d20",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "HACCP is a system for",
+  "options": [
+   "weather forecasting",
+   "soil survey",
+   "food safety control at critical points",
+   "animal breeding"
+  ],
+  "answer": 2,
+  "explanation": "The answer is food safety control at critical points.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d21",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "CFTRI is located at",
+  "options": [
+   "Ludhiana",
+   "Thanjavur",
+   "Mysuru",
+   "Karnal"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Mysuru.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d22",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fermented milk product made with lactic acid bacteria is",
+  "options": [
+   "ghee",
+   "curd",
+   "khoa",
+   "cream"
+  ],
+  "answer": 1,
+  "explanation": "The answer is curd.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d23",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Water activity is reduced to preserve food mainly by",
+  "options": [
+   "drying, salting or sugaring",
+   "adding water",
+   "warming to 37 °C",
+   "adding yeast"
+  ],
+  "answer": 0,
+  "explanation": "The answer is drying, salting or sugaring.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d24",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Modified atmosphere packaging usually",
+  "options": [
+   "raises oxygen to 100%",
+   "removes all packaging",
+   "adds ethylene",
+   "lowers oxygen and raises carbon dioxide"
+  ],
+  "answer": 3,
+  "explanation": "The answer is lowers oxygen and raises carbon dioxide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d25",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The process of separating grain from ears is",
+  "options": [
+   "winnowing",
+   "grading",
+   "curing",
+   "threshing"
+  ],
+  "answer": 3,
+  "explanation": "The answer is threshing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d26",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The optimum time of fruit harvest is judged by",
+  "options": [
+   "the price of diesel",
+   "the farmer's age",
+   "maturity indices",
+   "soil colour"
+  ],
+  "answer": 2,
+  "explanation": "The answer is maturity indices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d27",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Fruits should not be heaped hot in the field.\nReason (R): Field heat raises respiration and spoilage.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Physiology.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d28",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Fumigation must be done in airtight conditions.\nReason (R): The gas must be held long enough to kill pests.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Exposure period.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d29",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Mango is climacteric.\n2. Calcium carbide is recommended for ripening.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Mango is climacteric. Calcium carbide ripening is banned.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d30",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Blanching promotes enzyme browning.\n2. High moisture favours fungal growth in grain.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Blanching inactivates enzymes. High moisture favours fungal growth in grain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d31",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Pre-cooling extends shelf life.\n2. Aluminium phosphide releases a toxic gas.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Pre-cooling extends shelf life. Aluminium phosphide releases a toxic gas.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d32",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. HTST is 63 °C for 30 minutes.\n2. Post-harvest losses increase food availability.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: HTST is 72 °C for 15 seconds. Post-harvest losses reduce the food available.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d33",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Rice weevil, (Q) Khapra, (R) Pulse beetle with (1) Callosobruchus, (2) Sitophilus, (3) Trogoderma.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Rice weevil: Sitophilus; Khapra: Trogoderma; Pulse beetle: Callosobruchus",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d34",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) CIPHET, (Q) CFTRI, (R) FSSAI Act with (1) Mysuru, (2) 2006, (3) Ludhiana.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "CIPHET: Ludhiana; CFTRI: Mysuru; FSSAI Act: 2006",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d35",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) LTLT, (Q) HTST, (R) UHT with (1) 72 °C 15 s, (2) 63 °C 30 min, (3) 135 °C few seconds.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "LTLT: 63 °C 30 min; HTST: 72 °C 15 s; UHT: 135 °C few seconds",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d36",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Calcium carbide is recommended for ripening.",
+   "Blanching promotes enzyme browning.",
+   "Mango is climacteric.",
+   "Grain with 30% moisture stores safely for a year."
+  ],
+  "answer": 2,
+  "explanation": "Mango is climacteric.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d37",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Blanching promotes enzyme browning.",
+   "Grain with 30% moisture stores safely for a year.",
+   "Calcium carbide ripening is banned.",
+   "Pre-cooling speeds up spoilage."
+  ],
+  "answer": 2,
+  "explanation": "Calcium carbide ripening is banned.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d38",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Grain with 30% moisture stores safely for a year.",
+   "Blanching inactivates enzymes.",
+   "Pre-cooling speeds up spoilage.",
+   "Aluminium phosphide is a food colour."
+  ],
+  "answer": 1,
+  "explanation": "Blanching inactivates enzymes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d39",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "High moisture favours fungal growth in grain.",
+   "Pre-cooling speeds up spoilage.",
+   "Aluminium phosphide is a food colour.",
+   "HTST is 63 °C for 30 minutes."
+  ],
+  "answer": 0,
+  "explanation": "High moisture favours fungal growth in grain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d40",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Aluminium phosphide is a food colour.",
+   "HTST is 63 °C for 30 minutes.",
+   "Post-harvest losses increase food availability.",
+   "Pre-cooling extends shelf life."
+  ],
+  "answer": 3,
+  "explanation": "Pre-cooling extends shelf life.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d41",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "HTST is 63 °C for 30 minutes.",
+   "Post-harvest losses increase food availability.",
+   "Grape is climacteric.",
+   "Aluminium phosphide releases a toxic gas."
+  ],
+  "answer": 3,
+  "explanation": "Aluminium phosphide releases a toxic gas.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d42",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Post-harvest losses increase food availability.",
+   "Grape is climacteric.",
+   "HTST is 72 °C for 15 seconds.",
+   "Calcium carbide is recommended for ripening."
+  ],
+  "answer": 2,
+  "explanation": "HTST is 72 °C for 15 seconds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d43",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Grape is climacteric.",
+   "Post-harvest losses reduce the food available.",
+   "Calcium carbide is recommended for ripening.",
+   "Blanching promotes enzyme browning."
+  ],
+  "answer": 1,
+  "explanation": "Post-harvest losses reduce the food available.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d44",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Grape is climacteric.",
+   "Calcium carbide ripening is banned.",
+   "Blanching inactivates enzymes.",
+   "High moisture favours fungal growth in grain."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Mango is climacteric.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d45",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Blanching promotes enzyme browning.",
+   "High moisture favours fungal growth in grain.",
+   "Pre-cooling extends shelf life.",
+   "Aluminium phosphide releases a toxic gas."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Blanching inactivates enzymes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d46",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Aluminium phosphide releases a toxic gas.",
+   "HTST is 72 °C for 15 seconds.",
+   "Post-harvest losses reduce the food available.",
+   "Pre-cooling speeds up spoilage."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Pre-cooling extends shelf life.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga4-post-harvest-technology-d47",
+  "topicId": "ga4-post-harvest-technology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Post-harvest losses reduce the food available.",
+   "Mango is climacteric.",
+   "HTST is 63 °C for 30 minutes.",
+   "Calcium carbide ripening is banned."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: HTST is 72 °C for 15 seconds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

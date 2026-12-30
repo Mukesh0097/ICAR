@@ -1,0 +1,2682 @@
+[
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d1",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "One of my friends lives in Pune.",
+   "One of my friends live in Pune.",
+   "One of my friend lives in Pune.",
+   "One of my friend live in Pune."
+  ],
+  "answer": 0,
+  "explanation": "The answer is One of my friends lives in Pune..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d2",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The quality of these seeds ___ excellent.",
+  "options": [
+   "are",
+   "were",
+   "have been",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "The answer is is.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d3",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: Neither of the two plans ___ acceptable.",
+  "options": [
+   "are",
+   "were being",
+   "is",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "The answer is is.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d4",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: Either the teacher or the students ___ to blame.",
+  "options": [
+   "is",
+   "are",
+   "was",
+   "has"
+  ],
+  "answer": 1,
+  "explanation": "The answer is are.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d5",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: The captain, along with the players, ___ arrived.",
+  "options": [
+   "have",
+   "has",
+   "are",
+   "were"
+  ],
+  "answer": 1,
+  "explanation": "The answer is has.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d6",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The number of tractors in the village ___ increased.",
+  "options": [
+   "has",
+   "have",
+   "are",
+   "were"
+  ],
+  "answer": 0,
+  "explanation": "The answer is has.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d7",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fill in: A number of farmers ___ attended the meeting.",
+  "options": [
+   "has",
+   "is",
+   "was",
+   "have"
+  ],
+  "answer": 3,
+  "explanation": "The answer is have.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d8",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: Five thousand rupees ___ too much for this.",
+  "options": [
+   "are",
+   "were",
+   "is",
+   "have been"
+  ],
+  "answer": 2,
+  "explanation": "The answer is is.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d9",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: She has lived here ___ 2015.",
+  "options": [
+   "for",
+   "from",
+   "since",
+   "by"
+  ],
+  "answer": 2,
+  "explanation": "The answer is since.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d10",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: He has been waiting ___ two hours.",
+  "options": [
+   "since",
+   "for",
+   "from",
+   "at"
+  ],
+  "answer": 1,
+  "explanation": "The answer is for.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d11",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The train ___ before we reached the station.",
+  "options": [
+   "had left",
+   "has left",
+   "leaves",
+   "will leave"
+  ],
+  "answer": 0,
+  "explanation": "The answer is had left.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d12",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: If it ___ tomorrow, we will postpone the trip.",
+  "options": [
+   "will rain",
+   "rained",
+   "would rain",
+   "rains"
+  ],
+  "answer": 3,
+  "explanation": "The answer is rains.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d13",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: If I ___ you, I would accept the offer.",
+  "options": [
+   "am",
+   "will be",
+   "have been",
+   "were"
+  ],
+  "answer": 3,
+  "explanation": "The answer is were.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d14",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fill in: This is a secret between you and ___.",
+  "options": [
+   "I",
+   "myself",
+   "me",
+   "mine"
+  ],
+  "answer": 2,
+  "explanation": "The answer is me.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d15",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: There are ___ students in class today.",
+  "options": [
+   "less",
+   "fewer",
+   "little",
+   "much"
+  ],
+  "answer": 1,
+  "explanation": "The answer is fewer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d16",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: He is ___ honest officer.",
+  "options": [
+   "an",
+   "a",
+   "the only an",
+   "no article needed"
+  ],
+  "answer": 0,
+  "explanation": "The answer is an.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d17",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: She studies at ___ university.",
+  "options": [
+   "a",
+   "an",
+   "some an",
+   "those"
+  ],
+  "answer": 0,
+  "explanation": "The answer is a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d18",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "He gave me some good advices.",
+   "He gave me a good advice.",
+   "He gave me good advices.",
+   "He gave me some good advice."
+  ],
+  "answer": 3,
+  "explanation": "The answer is He gave me some good advice..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d19",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "We discussed about the problem.",
+   "We discussed on the problem.",
+   "We discussed the problem.",
+   "We discussed over about the problem."
+  ],
+  "answer": 2,
+  "explanation": "The answer is We discussed the problem..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d20",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: She is good ___ mathematics.",
+  "options": [
+   "in to",
+   "at",
+   "on",
+   "for"
+  ],
+  "answer": 1,
+  "explanation": "The answer is at.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d21",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fill in: He is afraid ___ snakes.",
+  "options": [
+   "from",
+   "of",
+   "with",
+   "by"
+  ],
+  "answer": 1,
+  "explanation": "The answer is of.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d22",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: The team consists ___ five members.",
+  "options": [
+   "of",
+   "from",
+   "on",
+   "with"
+  ],
+  "answer": 0,
+  "explanation": "The answer is of.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d23",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: All workers must comply ___ the rules.",
+  "options": [
+   "to",
+   "by",
+   "for",
+   "with"
+  ],
+  "answer": 3,
+  "explanation": "The answer is with.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d24",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: He is senior ___ me by two years.",
+  "options": [
+   "than",
+   "from",
+   "to",
+   "of"
+  ],
+  "answer": 2,
+  "explanation": "The answer is to.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d25",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fill in: I prefer tea ___ coffee.",
+  "options": [
+   "than",
+   "over than",
+   "to",
+   "from"
+  ],
+  "answer": 2,
+  "explanation": "The answer is to.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d26",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: No sooner did the bell ring ___ the pupils ran out.",
+  "options": [
+   "when",
+   "than",
+   "then",
+   "that"
+  ],
+  "answer": 1,
+  "explanation": "The answer is than.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d27",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: Hardly had he sat down ___ the phone rang.",
+  "options": [
+   "when",
+   "than",
+   "then",
+   "that"
+  ],
+  "answer": 0,
+  "explanation": "The answer is when.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d28",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fill in: Work hard lest you ___ fail.",
+  "options": [
+   "would",
+   "shall not",
+   "might not",
+   "should"
+  ],
+  "answer": 3,
+  "explanation": "The answer is should.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d29",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fill in: Though he is poor, ___ he is honest.",
+  "options": [
+   "but",
+   "and yet but",
+   "so",
+   "yet"
+  ],
+  "answer": 3,
+  "explanation": "The answer is yet.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d30",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "She likes reading, writing and to swim.",
+   "She likes to read, writing and swim.",
+   "She likes reading, writing and swimming.",
+   "She likes reading, to write and swimming."
+  ],
+  "answer": 2,
+  "explanation": "The answer is She likes reading, writing and swimming..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d31",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "Walking down the road, a snake was seen by me crawling.",
+   "Walking down the road, I saw a snake.",
+   "Walking down the road, the snake appeared to my eyes walking.",
+   "Walking down the road, a tree fell on my eyes."
+  ],
+  "answer": 1,
+  "explanation": "The answer is Walking down the road, I saw a snake..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d32",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "My elder brother is a doctor.",
+   "My older than brother is a doctor.",
+   "My elder than me brother is a doctor.",
+   "My eldest than brother is a doctor."
+  ],
+  "answer": 0,
+  "explanation": "The answer is My elder brother is a doctor..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d33",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct sentence.",
+  "options": [
+   "The furniture in this office is new.",
+   "The furnitures in this office are new.",
+   "The furniture in this office are new.",
+   "The furnitures in this office is new."
+  ],
+  "answer": 0,
+  "explanation": "The answer is The furniture in this office is new..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d34",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Spot the error part: \"Each of the girls (A) / have submitted (B) / the form (C).\"",
+  "options": [
+   "A",
+   "C",
+   "No error",
+   "B"
+  ],
+  "answer": 3,
+  "explanation": "The answer is B.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d35",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Spot the error part: \"He is one of those men (A) / who is (B) / always helpful (C).\"",
+  "options": [
+   "A",
+   "C",
+   "B",
+   "No error"
+  ],
+  "answer": 2,
+  "explanation": "The answer is B.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d36",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Spot the error part: \"I have seen him (A) / yesterday (B) / at the market (C).\"",
+  "options": [
+   "B",
+   "A",
+   "C",
+   "No error"
+  ],
+  "answer": 1,
+  "explanation": "The answer is A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d37",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Spot the error part: \"The scenery of (A) / Kashmir are (B) / beautiful (C).\"",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "No error"
+  ],
+  "answer": 1,
+  "explanation": "The answer is B.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d38",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Spot the error part: \"She is married (A) / with (B) / a farmer (C).\"",
+  "options": [
+   "B",
+   "A",
+   "C",
+   "No error"
+  ],
+  "answer": 0,
+  "explanation": "The answer is B.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d39",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Spot the error part: \"He did not (A) / went to (B) / school today (C).\"",
+  "options": [
+   "A",
+   "C",
+   "No error",
+   "B"
+  ],
+  "answer": 3,
+  "explanation": "The answer is B.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d40",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Spot the error part: \"The police (A) / have arrested (B) / the thief (C).\"",
+  "options": [
+   "A",
+   "B",
+   "No error",
+   "C"
+  ],
+  "answer": 2,
+  "explanation": "The answer is No error.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d41",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Spot the error part: \"Bread and butter (A) / are my usual (B) / breakfast (C).\"",
+  "options": [
+   "A",
+   "C",
+   "B",
+   "No error"
+  ],
+  "answer": 2,
+  "explanation": "The answer is B.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d42",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Choose the correct indirect speech of: He said, \"I am busy.\"",
+  "options": [
+   "He said that I am busy.",
+   "He said that he was busy.",
+   "He told that he is busy.",
+   "He said he will be busy."
+  ],
+  "answer": 1,
+  "explanation": "The answer is He said that he was busy..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d43",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct passive of: \"They built the bridge.\"",
+  "options": [
+   "The bridge was built by them.",
+   "The bridge is built by them.",
+   "The bridge has built them.",
+   "The bridge was building by them."
+  ],
+  "answer": 0,
+  "explanation": "The answer is The bridge was built by them..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d44",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choose the correct question tag: \"You are coming, ___?\"",
+  "options": [
+   "isn't it",
+   "don't you",
+   "are you",
+   "aren't you"
+  ],
+  "answer": 3,
+  "explanation": "The answer is aren't you.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d45",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Choose the correct question tag: \"He never lies, ___?\"",
+  "options": [
+   "doesn't he",
+   "is he",
+   "isn't he",
+   "does he"
+  ],
+  "answer": 3,
+  "explanation": "The answer is does he.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d46",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): \"An hour\" is correct.\nReason (R): The word hour begins with a vowel sound.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Silent h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d47",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): \"Information\" takes a singular verb.\nReason (R): It is an uncountable noun.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "No plural form.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d48",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. \"Each boy has a book\" is grammatical.\n2. \"The news are good\" is correct.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: \"Each boy has a book\" is grammatical. \"The news is good\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d49",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. \"I am knowing him since years\" is correct.\n2. \"The poor need help\" is correct.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: \"I have known him for years\" is correct. \"The poor need help\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d50",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. \"He returned home\" is correct.\n2. \"Mathematics is interesting\" is correct.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: \"He returned home\" is correct. \"Mathematics is interesting\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d51",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. \"She as well as her sisters are coming\" is correct.\n2. \"He is a MLA\" is correct.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: \"She as well as her sisters is coming\" is correct. \"He is an MLA\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d52",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Neither..., (Q) Either..., (R) Not only... with (1) but also, (2) nor, (3) or.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Neither...: nor; Either...: or; Not only...: but also",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d53",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Good, (Q) Afraid, (R) Comply with (1) of, (2) with, (3) at.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Good: at; Afraid: of; Comply: with",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d54",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Hardly, (Q) No sooner, (R) Lest with (1) than, (2) when, (3) should.",
+  "options": [
+   "P-2, Q-1, R-3",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Hardly: when; No sooner: than; Lest: should",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d55",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"The news are good\" is correct.",
+   "\"I am knowing him since years\" is correct.",
+   "\"The poors needs help\" is correct.",
+   "\"Each boy has a book\" is grammatical."
+  ],
+  "answer": 3,
+  "explanation": "\"Each boy has a book\" is grammatical.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d56",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"I am knowing him since years\" is correct.",
+   "\"The poors needs help\" is correct.",
+   "\"The news is good\" is correct.",
+   "\"He returned back to home\" is correct."
+  ],
+  "answer": 2,
+  "explanation": "\"The news is good\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d57",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"The poors needs help\" is correct.",
+   "\"He returned back to home\" is correct.",
+   "\"I have known him for years\" is correct.",
+   "\"Mathematics are interesting\" is correct."
+  ],
+  "answer": 2,
+  "explanation": "\"I have known him for years\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d58",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"He returned back to home\" is correct.",
+   "\"The poor need help\" is correct.",
+   "\"Mathematics are interesting\" is correct.",
+   "\"She as well as her sisters are coming\" is correct."
+  ],
+  "answer": 1,
+  "explanation": "\"The poor need help\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d59",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"He returned home\" is correct.",
+   "\"Mathematics are interesting\" is correct.",
+   "\"She as well as her sisters are coming\" is correct.",
+   "\"He is a MLA\" is correct."
+  ],
+  "answer": 0,
+  "explanation": "\"He returned home\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d60",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"She as well as her sisters are coming\" is correct.",
+   "\"He is a MLA\" is correct.",
+   "\"Each boys have a book\" is grammatical.",
+   "\"Mathematics is interesting\" is correct."
+  ],
+  "answer": 3,
+  "explanation": "\"Mathematics is interesting\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d61",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"He is a MLA\" is correct.",
+   "\"Each boys have a book\" is grammatical.",
+   "\"The news are good\" is correct.",
+   "\"She as well as her sisters is coming\" is correct."
+  ],
+  "answer": 3,
+  "explanation": "\"She as well as her sisters is coming\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d62",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "\"Each boys have a book\" is grammatical.",
+   "\"The news are good\" is correct.",
+   "\"He is an MLA\" is correct.",
+   "\"I am knowing him since years\" is correct."
+  ],
+  "answer": 2,
+  "explanation": "\"He is an MLA\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d63",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "\"The news is good\" is correct.",
+   "\"Each boys have a book\" is grammatical.",
+   "\"I have known him for years\" is correct.",
+   "\"The poor need help\" is correct."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: \"Each boy has a book\" is grammatical.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d64",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "\"I am knowing him since years\" is correct.",
+   "\"The poor need help\" is correct.",
+   "\"He returned home\" is correct.",
+   "\"Mathematics is interesting\" is correct."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: \"I have known him for years\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d65",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "\"He returned back to home\" is correct.",
+   "\"Mathematics is interesting\" is correct.",
+   "\"She as well as her sisters is coming\" is correct.",
+   "\"He is an MLA\" is correct."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: \"He returned home\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-error-spotting-and-sentence-correction-d66",
+  "topicId": "ge1-error-spotting-and-sentence-correction",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "\"He is an MLA\" is correct.",
+   "\"Each boy has a book\" is grammatical.",
+   "\"The news is good\" is correct.",
+   "\"She as well as her sisters are coming\" is correct."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: \"She as well as her sisters is coming\" is correct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d1",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of PLENTIFUL:",
+  "options": [
+   "meagre",
+   "scarce",
+   "abundant",
+   "brief"
+  ],
+  "answer": 2,
+  "explanation": "The answer is abundant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d2",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of SCARCE:",
+  "options": [
+   "rare",
+   "abundant",
+   "sparse",
+   "limited"
+  ],
+  "answer": 1,
+  "explanation": "The answer is abundant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d3",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of DILIGENT:",
+  "options": [
+   "idle",
+   "industrious",
+   "careless",
+   "slow"
+  ],
+  "answer": 1,
+  "explanation": "The answer is industrious.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d4",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of LETHARGIC:",
+  "options": [
+   "energetic",
+   "sluggish",
+   "drowsy",
+   "lazy"
+  ],
+  "answer": 0,
+  "explanation": "The answer is energetic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d5",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Synonym of FRUGAL:",
+  "options": [
+   "wasteful",
+   "greedy",
+   "rich",
+   "thrifty"
+  ],
+  "answer": 3,
+  "explanation": "The answer is thrifty.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d6",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of LAVISH:",
+  "options": [
+   "generous",
+   "grand",
+   "meagre",
+   "rich"
+  ],
+  "answer": 2,
+  "explanation": "The answer is meagre.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d7",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Synonym of OBSTINATE:",
+  "options": [
+   "flexible",
+   "humble",
+   "stubborn",
+   "timid"
+  ],
+  "answer": 2,
+  "explanation": "The answer is stubborn.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d8",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of HOSTILE:",
+  "options": [
+   "unfriendly",
+   "amicable",
+   "bitter",
+   "aggressive"
+  ],
+  "answer": 1,
+  "explanation": "The answer is amicable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d9",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of TRANSIENT:",
+  "options": [
+   "temporary",
+   "lasting",
+   "constant",
+   "solid"
+  ],
+  "answer": 0,
+  "explanation": "The answer is temporary.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d10",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Antonym of PERPETUAL:",
+  "options": [
+   "endless",
+   "eternal",
+   "unceasing",
+   "momentary"
+  ],
+  "answer": 3,
+  "explanation": "The answer is momentary.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d11",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of PRUDENT:",
+  "options": [
+   "rash",
+   "silly",
+   "proud",
+   "wise"
+  ],
+  "answer": 3,
+  "explanation": "The answer is wise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d12",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of RECKLESS:",
+  "options": [
+   "rash",
+   "hasty",
+   "cautious",
+   "bold"
+  ],
+  "answer": 2,
+  "explanation": "The answer is cautious.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d13",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of LUCID:",
+  "options": [
+   "vague",
+   "clear",
+   "dark",
+   "dull"
+  ],
+  "answer": 1,
+  "explanation": "The answer is clear.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d14",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Antonym of OBSCURE:",
+  "options": [
+   "evident",
+   "hidden",
+   "vague",
+   "dim"
+  ],
+  "answer": 0,
+  "explanation": "The answer is evident.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d15",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Synonym of DIMINISH:",
+  "options": [
+   "decrease",
+   "increase",
+   "expand",
+   "rise"
+  ],
+  "answer": 0,
+  "explanation": "The answer is decrease.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d16",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of EXPAND:",
+  "options": [
+   "enlarge",
+   "swell",
+   "grow",
+   "contract"
+  ],
+  "answer": 3,
+  "explanation": "The answer is contract.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d17",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of BENEVOLENT:",
+  "options": [
+   "cruel",
+   "selfish",
+   "kind",
+   "stern"
+  ],
+  "answer": 2,
+  "explanation": "The answer is kind.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d18",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of GENUINE:",
+  "options": [
+   "authentic",
+   "spurious",
+   "real",
+   "true"
+  ],
+  "answer": 1,
+  "explanation": "The answer is spurious.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d19",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of ADEQUATE:",
+  "options": [
+   "scanty",
+   "sufficient",
+   "excessive",
+   "useless"
+  ],
+  "answer": 1,
+  "explanation": "The answer is sufficient.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d20",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Antonym of OPTIMIST:",
+  "options": [
+   "pessimist",
+   "idealist",
+   "realist",
+   "activist"
+  ],
+  "answer": 0,
+  "explanation": "The answer is pessimist.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d21",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Synonym of MITIGATE:",
+  "options": [
+   "aggravate",
+   "provoke",
+   "invent",
+   "alleviate"
+  ],
+  "answer": 3,
+  "explanation": "The answer is alleviate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d22",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of AGGRAVATE:",
+  "options": [
+   "worsen",
+   "irritate",
+   "soothe",
+   "intensify"
+  ],
+  "answer": 2,
+  "explanation": "The answer is soothe.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d23",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of VIGILANT:",
+  "options": [
+   "careless",
+   "sleepy",
+   "watchful",
+   "dull"
+  ],
+  "answer": 2,
+  "explanation": "The answer is watchful.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d24",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of ARROGANT:",
+  "options": [
+   "proud",
+   "humble",
+   "haughty",
+   "vain"
+  ],
+  "answer": 1,
+  "explanation": "The answer is humble.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d25",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Synonym of FEASIBLE:",
+  "options": [
+   "practicable",
+   "impossible",
+   "costly",
+   "unclear"
+  ],
+  "answer": 0,
+  "explanation": "The answer is practicable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d26",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Antonym of FLEXIBLE:",
+  "options": [
+   "supple",
+   "elastic",
+   "pliable",
+   "rigid"
+  ],
+  "answer": 3,
+  "explanation": "The answer is rigid.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d27",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of ERADICATE:",
+  "options": [
+   "plant",
+   "spread",
+   "preserve",
+   "eliminate"
+  ],
+  "answer": 3,
+  "explanation": "The answer is eliminate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d28",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Antonym of BARREN:",
+  "options": [
+   "arid",
+   "sterile",
+   "fertile",
+   "bleak"
+  ],
+  "answer": 2,
+  "explanation": "The answer is fertile.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d29",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of IMMINENT:",
+  "options": [
+   "distant",
+   "impending",
+   "unlikely",
+   "past"
+  ],
+  "answer": 1,
+  "explanation": "The answer is impending.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d30",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Antonym of VOLUNTARY:",
+  "options": [
+   "compulsory",
+   "willing",
+   "optional",
+   "free"
+  ],
+  "answer": 0,
+  "explanation": "The answer is compulsory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d31",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synonym of COPIOUS:",
+  "options": [
+   "ample",
+   "tiny",
+   "sparse",
+   "thin"
+  ],
+  "answer": 0,
+  "explanation": "The answer is ample.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d32",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A person who studies birds is an",
+  "options": [
+   "entomologist",
+   "ichthyologist",
+   "herpetologist",
+   "ornithologist"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ornithologist.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d33",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "One who does not believe in God is an",
+  "options": [
+   "theist",
+   "agnostic",
+   "atheist",
+   "pilgrim"
+  ],
+  "answer": 2,
+  "explanation": "The answer is atheist.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d34",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A person who can speak two languages is",
+  "options": [
+   "monolingual",
+   "bilingual",
+   "illiterate",
+   "speechless"
+  ],
+  "answer": 1,
+  "explanation": "The answer is bilingual.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d35",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An animal that eats only plants is a",
+  "options": [
+   "carnivore",
+   "herbivore",
+   "omnivore",
+   "scavenger"
+  ],
+  "answer": 1,
+  "explanation": "The answer is herbivore.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d36",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A decision agreed by everyone is",
+  "options": [
+   "unanimous",
+   "anonymous",
+   "ambiguous",
+   "autonomous"
+  ],
+  "answer": 0,
+  "explanation": "The answer is unanimous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d37",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Something published or awarded after death is",
+  "options": [
+   "premature",
+   "prenatal",
+   "contemporary",
+   "posthumous"
+  ],
+  "answer": 3,
+  "explanation": "The answer is posthumous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d38",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The root \"bene\" means",
+  "options": [
+   "bad",
+   "many",
+   "good",
+   "time"
+  ],
+  "answer": 2,
+  "explanation": "The answer is good.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d39",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The root \"chron\" relates to",
+  "options": [
+   "colour",
+   "water",
+   "time",
+   "earth"
+  ],
+  "answer": 2,
+  "explanation": "The answer is time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d40",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The prefix \"circum\" means",
+  "options": [
+   "against",
+   "around",
+   "before",
+   "under"
+  ],
+  "answer": 1,
+  "explanation": "The answer is around.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d41",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Once in a blue moon\" means",
+  "options": [
+   "very rarely",
+   "every night",
+   "at dawn",
+   "often"
+  ],
+  "answer": 0,
+  "explanation": "The answer is very rarely.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d42",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"Break the ice\" means",
+  "options": [
+   "break a rule",
+   "freeze water",
+   "end a quarrel by force",
+   "start a conversation"
+  ],
+  "answer": 3,
+  "explanation": "The answer is start a conversation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d43",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"At the eleventh hour\" means",
+  "options": [
+   "at 11 a.m. only",
+   "very early",
+   "never",
+   "at the last moment"
+  ],
+  "answer": 3,
+  "explanation": "The answer is at the last moment.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d44",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"A red-letter day\" means",
+  "options": [
+   "a day of danger",
+   "a holiday for post",
+   "an important or happy day",
+   "a day of mourning"
+  ],
+  "answer": 2,
+  "explanation": "The answer is an important or happy day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d45",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "\"To call a spade a spade\" means",
+  "options": [
+   "to dig the soil",
+   "to speak plainly",
+   "to insult farmers",
+   "to play cards"
+  ],
+  "answer": 1,
+  "explanation": "The answer is to speak plainly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d46",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"To burn the midnight oil\" means",
+  "options": [
+   "to study or work late",
+   "to waste fuel",
+   "to sleep early",
+   "to set fire"
+  ],
+  "answer": 0,
+  "explanation": "The answer is to study or work late.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d47",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Spill the beans\" means",
+  "options": [
+   "reveal a secret",
+   "cook food",
+   "sow seeds",
+   "lose money"
+  ],
+  "answer": 0,
+  "explanation": "The answer is reveal a secret.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d48",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): \"Irregular\" is the antonym of \"regular\".\nReason (R): The prefix ir- negates words that begin with r.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Prefix rule.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d49",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Knowing roots helps with unfamiliar words.\nReason (R): Many words share a root with a fixed meaning.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Inference.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d50",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Candid means frank.\n2. Augment means reduce.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Candid means frank. Augment means increase.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d51",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Inlegal is the antonym of legal.\n2. A polyglot knows many languages.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Illegal is the antonym of legal. A polyglot knows many languages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d52",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Amicable means friendly.\n2. Unanimous means agreed by all.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Amicable means friendly. Unanimous means agreed by all.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d53",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Posthumous means before birth.\n2. Lethargic means lively.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Posthumous means after death. Lethargic means sluggish.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d54",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Ornithology, (Q) Entomology, (R) Ichthyology with (1) fish, (2) birds, (3) insects.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Ornithology: birds; Entomology: insects; Ichthyology: fish",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d55",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Abundant, (Q) Candid, (R) Frugal with (1) frank, (2) thrifty, (3) plentiful.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Abundant: plentiful; Candid: frank; Frugal: thrifty",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d56",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) bene, (Q) mal, (R) omni with (1) bad, (2) good, (3) all.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "bene: good; mal: bad; omni: all",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d57",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Candid means frank.",
+   "Augment means reduce.",
+   "Inlegal is the antonym of legal.",
+   "A polyglot eats many foods only."
+  ],
+  "answer": 0,
+  "explanation": "Candid means frank.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d58",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Inlegal is the antonym of legal.",
+   "A polyglot eats many foods only.",
+   "Amicable means hostile.",
+   "Augment means increase."
+  ],
+  "answer": 3,
+  "explanation": "Augment means increase.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d59",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "A polyglot eats many foods only.",
+   "Amicable means hostile.",
+   "Unanimous means having no name.",
+   "Illegal is the antonym of legal."
+  ],
+  "answer": 3,
+  "explanation": "Illegal is the antonym of legal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d60",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Amicable means hostile.",
+   "Unanimous means having no name.",
+   "A polyglot knows many languages.",
+   "Posthumous means before birth."
+  ],
+  "answer": 2,
+  "explanation": "A polyglot knows many languages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d61",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Unanimous means having no name.",
+   "Amicable means friendly.",
+   "Posthumous means before birth.",
+   "Lethargic means lively."
+  ],
+  "answer": 1,
+  "explanation": "Amicable means friendly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d62",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Unanimous means agreed by all.",
+   "Posthumous means before birth.",
+   "Lethargic means lively.",
+   "Candid means secretive."
+  ],
+  "answer": 0,
+  "explanation": "Unanimous means agreed by all.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d63",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Posthumous means after death.",
+   "Lethargic means lively.",
+   "Candid means secretive.",
+   "Augment means reduce."
+  ],
+  "answer": 0,
+  "explanation": "Posthumous means after death.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d64",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Candid means secretive.",
+   "Augment means reduce.",
+   "Inlegal is the antonym of legal.",
+   "Lethargic means sluggish."
+  ],
+  "answer": 3,
+  "explanation": "Lethargic means sluggish.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d65",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Augment means increase.",
+   "Illegal is the antonym of legal.",
+   "Candid means secretive.",
+   "A polyglot knows many languages."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Candid means frank.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d66",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "A polyglot knows many languages.",
+   "Inlegal is the antonym of legal.",
+   "Amicable means friendly.",
+   "Unanimous means agreed by all."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Illegal is the antonym of legal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d67",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Unanimous means agreed by all.",
+   "Amicable means hostile.",
+   "Posthumous means after death.",
+   "Lethargic means sluggish."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Amicable means friendly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ge1-vocabulary-synonyms-and-antonyms-d68",
+  "topicId": "ge1-vocabulary-synonyms-and-antonyms",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Posthumous means before birth.",
+   "Lethargic means sluggish.",
+   "Candid means frank.",
+   "Augment means increase."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Posthumous means after death.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
