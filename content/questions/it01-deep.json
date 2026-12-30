@@ -1,0 +1,5222 @@
+[
+ {
+  "id": "it01-process-scheduling-d1",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A process is best described as",
+  "options": [
+   "a program in execution",
+   "a file on disk",
+   "a hardware interrupt",
+   "a CPU register"
+  ],
+  "answer": 0,
+  "explanation": "A program becomes a process when it runs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d2",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT normally shared by threads of the same process?",
+  "options": [
+   "Code",
+   "Global data",
+   "Open files",
+   "Stack"
+  ],
+  "answer": 3,
+  "explanation": "Each thread has its own stack and registers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d3",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which state transition is not possible?",
+  "options": [
+   "Running to ready",
+   "Running to waiting",
+   "Waiting to running",
+   "Waiting to ready"
+  ],
+  "answer": 2,
+  "explanation": "A woken process must queue as ready.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d4",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The data structure holding a process's state for context switching is the",
+  "options": [
+   "FAT",
+   "PCB",
+   "TLB",
+   "inode"
+  ],
+  "answer": 1,
+  "explanation": "Process control block.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d5",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The degree of multiprogramming is controlled by the",
+  "options": [
+   "short-term scheduler",
+   "long-term scheduler",
+   "dispatcher",
+   "interrupt handler"
+  ],
+  "answer": 1,
+  "explanation": "It decides how many jobs are admitted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d6",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The time taken by the dispatcher to stop one process and start another is",
+  "options": [
+   "dispatch latency",
+   "seek time",
+   "turnaround time",
+   "response ratio"
+  ],
+  "answer": 0,
+  "explanation": "It is overhead.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d7",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which scheduling criterion should be minimised?",
+  "options": [
+   "Throughput",
+   "CPU utilisation",
+   "Degree of work done",
+   "Response time"
+  ],
+  "answer": 3,
+  "explanation": "The other two named measures should be high.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d8",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The convoy effect is associated with",
+  "options": [
+   "Round robin",
+   "SRTF",
+   "FCFS",
+   "Multilevel feedback"
+  ],
+  "answer": 2,
+  "explanation": "Short jobs queue behind a long one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d9",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. SRTF is the preemptive form of SJF.\n2. Round robin is non-preemptive.\n3. Ageing helps prevent starvation.\nWhich are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "explanation": "Round robin preempts at the end of each quantum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d10",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Round robin with a very large quantum behaves like FCFS.\nReason (R): No process is then preempted before its burst ends.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "The reason explains the behaviour directly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d11",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): SJF can cause starvation.\nReason (R): A steady supply of short jobs can keep a long job waiting.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "That is exactly how it starves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d12",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): A context switch is useful work for the user.\nReason (R): The kernel saves and restores registers during it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "A context switch is overhead, though the reason is true.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d13",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Jobs with bursts 6, 8, 7 and 3 are all ready at time 0. Average waiting time under SJF is",
+  "options": [
+   "10.25",
+   "8",
+   "6",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Order 3, 6, 7, 8 gives waits 0, 3, 9, 16.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d14",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bursts 5, 3 and 1 arrive at time 0 in that order. Average turnaround time under FCFS is",
+  "options": [
+   "6.33",
+   "9",
+   "7.33",
+   "4.33"
+  ],
+  "answer": 2,
+  "explanation": "Completions 5, 8, 9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d15",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Processes (arrival, burst): P1(0,5), P2(1,3), P3(2,1). Under SRTF the completion time of P1 is",
+  "options": [
+   "5",
+   "9",
+   "8",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "P2 preempts at 1, P3 at 2, P2 ends at 5, P1 then runs its remaining 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d16",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Bursts P1=10, P2=5, P3=8 arrive at 0 in that order; quantum 4. The completion time of P2 is",
+  "options": [
+   "17",
+   "13",
+   "9",
+   "23"
+  ],
+  "answer": 0,
+  "explanation": "Slices: P1 0-4, P2 4-8, P3 8-12, P1 12-16, P2 16-17.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d17",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "At time 10, job X has waited 6 units with burst 2, job Y has waited 9 with burst 9. HRRN selects",
+  "options": [
+   "X",
+   "Y",
+   "either, ratios are equal",
+   "neither"
+  ],
+  "answer": 0,
+  "explanation": "Ratios are 4 and 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d18",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With α = 0.5, previous estimate 10 and last actual burst 6, the next estimate is",
+  "options": [
+   "6",
+   "10",
+   "16",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "0.5×6 + 0.5×10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d19",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In exponential averaging, α = 0 means",
+  "options": [
+   "only the last burst counts",
+   "the estimate is zero",
+   "recent history is ignored",
+   "bursts are averaged equally"
+  ],
+  "answer": 2,
+  "explanation": "The estimate never changes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d20",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Five processes use round robin with quantum 10 ms. The longest a process waits for its next turn is",
+  "options": [
+   "50 ms",
+   "40 ms",
+   "10 ms",
+   "45 ms"
+  ],
+  "answer": 1,
+  "explanation": "(n-1) q.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d21",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Quantum is 4 ms and each context switch costs 1 ms. If processes always use the full quantum, CPU efficiency is",
+  "options": [
+   "75%",
+   "80%",
+   "25%",
+   "100%"
+  ],
+  "answer": 1,
+  "explanation": "4 / 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d22",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which algorithm allows a process to move between ready queues?",
+  "options": [
+   "Multilevel feedback queue",
+   "Multilevel queue",
+   "FCFS",
+   "Priority without ageing"
+  ],
+  "answer": 0,
+  "explanation": "Feedback is the movement.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d23",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An I/O-bound process typically has",
+  "options": [
+   "a few very long CPU bursts",
+   "no CPU bursts",
+   "no waiting state",
+   "many short CPU bursts"
+  ],
+  "answer": 3,
+  "explanation": "It spends most time waiting for I/O.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d24",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Keeping a process on the same processor to benefit from its cache is",
+  "options": [
+   "load balancing",
+   "swapping",
+   "processor affinity",
+   "spooling"
+  ],
+  "answer": 2,
+  "explanation": "Migration loses cached data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d25",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under rate monotonic scheduling the highest priority goes to the task with the",
+  "options": [
+   "longest burst",
+   "latest deadline",
+   "shortest period",
+   "earliest arrival"
+  ],
+  "answer": 2,
+  "explanation": "Priority is fixed by rate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d26",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) FCFS (Q) SJF (R) Round robin with (1) time quantum (2) arrival order (3) burst length.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Each algorithm's selection key.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d27",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which event can cause a scheduling decision only in a preemptive system?",
+  "options": [
+   "A timer interrupt",
+   "Process termination",
+   "A process requesting I/O",
+   "A process calling exit"
+  ],
+  "answer": 0,
+  "explanation": "Timer expiry moves running to ready.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d28",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The medium-term scheduler is mainly concerned with",
+  "options": [
+   "disk head movement",
+   "compiling",
+   "packet routing",
+   "swapping"
+  ],
+  "answer": 3,
+  "explanation": "It swaps processes out and in.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d29",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Priority inversion is commonly handled by",
+  "options": [
+   "increasing the quantum",
+   "FCFS",
+   "paging",
+   "priority inheritance"
+  ],
+  "answer": 3,
+  "explanation": "The low-priority lock holder temporarily gets the higher priority.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d30",
+  "topicId": "it01-process-scheduling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Under non-preemptive priority scheduling, a higher-priority arrival",
+  "options": [
+   "takes the CPU at once",
+   "is rejected",
+   "waits for the running process to finish its burst",
+   "kills the running process"
+  ],
+  "answer": 2,
+  "explanation": "No preemption occurs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d31",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(arrival, burst): P1(0,3), P2(2,6), P3(4,4), P4(6,5), P5(8,2). Under HRRN the process run after P2 (which ends at 9) is",
+  "options": [
+   "P4",
+   "P3",
+   "P5",
+   "P1"
+  ],
+  "answer": 1,
+  "explanation": "At 9 ratios: P3 2.25, P4 1.6, P5 1.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d32",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Processes P1 to P3 have burst 4 and arrive at 0. Under round robin with quantum 2, average waiting time is",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Completions 8, 10, 12; waits 4, 6, 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d33",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which pair of algorithms can never cause starvation?",
+  "options": [
+   "FCFS and round robin",
+   "SJF and SRTF",
+   "Priority and SJF",
+   "SRTF and FCFS"
+  ],
+  "answer": 0,
+  "explanation": "Both serve every process in bounded order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d34",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Throughput is the number of",
+  "options": [
+   "context switches per second",
+   "processes in memory",
+   "interrupts per process",
+   "processes completed per unit time"
+  ],
+  "answer": 3,
+  "explanation": "A measure of completed work.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d35",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is stored in the PCB?\n1. Program counter\n2. CPU registers\n3. Process state",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "1, 2 and 3",
+   "3 only"
+  ],
+  "answer": 2,
+  "explanation": "All three are needed to resume.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d36",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Threads are cheaper to create than processes.\nReason (R): Threads share the address space of their process.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "No new address space has to be built.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d37",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Preemptive scheduling can cause race conditions.\nReason (R): A process may be interrupted while updating shared data.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "The reason explains it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d38",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Turnaround time is 20 and burst is 8 with no I/O. Waiting time is",
+  "options": [
+   "12",
+   "28",
+   "8",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "20 - 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d39",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A process arrives at 3, first runs at 7 and finishes at 15. Its response time is",
+  "options": [
+   "12",
+   "8",
+   "7",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "7 - 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d40",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For periodic tasks on one CPU, earliest deadline first can schedule any set whose utilisation is at most",
+  "options": [
+   "69%",
+   "50%",
+   "100%",
+   "83%"
+  ],
+  "answer": 2,
+  "explanation": "69% is the large-n bound for rate monotonic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d41",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an example of a hard real-time system?",
+  "options": [
+   "Video streaming",
+   "Word processor",
+   "Car airbag controller",
+   "Web browsing"
+  ],
+  "answer": 2,
+  "explanation": "A missed deadline is a failure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d42",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In symmetric multiprocessing",
+  "options": [
+   "one master schedules all",
+   "each processor does its own scheduling",
+   "only one processor runs user code",
+   "processors have separate operating systems"
+  ],
+  "answer": 1,
+  "explanation": "All processors are peers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d43",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The ready queue holds processes that are",
+  "options": [
+   "in memory and waiting for the CPU",
+   "waiting for I/O",
+   "terminated",
+   "not yet created"
+  ],
+  "answer": 0,
+  "explanation": "They only need the processor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-process-scheduling-d44",
+  "topicId": "it01-process-scheduling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The part of the OS that gives control of the CPU to the selected process is the",
+  "options": [
+   "loader",
+   "linker",
+   "spooler",
+   "dispatcher"
+  ],
+  "answer": 3,
+  "explanation": "The scheduler selects; the dispatcher transfers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d1",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A process that can affect or be affected by others is called",
+  "options": [
+   "independent",
+   "orphan",
+   "zombie",
+   "cooperating"
+  ],
+  "answer": 3,
+  "explanation": "Independent processes share nothing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d2",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT a usual reason for process cooperation?",
+  "options": [
+   "Information sharing",
+   "Speed-up",
+   "Removing the need for an operating system",
+   "Modularity"
+  ],
+  "answer": 2,
+  "explanation": "Cooperation relies on the OS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d3",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The two fundamental models of IPC are shared memory and",
+  "options": [
+   "paging",
+   "message passing",
+   "spooling",
+   "polling disks"
+  ],
+  "answer": 1,
+  "explanation": "All mechanisms fall in these.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d4",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In shared memory, the kernel is involved mainly",
+  "options": [
+   "when the region is set up",
+   "on every read",
+   "on every write",
+   "on every context switch only"
+  ],
+  "answer": 0,
+  "explanation": "Later accesses are ordinary memory operations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d5",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The kernel object that connects `ls` to `wc` in `ls | wc` is a",
+  "options": [
+   "pipe",
+   "semaphore",
+   "socket file",
+   "signal"
+  ],
+  "answer": 0,
+  "explanation": "The shell creates an ordinary pipe.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d6",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which statement about a named pipe is correct?",
+  "options": [
+   "It exists only while the creator runs",
+   "It needs a network",
+   "It carries only signals",
+   "Unrelated processes can use it"
+  ],
+  "answer": 3,
+  "explanation": "It has a file-system name and persists.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d7",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Writing to a pipe that has no readers delivers",
+  "options": [
+   "SIGINT",
+   "SIGCHLD",
+   "SIGPIPE",
+   "SIGSTOP"
+  ],
+  "answer": 2,
+  "explanation": "A broken pipe.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d8",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Reading from a pipe after all write ends are closed and data is consumed returns",
+  "options": [
+   "an endless block",
+   "end of file",
+   "SIGKILL",
+   "random data"
+  ],
+  "answer": 1,
+  "explanation": "read returns zero.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d9",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Pressing Ctrl+C in a terminal sends",
+  "options": [
+   "SIGKILL",
+   "SIGINT",
+   "SIGSTOP",
+   "SIGHUP"
+  ],
+  "answer": 1,
+  "explanation": "It interrupts the foreground process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d10",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which signals can a process neither catch nor ignore?\n1. SIGKILL\n2. SIGTERM\n3. SIGSTOP",
+  "options": [
+   "1 and 3 only",
+   "1 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "SIGTERM can be handled.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d11",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A parent is told that a child has ended by",
+  "options": [
+   "SIGPIPE",
+   "SIGSEGV",
+   "SIGALRM",
+   "SIGCHLD"
+  ],
+  "answer": 3,
+  "explanation": "The parent then calls wait.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d12",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sending messages through a mailbox is",
+  "options": [
+   "direct communication",
+   "shared memory",
+   "indirect communication",
+   "memory mapping"
+  ],
+  "answer": 2,
+  "explanation": "The sender names the mailbox, not the process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d13",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With zero-capacity buffering, a sender must",
+  "options": [
+   "never wait",
+   "write to disk",
+   "block until the receiver takes the message",
+   "discard the message"
+  ],
+  "answer": 2,
+  "explanation": "There is nowhere to hold it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d14",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A circular buffer of size 8 using the in/out test described can hold at most",
+  "options": [
+   "8 items",
+   "7 items",
+   "9 items",
+   "4 items"
+  ],
+  "answer": 1,
+  "explanation": "One slot tells full from empty.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d15",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Buffer size is 10, in = 3, out = 7. The number of items present is",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "(3 - 7 + 10) mod 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d16",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a socket address, the process on a host is identified by the",
+  "options": [
+   "MAC address",
+   "subnet mask",
+   "inode",
+   "port number"
+  ],
+  "answer": 3,
+  "explanation": "IP finds the host, port the endpoint.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d17",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which socket type gives a reliable, ordered byte stream?",
+  "options": [
+   "Datagram",
+   "Raw",
+   "Broadcast datagram",
+   "Stream"
+  ],
+  "answer": 3,
+  "explanation": "It runs over TCP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d18",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Converting procedure parameters into a transmittable form is",
+  "options": [
+   "swapping",
+   "linking",
+   "marshalling",
+   "paging"
+  ],
+  "answer": 2,
+  "explanation": "The stub does it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d19",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Shared memory is faster than message passing for large data.\nReason (R): After setup, data need not be copied through the kernel.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "The copy is what is saved.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d20",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): An ordinary pipe can connect any two unrelated processes.\nReason (R): Its descriptors are passed by inheritance.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "The assertion is false because of the reason.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d21",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): Semaphores are used to transfer large blocks of data.\nReason (R): A semaphore holds an integer value.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "They synchronise; they do not move data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d22",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A race condition is one in which",
+  "options": [
+   "two processors have the same speed",
+   "a process waits for the CPU",
+   "a signal is ignored",
+   "the result depends on the order of access to shared data"
+  ],
+  "answer": 3,
+  "explanation": "Timing changes the outcome.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d23",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Peterson's solution is designed for",
+  "options": [
+   "any number of processors",
+   "disk scheduling",
+   "two processes",
+   "page replacement"
+  ],
+  "answer": 2,
+  "explanation": "It uses two flags and a turn variable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d24",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an atomic hardware instruction used to build locks?",
+  "options": [
+   "Branch",
+   "Compare-and-swap",
+   "Load immediate",
+   "No-op"
+  ],
+  "answer": 1,
+  "explanation": "It reads and writes in one step.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d25",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which classic problem is mainly about many readers or one writer of shared data?",
+  "options": [
+   "Dining philosophers",
+   "Readers-writers",
+   "Sleeping barber",
+   "Banker's problem"
+  ],
+  "answer": 1,
+  "explanation": "Readers may overlap, writers may not.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d26",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) pipe (Q) signal (R) socket with (1) network endpoint (2) byte stream between processes (3) asynchronous notification.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Each mechanism's nature.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d27",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Message queues differ from pipes in that they",
+  "options": [
+   "carry no data",
+   "need no kernel",
+   "work only between threads",
+   "preserve message boundaries and types"
+  ],
+  "answer": 3,
+  "explanation": "A receiver can select by type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d28",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which IPC method works between computers?",
+  "options": [
+   "Anonymous pipes",
+   "POSIX signals to a local PID",
+   "Sockets",
+   "Shared memory segment"
+  ],
+  "answer": 2,
+  "explanation": "Sockets use network addresses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d29",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The system call that creates a child in UNIX is",
+  "options": [
+   "pipe",
+   "wait",
+   "fork",
+   "kill"
+  ],
+  "answer": 2,
+  "explanation": "The child inherits open descriptors.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d30",
+  "topicId": "it01-inter-process-communication",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which RPC semantic guarantees the call is not executed more than once?",
+  "options": [
+   "At least once",
+   "At most once",
+   "Maybe twice",
+   "Best effort repeat"
+  ],
+  "answer": 1,
+  "explanation": "Duplicates are detected and discarded.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d31",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "int fd[2]; pipe(fd); Which descriptor is used for writing?",
+  "options": [
+   "fd[1]",
+   "fd[0]",
+   "fd[2]",
+   "both equally"
+  ],
+  "answer": 0,
+  "explanation": "0 reads, 1 writes, like stdin and stdout.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d32",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is correct for message passing?\n1. It suits distributed systems\n2. The kernel handles transfer\n3. It never blocks",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answer": 3,
+  "explanation": "Send and receive can block.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d33",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The command `kill -9 1234` sends",
+  "options": [
+   "SIGTERM",
+   "SIGINT",
+   "SIGHUP",
+   "SIGKILL"
+  ],
+  "answer": 3,
+  "explanation": "Signal 9 is SIGKILL.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d34",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A rendezvous requires",
+  "options": [
+   "non-blocking send and receive",
+   "unbounded buffering",
+   "blocking send and blocking receive",
+   "shared memory"
+  ],
+  "answer": 2,
+  "explanation": "Both parties wait.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d35",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The code segment in which shared data is accessed is the",
+  "options": [
+   "text segment",
+   "critical section",
+   "boot block",
+   "stub"
+  ],
+  "answer": 1,
+  "explanation": "Only one process at a time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d36",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which requirement says a waiting process must get in after a limited number of turns by others?",
+  "options": [
+   "Bounded waiting",
+   "Mutual exclusion",
+   "Progress",
+   "Atomicity"
+  ],
+  "answer": 0,
+  "explanation": "It prevents starvation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d37",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The dining philosophers problem is used to illustrate",
+  "options": [
+   "deadlock and starvation",
+   "page faults",
+   "disk seek",
+   "routing loops"
+  ],
+  "answer": 0,
+  "explanation": "Five processes compete for five forks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d38",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A FIFO persists after the processes using it exit.\nReason (R): It is represented by a name in the file system.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "It stays until removed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d39",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Direct communication requires naming the other process.\nReason (R): Mailboxes are used in direct communication.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "explanation": "Mailboxes belong to indirect communication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d40",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which call makes a parent wait for its child to finish?",
+  "options": [
+   "fork",
+   "wait",
+   "exec",
+   "pipe"
+  ],
+  "answer": 1,
+  "explanation": "It also collects the exit status.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d41",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A child that has ended but whose parent has not yet collected its status is a",
+  "options": [
+   "orphan",
+   "zombie",
+   "daemon",
+   "thread"
+  ],
+  "answer": 1,
+  "explanation": "It keeps a process table entry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d42",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which call replaces a process's program with a new one?",
+  "options": [
+   "exec",
+   "fork",
+   "wait",
+   "signal"
+  ],
+  "answer": 0,
+  "explanation": "The process ID stays the same.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-inter-process-communication-d43",
+  "topicId": "it01-inter-process-communication",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A child whose parent has exited is called an",
+  "options": [
+   "zombie",
+   "suspended process",
+   "idle thread",
+   "orphan"
+  ],
+  "answer": 3,
+  "explanation": "It is adopted by a system process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d1",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The hardware that translates logical to physical addresses is the",
+  "options": [
+   "ALU",
+   "DMA controller",
+   "MMU",
+   "clock"
+  ],
+  "answer": 2,
+  "explanation": "Memory management unit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d2",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A logical address is generated by the",
+  "options": [
+   "disk",
+   "memory chip",
+   "CPU",
+   "compiler at run time"
+  ],
+  "answer": 2,
+  "explanation": "It is also called a virtual address.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d3",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Relocation register holds 14000 and the logical address is 346. The physical address is",
+  "options": [
+   "13654",
+   "14346",
+   "346",
+   "14000"
+  ],
+  "answer": 1,
+  "explanation": "Add the base.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d4",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Holes are 100, 500, 200, 300 and 600 KB in that order. Under first fit a 212 KB request goes to the hole of",
+  "options": [
+   "500 KB",
+   "300 KB",
+   "600 KB",
+   "200 KB"
+  ],
+  "answer": 0,
+  "explanation": "500 is the first large enough.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d5",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Holes are 100, 500, 200, 300 and 600 KB. Under best fit a 212 KB request goes to",
+  "options": [
+   "500 KB",
+   "600 KB",
+   "200 KB",
+   "300 KB"
+  ],
+  "answer": 3,
+  "explanation": "Smallest adequate hole.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d6",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Holes are 100, 500, 200, 300 and 600 KB. Under worst fit a 212 KB request goes to",
+  "options": [
+   "500 KB",
+   "300 KB",
+   "100 KB",
+   "600 KB"
+  ],
+  "answer": 3,
+  "explanation": "Largest hole.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d7",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Compaction is a remedy for",
+  "options": [
+   "internal fragmentation",
+   "thrashing only",
+   "external fragmentation",
+   "page faults"
+  ],
+  "answer": 2,
+  "explanation": "It merges free holes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d8",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Fixed-size blocks of physical memory are called",
+  "options": [
+   "pages",
+   "frames",
+   "segments",
+   "sectors"
+  ],
+  "answer": 1,
+  "explanation": "Pages are the logical blocks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d9",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Page size is 2 KB and a process needs 9 KB. Internal fragmentation is",
+  "options": [
+   "1 KB",
+   "0 KB",
+   "2 KB",
+   "9 KB"
+  ],
+  "answer": 0,
+  "explanation": "Five pages give 10 KB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d10",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A logical address space has 64 pages of 1 KB. The number of bits in a logical address is",
+  "options": [
+   "16",
+   "10",
+   "6",
+   "64"
+  ],
+  "answer": 0,
+  "explanation": "6 + 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d11",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Page size is 1 KB. Logical address 5000 lies in page",
+  "options": [
+   "5",
+   "3",
+   "9",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "5000 div 1024 = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d12",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TLB 20 ns, memory 100 ns, hit ratio 0.9. The effective access time is",
+  "options": [
+   "120 ns",
+   "140 ns",
+   "130 ns",
+   "220 ns"
+  ],
+  "answer": 2,
+  "explanation": "0.9×120 + 0.1×220.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d13",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Memory access is 100 ns, fault service 8 ms and fault rate 0.001. Effective access time is about",
+  "options": [
+   "108 ns",
+   "8.1 microseconds",
+   "8 ms",
+   "1.8 microseconds"
+  ],
+  "answer": 1,
+  "explanation": "99.9 ns + 8000 ns.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d14",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which table has one entry per physical frame?",
+  "options": [
+   "Two-level page table",
+   "Inverted page table",
+   "Segment table",
+   "Hashed directory per process"
+  ],
+  "answer": 1,
+  "explanation": "Its size follows physical memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d15",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The bit that says a page was changed since loading is the",
+  "options": [
+   "dirty bit",
+   "valid bit",
+   "reference bit",
+   "protection bit"
+  ],
+  "answer": 0,
+  "explanation": "Only such pages need writing back.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d16",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Segment 2 has base 4300 and limit 400. Logical address (2, 53) maps to",
+  "options": [
+   "4700",
+   "453",
+   "4247",
+   "4353"
+  ],
+  "answer": 3,
+  "explanation": "53 is within the limit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d17",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Segment 1 has limit 1000. A reference to offset 1222 causes",
+  "options": [
+   "a page hit",
+   "compaction",
+   "a trap",
+   "swapping of the CPU"
+  ],
+  "answer": 2,
+  "explanation": "The offset is out of range.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d18",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Reference string 1 2 3 4 1 2 5 1 2 3 4 5 with 3 frames under FIFO gives how many faults?",
+  "options": [
+   "10",
+   "7",
+   "9",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "The standard Belady string.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d19",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The same string with 4 frames under FIFO gives",
+  "options": [
+   "8 faults",
+   "10 faults",
+   "9 faults",
+   "6 faults"
+  ],
+  "answer": 1,
+  "explanation": "More frames, more faults.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d20",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Reference string 7 0 1 2 0 3 0 4 2 3 0 3 2 with 3 frames under LRU gives",
+  "options": [
+   "9 faults",
+   "7 faults",
+   "10 faults",
+   "8 faults"
+  ],
+  "answer": 0,
+  "explanation": "Evict the least recently used each time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d21",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Optimal replacement is used as a benchmark.\nReason (R): It needs knowledge of future references.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 1,
+  "explanation": "It is a benchmark because it has the fewest faults, not because it needs the future.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d22",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Paging eliminates external fragmentation.\nReason (R): Any free frame can be given to any page.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Frames need not be contiguous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d23",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): Increasing multiprogramming always raises CPU utilisation.\nReason (R): Processes then have fewer frames each.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Past a point it thrashes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d24",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which statements are correct?\n1. LRU can show Belady's anomaly\n2. FIFO can show Belady's anomaly\n3. Optimal can show Belady's anomaly",
+  "options": [
+   "1 and 2 only",
+   "2 only",
+   "3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "explanation": "Stack algorithms are immune.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d25",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The set of pages a process used in its recent window is its",
+  "options": [
+   "working set",
+   "swap set",
+   "page table",
+   "free list"
+  ],
+  "answer": 0,
+  "explanation": "It estimates current need.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d26",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "High page fault activity with low CPU utilisation indicates",
+  "options": [
+   "thrashing",
+   "compaction",
+   "a deadlock in the MMU",
+   "good locality"
+  ],
+  "answer": 0,
+  "explanation": "Time goes into paging.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d27",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Loading a page only when it is referenced is",
+  "options": [
+   "prepaging everything",
+   "overlaying by hand",
+   "spooling",
+   "demand paging"
+  ],
+  "answer": 3,
+  "explanation": "Lazy loading.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d28",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "After servicing a page fault the OS",
+  "options": [
+   "terminates the process",
+   "skips the instruction",
+   "restarts the faulting instruction",
+   "reboots the MMU"
+  ],
+  "answer": 2,
+  "explanation": "The instruction must complete.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d29",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Copy-on-write is most useful after",
+  "options": [
+   "shutdown",
+   "fork",
+   "a disk format",
+   "a context switch"
+  ],
+  "answer": 1,
+  "explanation": "Parent and child share until a write.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d30",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The allocator that splits memory into power-of-two blocks is the",
+  "options": [
+   "slab allocator",
+   "buddy system",
+   "clock algorithm",
+   "banker's algorithm"
+  ],
+  "answer": 1,
+  "explanation": "Buddies can be merged again.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d31",
+  "topicId": "it01-memory-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The second chance algorithm uses the",
+  "options": [
+   "reference bit",
+   "dirty bit only",
+   "valid bit only",
+   "segment limit"
+  ],
+  "answer": 0,
+  "explanation": "A referenced page is skipped once.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d32",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A 32-bit system uses 4 KB pages and 4-byte entries. A single-level page table occupies",
+  "options": [
+   "1 MB",
+   "4 KB",
+   "16 MB",
+   "4 MB"
+  ],
+  "answer": 3,
+  "explanation": "2^20 entries × 4 bytes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d33",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In two-level paging on a 32-bit address with 4 KB pages and 10-bit outer index, the inner index has",
+  "options": [
+   "12 bits",
+   "20 bits",
+   "10 bits",
+   "8 bits"
+  ],
+  "answer": 2,
+  "explanation": "32 - 12 - 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d34",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "TLB hit ratio 0.98, TLB 2 ns, memory 100 ns. EAT is",
+  "options": [
+   "102 ns",
+   "202 ns",
+   "104 ns",
+   "100 ns"
+  ],
+  "answer": 2,
+  "explanation": "0.98×102 + 0.02×202.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d35",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which suffers external fragmentation?\n1. Paging\n2. Segmentation\n3. Variable partitions",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "explanation": "Variable sized blocks leave holes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d36",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Binding that lets a process move during execution is",
+  "options": [
+   "execution-time binding",
+   "compile-time binding",
+   "load-time binding",
+   "link-time only"
+  ],
+  "answer": 0,
+  "explanation": "Needs hardware translation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d37",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A TLB speeds address translation.\nReason (R): It caches recently used page-table entries.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "A hit saves a memory access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d38",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Larger pages reduce page table size.\nReason (R): Fewer pages are needed to cover the address space.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Though internal fragmentation grows.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d39",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Offset in a 512-byte page needs",
+  "options": [
+   "8 bits",
+   "10 bits",
+   "9 bits",
+   "512 bits"
+  ],
+  "answer": 2,
+  "explanation": "2^9 = 512.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d40",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A process has page table: page 0 → frame 5, page 1 → frame 2. With 1 KB pages, logical address 1100 maps to",
+  "options": [
+   "5196",
+   "2124",
+   "1100",
+   "3124"
+  ],
+  "answer": 1,
+  "explanation": "Page 1 offset 76, so 2048 + 76.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d41",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Dynamic linking mainly saves",
+  "options": [
+   "memory and disk space",
+   "CPU registers",
+   "network ports",
+   "interrupts"
+  ],
+  "answer": 0,
+  "explanation": "One library copy is shared.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d42",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Internal fragmentation is waste",
+  "options": [
+   "inside an allocated block",
+   "between blocks",
+   "on the disk surface only",
+   "in the TLB"
+  ],
+  "answer": 0,
+  "explanation": "Allocation exceeds need.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d43",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of disk used to hold swapped-out pages is the",
+  "options": [
+   "boot block",
+   "superblock",
+   "partition table",
+   "swap space"
+  ],
+  "answer": 3,
+  "explanation": "It is the backing store.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-memory-management-d44",
+  "topicId": "it01-memory-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Page-fault frequency control gives a process more frames when its fault rate is",
+  "options": [
+   "below the lower bound",
+   "zero",
+   "above the upper bound",
+   "constant"
+  ],
+  "answer": 2,
+  "explanation": "It needs more memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d1",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The semaphore was introduced by",
+  "options": [
+   "Turing",
+   "Dijkstra",
+   "Codd",
+   "Belady"
+  ],
+  "answer": 1,
+  "explanation": "With operations P and V.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d2",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The wait operation on a semaphore is also written",
+  "options": [
+   "V",
+   "P",
+   "S",
+   "W"
+  ],
+  "answer": 1,
+  "explanation": "V is signal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d3",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A binary semaphore can take the values",
+  "options": [
+   "0 and 1",
+   "any integer",
+   "-1 and 1 only",
+   "1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "It acts like a lock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d4",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A counting semaphore starts at 7. After 20 P and 15 V operations its value is",
+  "options": [
+   "12",
+   "5",
+   "-8",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "7 - 20 + 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d5",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a blocking implementation the semaphore value is -3. This means",
+  "options": [
+   "three resources are free",
+   "the semaphore is corrupt",
+   "three processes are waiting",
+   "three processes are inside"
+  ],
+  "answer": 2,
+  "explanation": "The magnitude counts waiters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d6",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To ensure statement S2 in B runs after S1 in A using a semaphore, initialise it to",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "-1"
+  ],
+  "answer": 2,
+  "explanation": "B waits until A signals.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d7",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In the producer-consumer solution with a buffer of size n, the semaphore empty starts at",
+  "options": [
+   "0",
+   "n",
+   "1",
+   "n - 1"
+  ],
+  "answer": 1,
+  "explanation": "All slots are free.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d8",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If a producer does wait(mutex) before wait(empty) and the buffer is full, the result can be",
+  "options": [
+   "deadlock",
+   "faster production",
+   "a page fault",
+   "no effect"
+  ],
+  "answer": 0,
+  "explanation": "It holds the mutex while waiting for space.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d9",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A spinlock is appropriate when",
+  "options": [
+   "the wait is very long on one CPU",
+   "disk I/O is pending",
+   "memory is full",
+   "the wait is very short on a multiprocessor"
+  ],
+  "answer": 3,
+  "explanation": "Spinning avoids a context switch.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d10",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A mutex differs from a counting semaphore mainly because a mutex",
+  "options": [
+   "can count resources",
+   "never blocks",
+   "is used only by hardware",
+   "has an owner who releases it"
+  ],
+  "answer": 3,
+  "explanation": "It is a lock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d11",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a monitor",
+  "options": [
+   "all processes run inside together",
+   "no condition variables exist",
+   "only one process is active inside at a time",
+   "the hardware disables interrupts for ever"
+  ],
+  "answer": 2,
+  "explanation": "Mutual exclusion is automatic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d12",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Each resource having one instance, a cycle in the resource allocation graph means",
+  "options": [
+   "no deadlock",
+   "deadlock",
+   "starvation only",
+   "a safe state"
+  ],
+  "answer": 1,
+  "explanation": "The cycle is then sufficient.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d13",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With multiple instances per resource type, a cycle means deadlock",
+  "options": [
+   "may or may not exist",
+   "certainly exists",
+   "cannot exist",
+   "exists only for two processes"
+  ],
+  "answer": 0,
+  "explanation": "Another instance may be released.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d14",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Requesting all resources before execution breaks which condition?",
+  "options": [
+   "Hold and wait",
+   "Mutual exclusion",
+   "No preemption",
+   "Circular wait"
+  ],
+  "answer": 0,
+  "explanation": "Nothing is held while waiting.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d15",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The banker's algorithm requires processes to declare in advance their",
+  "options": [
+   "run time",
+   "priority",
+   "page references",
+   "maximum resource need"
+  ],
+  "answer": 3,
+  "explanation": "Max is the key input.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d16",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Max = 9 and Allocation = 2. Need is",
+  "options": [
+   "11",
+   "2",
+   "7",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Max minus Allocation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d17",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Five processes each need at most 3 units. The minimum units guaranteeing no deadlock is",
+  "options": [
+   "10",
+   "11",
+   "15",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "5×2 + 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d18",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A system has 6 tape drives and processes needing 2 each. The maximum number of processes that guarantees no deadlock is",
+  "options": [
+   "6",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "n(1) + 1 ≤ 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d19",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a recovery method?",
+  "options": [
+   "Terminating a deadlocked process",
+   "Ordering requests in advance",
+   "Declaring maximum needs",
+   "Making a file read-only"
+  ],
+  "answer": 0,
+  "explanation": "The others act before deadlock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d20",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Processes keep reacting to each other and change state but make no progress. This is",
+  "options": [
+   "deadlock",
+   "thrashing",
+   "spooling",
+   "livelock"
+  ],
+  "answer": 3,
+  "explanation": "They are not blocked.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d21",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): An unsafe state may not end in deadlock.\nReason (R): Processes may release resources before requesting their maximum.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "The maximum is only a worst case.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d22",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Spooling a printer can remove mutual exclusion for processes.\nReason (R): Only the spooler daemon actually uses the printer.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Processes write to disk instead.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d23",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): Deadlock can occur with only one process and one non-reentrant lock.\nReason (R): It may wait on a lock it already holds.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "This is self-deadlock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d24",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which statements are correct?\n1. Deadlock needs all four conditions\n2. Breaking any one prevents it\n3. A safe state can be deadlocked",
+  "options": [
+   "1 and 2 only",
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "A safe state is never deadlocked.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d25",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A wait-for graph is obtained from a resource allocation graph by removing",
+  "options": [
+   "process nodes",
+   "all edges",
+   "cycles",
+   "resource nodes"
+  ],
+  "answer": 3,
+  "explanation": "Edges then go from process to process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d26",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "One type has 10 units; three processes hold 4, 2 and 2 and may need up to 8, 4 and 5. The state is",
+  "options": [
+   "unsafe",
+   "deadlocked",
+   "impossible",
+   "safe"
+  ],
+  "answer": 3,
+  "explanation": "Free 2 serves P2 (need 2), then 4 serves P1 (need 4) or P3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d27",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mutual exclusion, progress and bounded waiting are requirements for solving the",
+  "options": [
+   "page replacement problem",
+   "disk scheduling problem",
+   "critical section problem",
+   "routing problem"
+  ],
+  "answer": 2,
+  "explanation": "The three classic conditions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d28",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Disabling interrupts for mutual exclusion is unsuitable on",
+  "options": [
+   "single CPU kernels in short sections",
+   "multiprocessor systems",
+   "embedded single core",
+   "a CPU with a timer"
+  ],
+  "answer": 1,
+  "explanation": "Other processors still run.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d29",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Priority inversion is solved by",
+  "options": [
+   "priority inheritance",
+   "round robin only",
+   "compaction",
+   "spooling"
+  ],
+  "answer": 0,
+  "explanation": "The holder is boosted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d30",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The ostrich algorithm means",
+  "options": [
+   "ignoring the possibility of deadlock",
+   "killing all processes",
+   "detecting every second",
+   "preallocating memory"
+  ],
+  "answer": 0,
+  "explanation": "Used when deadlock is rare.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d31",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A semaphore initialised to 3 allows how many processes into the section at once?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Each wait takes one permit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d32",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Four processes each need 2 units. The minimum total units to avoid deadlock is",
+  "options": [
+   "4",
+   "8",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "4×1 + 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d33",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Imposing a total order on resource types prevents",
+  "options": [
+   "mutual exclusion",
+   "circular wait",
+   "hold and wait",
+   "no preemption"
+  ],
+  "answer": 1,
+  "explanation": "No cycle can form.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d34",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Semaphores S = 1, Q = 1. P1 does wait(S); wait(Q). P2 does wait(Q); wait(S). This can cause",
+  "options": [
+   "guaranteed progress",
+   "deadlock",
+   "a page fault",
+   "no blocking ever"
+  ],
+  "answer": 1,
+  "explanation": "Each may hold one and want the other.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d35",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Busy waiting wastes CPU cycles.\nReason (R): The waiting process loops while testing the lock.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "It does no useful work.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d36",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The banker's algorithm is a detection method.\nReason (R): It checks safety before granting requests.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "It is avoidance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d37",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT a deadlock handling strategy?",
+  "options": [
+   "Prevention",
+   "Avoidance",
+   "Compaction",
+   "Detection and recovery"
+  ],
+  "answer": 2,
+  "explanation": "Compaction is for memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d38",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A request edge in a resource allocation graph goes from",
+  "options": [
+   "resource to process",
+   "process to process",
+   "process to resource",
+   "resource to resource"
+  ],
+  "answer": 2,
+  "explanation": "Assignment edges go the other way.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d39",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A state is safe if there exists",
+  "options": [
+   "no running process",
+   "a sequence in which all processes can finish",
+   "an unused CPU",
+   "a cycle in the graph"
+  ],
+  "answer": 1,
+  "explanation": "The safe sequence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d40",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Indefinite postponement of one process while others proceed is",
+  "options": [
+   "starvation",
+   "deadlock",
+   "mutual exclusion",
+   "swapping"
+  ],
+  "answer": 0,
+  "explanation": "The system still advances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d41",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The signal operation on a condition variable with no waiters",
+  "options": [
+   "increments a stored count",
+   "blocks the caller",
+   "deadlocks",
+   "has no effect"
+  ],
+  "answer": 3,
+  "explanation": "Unlike a semaphore it keeps no memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d42",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ten processes use wait(mutex) on a mutex initialised to 1 and one runs inside. How many are blocked if all have called wait?",
+  "options": [
+   "10",
+   "1",
+   "0",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "Only one holds it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-deadlocks-and-semaphores-d43",
+  "topicId": "it01-deadlocks-and-semaphores",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Preempting resources to recover from deadlock must address",
+  "options": [
+   "page size",
+   "baud rate",
+   "victim selection, rollback and starvation",
+   "file extension"
+  ],
+  "answer": 2,
+  "explanation": "The three classic issues.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d1",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sequential access method is based on the model of a",
+  "options": [
+   "hash table",
+   "tape",
+   "tree",
+   "stack"
+  ],
+  "answer": 1,
+  "explanation": "Records are read in order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d2",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which directory structure allows users to create subdirectories?",
+  "options": [
+   "Tree",
+   "Single level",
+   "Two level flat",
+   "None"
+  ],
+  "answer": 0,
+  "explanation": "A tree nests to any depth.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d3",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sharing a subdirectory without cycles is possible in",
+  "options": [
+   "an acyclic-graph directory",
+   "a single-level directory",
+   "a two-level directory",
+   "a pure tree"
+  ],
+  "answer": 0,
+  "explanation": "Links give two parents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d4",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Information such as block size and the number of free blocks is kept in the",
+  "options": [
+   "boot block",
+   "PCB",
+   "page table",
+   "superblock"
+  ],
+  "answer": 3,
+  "explanation": "It describes the file system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d5",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Journaling in a file system mainly helps",
+  "options": [
+   "compression",
+   "encryption",
+   "recovery after a crash",
+   "sorting directories"
+  ],
+  "answer": 2,
+  "explanation": "Logged changes can be replayed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d6",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which allocation method suffers external fragmentation?",
+  "options": [
+   "Linked",
+   "Contiguous",
+   "Indexed",
+   "FAT"
+  ],
+  "answer": 1,
+  "explanation": "It needs one continuous run.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d7",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a classic UNIX inode with 4 KB blocks, 12 direct pointers address",
+  "options": [
+   "12 KB",
+   "48 KB",
+   "4 MB",
+   "480 KB"
+  ],
+  "answer": 1,
+  "explanation": "12 × 4 KB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d8",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With 4 KB blocks and 4-byte pointers, a single indirect block addresses",
+  "options": [
+   "4 MB",
+   "1 MB",
+   "16 MB",
+   "4 KB"
+  ],
+  "answer": 0,
+  "explanation": "1024 × 4 KB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d9",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With 1 KB blocks and 4-byte pointers, a double indirect pointer addresses",
+  "options": [
+   "256 KB",
+   "16 GB",
+   "4 MB",
+   "64 MB"
+  ],
+  "answer": 3,
+  "explanation": "256 × 256 × 1 KB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d10",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 16 GB disk with 4 KB blocks needs a bit vector of",
+  "options": [
+   "4 MB",
+   "64 KB",
+   "512 KB",
+   "16 MB"
+  ],
+  "answer": 2,
+  "explanation": "2^22 bits = 2^19 bytes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d11",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which disk scheduling algorithm is called the elevator algorithm?",
+  "options": [
+   "FCFS",
+   "SSTF",
+   "SCAN",
+   "C-LOOK"
+  ],
+  "answer": 2,
+  "explanation": "It sweeps and reverses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d12",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which disk algorithm can starve distant requests?",
+  "options": [
+   "FCFS",
+   "SSTF",
+   "SCAN",
+   "C-SCAN"
+  ],
+  "answer": 1,
+  "explanation": "Near requests keep winning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d13",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Head at 50, requests 82, 170, 43, 140, 24, 16, 190. Total FCFS head movement is",
+  "options": [
+   "642",
+   "208",
+   "332",
+   "314"
+  ],
+  "answer": 0,
+  "explanation": "32+88+127+97+116+8+174.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d14",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which algorithm serves requests in one direction only and returns without serving?",
+  "options": [
+   "SCAN",
+   "SSTF",
+   "FCFS",
+   "C-SCAN"
+  ],
+  "answer": 3,
+  "explanation": "It gives more uniform waits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d15",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Access time of a disk is mainly",
+  "options": [
+   "CPU time plus page time",
+   "bandwidth plus jitter",
+   "compile plus link time",
+   "seek time plus rotational latency plus transfer"
+  ],
+  "answer": 3,
+  "explanation": "Mechanical delays dominate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d16",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 7200 rpm disk has an average rotational latency of about",
+  "options": [
+   "8.33 ms",
+   "7.2 ms",
+   "4.17 ms",
+   "2 ms"
+  ],
+  "answer": 2,
+  "explanation": "Half of 8.33 ms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d17",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An access matrix stored row by row gives",
+  "options": [
+   "access control lists",
+   "capability lists",
+   "inode tables",
+   "page tables"
+  ],
+  "answer": 1,
+  "explanation": "Each row is one domain's rights.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d18",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "chmod 754 gives others",
+  "options": [
+   "read only",
+   "read and execute",
+   "no access",
+   "full access"
+  ],
+  "answer": 0,
+  "explanation": "The last digit is 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d19",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "On a UNIX directory the execute permission allows a user to",
+  "options": [
+   "enter or search it",
+   "run all files in it",
+   "delete the disk",
+   "change its owner"
+  ],
+  "answer": 0,
+  "explanation": "Needed to access entries.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d20",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A program with the setuid bit runs with the identity of",
+  "options": [
+   "the user who started it",
+   "the group only",
+   "nobody",
+   "the file's owner"
+  ],
+  "answer": 3,
+  "explanation": "For example, passwd.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d21",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Malware that spreads on its own without a host program is a",
+  "options": [
+   "virus",
+   "Trojan",
+   "worm",
+   "logic bomb"
+  ],
+  "answer": 2,
+  "explanation": "It replicates over the network.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d22",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Code that triggers when a date or condition occurs is a",
+  "options": [
+   "trap door",
+   "logic bomb",
+   "worm",
+   "sniffer"
+  ],
+  "answer": 1,
+  "explanation": "It waits for the condition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d23",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A secret entry point left in software by its programmer is a",
+  "options": [
+   "firewall",
+   "trap door",
+   "salt",
+   "journal"
+  ],
+  "answer": 1,
+  "explanation": "Also called a back door.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d24",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The CIA triad stands for confidentiality, integrity and",
+  "options": [
+   "availability",
+   "accounting",
+   "authorisation",
+   "auditing"
+  ],
+  "answer": 0,
+  "explanation": "The three security goals.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d25",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Linked allocation is poor for direct access.\nReason (R): Reaching block n requires following n pointers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Each step may need a disk read.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d26",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Deleting one hard link always removes the file's data.\nReason (R): The inode keeps a count of links.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Data goes only when the count reaches zero.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d27",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): A symbolic link can point to a file on another file system.\nReason (R): It stores a path name rather than an inode number.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Inode numbers are local.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d28",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which are stored in an inode?\n1. Owner\n2. File name\n3. Link count",
+  "options": [
+   "1 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "explanation": "The name is in the directory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d29",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) RAID 0 (Q) RAID 1 (R) RAID 5 with (1) mirroring (2) distributed parity (3) striping.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Level definitions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d30",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Writing data past the end of an array to alter a return address is a",
+  "options": [
+   "SQL injection",
+   "replay attack",
+   "phishing",
+   "buffer overflow"
+  ],
+  "answer": 3,
+  "explanation": "Bounds are not checked.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d31",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which system call loads a file's metadata into memory for later use?",
+  "options": [
+   "close",
+   "unlink",
+   "mount only",
+   "open"
+  ],
+  "answer": 3,
+  "explanation": "Later calls use the descriptor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d32",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Head at 100, requests 55, 180, 110. SSTF serves first",
+  "options": [
+   "55",
+   "180",
+   "110",
+   "any of them"
+  ],
+  "answer": 2,
+  "explanation": "It is nearest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d33",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which free-space method stores one bit per block?",
+  "options": [
+   "Linked list",
+   "Bit vector",
+   "Counting",
+   "Grouping"
+  ],
+  "answer": 1,
+  "explanation": "A bitmap.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d34",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The File Allocation Table stores",
+  "options": [
+   "the next-block links for files",
+   "file contents",
+   "user passwords",
+   "page tables"
+  ],
+  "answer": 0,
+  "explanation": "Links move into a table.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d35",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A Trojan horse is a program that",
+  "options": [
+   "appears useful but does hidden harm",
+   "spreads without user action",
+   "only encrypts backups for safety",
+   "filters network packets"
+  ],
+  "answer": 0,
+  "explanation": "It relies on trust.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d36",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ransomware chiefly attacks which security goal first?",
+  "options": [
+   "Non-repudiation",
+   "Accounting",
+   "Portability",
+   "Availability"
+  ],
+  "answer": 3,
+  "explanation": "The owner cannot use the data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d37",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "rwxr-x--- in octal is",
+  "options": [
+   "754",
+   "700",
+   "750",
+   "640"
+  ],
+  "answer": 2,
+  "explanation": "7, 5, 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d38",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Contiguous allocation gives fast sequential reading.\nReason (R): The blocks are adjacent so head movement is small.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "The reason explains the speed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d39",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A virus needs a host program.\nReason (R): A worm also always needs a host program.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 2,
+  "explanation": "Worms are self-contained.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d40",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mounting a file system means",
+  "options": [
+   "attaching it at a directory in the tree",
+   "formatting it",
+   "encrypting it",
+   "copying it to RAM entirely"
+  ],
+  "answer": 0,
+  "explanation": "It becomes visible there.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d41",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Head at 53, requests 98, 183, 37, 122, 14, 124, 65, 67. SSTF total movement is",
+  "options": [
+   "640",
+   "208",
+   "299",
+   "236"
+  ],
+  "answer": 3,
+  "explanation": "Order 65, 67, 37, 14, 98, 122, 124, 183.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d42",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Least privilege means a process should have",
+  "options": [
+   "all rights",
+   "no rights",
+   "only the rights it needs",
+   "the rights of its creator always"
+  ],
+  "answer": 2,
+  "explanation": "It limits damage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d43",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which file system commonly used by Windows is journaling?",
+  "options": [
+   "FAT16",
+   "FAT32",
+   "NTFS",
+   "ISO 9660"
+  ],
+  "answer": 2,
+  "explanation": "FAT has no journal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-file-systems-security-and-protection-d44",
+  "topicId": "it01-file-systems-security-and-protection",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Protecting stored passwords is best done by storing",
+  "options": [
+   "plain text",
+   "salted hashes",
+   "reversible Base64",
+   "the last four characters"
+  ],
+  "answer": 1,
+  "explanation": "Hashes cannot be reversed directly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d1",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A distributed system appears to its users as",
+  "options": [
+   "a single coherent system",
+   "unrelated computers",
+   "one CPU chip",
+   "a single disk"
+  ],
+  "answer": 0,
+  "explanation": "Transparency is the aim.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d2",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In which do users explicitly know of and log in to separate machines?",
+  "options": [
+   "Distributed operating system",
+   "Single-user OS only",
+   "Embedded firmware",
+   "Network operating system"
+  ],
+  "answer": 3,
+  "explanation": "Transparency is lacking.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d3",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT a usual goal of distributed systems?",
+  "options": [
+   "Resource sharing",
+   "Reliability",
+   "Scalability",
+   "Sharing one physical clock chip"
+  ],
+  "answer": 3,
+  "explanation": "There is no global clock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d4",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hiding that a resource has several copies is",
+  "options": [
+   "access transparency",
+   "migration transparency",
+   "replication transparency",
+   "failure transparency"
+  ],
+  "answer": 2,
+  "explanation": "Users see one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d5",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hiding differences in data representation and access method is",
+  "options": [
+   "location transparency",
+   "access transparency",
+   "concurrency transparency",
+   "relocation transparency"
+  ],
+  "answer": 1,
+  "explanation": "Access looks uniform.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d6",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Computers without shared memory that communicate by messages are",
+  "options": [
+   "loosely coupled",
+   "tightly coupled",
+   "uniprocessor",
+   "hyperthreaded"
+  ],
+  "answer": 0,
+  "explanation": "Each has its own memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d7",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Software between applications and the operating system that hides distribution is",
+  "options": [
+   "middleware",
+   "firmware",
+   "a device driver",
+   "a boot loader"
+  ],
+  "answer": 0,
+  "explanation": "For example, a message broker.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d8",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Cristian's method: client gets server time 10:00:00.000 with round trip 20 ms. It sets its clock to about",
+  "options": [
+   "10:00:00.020",
+   "10:00:00.000",
+   "09:59:59.990",
+   "10:00:00.010"
+  ],
+  "answer": 3,
+  "explanation": "Add half the round trip.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d9",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Process B has Lamport clock 5 and receives a message stamped 9. The receive event is stamped",
+  "options": [
+   "9",
+   "6",
+   "10",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "max(5, 9) + 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d10",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If C(a) < C(b) under Lamport clocks, then",
+  "options": [
+   "a definitely happened before b",
+   "a may or may not have happened before b",
+   "b happened before a",
+   "they are on one machine"
+  ],
+  "answer": 1,
+  "explanation": "The implication runs one way.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d11",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Vector timestamps (2,0,1) and (1,3,0) represent events that are",
+  "options": [
+   "causally ordered first then second",
+   "concurrent",
+   "causally ordered second then first",
+   "identical"
+  ],
+  "answer": 1,
+  "explanation": "Neither is less than or equal in all places.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d12",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In the bully algorithm with processes 1 to 7, process 7 fails and 4 notices. The new coordinator is",
+  "options": [
+   "6",
+   "4",
+   "1",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "The highest live ID wins.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d13",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ricart-Agrawala mutual exclusion with 10 processes needs how many messages per entry?",
+  "options": [
+   "3",
+   "9",
+   "20",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "2(n-1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d14",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A centralised mutual exclusion algorithm needs per entry",
+  "options": [
+   "n messages",
+   "2(n-1) messages",
+   "3 messages",
+   "1 message"
+  ],
+  "answer": 2,
+  "explanation": "Request, grant, release.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d15",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A disadvantage of the central coordinator is that it is",
+  "options": [
+   "unable to order requests",
+   "the most message hungry",
+   "a single point of failure",
+   "impossible to implement"
+  ],
+  "answer": 2,
+  "explanation": "Its crash stops everyone.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d16",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In two-phase commit the first phase is",
+  "options": [
+   "commit",
+   "voting",
+   "recovery",
+   "checkpoint"
+  ],
+  "answer": 1,
+  "explanation": "Participants say whether they can.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d17",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If one participant votes no in two-phase commit, the outcome is",
+  "options": [
+   "abort everywhere",
+   "commit by majority",
+   "commit at the voters of yes",
+   "retry for ever"
+  ],
+  "answer": 0,
+  "explanation": "Unanimity is required.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d18",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A false deadlock reported due to delayed information is a",
+  "options": [
+   "livelock",
+   "Byzantine fault",
+   "soft deadline",
+   "phantom deadlock"
+  ],
+  "answer": 3,
+  "explanation": "The edges no longer exist.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d19",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under wait-die, an older transaction requesting a lock held by a younger one",
+  "options": [
+   "dies",
+   "preempts the younger",
+   "is deleted",
+   "waits"
+  ],
+  "answer": 3,
+  "explanation": "Old waits, young dies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d20",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under wound-wait, an older transaction requesting a lock held by a younger one",
+  "options": [
+   "waits",
+   "aborts itself",
+   "forces the younger to abort",
+   "ignores the lock"
+  ],
+  "answer": 2,
+  "explanation": "The old wounds the young.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d21",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A node that behaves arbitrarily, even maliciously, shows a",
+  "options": [
+   "crash failure",
+   "Byzantine failure",
+   "omission failure",
+   "timing failure"
+  ],
+  "answer": 1,
+  "explanation": "The most general kind.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d22",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Tolerating 2 Byzantine nodes needs at least",
+  "options": [
+   "7 nodes",
+   "5 nodes",
+   "6 nodes",
+   "4 nodes"
+  ],
+  "answer": 0,
+  "explanation": "3f + 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d23",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A majority-based system tolerating 2 crashed nodes needs at least",
+  "options": [
+   "5 nodes",
+   "3 nodes",
+   "7 nodes",
+   "4 nodes"
+  ],
+  "answer": 0,
+  "explanation": "2f + 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d24",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Raft and Paxos are algorithms for",
+  "options": [
+   "page replacement",
+   "disk scheduling",
+   "compression",
+   "consensus"
+  ],
+  "answer": 3,
+  "explanation": "Nodes agree on values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d25",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In HDFS the metadata is kept by the",
+  "options": [
+   "DataNode",
+   "client",
+   "NameNode",
+   "reducer"
+  ],
+  "answer": 2,
+  "explanation": "DataNodes hold blocks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d26",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Distributed systems need logical clocks.\nReason (R): Physical clocks cannot be perfectly synchronised.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "So order is tracked logically.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d27",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Two-phase commit is non-blocking.\nReason (R): The coordinator collects votes before deciding.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Participants can block if it fails.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d28",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): Eventual consistency can improve availability.\nReason (R): Replicas may accept operations without waiting for all others.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "No global agreement is needed first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d29",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which are election algorithms?\n1. Bully\n2. Chang-Roberts ring\n3. Banker's",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answer": 3,
+  "explanation": "Banker's avoids deadlock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d30",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NFS is mainly used to",
+  "options": [
+   "schedule CPUs",
+   "send email",
+   "access remote files as if local",
+   "compile programs"
+  ],
+  "answer": 2,
+  "explanation": "Network File System.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d31",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Moving a running process to another machine is",
+  "options": [
+   "paging",
+   "spooling",
+   "process migration",
+   "forking"
+  ],
+  "answer": 2,
+  "explanation": "Used for load balance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d32",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which theorem concerns consistency, availability and partition tolerance?",
+  "options": [
+   "Nyquist",
+   "CAP",
+   "Amdahl",
+   "Little"
+  ],
+  "answer": 1,
+  "explanation": "Brewer's theorem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d33",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The token ring mutual exclusion method risks",
+  "options": [
+   "loss of the token",
+   "two tokens by design",
+   "no ordering at all",
+   "needing shared memory"
+  ],
+  "answer": 0,
+  "explanation": "A lost token must be regenerated.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d34",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Berkeley algorithm suits systems where",
+  "options": [
+   "an atomic clock is attached to each node",
+   "there is one computer",
+   "messages never arrive",
+   "no machine has an authoritative time source"
+  ],
+  "answer": 3,
+  "explanation": "It averages the group.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d35",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A sends a message at Lamport time 3 after its event. B's clock is 7. The receive time at B is",
+  "options": [
+   "4",
+   "10",
+   "3",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "max(7, 3) + 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d36",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Replication mainly improves",
+  "options": [
+   "consistency for free",
+   "CPU instruction speed",
+   "availability and read performance",
+   "compile time"
+  ],
+  "answer": 2,
+  "explanation": "Copies must still be kept in step.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d37",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a peer-to-peer characteristic?",
+  "options": [
+   "Only one server exists",
+   "Each node can be client and server",
+   "Clients never communicate",
+   "No network is needed"
+  ],
+  "answer": 1,
+  "explanation": "Roles are symmetric.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d38",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A distributed system can keep working when one machine fails.\nReason (R): Work and data can be replicated on others.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Redundancy gives fault tolerance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d39",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): RPC is identical to a local call in every way.\nReason (R): Network failures can occur during a remote call.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Remote calls have extra failure modes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d40",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HDFS keeps by default how many copies of each block?",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "The default replication factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d41",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a client-server model the server",
+  "options": [
+   "only sends requests",
+   "has no resources",
+   "waits for and serves requests",
+   "cannot serve many clients"
+  ],
+  "answer": 2,
+  "explanation": "Clients initiate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d42",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Scalability is the ability to",
+  "options": [
+   "run without electricity",
+   "grow in size or load while keeping performance acceptable",
+   "avoid all failures",
+   "use one central lock"
+  ],
+  "answer": 1,
+  "explanation": "Central parts limit it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it01-distributed-operating-systems-d43",
+  "topicId": "it01-distributed-operating-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Edge-chasing algorithms are used to detect",
+  "options": [
+   "disk errors",
+   "distributed deadlock",
+   "memory leaks",
+   "routing loops in cables"
+  ],
+  "answer": 1,
+  "explanation": "Probes follow wait edges.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
