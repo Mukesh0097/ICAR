@@ -62,8 +62,8 @@ npm run typecheck
 
 ## What is not done yet
 
-- **Study notes:** all 112 topics. All ten IT units, all maths units and agriculture units GA1 to GA3 are written in depth with 50 or more questions per topic; the other 24 topics are still brief.
-- **Questions:** 4865. The first 36 were checked by hand. The rest are AI-drafted and self-checked, with no second review.
+- **Study notes:** all 112 topics. All ten IT units, all maths units and agriculture units GA1 to GA5 are written in depth with 50 or more questions per topic; the other 19 topics are still brief.
+- **Questions:** 5114. The first 36 were checked by hand. The rest are AI-drafted and self-checked, with no second review.
 - **PYQs:** none. No past papers have been sourced, so no PYQ section or PYQ paper appears.
 - **Mocks:** 0 of 10 Prelims and 0 of 10 Mains full mocks. There are two 4-question sample mocks.
 - **Deployment:** tested locally against MongoDB 8.0, not yet on Vercel or Atlas.
