@@ -1,6 +1,6 @@
 {
  "id": "ga4-ict-in-agriculture",
- "explanation": "## Basics\n**ICT in agriculture** uses phones, internet, satellites, sensors and software to inform and support farming.\n\n## Services\n| Service | Purpose |\n|---|---|\n| **e-NAM** (2016) | Online trading across mandis |\n| **Kisan Call Centre** (2004) | Toll free 1800-180-1551 |\n| **Meghdoot** app | Weather based advisories (IMD, IITM, ICAR) |\n| **Kisan Suvidha** app | Weather, prices, advisories |\n| **Soil Health Card** portal | Nutrient status |\n| **AGMARKNET** | Market prices |\n| **mKisan** | SMS advisories |\n\n## Tools\n**GIS** stores and analyses spatial data; **GPS** gives location (India's system is **NavIC**); **remote sensing** observes without contact. **NDVI** = (NIR − Red)/(NIR + Red), range −1 to +1; healthy vegetation is high. **Precision farming** applies inputs by variation. Drones spray and map; IoT sensors monitor soil moisture; AI and machine learning detect disease from images. **Expert systems** give advice like a specialist. The **Digital Agriculture Mission** (2024) builds AgriStack with farmer IDs.\n\n## Basic computing terms\nHardware, software, operating system, internet, spreadsheet, database.",
+ "explanation": "> How to read this chapter: sections cite the NCERT books listed under Sources. Sections marked † are earlier notes or standard textbook knowledge that were **not** checked against them.\n\n## Precision farming\nPrecision farming gives plants the right amount of water, nutrients and care at the right time, raising yield while protecting the environment.\n\n| Operation | Conventional | Precision |\n|---|---|---|\n| Sowing | Broadcasting, hand tools | Machines at set depth and spacing |\n| Irrigation | Flooding | Micro-irrigation guided by soil moisture sensors |\n| Fertiliser, pesticide | Dose by experience | Need based, from soil analysis, imagery and apps |\n| Harvest | Higher losses | Sensors, automated harvesters, digital labels |\n\nA **crop health map** made from satellite or drone imagery shows which patches are stressed, so inputs can be targeted.\n\n### Sensors and their actions\n| Sensor | Action triggered |\n|---|---|\n| Soil moisture | Starts or stops drip irrigation |\n| Temperature and humidity | Runs fans or misting; monitors produce in transit |\n| Light dependent resistor | Switches an insect light trap on at night |\n\n**Fertigation** adds fertiliser to the drip tank; a filter keeps emitters from clogging. The **National Pest Surveillance System** app of ICAR uses machine learning to identify insect pests, and apps such as **Kisan Suvidha** give weather and market prices. **QR codes** on packs record origin and harvest date.\n\n## Basics †\n**ICT in agriculture** uses phones, internet, satellites, sensors and software to inform and support farming.\n\n## Services †\n| Service | Purpose |\n|---|---|\n| **e-NAM** (2016) | Online trading across mandis |\n| **Kisan Call Centre** (2004) | Toll free 1800-180-1551 |\n| **Meghdoot** app | Weather based advisories (IMD, IITM, ICAR) |\n| **Kisan Suvidha** app | Weather, prices, advisories |\n| **Soil Health Card** portal | Nutrient status |\n| **AGMARKNET** | Market prices |\n| **mKisan** | SMS advisories |\n\n## Tools †\n**GIS** stores and analyses spatial data; **GPS** gives location (India's system is **NavIC**); **remote sensing** observes without contact. **NDVI** = (NIR − Red)/(NIR + Red), range −1 to +1; healthy vegetation is high. **Precision farming** applies inputs by variation. Drones spray and map; IoT sensors monitor soil moisture; AI and machine learning detect disease from images. **Expert systems** give advice like a specialist. The **Digital Agriculture Mission** (2024) builds AgriStack with farmer IDs.\n\n## Basic computing terms †\nHardware, software, operating system, internet, spreadsheet, database.",
  "revisionNote": "- e-NAM 2016; KCC 2004\n- NDVI = (NIR−Red)/(NIR+Red)\n- NavIC is India's navigation system",
  "probableTypes": [
   {
@@ -12,6 +12,16 @@
    "type": "Technology terms",
    "example": "What does NDVI show?",
    "why": "Recall."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Vocational education textbook (NCERT), chapter on precision farming",
+   "publisher": "NCERT",
+   "locator": "Precision Farming",
+   "url": "https://ncert.nic.in/textbook/pdf/iekv103.pdf",
+   "supports": "Precision farming practice, sensors, drip fertigation, pest identification app and farm apps"
   }
  ]
 }
