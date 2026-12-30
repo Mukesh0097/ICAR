@@ -31,7 +31,8 @@ Each phase ships with tests.
 1. **Foundation:** content status, sources and question provenance in the data model, enforced by `check-content`.
 2. **Study tools:** topic tabs, contents, previous/next, bookmarks, search, revision centre with spaced revision.
 3. **Practice and analytics:** quick quizzes from the whole topic bank, difficulty-wise results, recommendations, planner.
-4. **Syllabus:** re-read the official ICAR syllabus, record it as a versioned source, map T-3 and T-4, add subtopics.
+4. **Syllabus:** done except subtopics. The official 2026 scheme is recorded in `config/syllabus.ts`; it gives one syllabus
+   for both T-3 and T-4, and its ten IT units and four Preliminary subjects match the app.
 5. **Content:** rewrite chapters and question explanations subject by subject from cited sources. This is the largest phase by far.
 
 ## Deliberate choices

@@ -72,5 +72,6 @@ npm run typecheck
 - **PYQs:** none. No past papers have been sourced, so no PYQ section or PYQ paper appears.
 - **Mocks:** 0 of 10 Prelims and 0 of 10 Mains full mocks. There are two 4-question sample mocks.
 - **Deployment:** tested locally against MongoDB 8.0, not yet on Vercel or Atlas.
-- **Syllabus:** topic names are paraphrased from a scanned official PDF. General English topic splits are our own.
+- **Syllabus:** follows the 2026 ICAR scheme recorded in `config/syllabus.ts`, one syllabus for both T-3 and T-4. Topic
+  names are paraphrased from the scanned PDF; General English topic splits are our own. No official subtopic list yet.
 - **Sign-in:** wrong passwords are delayed by one second, with no lockout. Use a long password.
