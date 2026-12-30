@@ -13,7 +13,7 @@
    "Glycine max"
   ],
   "answer": 0,
-  "explanation": "The answer is Oryza sativa.",
+  "explanation": "Rice is Oryza sativa. The other cultivated species, Oryza glaberrima, is African rice.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "Triticum aestivum"
   ],
   "answer": 3,
-  "explanation": "The answer is Triticum aestivum.",
+  "explanation": "Bread wheat is the hexaploid Triticum aestivum; durum (macaroni) wheat is Triticum durum.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "Cicer arietinum"
   ],
   "answer": 2,
-  "explanation": "The answer is Zea mays.",
+  "explanation": "Maize is Zea mays, family Poaceae. It is often called the queen of cereals.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "kodo"
   ],
   "answer": 1,
-  "explanation": "The answer is bajra.",
+  "explanation": "Pearl millet (Pennisetum glaucum) is called bajra and is grown mainly in dry areas such as Rajasthan.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "sawan"
   ],
   "answer": 1,
-  "explanation": "The answer is ragi.",
+  "explanation": "Finger millet (Eleusine coracana) is ragi, known for its high calcium content.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "Barley"
   ],
   "answer": 0,
-  "explanation": "The answer is Maize.",
+  "explanation": "Maize fixes carbon first into a four-carbon acid, which limits photorespiration. Sugarcane and sorghum are also C4.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "Wheat"
   ],
   "answer": 3,
-  "explanation": "The answer is Wheat.",
+  "explanation": "Wheat fixes carbon directly into a three-carbon compound (C3), as do rice and most pulses.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "90-100"
   ],
   "answer": 2,
-  "explanation": "The answer is 20-25.",
+  "explanation": "Crown root initiation comes about 20 to 25 days after sowing and is the most critical stage for irrigating wheat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "Pisum sativum"
   ],
   "answer": 2,
-  "explanation": "The answer is Cicer arietinum.",
+  "explanation": "Chickpea (gram) is Cicer arietinum, the leading pulse of India by output.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "Phaseolus vulgaris"
   ],
   "answer": 1,
-  "explanation": "The answer is Cajanus cajan.",
+  "explanation": "Pigeon pea (arhar or tur) is Cajanus cajan.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "Lathyrus sativus"
   ],
   "answer": 0,
-  "explanation": "The answer is Vigna radiata.",
+  "explanation": "Green gram (moong) is Vigna radiata; black gram is Vigna mungo.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "Khesari"
   ],
   "answer": 3,
-  "explanation": "The answer is Khesari.",
+  "explanation": "Heavy, prolonged eating of khesari (Lathyrus sativus) is linked to lathyrism because of the neurotoxin ODAP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "groundnut"
   ],
   "answer": 3,
-  "explanation": "The answer is groundnut.",
+  "explanation": "After fertilisation the groundnut flower forms a peg that grows into the soil, where the pod develops.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "Ricinus communis"
   ],
   "answer": 2,
-  "explanation": "The answer is Glycine max.",
+  "explanation": "Soybean is Glycine max, a legume grown mainly as a kharif oilseed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "5%"
   ],
   "answer": 1,
-  "explanation": "The answer is 40%.",
+  "explanation": "Soybean seed has about 40% protein and about 20% oil.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "Carthamus tinctorius"
   ],
   "answer": 0,
-  "explanation": "The answer is Brassica juncea.",
+  "explanation": "Indian mustard (raya) is Brassica juncea.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "Brassica napus"
   ],
   "answer": 0,
-  "explanation": "The answer is Ricinus communis.",
+  "explanation": "Castor (Ricinus communis) oil is rich in ricinoleic acid and used in lubricants and industry.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "Lucerne"
   ],
   "answer": 3,
-  "explanation": "The answer is Lucerne.",
+  "explanation": "Lucerne (alfalfa), a perennial legume with protein-rich fodder, is called the queen of fodders. Berseem is often called the king.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "Avena sativa"
   ],
   "answer": 2,
-  "explanation": "The answer is Trifolium alexandrinum.",
+  "explanation": "Berseem, or Egyptian clover, is Trifolium alexandrinum, a main rabi fodder.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "stover"
   ],
   "answer": 1,
-  "explanation": "The answer is silage.",
+  "explanation": "Silage is made by packing green fodder without air, where lactic acid bacteria preserve it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "compost"
   ],
   "answer": 1,
-  "explanation": "The answer is hay.",
+  "explanation": "Hay is fodder dried to about 15% moisture or less so that it can be stored without spoiling.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "trap crop"
   ],
   "answer": 0,
-  "explanation": "The answer is ratoon.",
+  "explanation": "Ratooning lets the stubble sprout again, common in sugarcane, which saves seed and land preparation.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "relay cropping"
   ],
   "answer": 3,
-  "explanation": "The answer is relay cropping.",
+  "explanation": "In relay cropping the next crop is sown into the standing one, saving time, as with lentil or lathyrus in rice.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "crop rotation"
   ],
   "answer": 2,
-  "explanation": "The answer is intercropping.",
+  "explanation": "Intercropping grows crops together in set rows. Mixed cropping has no fixed row pattern.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "flax"
   ],
   "answer": 2,
-  "explanation": "The answer is jute.",
+  "explanation": "Jute is called the golden fibre for its colour and value; West Bengal is the main producer.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "root"
   ],
   "answer": 1,
-  "explanation": "The answer is seed coat.",
+  "explanation": "Cotton lint grows as hairs from the outer layer of the seed coat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "seed"
   ],
   "answer": 0,
-  "explanation": "The answer is stem.",
+  "explanation": "Sugar is stored in the stalk, which is the stem of the plant.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "Cuttack"
   ],
   "answer": 3,
-  "explanation": "The answer is Cuttack.",
+  "explanation": "ICAR's National Rice Research Institute is at Cuttack in Odisha.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "Karnal"
   ],
   "answer": 3,
-  "explanation": "The answer is Karnal.",
+  "explanation": "The Indian Institute of Wheat and Barley Research is at Karnal in Haryana.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "Lucknow"
   ],
   "answer": 2,
-  "explanation": "The answer is Kanpur.",
+  "explanation": "The Indian Institute of Pulses Research is at Kanpur.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -613,7 +613,7 @@
    "Junagadh"
   ],
   "answer": 1,
-  "explanation": "The answer is Indore.",
+  "explanation": "The ICAR institute for soybean research is at Indore.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -633,7 +633,7 @@
    "Rajendranagar"
   ],
   "answer": 0,
-  "explanation": "The answer is Junagadh.",
+  "explanation": "The Directorate of Groundnut Research is at Junagadh in Gujarat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1093,7 +1093,7 @@
    "pomology"
   ],
   "answer": 3,
-  "explanation": "The answer is pomology.",
+  "explanation": "Pomology is fruit science. Olericulture deals with vegetables and floriculture with flowers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1113,7 +1113,7 @@
    "viticulture"
   ],
   "answer": 2,
-  "explanation": "The answer is olericulture.",
+  "explanation": "Olericulture is the branch of horticulture dealing with vegetables.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1133,7 +1133,7 @@
    "oysters"
   ],
   "answer": 2,
-  "explanation": "The answer is grapes.",
+  "explanation": "Viticulture is grape growing.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1153,7 +1153,7 @@
    "guava"
   ],
   "answer": 1,
-  "explanation": "The answer is mango.",
+  "explanation": "Mango is the national fruit of India.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1173,7 +1173,7 @@
    "Chausa and Banganapalli"
   ],
   "answer": 0,
-  "explanation": "The answer is Neelum and Dashehari.",
+  "explanation": "Mallika was bred at IARI from Neelum crossed with Dashehari. Amrapali is the reverse cross, Dashehari x Neelum.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1193,7 +1193,7 @@
    "suckers"
   ],
   "answer": 3,
-  "explanation": "The answer is suckers.",
+  "explanation": "Banana is propagated by suckers, mainly sword suckers, and increasingly by tissue culture.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1213,7 +1213,7 @@
    "air layering"
   ],
   "answer": 3,
-  "explanation": "The answer is air layering.",
+  "explanation": "Litchi is usually multiplied by air layering (gootee) in the rainy season.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1233,7 +1233,7 @@
    "cambium only"
   ],
   "answer": 2,
-  "explanation": "The answer is rootstock.",
+  "explanation": "The rootstock gives the root system; the scion on top gives the shoot and fruit.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1253,7 +1253,7 @@
    "fruit"
   ],
   "answer": 1,
-  "explanation": "The answer is stem.",
+  "explanation": "A potato tuber is a swollen underground stem, shown by its eyes, which are buds.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1273,7 +1273,7 @@
    "flower"
   ],
   "answer": 0,
-  "explanation": "The answer is root.",
+  "explanation": "Sweet potato is a swollen root that stores food.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1293,7 +1293,7 @@
    "tuber root"
   ],
   "answer": 0,
-  "explanation": "The answer is rhizome.",
+  "explanation": "Ginger is an underground horizontal stem, a rhizome.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1313,7 +1313,7 @@
    "bulb"
   ],
   "answer": 3,
-  "explanation": "The answer is bulb.",
+  "explanation": "An onion bulb is a short stem with fleshy leaf bases that store food.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1333,7 +1333,7 @@
    "capsaicin"
   ],
   "answer": 2,
-  "explanation": "The answer is lycopene.",
+  "explanation": "Lycopene is the red carotenoid of ripe tomato.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1353,7 +1353,7 @@
    "curcumin"
   ],
   "answer": 1,
-  "explanation": "The answer is capsaicin.",
+  "explanation": "Capsaicin causes chilli pungency and is measured in Scoville units.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1373,7 +1373,7 @@
    "tannin"
   ],
   "answer": 1,
-  "explanation": "The answer is piperine.",
+  "explanation": "Piperine is the main pungent alkaloid of black pepper.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1393,7 +1393,7 @@
    "anthocyanin"
   ],
   "answer": 0,
-  "explanation": "The answer is curcumin.",
+  "explanation": "Curcumin gives turmeric its yellow colour.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1413,7 +1413,7 @@
    "Cardamom"
   ],
   "answer": 3,
-  "explanation": "The answer is Cardamom.",
+  "explanation": "Cardamom is called the queen of spices and black pepper the king.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1433,7 +1433,7 @@
    "leaf"
   ],
   "answer": 2,
-  "explanation": "The answer is stigma and style of Crocus sativus.",
+  "explanation": "Saffron is the dried stigmas and style tops of Crocus sativus, grown mainly in Kashmir.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1453,7 +1453,7 @@
    "bark"
   ],
   "answer": 2,
-  "explanation": "The answer is flower bud.",
+  "explanation": "Cloves are unopened flower buds of Syzygium aromaticum, dried after picking.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1473,7 +1473,7 @@
    "stigma"
   ],
   "answer": 1,
-  "explanation": "The answer is bark.",
+  "explanation": "Cinnamon is the dried inner bark of the cinnamon tree.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1493,7 +1493,7 @@
    "Tea"
   ],
   "answer": 0,
-  "explanation": "The answer is Coconut.",
+  "explanation": "Every part of the coconut palm is used, hence the name kalpavriksha.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1513,7 +1513,7 @@
    "Hevea brasiliensis"
   ],
   "answer": 3,
-  "explanation": "The answer is Hevea brasiliensis.",
+  "explanation": "Natural rubber comes from the latex of Hevea brasiliensis; Kerala leads in India.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1533,7 +1533,7 @@
    "Camellia sinensis"
   ],
   "answer": 3,
-  "explanation": "The answer is Camellia sinensis.",
+  "explanation": "Tea is Camellia sinensis. Coffee belongs to the genus Coffea.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1553,7 +1553,7 @@
    "Date"
   ],
   "answer": 2,
-  "explanation": "The answer is Aonla.",
+  "explanation": "Aonla (Indian gooseberry) is one of the richest fruit sources of vitamin C, after Barbados cherry.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1573,7 +1573,7 @@
    "banana"
   ],
   "answer": 1,
-  "explanation": "The answer is apple.",
+  "explanation": "Temperate fruits such as apple need a period of cold to break bud dormancy and flower.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1593,7 +1593,7 @@
    "ratooning"
   ],
   "answer": 0,
-  "explanation": "The answer is protected cultivation.",
+  "explanation": "Polyhouses control temperature, humidity and pests, which is protected cultivation.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1613,7 +1613,7 @@
    "mulching"
   ],
   "answer": 0,
-  "explanation": "The answer is pruning.",
+  "explanation": "Pruning removes shoots or branches to balance growth and fruiting and improve light.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1633,7 +1633,7 @@
    "Bengaluru"
   ],
   "answer": 3,
-  "explanation": "The answer is Bengaluru.",
+  "explanation": "ICAR's Indian Institute of Horticultural Research is at Bengaluru.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1653,7 +1653,7 @@
    "Trichy"
   ],
   "answer": 2,
-  "explanation": "The answer is Shimla.",
+  "explanation": "The Central Potato Research Institute is at Shimla in Himachal Pradesh.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1673,7 +1673,7 @@
    "Rajgurunagar"
   ],
   "answer": 1,
-  "explanation": "The answer is Varanasi.",
+  "explanation": "The Indian Institute of Vegetable Research is at Varanasi.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1693,7 +1693,7 @@
    "Solapur"
   ],
   "answer": 1,
-  "explanation": "The answer is Tiruchirappalli.",
+  "explanation": "The National Research Centre for Banana is at Tiruchirappalli in Tamil Nadu.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1713,7 +1713,7 @@
    "Bikaner"
   ],
   "answer": 0,
-  "explanation": "The answer is Muzaffarpur.",
+  "explanation": "The National Research Centre on Litchi is at Muzaffarpur in Bihar.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2173,7 +2173,7 @@
    "Fertiliser price"
   ],
   "answer": 3,
-  "explanation": "The answer is Fertiliser price.",
+  "explanation": "The disease triangle has a susceptible host, a virulent pathogen and a favourable environment. Prices play no part.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2193,7 +2193,7 @@
    "helminths of animals"
   ],
   "answer": 2,
-  "explanation": "The answer is fungi.",
+  "explanation": "Fungi cause the largest number of plant diseases.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2213,7 +2213,7 @@
    "Ustilago nuda"
   ],
   "answer": 1,
-  "explanation": "The answer is Pyricularia oryzae.",
+  "explanation": "Rice blast is caused by Pyricularia oryzae (Magnaporthe oryzae) and gives spindle-shaped leaf spots.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2233,7 +2233,7 @@
    "thrips"
   ],
   "answer": 0,
-  "explanation": "The answer is green leafhopper.",
+  "explanation": "The green leafhopper (Nephotettix virescens) spreads the tungro viruses.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2253,7 +2253,7 @@
    "Albugo candida"
   ],
   "answer": 0,
-  "explanation": "The answer is Bipolaris (Helminthosporium) oryzae.",
+  "explanation": "Brown spot is caused by Bipolaris oryzae and is worse in nutrient-poor soils.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2273,7 +2273,7 @@
    "Brown spot"
   ],
   "answer": 3,
-  "explanation": "The answer is Brown spot.",
+  "explanation": "A brown spot (Helminthosporium) epidemic contributed to crop loss before the 1943 famine, which also had economic and policy causes.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2293,7 +2293,7 @@
    "Alternaria"
   ],
   "answer": 2,
-  "explanation": "The answer is Puccinia.",
+  "explanation": "Wheat rusts are species of Puccinia: stem (black), leaf (brown) and stripe (yellow).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2313,7 +2313,7 @@
    "Crown rust"
   ],
   "answer": 1,
-  "explanation": "The answer is Stem rust.",
+  "explanation": "Stem rust, Puccinia graminis tritici, forms dark spores and is called black rust.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2333,7 +2333,7 @@
    "Erysiphe graminis"
   ],
   "answer": 1,
-  "explanation": "The answer is Tilletia indica.",
+  "explanation": "Karnal bunt, first reported from Karnal, is caused by Tilletia indica and partly blackens grains with a fishy smell.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2353,7 +2353,7 @@
    "in insects"
   ],
   "answer": 0,
-  "explanation": "The answer is inside the seed embryo.",
+  "explanation": "Loose smut is internally seed borne: the fungus rests in the embryo, so systemic seed treatment is needed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2373,7 +2373,7 @@
    "late blight"
   ],
   "answer": 3,
-  "explanation": "The answer is late blight.",
+  "explanation": "Late blight, caused by Phytophthora infestans, triggered the Irish famine of the 1840s.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2393,7 +2393,7 @@
    "Puccinia kuehnii"
   ],
   "answer": 2,
-  "explanation": "The answer is Colletotrichum falcatum.",
+  "explanation": "Red rot is caused by Colletotrichum falcatum and reddens the internal tissue of the cane.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2413,7 +2413,7 @@
    "cotton"
   ],
   "answer": 2,
-  "explanation": "The answer is sugarcane.",
+  "explanation": "Whip smut of sugarcane forms a black whip-like structure at the shoot tip.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2433,7 +2433,7 @@
    "nematode"
   ],
   "answer": 1,
-  "explanation": "The answer is virus.",
+  "explanation": "Okra yellow vein mosaic virus is spread by the whitefly.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2453,7 +2453,7 @@
    "a phytoplasma"
   ],
   "answer": 0,
-  "explanation": "The answer is a bacterium.",
+  "explanation": "Citrus canker is bacterial, caused by Xanthomonas citri.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2473,7 +2473,7 @@
    "phytoplasma"
   ],
   "answer": 3,
-  "explanation": "The answer is phytoplasma.",
+  "explanation": "Little leaf of brinjal is caused by a phytoplasma and spread by leafhoppers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2493,7 +2493,7 @@
    "pearl millet"
   ],
   "answer": 3,
-  "explanation": "The answer is pearl millet.",
+  "explanation": "Green ear (downy mildew, Sclerospora graminicola) turns the pearl millet ear into leafy growth.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2513,7 +2513,7 @@
    "mango"
   ],
   "answer": 2,
-  "explanation": "The answer is groundnut.",
+  "explanation": "Tikka is the early and late leaf spot disease of groundnut caused by Cercospora species.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2533,7 +2533,7 @@
    "Phytophthora parasitica"
   ],
   "answer": 1,
-  "explanation": "The answer is Albugo candida.",
+  "explanation": "Albugo candida causes white pustules on mustard leaves and deformed flower heads.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2553,7 +2553,7 @@
    "Sclerotium"
   ],
   "answer": 0,
-  "explanation": "The answer is Claviceps.",
+  "explanation": "Ergot of pearl millet is caused by Claviceps fusiformis; its sclerotia are toxic.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2573,7 +2573,7 @@
    "Cercospora"
   ],
   "answer": 0,
-  "explanation": "The answer is Pythium.",
+  "explanation": "Pythium rots seedlings at the soil line in wet, crowded nurseries.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2593,7 +2593,7 @@
    "nematodes of the genus Meloidogyne"
   ],
   "answer": 3,
-  "explanation": "The answer is nematodes of the genus Meloidogyne.",
+  "explanation": "Meloidogyne species form galls or knots on roots.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2613,7 +2613,7 @@
    "Puccinia arachidis"
   ],
   "answer": 2,
-  "explanation": "The answer is Fusarium udum.",
+  "explanation": "Fusarium udum is soil borne and causes pigeon pea wilt.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2633,7 +2633,7 @@
    "Colletotrichum"
   ],
   "answer": 1,
-  "explanation": "The answer is Alternaria solani.",
+  "explanation": "Alternaria solani causes early blight, with concentric target-like rings.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2653,7 +2653,7 @@
    "urea"
   ],
   "answer": 1,
-  "explanation": "The answer is lime.",
+  "explanation": "Bordeaux mixture is copper sulphate with lime in water; 1% is commonly used.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2673,7 +2673,7 @@
    "de Bary"
   ],
   "answer": 0,
-  "explanation": "The answer is Millardet.",
+  "explanation": "P. M. A. Millardet found it in France in the 1880s while studying grape downy mildew.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2693,7 +2693,7 @@
    "Trichoderma"
   ],
   "answer": 3,
-  "explanation": "The answer is Trichoderma.",
+  "explanation": "Trichoderma parasitises and competes with soil borne fungi.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2713,7 +2713,7 @@
    "Azotobacter"
   ],
   "answer": 2,
-  "explanation": "The answer is Aspergillus flavus.",
+  "explanation": "Aspergillus flavus produces aflatoxin, a potent carcinogen, in poorly dried produce.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2733,7 +2733,7 @@
    "water in stems"
   ],
   "answer": 2,
-  "explanation": "The answer is white powdery growth on the surface.",
+  "explanation": "Powdery mildew fungi grow on the surface, giving a white powder. Downy mildew shows growth mainly on the lower side.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2753,7 +2753,7 @@
    "birds"
   ],
   "answer": 1,
-  "explanation": "The answer is seed and soil borne pathogens.",
+  "explanation": "Treating seed protects it and the young seedling from pathogens carried on seed or in soil.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3213,7 +3213,7 @@
    "Shull"
   ],
   "answer": 0,
-  "explanation": "The answer is Johannsen.",
+  "explanation": "Johannsen proposed the pure line theory from work on beans.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3233,7 +3233,7 @@
    "Shull"
   ],
   "answer": 3,
-  "explanation": "The answer is Shull.",
+  "explanation": "G. H. Shull coined the term heterosis for hybrid vigour.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3253,7 +3253,7 @@
    "Morgan"
   ],
   "answer": 2,
-  "explanation": "The answer is Haberlandt.",
+  "explanation": "Haberlandt proposed in 1902 that a single plant cell can grow into a whole plant.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3273,7 +3273,7 @@
    "Robert Hooke"
   ],
   "answer": 1,
-  "explanation": "The answer is Gregor Mendel.",
+  "explanation": "Mendel's pea experiments established the laws of inheritance.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3293,7 +3293,7 @@
    "Salim Ali"
   ],
   "answer": 1,
-  "explanation": "The answer is M. S. Swaminathan.",
+  "explanation": "M. S. Swaminathan led the adoption of high yielding wheat in India. Norman Borlaug is the global father of the Green Revolution.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3313,7 +3313,7 @@
    "vernalisation"
   ],
   "answer": 0,
-  "explanation": "The answer is emasculation.",
+  "explanation": "Emasculation removes anthers before they shed pollen, to prevent self-pollination in crossing.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3333,7 +3333,7 @@
    "Backcross method"
   ],
   "answer": 3,
-  "explanation": "The answer is Backcross method.",
+  "explanation": "Backcrossing repeatedly crosses the hybrid to the good parent while selecting for the one wanted gene.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3353,7 +3353,7 @@
    "recurrent selection"
   ],
   "answer": 2,
-  "explanation": "The answer is clonal selection.",
+  "explanation": "Clonal selection picks superior plants and multiplies them vegetatively, keeping their genetic make-up.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3373,7 +3373,7 @@
    "oat and rye"
   ],
   "answer": 2,
-  "explanation": "The answer is wheat and rye.",
+  "explanation": "Triticale combines wheat (Triticum) and rye (Secale).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3393,7 +3393,7 @@
    "fix nitrogen"
   ],
   "answer": 1,
-  "explanation": "The answer is induce polyploidy.",
+  "explanation": "Colchicine stops spindle formation, so chromosomes double and the cell becomes polyploid.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3413,7 +3413,7 @@
    "urea"
   ],
   "answer": 0,
-  "explanation": "The answer is EMS.",
+  "explanation": "Ethyl methane sulphonate (EMS) is a widely used chemical mutagen.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3433,7 +3433,7 @@
    "breeder seed"
   ],
   "answer": 3,
-  "explanation": "The answer is breeder seed.",
+  "explanation": "The seed chain runs nucleus, breeder, foundation, certified.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3453,7 +3453,7 @@
    "golden yellow"
   ],
   "answer": 3,
-  "explanation": "The answer is golden yellow.",
+  "explanation": "Breeder seed carries a golden yellow tag.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3473,7 +3473,7 @@
    "red"
   ],
   "answer": 2,
-  "explanation": "The answer is white.",
+  "explanation": "Foundation seed carries a white tag.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3493,7 +3493,7 @@
    "black"
   ],
   "answer": 1,
-  "explanation": "The answer is azure blue.",
+  "explanation": "Certified seed carries an azure blue tag.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3513,7 +3513,7 @@
    "any farmer's grain"
   ],
   "answer": 0,
-  "explanation": "The answer is foundation seed.",
+  "explanation": "Certified seed is the progeny of foundation seed and is sold to farmers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3533,7 +3533,7 @@
    "2001"
   ],
   "answer": 0,
-  "explanation": "The answer is 1966.",
+  "explanation": "The Seeds Act, 1966 regulates the quality of notified seed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3553,7 +3553,7 @@
    "2001"
   ],
   "answer": 3,
-  "explanation": "The answer is 2001.",
+  "explanation": "The PPV&FR Act of 2001 protects breeders' rights and farmers' rights to save and share seed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3573,7 +3573,7 @@
    "earthing up"
   ],
   "answer": 2,
-  "explanation": "The answer is roguing.",
+  "explanation": "Roguing removes off-types and diseased plants to keep the seed pure.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3593,7 +3593,7 @@
    "seed colour"
   ],
   "answer": 1,
-  "explanation": "The answer is seed viability.",
+  "explanation": "Living tissue reduces tetrazolium chloride to a red compound, showing the seed is viable.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3613,7 +3613,7 @@
    "clone bank"
   ],
   "answer": 1,
-  "explanation": "The answer is explant.",
+  "explanation": "The explant is the tissue taken to begin a culture.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3633,7 +3633,7 @@
    "ovule"
   ],
   "answer": 0,
-  "explanation": "The answer is callus.",
+  "explanation": "Callus is a mass of unorganised dividing cells that can be induced to form organs.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3653,7 +3653,7 @@
    "Murashige and Skoog"
   ],
   "answer": 3,
-  "explanation": "The answer is Murashige and Skoog.",
+  "explanation": "Murashige and Skoog developed the MS medium in 1962.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3673,7 +3673,7 @@
    "200 °C"
   ],
   "answer": 2,
-  "explanation": "The answer is 121 °C.",
+  "explanation": "Autoclaving at 121 °C and about 15 psi for 15 to 20 minutes sterilises media.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3693,7 +3693,7 @@
    "callus of old leaves"
   ],
   "answer": 2,
-  "explanation": "The answer is meristem culture.",
+  "explanation": "The meristem tip usually escapes viral infection because it has no developed vascular tissue.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3713,7 +3713,7 @@
    "grafting"
   ],
   "answer": 1,
-  "explanation": "The answer is anther culture.",
+  "explanation": "Culturing anthers or pollen gives haploid plants, which can be doubled to make pure lines quickly.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3733,7 +3733,7 @@
    "mass selection"
   ],
   "answer": 0,
-  "explanation": "The answer is protoplast fusion.",
+  "explanation": "Protoplasts have no cell wall, so cells of two species can be fused to make somatic hybrids.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3753,7 +3753,7 @@
    "shoot formation"
   ],
   "answer": 3,
-  "explanation": "The answer is shoot formation.",
+  "explanation": "A high cytokinin to auxin ratio favours shoots; a high auxin ratio favours roots.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3773,7 +3773,7 @@
    "male sterile"
   ],
   "answer": 3,
-  "explanation": "The answer is male sterile.",
+  "explanation": "The A line is male sterile and serves as the female parent. The B line maintains it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3793,7 +3793,7 @@
    "check variety"
   ],
   "answer": 2,
-  "explanation": "The answer is fertility restorer.",
+  "explanation": "The R line restores fertility in the hybrid so that it sets seed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4233,7 +4233,7 @@
    "a plant without flowers"
   ],
   "answer": 1,
-  "explanation": "The answer is a plant growing where it is not wanted.",
+  "explanation": "A weed is any plant out of place that competes with what is being grown.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4253,7 +4253,7 @@
    "Lantana"
   ],
   "answer": 1,
-  "explanation": "The answer is Phalaris minor.",
+  "explanation": "Phalaris minor (gulli danda) is the main grass weed of wheat in the rice-wheat belt.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4273,7 +4273,7 @@
    "Orobanche"
   ],
   "answer": 0,
-  "explanation": "The answer is Echinochloa.",
+  "explanation": "Echinochloa looks much like rice seedlings and is hard to remove by hand.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4293,7 +4293,7 @@
    "Cyperus rotundus"
   ],
   "answer": 3,
-  "explanation": "The answer is Cyperus rotundus.",
+  "explanation": "Nut grass, Cyperus rotundus, is a perennial sedge that spreads by underground tubers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4313,7 +4313,7 @@
    "jointed like bamboo"
   ],
   "answer": 2,
-  "explanation": "The answer is triangular and solid.",
+  "explanation": "Sedges have solid, often triangular stems; grasses have round stems with hollow internodes.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4333,7 +4333,7 @@
    "Xanthium"
   ],
   "answer": 2,
-  "explanation": "The answer is Parthenium hysterophorus.",
+  "explanation": "Parthenium causes skin and breathing allergies and spreads fast on waste land.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4353,7 +4353,7 @@
    "Typha"
   ],
   "answer": 1,
-  "explanation": "The answer is Eichhornia crassipes.",
+  "explanation": "Water hyacinth, Eichhornia crassipes, is a floating weed that chokes water bodies.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4373,7 +4373,7 @@
    "Phalaris"
   ],
   "answer": 0,
-  "explanation": "The answer is Striga.",
+  "explanation": "Striga (witchweed) attaches to the roots of sorghum and maize.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4393,7 +4393,7 @@
    "tobacco and mustard"
   ],
   "answer": 3,
-  "explanation": "The answer is tobacco and mustard.",
+  "explanation": "Orobanche (broomrape) is a leafless root parasite of tobacco, mustard and some vegetables.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4413,7 +4413,7 @@
    "stem parasite"
   ],
   "answer": 3,
-  "explanation": "The answer is stem parasite.",
+  "explanation": "Cuscuta (dodder) twines around stems and draws food through haustoria.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4433,7 +4433,7 @@
    "Amaranthus viridis"
   ],
   "answer": 2,
-  "explanation": "The answer is Chenopodium album.",
+  "explanation": "Chenopodium album is bathua, a broadleaved weed of wheat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4453,7 +4453,7 @@
    "Lolium rye"
   ],
   "answer": 1,
-  "explanation": "The answer is Avena fatua.",
+  "explanation": "Avena fatua is wild oat, a grass weed of wheat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4473,7 +4473,7 @@
    "sedge"
   ],
   "answer": 0,
-  "explanation": "The answer is partial stem parasite of trees.",
+  "explanation": "Loranthus photosynthesises itself but takes water and minerals from the host stem, so it is a partial parasite.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4493,7 +4493,7 @@
    "Chrysoperla carnea"
   ],
   "answer": 0,
-  "explanation": "The answer is Zygogramma bicolorata.",
+  "explanation": "The Mexican beetle Zygogramma bicolorata feeds on Parthenium leaves.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4513,7 +4513,7 @@
    "water hyacinth"
   ],
   "answer": 3,
-  "explanation": "The answer is water hyacinth.",
+  "explanation": "Neochetina weevils feed and breed only on water hyacinth.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4533,7 +4533,7 @@
    "earthworms"
   ],
   "answer": 2,
-  "explanation": "The answer is the lace bug Teleonemia.",
+  "explanation": "The lace bug Teleonemia scrupulosa has been used against Lantana.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4553,7 +4553,7 @@
    "fungi"
   ],
   "answer": 1,
-  "explanation": "The answer is broadleaved weeds in cereals.",
+  "explanation": "2,4-D is a selective hormone-type herbicide that kills broadleaved weeds and spares cereals.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4573,7 +4573,7 @@
    "Pendimethalin"
   ],
   "answer": 1,
-  "explanation": "The answer is Glyphosate.",
+  "explanation": "Glyphosate moves through the whole plant and kills most green vegetation.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4593,7 +4593,7 @@
    "growth retardant"
   ],
   "answer": 0,
-  "explanation": "The answer is non-selective contact herbicide.",
+  "explanation": "Paraquat scorches only the green tissue it touches and is non-selective.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4613,7 +4613,7 @@
    "Pendimethalin"
   ],
   "answer": 3,
-  "explanation": "The answer is Pendimethalin.",
+  "explanation": "Pendimethalin is applied to soil before weeds emerge.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4633,7 +4633,7 @@
    "pulses as a post spray"
   ],
   "answer": 2,
-  "explanation": "The answer is maize and sugarcane.",
+  "explanation": "Atrazine is a selective herbicide used in maize and sugarcane.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4653,7 +4653,7 @@
    "wheat grain"
   ],
   "answer": 2,
-  "explanation": "The answer is transplanted rice.",
+  "explanation": "Butachlor is a pre-emergence grass killer used in transplanted rice.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4673,7 +4673,7 @@
    "sterilant"
   ],
   "answer": 1,
-  "explanation": "The answer is selective.",
+  "explanation": "A selective herbicide kills certain plants while sparing the crop.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4693,7 +4693,7 @@
    "earthing up"
   ],
   "answer": 0,
-  "explanation": "The answer is stale seed bed technique.",
+  "explanation": "A stale seed bed makes weeds germinate and kills them before the crop is sown.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4713,7 +4713,7 @@
    "smother crops"
   ],
   "answer": 3,
-  "explanation": "The answer is smother crops.",
+  "explanation": "Smother crops grow quickly and cover the ground, denying weeds light.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4733,7 +4733,7 @@
    "combining several methods"
   ],
   "answer": 3,
-  "explanation": "The answer is combining several methods.",
+  "explanation": "Integrated weed management combines cultural, mechanical, biological and chemical methods.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4753,7 +4753,7 @@
    "higher seed viability of crop"
   ],
   "answer": 2,
-  "explanation": "The answer is resistant weed biotypes.",
+  "explanation": "Repeating one mode of action selects the plants that survive it, building resistant populations.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4773,7 +4773,7 @@
    "2,4-D"
   ],
   "answer": 1,
-  "explanation": "The answer is isoproturon.",
+  "explanation": "Phalaris minor resistance to isoproturon appeared in Haryana and Punjab in the early 1990s.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"

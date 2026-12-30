@@ -13,7 +13,7 @@
    "limnology"
   ],
   "answer": 0,
-  "explanation": "The answer is agricultural meteorology.",
+  "explanation": "Agricultural meteorology (agrometeorology) links weather elements to crop growth, pests and farm operations. Agrostology is the study of grasses, pedology of soils and limnology of inland waters.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "30 years"
   ],
   "answer": 3,
-  "explanation": "The answer is 30 years.",
+  "explanation": "A climate normal is a 30-year average, long enough to smooth out year-to-year weather variation.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "Lysimeter"
   ],
   "answer": 2,
-  "explanation": "The answer is Psychrometer.",
+  "explanation": "A psychrometer compares dry-bulb and wet-bulb temperatures; the larger the difference, the lower the relative humidity.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "rain gauge"
   ],
   "answer": 1,
-  "explanation": "The answer is barometer.",
+  "explanation": "A barometer measures atmospheric pressure. A falling reading usually signals unsettled weather.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "lysimeter"
   ],
   "answer": 1,
-  "explanation": "The answer is wind vane.",
+  "explanation": "A wind vane points into the wind and so shows its direction. Wind speed is measured separately with an anemometer.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "dew"
   ],
   "answer": 0,
-  "explanation": "The answer is duration of bright sunshine.",
+  "explanation": "The Campbell-Stokes recorder focuses sunlight through a glass sphere to burn a trace on a card, giving hours of bright sunshine.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "pyranometer"
   ],
   "answer": 3,
-  "explanation": "The answer is pyranometer.",
+  "explanation": "A pyranometer measures total (global) solar radiation on a horizontal surface; a pyrheliometer measures only the direct beam.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "frost"
   ],
   "answer": 2,
-  "explanation": "The answer is evaporation.",
+  "explanation": "Open pans such as the USWB Class A pan record evaporation, which with a pan coefficient is used to estimate crop water need.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "contours"
   ],
   "answer": 2,
-  "explanation": "The answer is isohyets.",
+  "explanation": "Isohyets join places of equal rainfall. Compare isotherms (temperature) and isobars (pressure).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "isohels"
   ],
   "answer": 1,
-  "explanation": "The answer is isobars.",
+  "explanation": "Isobars join places of equal pressure; closely spaced isobars indicate strong winds.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "mango showers"
   ],
   "answer": 0,
-  "explanation": "The answer is western disturbances.",
+  "explanation": "Western disturbances are extra-tropical systems from the Mediterranean side. Their winter rain is valuable for wheat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "Tamil Nadu"
   ],
   "answer": 3,
-  "explanation": "The answer is Tamil Nadu.",
+  "explanation": "Coastal Tamil Nadu gets most of its annual rain from the north-east (retreating) monsoon, from October to December.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "Cotton"
   ],
   "answer": 3,
-  "explanation": "The answer is Cotton.",
+  "explanation": "Cotton is sown with the monsoon and is a kharif crop.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "Linseed"
   ],
   "answer": 2,
-  "explanation": "The answer is Watermelon.",
+  "explanation": "Zaid is the short summer season between rabi and kharif; watermelon and cucumber are typical crops.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "The answer is 20.",
+  "explanation": "The National Bureau of Soil Survey and Land Use Planning mapped 20 agro-ecological regions, later divided into sub-regions. The Planning Commission scheme has 15 agro-climatic zones.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "60"
   ],
   "answer": 0,
-  "explanation": "The answer is 127.",
+  "explanation": "The National Agricultural Research Project, started by ICAR, identified 127 agro-climatic zones for location-specific research.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "wheat"
   ],
   "answer": 3,
-  "explanation": "The answer is wheat.",
+  "explanation": "Wheat flowers when day length exceeds a critical value, so it is a long-day plant. Rice and soybean are typically short-day plants.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "etiolation"
   ],
   "answer": 2,
-  "explanation": "The answer is vernalisation.",
+  "explanation": "Vernalisation is the induction or hastening of flowering by exposure to cold, as in winter wheat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "insects"
   ],
   "answer": 1,
-  "explanation": "The answer is crop plants.",
+  "explanation": "Crop plants are the main producers, fixing solar energy by photosynthesis.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "Crops"
   ],
   "answer": 0,
-  "explanation": "The answer is Bacteria and fungi.",
+  "explanation": "Bacteria and fungi break down dead matter and release nutrients for reuse.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "lower species diversity"
   ],
   "answer": 3,
-  "explanation": "The answer is lower species diversity.",
+  "explanation": "A wheat field is essentially a monoculture, so it has far fewer species than a forest and needs more outside management.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "1966"
   ],
   "answer": 2,
-  "explanation": "The answer is 1875.",
+  "explanation": "The India Meteorological Department was set up in 1875.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "Jal Shakti"
   ],
   "answer": 2,
-  "explanation": "The answer is Earth Sciences.",
+  "explanation": "IMD works under the Ministry of Earth Sciences, formed in 2006.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "DigiLocker"
   ],
   "answer": 1,
-  "explanation": "The answer is Meghdoot.",
+  "explanation": "Meghdoot gives location-specific weather forecasts with crop and livestock advisories in local languages.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "Aarogya Setu"
   ],
   "answer": 0,
-  "explanation": "The answer is Damini.",
+  "explanation": "Damini gives lightning alerts for the user's location. Meghdoot is for agromet advisories.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -993,7 +993,7 @@
    "17"
   ],
   "answer": 3,
-  "explanation": "The answer is 17.",
+  "explanation": "Seventeen are generally counted: C, H, O, N, P, K, Ca, Mg, S, Fe, Mn, Zn, Cu, B, Mo, Cl and Ni.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1013,7 +1013,7 @@
    "75%"
   ],
   "answer": 2,
-  "explanation": "The answer is 45%.",
+  "explanation": "An ideal loam is about 45% mineral matter, 5% organic matter, 25% water and 25% air by volume.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1033,7 +1033,7 @@
    "roots and worms"
   ],
   "answer": 1,
-  "explanation": "The answer is sand, silt and clay.",
+  "explanation": "Texture is the proportion of sand, silt and clay. Structure is how these particles are grouped into aggregates.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1053,7 +1053,7 @@
    "Potassium"
   ],
   "answer": 1,
-  "explanation": "The answer is Zinc.",
+  "explanation": "Zinc is needed in small amounts, so it is a micronutrient. N, P, K, Ca, Mg and S are macronutrients.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1073,7 +1073,7 @@
    "copper"
   ],
   "answer": 0,
-  "explanation": "The answer is phosphorus.",
+  "explanation": "Phosphorus shortage lets anthocyanin build up, giving a purplish colour, first on older leaves.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1093,7 +1093,7 @@
    "potassium"
   ],
   "answer": 3,
-  "explanation": "The answer is potassium.",
+  "explanation": "Potassium is mobile, so scorching begins at the margins of older leaves.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1113,7 +1113,7 @@
    "manganese"
   ],
   "answer": 2,
-  "explanation": "The answer is boron.",
+  "explanation": "Boron shortage kills growing tissue, causing heart rot of sugar beet.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1133,7 +1133,7 @@
    "magnesium"
   ],
   "answer": 2,
-  "explanation": "The answer is manganese.",
+  "explanation": "Grey speck of oats is the classic manganese deficiency disorder.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1153,7 +1153,7 @@
    "sodium"
   ],
   "answer": 1,
-  "explanation": "The answer is copper.",
+  "explanation": "Die-back (exanthema) of citrus is linked to copper deficiency.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1173,7 +1173,7 @@
    "seeds"
   ],
   "answer": 0,
-  "explanation": "The answer is young leaves.",
+  "explanation": "An immobile nutrient such as calcium or boron cannot move from old tissue, so young leaves and shoot tips suffer first.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1193,7 +1193,7 @@
    "magnesium"
   ],
   "answer": 3,
-  "explanation": "The answer is magnesium.",
+  "explanation": "Magnesium sits at the centre of the chlorophyll ring, so its shortage causes interveinal chlorosis.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1213,7 +1213,7 @@
    "molybdenum"
   ],
   "answer": 3,
-  "explanation": "The answer is molybdenum.",
+  "explanation": "Molybdenum is part of the nitrogenase enzyme that fixes nitrogen in root nodules.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1233,7 +1233,7 @@
    "16%"
   ],
   "answer": 2,
-  "explanation": "The answer is 46%.",
+  "explanation": "Di-ammonium phosphate is 18-46-0: 18% nitrogen and 46% P2O5.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1253,7 +1253,7 @@
    "21%"
   ],
   "answer": 1,
-  "explanation": "The answer is 60%.",
+  "explanation": "Muriate of potash (potassium chloride) supplies about 60% K2O.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1273,7 +1273,7 @@
    "11%"
   ],
   "answer": 0,
-  "explanation": "The answer is 21%.",
+  "explanation": "Ammonium sulphate has about 21% nitrogen and about 24% sulphur.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1293,7 +1293,7 @@
    "Anhydrous ammonia"
   ],
   "answer": 0,
-  "explanation": "The answer is Single super phosphate.",
+  "explanation": "Single super phosphate supplies about 16% P2O5 along with calcium and about 11% sulphur.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1313,7 +1313,7 @@
    "lime"
   ],
   "answer": 3,
-  "explanation": "The answer is lime.",
+  "explanation": "Liming raises soil pH and supplies calcium. Gypsum, by contrast, is used on sodic soils.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1333,7 +1333,7 @@
    "adding salt"
   ],
   "answer": 2,
-  "explanation": "The answer is leaching with good drainage.",
+  "explanation": "Saline soils have excess soluble salts, which are washed below the root zone with good water and drainage.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1353,7 +1353,7 @@
    "peaty"
   ],
   "answer": 1,
-  "explanation": "The answer is sodic.",
+  "explanation": "Sodic soils have high exchangeable sodium (ESP above 15) and pH above 8.5, and are reclaimed mainly with gypsum.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1373,7 +1373,7 @@
    "Bouyoucos"
   ],
   "answer": 1,
-  "explanation": "The answer is Walkley and Black.",
+  "explanation": "The Walkley and Black wet oxidation method estimates organic carbon using potassium dichromate and sulphuric acid.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1393,7 +1393,7 @@
    "pipette"
   ],
   "answer": 0,
-  "explanation": "The answer is Olsen.",
+  "explanation": "Olsen's sodium bicarbonate extraction suits neutral to alkaline soils; Bray's method is used for acid soils.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1413,7 +1413,7 @@
    "0-15 cm"
   ],
   "answer": 3,
-  "explanation": "The answer is 0-15 cm.",
+  "explanation": "Field crops root mainly in the plough layer, so samples are taken from 0 to 15 cm; orchards need deeper sampling.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1433,7 +1433,7 @@
    "boiling"
   ],
   "answer": 2,
-  "explanation": "The answer is quartering.",
+  "explanation": "In quartering, the mixed sample is divided into four parts and two opposite parts are discarded until about 500 g remains.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1453,7 +1453,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "The answer is 12.",
+  "explanation": "The card reports 12: N, P, K (macro), S (secondary), Zn, Fe, Cu, Mn, B (micro), and pH, EC and organic carbon.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1493,7 +1493,7 @@
    "usar"
   ],
   "answer": 0,
-  "explanation": "The answer is regur.",
+  "explanation": "Regur is the black cotton soil of the Deccan, rich in clay that swells when wet and cracks when dry.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1513,7 +1513,7 @@
    "khadar"
   ],
   "answer": 3,
-  "explanation": "The answer is khadar.",
+  "explanation": "Khadar is new alluvium renewed by floods; bhangar is the older alluvium above flood level.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1533,7 +1533,7 @@
    "high rainfall with intense leaching"
   ],
   "answer": 3,
-  "explanation": "The answer is high rainfall with intense leaching.",
+  "explanation": "Heavy rain and high temperature leach silica and bases, leaving iron and aluminium oxides.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1913,7 +1913,7 @@
    "250 mm"
   ],
   "answer": 0,
-  "explanation": "The answer is 1150 mm.",
+  "explanation": "In the usual classification, rainfed farming is above 1150 mm, dryland farming 750 to 1150 mm and dry farming below 750 mm.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1933,7 +1933,7 @@
    "above 3000 mm"
   ],
   "answer": 0,
-  "explanation": "The answer is 750 to 1150 mm.",
+  "explanation": "Dryland farming refers to areas with about 750 to 1150 mm of annual rain; below 750 mm is dry farming.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1953,7 +1953,7 @@
    "moisture stress"
   ],
   "answer": 3,
-  "explanation": "The answer is moisture stress.",
+  "explanation": "Low and erratic rainfall makes soil moisture the main limit on crop yield.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1973,7 +1973,7 @@
    "Removing cover"
   ],
   "answer": 2,
-  "explanation": "The answer is Mulching.",
+  "explanation": "Mulch covers the soil, cutting evaporation and also checking weeds and temperature swings.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1993,7 +1993,7 @@
    "killing stomata"
   ],
   "answer": 1,
-  "explanation": "The answer is reflecting radiation.",
+  "explanation": "Kaolin forms a white film that reflects radiation, lowering leaf temperature and water loss.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2013,7 +2013,7 @@
    "shedding leaves"
   ],
   "answer": 1,
-  "explanation": "The answer is closing stomata.",
+  "explanation": "Phenyl mercuric acetate partially closes stomata, so it is a stomata-closing antitranspirant.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2033,7 +2033,7 @@
    "ratooning"
   ],
   "answer": 0,
-  "explanation": "The answer is watershed management.",
+  "explanation": "A watershed is the area draining to one outlet, so soil, water and vegetation are planned together for it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2053,7 +2053,7 @@
    "splash, sheet, rill, gully"
   ],
   "answer": 3,
-  "explanation": "The answer is splash, sheet, rill, gully.",
+  "explanation": "Raindrop splash detaches particles, then thin sheet flow, then small rills, which deepen into gullies.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2073,7 +2073,7 @@
    "ridge"
   ],
   "answer": 2,
-  "explanation": "The answer is shelter belt.",
+  "explanation": "A shelter belt is a long barrier of trees and shrubs across the wind direction that reduces wind speed on the leeward side.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2093,7 +2093,7 @@
    "terrace wall of a house"
   ],
   "answer": 2,
-  "explanation": "The answer is check dam.",
+  "explanation": "A check dam slows runoff, traps silt and increases percolation to groundwater.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2113,7 +2113,7 @@
    "jute"
   ],
   "answer": 1,
-  "explanation": "The answer is pearl millet.",
+  "explanation": "Pearl millet (bajra) is deep rooted, short in duration and tolerant of heat and drought.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2133,7 +2133,7 @@
    "ratooning"
   ],
   "answer": 0,
-  "explanation": "The answer is alley cropping.",
+  "explanation": "Alley cropping grows food crops between pruned hedgerows, whose prunings serve as mulch or fodder.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2153,7 +2153,7 @@
    "taungya system"
   ],
   "answer": 3,
-  "explanation": "The answer is taungya system.",
+  "explanation": "In the taungya system, which began in Myanmar, farmers grow crops between young forest trees until the canopy closes.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2173,7 +2173,7 @@
    "silvi-pastoral system"
   ],
   "answer": 3,
-  "explanation": "The answer is silvi-pastoral system.",
+  "explanation": "Silvi (trees) plus pastoral (pasture and animals) gives a silvi-pastoral system.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2193,7 +2193,7 @@
    "pisciculture"
   ],
   "answer": 2,
-  "explanation": "The answer is agri-silviculture.",
+  "explanation": "Agri-silviculture combines agricultural crops (agri) with trees (silvi).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2213,7 +2213,7 @@
    "ley"
   ],
   "answer": 1,
-  "explanation": "The answer is jhum.",
+  "explanation": "Jhum is slash-and-burn cultivation in which a patch is cropped briefly and then left fallow.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2233,7 +2233,7 @@
    "Karnal"
   ],
   "answer": 0,
-  "explanation": "The answer is Jhansi.",
+  "explanation": "The Central Agroforestry Research Institute of ICAR is at Jhansi in Uttar Pradesh.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2253,7 +2253,7 @@
    "Hisar"
   ],
   "answer": 0,
-  "explanation": "The answer is Jodhpur.",
+  "explanation": "ICAR's Central Arid Zone Research Institute is at Jodhpur in Rajasthan.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2273,7 +2273,7 @@
    "Patancheru near Hyderabad"
   ],
   "answer": 3,
-  "explanation": "The answer is Patancheru near Hyderabad.",
+  "explanation": "The International Crops Research Institute for the Semi-Arid Tropics is at Patancheru.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2293,7 +2293,7 @@
    "sandalwood"
   ],
   "answer": 2,
-  "explanation": "The answer is khejri (Prosopis cineraria).",
+  "explanation": "Khejri fixes nitrogen and gives fodder, fuel and pods (sangri), and crops grow well under it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2313,7 +2313,7 @@
    "Nagaland"
   ],
   "answer": 1,
-  "explanation": "The answer is western Uttar Pradesh, Punjab and Haryana.",
+  "explanation": "Poplar is deciduous and sheds leaves in winter, so it suits intercropping with wheat in irrigated north-western plains.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2333,7 +2333,7 @@
    "neem"
   ],
   "answer": 1,
-  "explanation": "The answer is Leucaena (subabul).",
+  "explanation": "Leucaena is a fast-growing legume used for fodder and fuel that fixes atmospheric nitrogen.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2353,7 +2353,7 @@
    "leaching"
   ],
   "answer": 0,
-  "explanation": "The answer is life-saving irrigation.",
+  "explanation": "A single protective irrigation at a critical stage from stored runoff can save the crop during a dry spell.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2373,7 +2373,7 @@
    "reduce runoff"
   ],
   "answer": 3,
-  "explanation": "The answer is reduce runoff.",
+  "explanation": "Furrows across the slope act as small barriers, slowing water and letting more of it infiltrate.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2393,7 +2393,7 @@
    "water standing"
   ],
   "answer": 2,
-  "explanation": "The answer is crop residue on the surface.",
+  "explanation": "Residue left on the surface protects soil from raindrops and wind and conserves moisture.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2833,7 +2833,7 @@
    "buying all inputs"
   ],
   "answer": 2,
-  "explanation": "The answer is recycling by-products between enterprises.",
+  "explanation": "In an integrated system the waste of one enterprise becomes the input of another, cutting cost and spreading risk.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2853,7 +2853,7 @@
    "hydroponics"
   ],
   "answer": 1,
-  "explanation": "The answer is integrated farming.",
+  "explanation": "Combining crop, fishery and poultry on the same land with shared resources is integrated farming.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2873,7 +2873,7 @@
    "pesticide solvent"
   ],
   "answer": 0,
-  "explanation": "The answer is manure.",
+  "explanation": "Digested biogas slurry is rich in plant nutrients and is applied as manure.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2893,7 +2893,7 @@
    "honey bees"
   ],
   "answer": 0,
-  "explanation": "The answer is earthworms.",
+  "explanation": "Earthworms such as Eisenia fetida digest organic waste into nutrient-rich castings.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2913,7 +2913,7 @@
    "Methane"
   ],
   "answer": 3,
-  "explanation": "The answer is Methane.",
+  "explanation": "Microbes in the rumen produce methane during digestion of fibre.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2933,7 +2933,7 @@
    "Helium"
   ],
   "answer": 2,
-  "explanation": "The answer is Carbon dioxide.",
+  "explanation": "Carbon dioxide, mainly from fossil fuels and land use change, is the largest share of human emissions.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2953,7 +2953,7 @@
    "soil pH to zero"
   ],
   "answer": 1,
-  "explanation": "The answer is methane emission.",
+  "explanation": "Drying the field periodically lets oxygen in and suppresses methane-producing bacteria.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2973,7 +2973,7 @@
    "raising methane"
   ],
   "answer": 1,
-  "explanation": "The answer is slowing nitrification and reducing losses.",
+  "explanation": "Neem oil coating inhibits nitrifying bacteria, so nitrogen is released slowly with fewer losses.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2993,7 +2993,7 @@
    "emission trading"
   ],
   "answer": 0,
-  "explanation": "The answer is adaptation.",
+  "explanation": "Adaptation adjusts to climate effects; mitigation reduces the causes.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3013,7 +3013,7 @@
    "carbon sequestration"
   ],
   "answer": 3,
-  "explanation": "The answer is carbon sequestration.",
+  "explanation": "Carbon sequestration removes carbon dioxide from the air and holds it in soil or biomass.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3033,7 +3033,7 @@
    "2015"
   ],
   "answer": 2,
-  "explanation": "The answer is 1988.",
+  "explanation": "The IPCC was set up in 1988 by the World Meteorological Organization and UNEP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3053,7 +3053,7 @@
    "2010"
   ],
   "answer": 2,
-  "explanation": "The answer is 1992.",
+  "explanation": "The UN Framework Convention on Climate Change was adopted in 1992 and opened for signature at the Rio summit.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3073,7 +3073,7 @@
    "1987"
   ],
   "answer": 1,
-  "explanation": "The answer is 1997.",
+  "explanation": "The Kyoto Protocol of 1997 set binding emission targets for developed countries and took effect in 2005.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3093,7 +3093,7 @@
    "2021"
   ],
   "answer": 0,
-  "explanation": "The answer is 2015.",
+  "explanation": "The Paris Agreement, adopted in 2015, aims to hold warming well below 2 °C and pursue 1.5 °C.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3113,7 +3113,7 @@
    "ozone depleting substances"
   ],
   "answer": 3,
-  "explanation": "The answer is ozone depleting substances.",
+  "explanation": "The Montreal Protocol of 1987 phases out ozone depleting substances such as CFCs.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3133,7 +3133,7 @@
    "2008"
   ],
   "answer": 3,
-  "explanation": "The answer is 2008.",
+  "explanation": "The National Action Plan on Climate Change was released in 2008 with eight missions, including one on sustainable agriculture.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3153,7 +3153,7 @@
    "2020"
   ],
   "answer": 2,
-  "explanation": "The answer is 2011.",
+  "explanation": "National Innovations in Climate Resilient Agriculture was launched by ICAR in 2011.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3173,7 +3173,7 @@
    "2100"
   ],
   "answer": 1,
-  "explanation": "The answer is 2070.",
+  "explanation": "India announced the 2070 net zero target at COP26 in Glasgow in 2021.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3193,7 +3193,7 @@
    "5 December"
   ],
   "answer": 0,
-  "explanation": "The answer is 5 June.",
+  "explanation": "World Environment Day is observed on 5 June, marking the 1972 Stockholm conference.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3213,7 +3213,7 @@
    "16 October"
   ],
   "answer": 0,
-  "explanation": "The answer is 5 December.",
+  "explanation": "World Soil Day is 5 December.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3233,7 +3233,7 @@
    "Intensive repeated tillage"
   ],
   "answer": 3,
-  "explanation": "The answer is Intensive repeated tillage.",
+  "explanation": "Conservation agriculture rests on minimum soil disturbance, permanent soil cover and crop rotation, so repeated tillage goes against it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3253,7 +3253,7 @@
    "needing more diesel"
   ],
   "answer": 2,
-  "explanation": "The answer is saving time and residue burning.",
+  "explanation": "Zero tillage sows wheat directly, saving the time and cost of land preparation and allowing timely sowing without burning.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3273,7 +3273,7 @@
    "spray orchards"
   ],
   "answer": 1,
-  "explanation": "The answer is sow wheat into standing rice residue.",
+  "explanation": "The Happy Seeder cuts and lifts rice residue, drills wheat and spreads the residue back as mulch.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3293,7 +3293,7 @@
    "lower emissions"
   ],
   "answer": 1,
-  "explanation": "The answer is air pollution and nutrient loss.",
+  "explanation": "Burning releases particulates and gases and loses the nitrogen, sulphur and carbon held in the straw.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3313,7 +3313,7 @@
    "stop weeds"
   ],
   "answer": 0,
-  "explanation": "The answer is reduce yield.",
+  "explanation": "Warm nights raise respiration and shorten grain filling, giving lighter grains.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
