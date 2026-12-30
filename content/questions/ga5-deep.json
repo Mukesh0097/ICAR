@@ -13,7 +13,7 @@
    "becomes zero"
   ],
   "answer": 0,
-  "explanation": "The answer is falls.",
+  "explanation": "The law of demand: a higher price lowers quantity demanded, other things equal.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "price inelastic"
   ],
   "answer": 3,
-  "explanation": "The answer is price inelastic.",
+  "explanation": "People need staple grains whatever the price, so quantity changes little.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "0.05"
   ],
   "answer": 2,
-  "explanation": "The answer is 0.5.",
+  "explanation": "Elasticity = 5% / 10% = 0.5, which is inelastic.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "1.0"
   ],
   "answer": 1,
-  "explanation": "The answer is 2.0.",
+  "explanation": "Elasticity = 40% / 20% = 2.0, which is elastic.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "genetic linkage"
   ],
   "answer": 1,
-  "explanation": "The answer is price-output cycles due to production lag.",
+  "explanation": "Farmers decide output from the last price, and the crop arrives later, so price and output swing in cycles.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "imputed subsidy"
   ],
   "answer": 0,
-  "explanation": "The answer is opportunity cost.",
+  "explanation": "Opportunity cost is what is sacrificed by choosing one use over the next best.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "Land revenue on owned land"
   ],
   "answer": 3,
-  "explanation": "The answer is Land revenue on owned land.",
+  "explanation": "This cost does not change with output, so it is fixed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "Insurance on a shed"
   ],
   "answer": 2,
-  "explanation": "The answer is Fertiliser.",
+  "explanation": "Fertiliser use rises and falls with the area and output, so it is variable.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "500"
   ],
   "answer": 2,
-  "explanation": "The answer is 50.",
+  "explanation": "Average cost = (2,000 + 3,000) / 100 = ₹50 per quintal.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "The answer is 30.",
+  "explanation": "Marginal cost = (5,600 − 5,000) / (120 − 100) = 600 / 20 = 30.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "output is maximum always"
   ],
   "answer": 0,
-  "explanation": "The answer is marginal cost equals marginal revenue.",
+  "explanation": "Producing more adds profit while marginal revenue exceeds marginal cost, so the optimum is where they are equal.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "David Ricardo"
   ],
   "answer": 3,
-  "explanation": "The answer is David Ricardo.",
+  "explanation": "Ricardo showed that trade benefits both sides when each specialises where its relative cost is lowest.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "actual paid-out expenses"
   ],
   "answer": 3,
-  "explanation": "The answer is actual paid-out expenses.",
+  "explanation": "A2 covers cash and kind expenses on seed, fertiliser, hired labour, leased land and the like.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "export duty"
   ],
   "answer": 2,
-  "explanation": "The answer is A2+FL plus imputed rent and interest on own land and capital.",
+  "explanation": "C2 is the comprehensive cost: A2 plus family labour plus the imputed cost of owned land and capital.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "Mandal Commission"
   ],
   "answer": 1,
-  "explanation": "The answer is Shivaraman Committee.",
+  "explanation": "The B. Sivaraman Committee recommended NABARD, set up in 1982.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "1998"
   ],
   "answer": 0,
-  "explanation": "The answer is 1975.",
+  "explanation": "Regional Rural Banks began in 1975 to serve rural credit needs.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "2005"
   ],
   "answer": 0,
-  "explanation": "The answer is 1998.",
+  "explanation": "The Kisan Credit Card scheme started in 1998-99 for timely crop credit.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "short term credit"
   ],
   "answer": 3,
-  "explanation": "The answer is short term credit.",
+  "explanation": "Crop loans are repaid after harvest, usually within a year or so.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "day loans"
   ],
   "answer": 2,
-  "explanation": "The answer is long term.",
+  "explanation": "Credit is usually short term (up to about 15 months), medium term (to 5 years) and long term beyond that.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "rotation"
   ],
   "answer": 1,
-  "explanation": "The answer is risk bearing ability.",
+  "explanation": "The three Rs test whether a loan will earn returns, can be repaid and whether the borrower can bear risk.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "FCI only"
   ],
   "answer": 1,
-  "explanation": "The answer is NAFED.",
+  "explanation": "NAFED is the national apex of cooperative marketing.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "2024"
   ],
   "answer": 0,
-  "explanation": "The answer is 2020.",
+  "explanation": "The central scheme to form and promote 10,000 farmer producer organisations began in 2020.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "1 to 2 ha"
   ],
   "answer": 3,
-  "explanation": "The answer is 1 to 2 ha.",
+  "explanation": "Holdings are marginal below 1 ha and small from 1 to 2 ha.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "above 10 ha"
   ],
   "answer": 2,
-  "explanation": "The answer is 2 to 4 ha.",
+  "explanation": "Semi-medium is 2 to 4 ha, medium 4 to 10 ha and large above 10 ha.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "99%"
   ],
   "answer": 2,
-  "explanation": "The answer is 86%.",
+  "explanation": "The Agriculture Census 2015-16 put small and marginal holdings at about 86%.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "rent"
   ],
   "answer": 1,
-  "explanation": "The answer is marketing margin.",
+  "explanation": "The gap covers marketing costs and the margins of intermediaries.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "no price agreement"
   ],
   "answer": 0,
-  "explanation": "The answer is a prior agreement to buy produce on set terms.",
+  "explanation": "Buyer and farmer agree on price, quantity and quality before production.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "stage I"
   ],
   "answer": 3,
-  "explanation": "The answer is stage I.",
+  "explanation": "In stage I average product is still rising, so it pays to add more input.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "stage II"
   ],
   "answer": 3,
-  "explanation": "The answer is stage II.",
+  "explanation": "Stage II, from maximum average product to zero marginal product, is the rational range.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "rising fastest"
   ],
   "answer": 2,
-  "explanation": "The answer is at its maximum.",
+  "explanation": "When one more unit adds nothing, total product has peaked.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1033,7 +1033,7 @@
    "Finance Commission"
   ],
   "answer": 1,
-  "explanation": "The answer is Agricultural Prices Commission.",
+  "explanation": "The Agricultural Prices Commission of 1965 was renamed CACP in 1985.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1053,7 +1053,7 @@
    "state mandi board"
   ],
   "answer": 1,
-  "explanation": "The answer is Cabinet Committee on Economic Affairs.",
+  "explanation": "The Cabinet Committee on Economic Affairs approves MSP after CACP recommendations.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1073,7 +1073,7 @@
    "at the time of export"
   ],
   "answer": 0,
-  "explanation": "The answer is before the sowing season.",
+  "explanation": "Announcing MSP before sowing helps farmers choose crops.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1093,7 +1093,7 @@
    "Ragi"
   ],
   "answer": 3,
-  "explanation": "The answer is Ragi.",
+  "explanation": "Ragi is one of the 14 kharif crops with MSP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1113,7 +1113,7 @@
    "Groundnut"
   ],
   "answer": 2,
-  "explanation": "The answer is Onion.",
+  "explanation": "Onion is perishable and has no MSP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1133,7 +1133,7 @@
    "2"
   ],
   "answer": 2,
-  "explanation": "The answer is 14.",
+  "explanation": "The kharif list has 14 crops, including paddy, millets, pulses, oilseeds and cotton.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1153,7 +1153,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "The answer is 6.",
+  "explanation": "The six rabi crops are wheat, barley, gram, lentil, rapeseed-mustard and safflower.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1173,7 +1173,7 @@
    "coffee"
   ],
   "answer": 0,
-  "explanation": "The answer is copra.",
+  "explanation": "Copra and jute are covered in addition to the kharif and rabi lists.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1193,7 +1193,7 @@
    "1.5 times"
   ],
   "answer": 3,
-  "explanation": "The answer is 1.5 times.",
+  "explanation": "The Union Budget 2018-19 adopted a floor of 1.5 times the cost of production.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1213,7 +1213,7 @@
    "₹3,000"
   ],
   "answer": 3,
-  "explanation": "The answer is ₹3,000.",
+  "explanation": "1.5 × ₹2,000 = ₹3,000.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1233,7 +1233,7 @@
    "1982"
   ],
   "answer": 2,
-  "explanation": "The answer is 1965.",
+  "explanation": "The Food Corporation of India was set up in 1965 under the Food Corporations Act, 1964.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1253,7 +1253,7 @@
    "seed lots"
   ],
   "answer": 1,
-  "explanation": "The answer is buffer stocks.",
+  "explanation": "Buffer stocks are built in good times and released in shortages.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1273,7 +1273,7 @@
    "2019"
   ],
   "answer": 0,
-  "explanation": "The answer is 2013.",
+  "explanation": "The NFSA, 2013 gives a legal entitlement to subsidised food grains.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1293,7 +1293,7 @@
    "2022"
   ],
   "answer": 0,
-  "explanation": "The answer is 2018.",
+  "explanation": "PM-AASHA (2018) is an umbrella scheme to help farmers realise MSP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1313,7 +1313,7 @@
    "1.5%"
   ],
   "answer": 3,
-  "explanation": "The answer is 1.5%.",
+  "explanation": "The farmer's share is capped at 1.5% of sum insured for rabi food and oilseed crops.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1333,7 +1333,7 @@
    "0.5%"
   ],
   "answer": 2,
-  "explanation": "The answer is 5%.",
+  "explanation": "Annual commercial and horticultural crops carry a 5% farmer premium.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1353,7 +1353,7 @@
    "₹5,000"
   ],
   "answer": 1,
-  "explanation": "The answer is ₹1,000.",
+  "explanation": "2% of ₹50,000 = ₹1,000.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1373,7 +1373,7 @@
    "₹2,000"
   ],
   "answer": 1,
-  "explanation": "The answer is ₹600.",
+  "explanation": "1.5% of ₹40,000 = ₹600.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1393,7 +1393,7 @@
    "₹10,000"
   ],
   "answer": 0,
-  "explanation": "The answer is ₹5,000.",
+  "explanation": "5% of ₹1,00,000 = ₹5,000.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1413,7 +1413,7 @@
    "central and state governments"
   ],
   "answer": 3,
-  "explanation": "The answer is central and state governments.",
+  "explanation": "Central and state governments share the premium above the farmer's share.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1433,7 +1433,7 @@
    "1 year"
   ],
   "answer": 2,
-  "explanation": "The answer is 14 days.",
+  "explanation": "Cut crop left in the field to dry is covered for up to two weeks after harvest.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1453,7 +1453,7 @@
    "only for orchards"
   ],
   "answer": 2,
-  "explanation": "The answer is voluntary.",
+  "explanation": "From kharif 2020 enrolment became voluntary for all farmers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1473,7 +1473,7 @@
    "land size"
   ],
   "answer": 1,
-  "explanation": "The answer is weather parameters crossing triggers.",
+  "explanation": "Payment is triggered by rainfall, temperature or humidity crossing set limits, without crop cutting.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1493,7 +1493,7 @@
    "five instalments"
   ],
   "answer": 0,
-  "explanation": "The answer is three instalments.",
+  "explanation": "The money is transferred in three equal instalments of ₹2,000.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1513,7 +1513,7 @@
    "₹6,000"
   ],
   "answer": 3,
-  "explanation": "The answer is ₹6,000.",
+  "explanation": "PM-KISAN gives ₹6,000 a year to eligible farmer families.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1533,7 +1533,7 @@
    "pension to small and marginal farmers"
   ],
   "answer": 3,
-  "explanation": "The answer is pension to small and marginal farmers.",
+  "explanation": "The scheme offers a ₹3,000 monthly pension after age 60 to enrolled small and marginal farmers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1553,7 +1553,7 @@
    "Final Reserve Price"
   ],
   "answer": 2,
-  "explanation": "The answer is Fair and Remunerative Price.",
+  "explanation": "FRP is the minimum price mills must pay cane growers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1573,7 +1573,7 @@
    "FRP of jute"
   ],
   "answer": 1,
-  "explanation": "The answer is State Advised Price.",
+  "explanation": "Some states fix a State Advised Price above the FRP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1593,7 +1593,7 @@
    "retail price"
   ],
   "answer": 0,
-  "explanation": "The answer is central issue price.",
+  "explanation": "The central issue price is what states pay when lifting grain for distribution.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1613,7 +1613,7 @@
    "parity price"
   ],
   "answer": 0,
-  "explanation": "The answer is procurement price.",
+  "explanation": "Government agencies buy from farmers at the procurement price, usually the MSP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"

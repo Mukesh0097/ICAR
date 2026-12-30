@@ -13,7 +13,7 @@
    "the initial cost"
   ],
   "answer": 3,
-  "explanation": "The answer is the initial cost.",
+  "explanation": "The last sentence names the drawback directly: the initial cost. Saving water is given as a benefit.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "Plants drink less"
   ],
   "answer": 2,
-  "explanation": "The answer is It is applied near the roots.",
+  "explanation": "The passage links the saving to placement: water goes near the roots, so less evaporates.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "kill roots"
   ],
   "answer": 2,
-  "explanation": "The answer is let in air and water.",
+  "explanation": "The first sentence says burrowing lets in air and water. Nutrients come from the casts, a separate point.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "poisonous"
   ],
   "answer": 1,
-  "explanation": "The answer is helpful to soil.",
+  "explanation": "Mixing soil and adding nutrient-rich casts are both benefits, so helpfulness follows without going beyond the text.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "bee stings"
   ],
   "answer": 0,
-  "explanation": "The answer is effect on crop pollination.",
+  "explanation": "\"Since many crops need pollination, this matters\" shows the worry is about crops.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "dry seeds before storage"
   ],
   "answer": 3,
-  "explanation": "The answer is dry seeds before storage.",
+  "explanation": "The passage moves from the problem (heat and mould) to the advice: dry seeds well.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "fungi"
   ],
   "answer": 3,
-  "explanation": "The answer is fungi.",
+  "explanation": "Moulds are fungi that grow on damp material.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "a condition"
   ],
   "answer": 2,
-  "explanation": "The answer is a result.",
+  "explanation": "\"Consequently\" introduces what followed from the closure.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "Lack of villages"
   ],
   "answer": 1,
-  "explanation": "The answer is Limited funds.",
+  "explanation": "\"Therefore\" ties the small number of villages to the limited funds.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "a repetition"
   ],
   "answer": 0,
-  "explanation": "The answer is a limitation.",
+  "explanation": "\"Yet\" turns from the benefit to who misses out.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "harm water"
   ],
   "answer": 0,
-  "explanation": "The answer is serve many functions.",
+  "explanation": "The first sentence sets the idea and the three examples support it: forests do many things.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "its strength causes harm"
   ],
   "answer": 3,
-  "explanation": "The answer is its strength causes harm.",
+  "explanation": "The quality that makes plastic useful, durability, is also what makes it pollute.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "despairing"
   ],
   "answer": 2,
-  "explanation": "The answer is balanced.",
+  "explanation": "It grants a benefit for some people and also notes that needs differ, so neither side is pushed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "humorous"
   ],
   "answer": 1,
-  "explanation": "The answer is cautionary.",
+  "explanation": "\"Unless ... will inherit drains\" warns of a consequence.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "a guess"
   ],
   "answer": 1,
-  "explanation": "The answer is based on repeated trials.",
+  "explanation": "Testing over three seasons shows the advice rests on repeated evidence.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "no connection"
   ],
   "answer": 0,
-  "explanation": "The answer is the two are associated.",
+  "explanation": "The wording \"with it\" reports that both rose together. It does not prove that one caused the other.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "over time"
   ],
   "answer": 3,
-  "explanation": "The answer is over time.",
+  "explanation": "\"Over years\" shows the gain builds up gradually.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "pays only for children"
   ],
   "answer": 2,
-  "explanation": "The answer is must pay.",
+  "explanation": "Free entry is only on Monday, so on Tuesday adults pay.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "cannot enter"
   ],
   "answer": 2,
-  "explanation": "The answer is enters free.",
+  "explanation": "Friday is not Monday, and on other days children enter free.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "allergic"
   ],
   "answer": 1,
-  "explanation": "The answer is viral.",
+  "explanation": "Antibiotics are said not to act on viruses and to be useless for colds, so colds are viral.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "cold weather"
   ],
   "answer": 0,
-  "explanation": "The answer is over-pumping.",
+  "explanation": "The passage gives one chain: over-pumping, lower water table, dry wells.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "praise with caution"
   ],
   "answer": 3,
-  "explanation": "The answer is praise with caution.",
+  "explanation": "Praise is followed by \"but warned\", a qualified view.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "contrast"
   ],
   "answer": 3,
-  "explanation": "The answer is contrast.",
+  "explanation": "\"Unlike\" sets rice against wheat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "while she had not started"
   ],
   "answer": 2,
-  "explanation": "The answer is just as she finished.",
+  "explanation": "\"Had barely finished when\" means the second event followed immediately.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "exact"
   ],
   "answer": 1,
-  "explanation": "The answer is low.",
+  "explanation": "\"Few\" without \"a\" stresses that there were hardly any.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "the meeting was cancelled"
   ],
   "answer": 0,
-  "explanation": "The answer is some did attend.",
+  "explanation": "\"A few\" is positive: at least some came.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "printed"
   ],
   "answer": 0,
-  "explanation": "The answer is postponed or set aside.",
+  "explanation": "To shelve a plan is to put it aside without acting on it for now.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "came through"
   ],
   "answer": 3,
-  "explanation": "The answer is came through.",
+  "explanation": "To weather a difficulty is to get through it, as a ship rides out a storm.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "colourful"
   ],
   "answer": 2,
-  "explanation": "The answer is weak.",
+  "explanation": "\"Thin\" evidence gives little support.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "vanished"
   ],
   "answer": 1,
-  "explanation": "The answer is rose sharply.",
+  "explanation": "To soar is to climb quickly and high.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -613,7 +613,7 @@
    "old"
   ],
   "answer": 1,
-  "explanation": "The answer is not yet final.",
+  "explanation": "\"Preliminary\" means early results that may change.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -633,7 +633,7 @@
    "cleaner water"
   ],
   "answer": 0,
-  "explanation": "The answer is polluting streams.",
+  "explanation": "The passage names two harms: wasted money and polluted streams.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -653,7 +653,7 @@
    "testing the soil"
   ],
   "answer": 3,
-  "explanation": "The answer is testing the soil.",
+  "explanation": "The complaint is about acting without tests, so testing is the implied remedy.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -673,7 +673,7 @@
    "only personal gain"
   ],
   "answer": 2,
-  "explanation": "The answer is community benefit.",
+  "explanation": "The words \"not only the child but also those around\" stress the wider benefit.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -693,7 +693,7 @@
    "water and light"
   ],
   "answer": 2,
-  "explanation": "The answer is yield and hardiness.",
+  "explanation": "Lower yield is set against better drought survival.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -713,7 +713,7 @@
    "faster sale"
   ],
   "answer": 1,
-  "explanation": "The answer is reliability.",
+  "explanation": "Where rain is uncertain, a crop that survives is more dependable.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -733,7 +733,7 @@
    "memory is useless"
   ],
   "answer": 0,
-  "explanation": "The answer is words are seen in context.",
+  "explanation": "The clause after \"because\" gives the reason.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -753,7 +753,7 @@
    "use matters more than the tool"
   ],
   "answer": 3,
-  "explanation": "The answer is use matters more than the tool.",
+  "explanation": "The writer's point follows \"argues\": how technology is used matters more.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -773,7 +773,7 @@
    "flow through the dry season"
   ],
   "answer": 3,
-  "explanation": "The answer is flow through the dry season.",
+  "explanation": "Water from glacier melt keeps flowing in the hot, dry months.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -793,7 +793,7 @@
    "too short"
   ],
   "answer": 2,
-  "explanation": "The answer is not very original.",
+  "explanation": "\"Though lengthy, offered little that was new\" means long but unoriginal.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -813,7 +813,7 @@
    "new"
   ],
   "answer": 1,
-  "explanation": "The answer is closed.",
+  "explanation": "\"Every branch except the one in town\" excludes the town branch from those open.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -833,7 +833,7 @@
    "well lit"
   ],
   "answer": 0,
-  "explanation": "The answer is not safe.",
+  "explanation": "\"Only in daylight\" rules out safety at night.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -853,7 +853,7 @@
    "blocks iron"
   ],
   "answer": 0,
-  "explanation": "The answer is aids iron absorption.",
+  "explanation": "The last clause says vitamin C helps the body absorb iron.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"

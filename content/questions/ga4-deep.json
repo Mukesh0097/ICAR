@@ -13,7 +13,7 @@
    "Harrow"
   ],
   "answer": 0,
-  "explanation": "The answer is Mouldboard plough.",
+  "explanation": "The curved mouldboard turns the furrow slice over, burying weeds and residue.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "hard, dry, stony or stumpy land"
   ],
   "answer": 3,
-  "explanation": "The answer is hard, dry, stony or stumpy land.",
+  "explanation": "Rolling discs ride over stones and roots and penetrate hard dry soil better than a mouldboard.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "spraying"
   ],
   "answer": 2,
-  "explanation": "The answer is secondary tillage.",
+  "explanation": "Harrowing follows primary ploughing to break clods, level and remove weeds.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "seed drill"
   ],
   "answer": 1,
-  "explanation": "The answer is combine harvester.",
+  "explanation": "A combine cuts, threshes, separates and cleans grain in one pass.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "lifts water"
   ],
   "answer": 1,
-  "explanation": "The answer is places seed at a set depth in rows.",
+  "explanation": "A seed drill meters seed into furrows at uniform depth and spacing and covers it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "poultry sheds"
   ],
   "answer": 0,
-  "explanation": "The answer is wetland rice.",
+  "explanation": "The cono weeder's rotating cones uproot and bury weeds between rice rows in wet soil.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "Harry Ferguson"
   ],
   "answer": 3,
-  "explanation": "The answer is Harry Ferguson.",
+  "explanation": "Harry Ferguson's three point hitch links the implement to the tractor with hydraulic control.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "pump transfer outlet"
   ],
   "answer": 2,
-  "explanation": "The answer is power take off.",
+  "explanation": "The power take off is a splined shaft that transmits engine power to implements.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "gas turbines"
   ],
   "answer": 2,
-  "explanation": "The answer is diesel engines.",
+  "explanation": "Diesel engines give high torque and good fuel economy.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "2.5"
   ],
   "answer": 1,
-  "explanation": "The answer is 1.0.",
+  "explanation": "Theoretical field capacity = width (m) × speed (km/h) / 10 = 2 × 5 / 10 = 1.0 ha/h.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "1.25 ha/h"
   ],
   "answer": 0,
-  "explanation": "The answer is 0.8 ha/h.",
+  "explanation": "Theoretical capacity is 2 × 5 / 10 = 1.0 ha/h; at 80% field efficiency it is 0.8 ha/h.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "0.45 ha/h"
   ],
   "answer": 3,
-  "explanation": "The answer is 0.45 ha/h.",
+  "explanation": "Theoretical capacity is 1.5 × 4 / 10 = 0.6 ha/h; 75% of that is 0.45 ha/h.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "0.746 kW"
   ],
   "answer": 3,
-  "explanation": "The answer is 0.746 kW.",
+  "explanation": "One mechanical horsepower is about 746 W.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "slip"
   ],
   "answer": 2,
-  "explanation": "The answer is draft.",
+  "explanation": "Draft is the horizontal force needed to pull an implement through the soil.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "mass of soil"
   ],
   "answer": 1,
-  "explanation": "The answer is speed.",
+  "explanation": "Power is force times speed: drawbar power (kW) = draft (kN) × speed (m/s).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "Border strip"
   ],
   "answer": 0,
-  "explanation": "The answer is Drip.",
+  "explanation": "Drip delivers water to the root zone with little evaporation or runoff, often above 85 to 90% efficiency.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "in the canal gate"
   ],
   "answer": 0,
-  "explanation": "The answer is under water inside the well.",
+  "explanation": "A submersible pump and its motor sit below the water level and push water up.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "Deenbandhu model"
   ],
   "answer": 3,
-  "explanation": "The answer is Deenbandhu model.",
+  "explanation": "Deenbandhu is a low cost fixed dome plant with no moving gas holder.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "CGIAR"
   ],
   "answer": 2,
-  "explanation": "The answer is KVIC.",
+  "explanation": "The Khadi and Village Industries Commission design uses a steel drum that rises as gas collects.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "15%"
   ],
   "answer": 1,
-  "explanation": "The answer is 55 to 65%.",
+  "explanation": "Biogas is mainly methane (about 55 to 65%), with most of the rest carbon dioxide.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "2023"
   ],
   "answer": 1,
-  "explanation": "The answer is 2019.",
+  "explanation": "PM-KUSUM, launched in 2019, supports solar pumps and solar power on farm land.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "rock salt"
   ],
   "answer": 0,
-  "explanation": "The answer is sugarcane molasses.",
+  "explanation": "Molasses, a by-product of sugar, has been the main feedstock, with grain now growing.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "heart rate and oxygen consumption"
   ],
   "answer": 3,
-  "explanation": "The answer is heart rate and oxygen consumption.",
+  "explanation": "Heart rate and oxygen uptake rise with physical work, so they measure workload.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "nozzle"
   ],
   "answer": 2,
-  "explanation": "The answer is guard.",
+  "explanation": "A guard stops clothing or limbs from wrapping round the rotating shaft.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "removing rest breaks"
   ],
   "answer": 2,
-  "explanation": "The answer is ergonomic wheel hoes.",
+  "explanation": "A wheel hoe lets the worker weed standing, reducing bending and effort.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "seed drill"
   ],
   "answer": 1,
-  "explanation": "The answer is chisel plough or subsoiler.",
+  "explanation": "A chisel plough or subsoiler cuts deep and shatters the compacted layer without inverting soil.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "radiator"
   ],
   "answer": 0,
-  "explanation": "The answer is PTO.",
+  "explanation": "The rotavator's blades are turned by the tractor PTO, preparing a seed bed in fewer passes.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "grain from chaff"
   ],
   "answer": 3,
-  "explanation": "The answer is grain from chaff.",
+  "explanation": "Winnowing uses moving air to carry away the lighter chaff.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -993,7 +993,7 @@
    "2004"
   ],
   "answer": 3,
-  "explanation": "The answer is 2004.",
+  "explanation": "The Kisan Call Centre began in January 2004 to answer farmers' questions in local languages.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1013,7 +1013,7 @@
    "1098"
   ],
   "answer": 2,
-  "explanation": "The answer is 1800-180-1551.",
+  "explanation": "Farmers can call 1800-180-1551 free of charge.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1033,7 +1033,7 @@
    "loan sanctions"
   ],
   "answer": 1,
-  "explanation": "The answer is market prices and arrivals.",
+  "explanation": "The AGMARKNET portal reports daily arrivals and prices from agricultural markets.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1053,7 +1053,7 @@
    "tractors"
   ],
   "answer": 1,
-  "explanation": "The answer is SMS advisories to farmers.",
+  "explanation": "mKisan sends advisories by SMS from government departments and experts.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1073,7 +1073,7 @@
    "BeiDou"
   ],
   "answer": 0,
-  "explanation": "The answer is NavIC.",
+  "explanation": "NavIC (IRNSS) is ISRO's regional navigation system covering India and nearby areas.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1093,7 +1093,7 @@
    "Geographic Information System"
   ],
   "answer": 3,
-  "explanation": "The answer is Geographic Information System.",
+  "explanation": "A Geographic Information System stores, analyses and maps location-linked data.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1113,7 +1113,7 @@
    "(NIR + Red)/(NIR − Red)"
   ],
   "answer": 2,
-  "explanation": "The answer is (NIR − Red)/(NIR + Red).",
+  "explanation": "The Normalised Difference Vegetation Index compares near infrared and red reflectance.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1133,7 +1133,7 @@
    "−100 to +100"
   ],
   "answer": 2,
-  "explanation": "The answer is −1 to +1.",
+  "explanation": "Being a normalised ratio, NDVI lies between −1 and +1; dense green crops give high values.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1153,7 +1153,7 @@
    "3.0"
   ],
   "answer": 1,
-  "explanation": "The answer is 0.5.",
+  "explanation": "(0.6 − 0.2) / (0.6 + 0.2) = 0.4 / 0.8 = 0.5.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1173,7 +1173,7 @@
    "5.0"
   ],
   "answer": 0,
-  "explanation": "The answer is 0.67.",
+  "explanation": "(0.5 − 0.1) / (0.5 + 0.1) = 0.4 / 0.6 = 0.67.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1193,7 +1193,7 @@
    "remote sensing"
   ],
   "answer": 3,
-  "explanation": "The answer is remote sensing.",
+  "explanation": "Remote sensing records reflected or emitted radiation from a distance, by satellite, aircraft or drone.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1213,7 +1213,7 @@
    "software that mimics a specialist's advice"
   ],
   "answer": 3,
-  "explanation": "The answer is software that mimics a specialist's advice.",
+  "explanation": "An expert system applies stored rules to give advice, for instance on diagnosing a crop disease.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1233,7 +1233,7 @@
    "integrated oil trade"
   ],
   "answer": 2,
-  "explanation": "The answer is networked sensors and devices.",
+  "explanation": "The Internet of Things connects field sensors and machines that send data and receive commands.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1253,7 +1253,7 @@
    "2000"
   ],
   "answer": 1,
-  "explanation": "The answer is 2024.",
+  "explanation": "The Union Cabinet approved the Digital Agriculture Mission in September 2024.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1273,7 +1273,7 @@
    "cold storages"
   ],
   "answer": 0,
-  "explanation": "The answer is digital farmer and land records.",
+  "explanation": "AgriStack links farmer identity, land parcels and crops sown in digital registries.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1293,7 +1293,7 @@
    "milking"
   ],
   "answer": 0,
-  "explanation": "The answer is spraying and survey.",
+  "explanation": "Drones spray quickly and evenly and survey crop condition from above.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1313,7 +1313,7 @@
    "precision farming"
   ],
   "answer": 3,
-  "explanation": "The answer is precision farming.",
+  "explanation": "Variable rate technology changes input doses across a field according to need.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1333,7 +1333,7 @@
    "grade eggs"
   ],
   "answer": 2,
-  "explanation": "The answer is schedule irrigation.",
+  "explanation": "Sensors show how much water is in the root zone, so irrigation can be timed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1353,7 +1353,7 @@
    "register only"
   ],
   "answer": 1,
-  "explanation": "The answer is ROM.",
+  "explanation": "ROM keeps its contents without power; RAM is temporary.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1373,7 +1373,7 @@
    "Excel"
   ],
   "answer": 1,
-  "explanation": "The answer is Linux.",
+  "explanation": "Linux is an operating system that manages hardware and runs programs.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1393,7 +1393,7 @@
    "antivirus only"
   ],
   "answer": 0,
-  "explanation": "The answer is tabular calculation.",
+  "explanation": "Spreadsheets arrange data in rows and columns and calculate with formulas.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1413,7 +1413,7 @@
    "Keyboard"
   ],
   "answer": 3,
-  "explanation": "The answer is Keyboard.",
+  "explanation": "A keyboard sends data into the computer. A monitor and printer are output devices.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1433,7 +1433,7 @@
    "2 bits"
   ],
   "answer": 2,
-  "explanation": "The answer is 8 bits.",
+  "explanation": "A byte is 8 bits and can hold 256 different values.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1453,7 +1453,7 @@
    "Bluetooth pair"
   ],
   "answer": 2,
-  "explanation": "The answer is internet.",
+  "explanation": "The internet is the global network of networks using TCP/IP.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1473,7 +1473,7 @@
    "stop mandis"
   ],
   "answer": 1,
-  "explanation": "The answer is give farmers timely information through ICT.",
+  "explanation": "NeGPA uses ICT to deliver farm information and services to farmers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1493,7 +1493,7 @@
    "seed farms"
   ],
   "answer": 0,
-  "explanation": "The answer is Common Service Centres.",
+  "explanation": "Common Service Centres are village access points for online government services.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1513,7 +1513,7 @@
    "Satellite remote sensing"
   ],
   "answer": 3,
-  "explanation": "The answer is Satellite remote sensing.",
+  "explanation": "Satellite images cover large areas repeatedly and feed yield models.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1533,7 +1533,7 @@
    "IMD"
   ],
   "answer": 3,
-  "explanation": "The answer is IMD.",
+  "explanation": "The India Meteorological Department issues official weather forecasts.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1553,7 +1553,7 @@
    "Aditya"
   ],
   "answer": 2,
-  "explanation": "The answer is Resourcesat (IRS).",
+  "explanation": "The IRS series, including Resourcesat, supplies data for crop and resource mapping.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1573,7 +1573,7 @@
    "planetary positions"
   ],
   "answer": 1,
-  "explanation": "The answer is technology such as remote sensing and apps.",
+  "explanation": "Remote sensing and mobile apps make crop cutting estimates faster and more transparent.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2013,7 +2013,7 @@
    "Litchi"
   ],
   "answer": 1,
-  "explanation": "The answer is Banana.",
+  "explanation": "Climacteric fruits such as banana and mango ripen after harvest with a burst of respiration and ethylene.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2033,7 +2033,7 @@
    "Tomato"
   ],
   "answer": 0,
-  "explanation": "The answer is Citrus.",
+  "explanation": "Citrus shows no respiratory burst, so it must ripen on the tree.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2053,7 +2053,7 @@
    "ethylene"
   ],
   "answer": 3,
-  "explanation": "The answer is ethylene.",
+  "explanation": "Ethylene is the plant hormone that triggers ripening.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2073,7 +2073,7 @@
    "formalin"
   ],
   "answer": 2,
-  "explanation": "The answer is ethephon.",
+  "explanation": "Ethephon releases ethylene. Calcium carbide is banned for ripening.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2093,7 +2093,7 @@
    "100 °C for 1 hour"
   ],
   "answer": 2,
-  "explanation": "The answer is 63 °C for 30 minutes.",
+  "explanation": "Low temperature long time pasteurisation is 63 °C for 30 minutes; HTST is 72 °C for 15 seconds.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2113,7 +2113,7 @@
    "oil"
   ],
   "answer": 1,
-  "explanation": "The answer is paddy.",
+  "explanation": "Parboiling soaks, steams and dries paddy before milling.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2133,7 +2133,7 @@
    "pest multiplication"
   ],
   "answer": 0,
-  "explanation": "The answer is head rice yield and vitamin retention.",
+  "explanation": "Steaming gelatinises starch, so fewer grains break and some B vitamins move into the kernel.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2153,7 +2153,7 @@
    "8 to 9%"
   ],
   "answer": 3,
-  "explanation": "The answer is 8 to 9%.",
+  "explanation": "Oilseeds are stored drier than cereals, about 8 to 9%, to limit moulds and rancidity.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2173,7 +2173,7 @@
    "Sitophilus oryzae"
   ],
   "answer": 3,
-  "explanation": "The answer is Sitophilus oryzae.",
+  "explanation": "Sitophilus oryzae bores into whole grains of rice and other cereals.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2193,7 +2193,7 @@
    "Callosobruchus"
   ],
   "answer": 2,
-  "explanation": "The answer is Trogoderma granarium.",
+  "explanation": "Trogoderma granarium is a serious pest of stored wheat and a quarantine concern.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2213,7 +2213,7 @@
    "Tribolium only of flour"
   ],
   "answer": 1,
-  "explanation": "The answer is Callosobruchus.",
+  "explanation": "Callosobruchus beetles attack stored pulses, often starting in the field.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2233,7 +2233,7 @@
    "lime"
   ],
   "answer": 0,
-  "explanation": "The answer is aluminium phosphide.",
+  "explanation": "Aluminium phosphide releases phosphine gas; it is highly poisonous and restricted to trained use.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2253,7 +2253,7 @@
    "certified agri produce"
   ],
   "answer": 0,
-  "explanation": "The answer is cover and plinth.",
+  "explanation": "Cover and plinth storage stacks bags on a raised base under waterproof covers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2273,7 +2273,7 @@
    "Clostridium botulinum"
   ],
   "answer": 3,
-  "explanation": "The answer is Clostridium botulinum.",
+  "explanation": "Its spores survive heat and produce toxin without oxygen, so canning is designed to destroy them.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2293,7 +2293,7 @@
    "sintering"
   ],
   "answer": 2,
-  "explanation": "The answer is pre-cooling.",
+  "explanation": "Pre-cooling lowers respiration and water loss and lengthens shelf life.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2313,7 +2313,7 @@
    "add sugar"
   ],
   "answer": 1,
-  "explanation": "The answer is heal wounds and dry outer layers.",
+  "explanation": "Curing lets cuts heal and outer layers dry, reducing rot and water loss in storage.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2333,7 +2333,7 @@
    "Fertiliser Standards Society"
   ],
   "answer": 1,
-  "explanation": "The answer is Food Safety and Standards Authority of India.",
+  "explanation": "FSSAI is the national food regulator under the health ministry.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2353,7 +2353,7 @@
    "2013"
   ],
   "answer": 0,
-  "explanation": "The answer is 2006.",
+  "explanation": "The Food Safety and Standards Act, 2006 brought the food laws together.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2373,7 +2373,7 @@
    "quality certification mark for farm produce"
   ],
   "answer": 3,
-  "explanation": "The answer is quality certification mark for farm produce.",
+  "explanation": "AGMARK certifies grade and quality of agricultural products under the 1937 Act.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2393,7 +2393,7 @@
    "animal breeding"
   ],
   "answer": 2,
-  "explanation": "The answer is food safety control at critical points.",
+  "explanation": "Hazard Analysis and Critical Control Points identifies where hazards can be controlled and monitors those steps.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2413,7 +2413,7 @@
    "Karnal"
   ],
   "answer": 2,
-  "explanation": "The answer is Mysuru.",
+  "explanation": "The CSIR Central Food Technological Research Institute is at Mysuru.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2433,7 +2433,7 @@
    "cream"
   ],
   "answer": 1,
-  "explanation": "The answer is curd.",
+  "explanation": "Lactic acid bacteria turn lactose into lactic acid, which sets milk into curd.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2453,7 +2453,7 @@
    "adding yeast"
   ],
   "answer": 0,
-  "explanation": "The answer is drying, salting or sugaring.",
+  "explanation": "Drying, salt and sugar tie up water so microbes cannot use it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2473,7 +2473,7 @@
    "lowers oxygen and raises carbon dioxide"
   ],
   "answer": 3,
-  "explanation": "The answer is lowers oxygen and raises carbon dioxide.",
+  "explanation": "Less oxygen and more carbon dioxide slow respiration and microbial growth.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2493,7 +2493,7 @@
    "threshing"
   ],
   "answer": 3,
-  "explanation": "The answer is threshing.",
+  "explanation": "Threshing detaches grain from the ear or pod.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2513,7 +2513,7 @@
    "soil colour"
   ],
   "answer": 2,
-  "explanation": "The answer is maturity indices.",
+  "explanation": "Maturity indices such as colour, size, firmness and total soluble solids show when to pick.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"

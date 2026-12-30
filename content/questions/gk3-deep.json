@@ -13,7 +13,7 @@
    "conduct heat well"
   ],
   "answer": 2,
-  "explanation": "The answer is trap air, a poor conductor.",
+  "explanation": "Air held between wool fibres conducts heat poorly, so body heat stays in.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "air is warmer"
   ],
   "answer": 2,
-  "explanation": "The answer is air pressure is lower.",
+  "explanation": "Lower pressure at altitude means vapour pressure matches it at a lower temperature.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "chemical reaction"
   ],
   "answer": 1,
-  "explanation": "The answer is evaporation.",
+  "explanation": "Water seeps through the pores and evaporates, taking heat from the pot.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "trap moisture"
   ],
   "answer": 0,
-  "explanation": "The answer is reflect more heat.",
+  "explanation": "Light colours reflect more radiation and so absorb less heat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "4 °C"
   ],
   "answer": 3,
-  "explanation": "The answer is 4 °C.",
+  "explanation": "Water is densest at about 4 °C.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "water at 4 °C sinks below"
   ],
   "answer": 3,
-  "explanation": "The answer is water at 4 °C sinks below.",
+  "explanation": "Water at 4 °C sinks, while colder, lighter water stays on top and freezes first.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "refraction in glass"
   ],
   "answer": 2,
-  "explanation": "The answer is scattering over a longer path.",
+  "explanation": "Near sunset light crosses more atmosphere, blue is scattered away and red remains.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "magnetism"
   ],
   "answer": 1,
-  "explanation": "The answer is refraction, dispersion and internal reflection.",
+  "explanation": "Sunlight refracts into a drop, reflects inside and refracts out, splitting into colours.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "interference"
   ],
   "answer": 0,
-  "explanation": "The answer is refraction.",
+  "explanation": "Light bends as it passes from water to air, shifting the apparent position.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "the photoelectric effect"
   ],
   "answer": 0,
-  "explanation": "The answer is total internal reflection.",
+  "explanation": "Light striking the fibre wall at a large angle is wholly reflected and travels along it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "convex"
   ],
   "answer": 3,
-  "explanation": "The answer is convex.",
+  "explanation": "A convex mirror gives a small upright image with a wide field of view.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "cataract"
   ],
   "answer": 2,
-  "explanation": "The answer is myopia.",
+  "explanation": "A concave (diverging) lens moves the image back onto the retina in short sight.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "a prism only"
   ],
   "answer": 1,
-  "explanation": "The answer is a convex lens.",
+  "explanation": "A convex (converging) lens corrects long sight.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "air stops light"
   ],
   "answer": 1,
-  "explanation": "The answer is light travels much faster than sound.",
+  "explanation": "Light travels about 3 × 10^8 m/s, sound only about 340 m/s in air.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "liquids only"
   ],
   "answer": 0,
-  "explanation": "The answer is solids.",
+  "explanation": "Particles are closely bound in solids, so vibrations pass fastest.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "inertia"
   ],
   "answer": 3,
-  "explanation": "The answer is inertia.",
+  "explanation": "The body keeps moving while the bus stops.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "Ohm's law"
   ],
   "answer": 2,
-  "explanation": "The answer is Newton's third law.",
+  "explanation": "Gas pushed backward pushes the rocket forward with an equal and opposite force.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "friction rises"
   ],
   "answer": 2,
-  "explanation": "The answer is a small area gives high pressure.",
+  "explanation": "Pressure is force divided by area, so a thin edge concentrates the force.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "centrifugal force"
   ],
   "answer": 1,
-  "explanation": "The answer is buoyant force.",
+  "explanation": "The displaced water pushes up with a force equal to its weight.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "has no waves"
   ],
   "answer": 0,
-  "explanation": "The answer is has higher density.",
+  "explanation": "Salt water is denser, so it gives a larger buoyant force.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "oxygen and moisture"
   ],
   "answer": 3,
-  "explanation": "The answer is oxygen and moisture.",
+  "explanation": "Iron forms hydrated iron oxide only when both oxygen and water are present.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "Lactobacillus"
   ],
   "answer": 3,
-  "explanation": "The answer is Lactobacillus.",
+  "explanation": "Lactobacillus turns lactose into lactic acid, which curdles milk protein.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "hydrogen"
   ],
   "answer": 2,
-  "explanation": "The answer is carbon dioxide.",
+  "explanation": "Yeast ferments sugar, and the carbon dioxide gas makes the dough rise.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "electrolysis"
   ],
   "answer": 1,
-  "explanation": "The answer is oxidation.",
+  "explanation": "Enzymes in cut tissue oxidise phenols in air to brown pigments.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "lactic acid"
   ],
   "answer": 0,
-  "explanation": "The answer is formic acid.",
+  "explanation": "Ant venom contains formic (methanoic) acid.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "gases"
   ],
   "answer": 0,
-  "explanation": "The answer is micelles.",
+  "explanation": "Soap molecules surround oil droplets, with water-loving ends outward, so water carries them off.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "D"
   ],
   "answer": 3,
-  "explanation": "The answer is D.",
+  "explanation": "Ultraviolet B rays convert a compound in skin into vitamin D.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "night blindness"
   ],
   "answer": 2,
-  "explanation": "The answer is beriberi.",
+  "explanation": "Beriberi is the thiamine (B1) deficiency disease.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "A"
   ],
   "answer": 1,
-  "explanation": "The answer is K.",
+  "explanation": "Vitamin K is needed to make clotting factors.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "raising temperature"
   ],
   "answer": 1,
-  "explanation": "The answer is neutralising excess acid.",
+  "explanation": "Antacids are mild bases that neutralise stomach acid.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
