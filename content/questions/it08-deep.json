@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "it08-command-line-and-server-roles-d1",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which command prints the current working directory?",
+  "options": [
+   "pwd",
+   "cd",
+   "ls",
+   "dir /w"
+  ],
+  "answer": 0,
+  "explanation": "Print working directory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d2",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which command creates a directory?",
+  "options": [
+   "touch",
+   "rmdir",
+   "cat",
+   "mkdir"
+  ],
+  "answer": 3,
+  "explanation": "Make directory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d3",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "mkdir -p a/b/c",
+  "options": [
+   "fails if a is missing",
+   "deletes a",
+   "creates missing parent directories too",
+   "sets permissions to 000"
+  ],
+  "answer": 2,
+  "explanation": "Parents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d4",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which command deletes a directory and its contents?",
+  "options": [
+   "rmdir on a full directory",
+   "rm -r",
+   "del -x",
+   "cp -r"
+  ],
+  "answer": 1,
+  "explanation": "Recursive remove.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d5",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which follows a log file as it grows?",
+  "options": [
+   "head -n",
+   "tail -f",
+   "less -q",
+   "wc -l"
+  ],
+  "answer": 1,
+  "explanation": "Follow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d6",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which finds files by name under a directory?",
+  "options": [
+   "find",
+   "grep -c",
+   "wc",
+   "sort"
+  ],
+  "answer": 0,
+  "explanation": "find /path -name.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d7",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ps aux | grep nginx does what?",
+  "options": [
+   "kills nginx",
+   "installs nginx",
+   "edits its config",
+   "lists processes mentioning nginx"
+  ],
+  "answer": 3,
+  "explanation": "Pipe and filter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d8",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "cat names.txt | sort | uniq -c shows",
+  "options": [
+   "only the first name",
+   "names in reverse without counts",
+   "each distinct name with its count",
+   "the file size"
+  ],
+  "answer": 2,
+  "explanation": "Sort then count.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d9",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Why sort before uniq?",
+  "options": [
+   "uniq needs numbers",
+   "sort removes blanks only",
+   "uniq only merges adjacent duplicate lines",
+   "pipes need it"
+  ],
+  "answer": 2,
+  "explanation": "Adjacent comparison.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d10",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which redirects error messages to a file?",
+  "options": [
+   ">",
+   "2>",
+   "<",
+   ">>"
+  ],
+  "answer": 1,
+  "explanation": "File descriptor 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d11",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The variable listing directories searched for commands is",
+  "options": [
+   "$PATH",
+   "$HOME",
+   "$PWD",
+   "$SHELL"
+  ],
+  "answer": 0,
+  "explanation": "Search path.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d12",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An exit status of 0 means",
+  "options": [
+   "failure",
+   "still running",
+   "permission denied",
+   "success"
+  ],
+  "answer": 3,
+  "explanation": "Convention.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d13",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first line #!/bin/bash is called",
+  "options": [
+   "a comment only with no effect",
+   "a pipe",
+   "a symlink",
+   "a shebang"
+  ],
+  "answer": 3,
+  "explanation": "Names the interpreter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d14",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command shows how much space a directory uses?",
+  "options": [
+   "df -h",
+   "free -m",
+   "du -sh",
+   "ls -d"
+  ],
+  "answer": 2,
+  "explanation": "Disk usage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d15",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which creates a compressed tar archive?",
+  "options": [
+   "tar -xzvf",
+   "tar -czvf",
+   "tar -tvf",
+   "gzip -d"
+  ],
+  "answer": 1,
+  "explanation": "c create, z gzip.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d16",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which directory holds log files?",
+  "options": [
+   "/var/log",
+   "/etc",
+   "/bin",
+   "/dev"
+  ],
+  "answer": 0,
+  "explanation": "Variable data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d17",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "/proc contains",
+  "options": [
+   "virtual files about processes and the kernel",
+   "installed programs",
+   "user documents",
+   "mail only"
+  ],
+  "answer": 0,
+  "explanation": "Pseudo file system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d18",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To start a service at every boot use",
+  "options": [
+   "systemctl start only",
+   "systemctl status",
+   "journalctl -u",
+   "systemctl enable"
+  ],
+  "answer": 3,
+  "explanation": "Enable persists.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d19",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Logs of a systemd service are read with",
+  "options": [
+   "dmesg name only",
+   "cat /bin/name",
+   "journalctl -u name",
+   "man name"
+  ],
+  "answer": 2,
+  "explanation": "Journal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d20",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The package manager of Ubuntu is",
+  "options": [
+   "dnf",
+   "apt",
+   "pacman",
+   "brew"
+  ],
+  "answer": 1,
+  "explanation": "Debian family.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d21",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which copies files securely to a remote machine?",
+  "options": [
+   "cp",
+   "scp",
+   "mv",
+   "telnet"
+  ],
+  "answer": 1,
+  "explanation": "Over SSH.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d22",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "rsync is preferred for repeated copies because it",
+  "options": [
+   "transfers only differences",
+   "encrypts disks",
+   "compiles code",
+   "deletes the source"
+  ],
+  "answer": 0,
+  "explanation": "Delta transfer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d23",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PowerShell cmdlet names follow the pattern",
+  "options": [
+   "noun_verb",
+   "/switch only",
+   "camel.Case",
+   "Verb-Noun"
+  ],
+  "answer": 3,
+  "explanation": "e.g. Get-Service.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d24",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PowerShell pipelines pass",
+  "options": [
+   "only plain text",
+   "only numbers",
+   "objects",
+   "images"
+  ],
+  "answer": 2,
+  "explanation": "Unlike Unix text streams.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d25",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which Windows command lists running processes?",
+  "options": [
+   "ipconfig",
+   "chkdsk",
+   "tasklist",
+   "attrib"
+  ],
+  "answer": 2,
+  "explanation": "Task list.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d26",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which checks and repairs protected system files in Windows?",
+  "options": [
+   "chkdsk /f",
+   "sfc /scannow",
+   "format",
+   "ping"
+  ],
+  "answer": 1,
+  "explanation": "System File Checker.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d27",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which checks a disk for file system errors?",
+  "options": [
+   "chkdsk",
+   "sfc",
+   "tasklist",
+   "netstat"
+  ],
+  "answer": 0,
+  "explanation": "Check disk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d28",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which software provides Windows file sharing from Linux?",
+  "options": [
+   "Squid",
+   "Postfix",
+   "BIND",
+   "Samba"
+  ],
+  "answer": 3,
+  "explanation": "SMB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d29",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Squid is mainly a",
+  "options": [
+   "database",
+   "mail server",
+   "DNS server",
+   "proxy and caching server"
+  ],
+  "answer": 3,
+  "explanation": "Proxy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d30",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "BIND is",
+  "options": [
+   "a web server",
+   "a directory service",
+   "a DNS server",
+   "a firewall"
+  ],
+  "answer": 2,
+  "explanation": "Name service.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d31",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Postfix is",
+  "options": [
+   "a print server",
+   "a mail transfer agent",
+   "a DHCP server",
+   "a proxy"
+  ],
+  "answer": 1,
+  "explanation": "SMTP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d32",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CUPS is used for",
+  "options": [
+   "printing",
+   "backups",
+   "virtualisation",
+   "DNS"
+  ],
+  "answer": 0,
+  "explanation": "Common Unix Printing System.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d33",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Windows Server without the full graphical desktop is",
+  "options": [
+   "Server Core",
+   "Home edition",
+   "Safe mode",
+   "Sandbox"
+  ],
+  "answer": 0,
+  "explanation": "Smaller surface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d34",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Server Core needs fewer updates and has a smaller attack surface.\nReason (R): It installs fewer components.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Less software.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d35",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): > preserves a file's existing content.\nReason (R): >> appends to a file.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Single > overwrites.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d36",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Shell scripts help administration.\nReason (R): Repetitive tasks can be automated and repeated consistently.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Automation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d37",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) DHCP (Q) DNS (R) directory server with (1) name resolution (2) central user accounts (3) address assignment.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Roles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d38",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command shows manual pages?",
+  "options": [
+   "man",
+   "help-all",
+   "info-kill",
+   "doc"
+  ],
+  "answer": 0,
+  "explanation": "Manual.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d39",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "wc -l file prints",
+  "options": [
+   "the number of letters only",
+   "the file owner",
+   "the last line",
+   "the number of lines"
+  ],
+  "answer": 3,
+  "explanation": "Word count.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d40",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "kill -9 sends",
+  "options": [
+   "SIGHUP",
+   "SIGSTOP",
+   "SIGKILL",
+   "SIGUSR1"
+  ],
+  "answer": 2,
+  "explanation": "Cannot be caught.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d41",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Adding & at the end of a command",
+  "options": [
+   "runs it as root",
+   "repeats it",
+   "runs it in the background",
+   "logs it"
+  ],
+  "answer": 2,
+  "explanation": "Job control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d42",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "grep -i makes the search",
+  "options": [
+   "inverted",
+   "case insensitive",
+   "recursive",
+   "numbered"
+  ],
+  "answer": 1,
+  "explanation": "-v inverts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d43",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "grep -v error app.log prints",
+  "options": [
+   "lines not containing error",
+   "only lines with error",
+   "the count of errors",
+   "line numbers"
+  ],
+  "answer": 0,
+  "explanation": "Invert match.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d44",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The root user's home directory is",
+  "options": [
+   "/home/root by default",
+   "/",
+   "/etc/root",
+   "/root"
+  ],
+  "answer": 3,
+  "explanation": "Separate from /home.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d45",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command shows memory usage in Linux?",
+  "options": [
+   "df -h",
+   "du",
+   "ls -m",
+   "free -h"
+  ],
+  "answer": 3,
+  "explanation": "RAM and swap.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-command-line-and-server-roles-d46",
+  "topicId": "it08-command-line-and-server-roles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A relative path",
+  "options": [
+   "always starts with /",
+   "is only for root",
+   "starts from the current directory",
+   "cannot contain .."
+  ],
+  "answer": 2,
+  "explanation": "Relative.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d1",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Linux user account information (not the hash) is in",
+  "options": [
+   "/etc/fstab",
+   "/etc/passwd",
+   "/var/mail",
+   "/etc/hosts"
+  ],
+  "answer": 1,
+  "explanation": "One line per user.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d2",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "/etc/shadow is readable by",
+  "options": [
+   "root only (and authorised system processes)",
+   "everyone",
+   "guests",
+   "all group members"
+  ],
+  "answer": 0,
+  "explanation": "Protects hashes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d3",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command creates a user with a home directory?",
+  "options": [
+   "useradd -m",
+   "userdel -r",
+   "groupadd",
+   "chown"
+  ],
+  "answer": 0,
+  "explanation": "-m makes home.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d4",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which changes a user's password?",
+  "options": [
+   "chmod",
+   "shadow",
+   "id",
+   "passwd"
+  ],
+  "answer": 3,
+  "explanation": "passwd.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d5",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which shows a user's UID and groups?",
+  "options": [
+   "who -q",
+   "uname",
+   "id",
+   "umask"
+  ],
+  "answer": 2,
+  "explanation": "Identity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d6",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "usermod -G without -a",
+  "options": [
+   "only adds a group",
+   "replaces the user's supplementary groups",
+   "deletes the user",
+   "changes the shell"
+  ],
+  "answer": 1,
+  "explanation": "A common mistake.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d7",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The numeric value of execute permission is",
+  "options": [
+   "2",
+   "1",
+   "4",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "r4 w2 x1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d8",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Permission rwxr-x--- equals",
+  "options": [
+   "750",
+   "755",
+   "640",
+   "710"
+  ],
+  "answer": 0,
+  "explanation": "7,5,0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d9",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "chmod 640 file gives the group",
+  "options": [
+   "read and write",
+   "no access",
+   "execute",
+   "read only"
+  ],
+  "answer": 3,
+  "explanation": "4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d10",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With umask 027, a new directory gets",
+  "options": [
+   "755",
+   "640",
+   "750",
+   "777"
+  ],
+  "answer": 2,
+  "explanation": "777 − 027.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d11",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With umask 077, a new regular file gets",
+  "options": [
+   "700",
+   "644",
+   "600",
+   "666"
+  ],
+  "answer": 2,
+  "explanation": "666 with group and others removed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d12",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Execute permission on a directory allows a user to",
+  "options": [
+   "run all files as root",
+   "enter and access files in it",
+   "rename the directory's parent",
+   "view disk usage only"
+  ],
+  "answer": 1,
+  "explanation": "Traverse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d13",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The sticky bit on /tmp means",
+  "options": [
+   "users can delete only their own files there",
+   "files are never deleted",
+   "files run as root",
+   "no one can write"
+  ],
+  "answer": 0,
+  "explanation": "Restricted deletion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d14",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A program with setuid owned by root runs with",
+  "options": [
+   "the caller's id only",
+   "no privileges",
+   "group nobody",
+   "root's effective user id"
+  ],
+  "answer": 3,
+  "explanation": "e.g. passwd.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d15",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sudo rules should be edited using",
+  "options": [
+   "notepad",
+   "chmod",
+   "passwd",
+   "visudo"
+  ],
+  "answer": 3,
+  "explanation": "Checks syntax.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d16",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an advantage of sudo over sharing the root password?",
+  "options": [
+   "No logging",
+   "Everyone is root",
+   "Actions are attributable and limited",
+   "Passwords are removed"
+  ],
+  "answer": 2,
+  "explanation": "Accountability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d17",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Active Directory authentication primarily uses",
+  "options": [
+   "Telnet",
+   "Kerberos",
+   "SNMP",
+   "FTP"
+  ],
+  "answer": 1,
+  "explanation": "NTLM is legacy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d18",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The protocol used to query a directory is",
+  "options": [
+   "LDAP",
+   "SMTP",
+   "NTP",
+   "RIP"
+  ],
+  "answer": 0,
+  "explanation": "Lightweight Directory Access Protocol.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d19",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A server holding the AD database and authenticating logons is a",
+  "options": [
+   "domain controller",
+   "proxy",
+   "print server",
+   "DHCP relay"
+  ],
+  "answer": 0,
+  "explanation": "DC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d20",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Containers used within a domain to organise objects and link policies are",
+  "options": [
+   "forests of files",
+   "partitions",
+   "workgroups",
+   "organisational units"
+  ],
+  "answer": 3,
+  "explanation": "OUs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d21",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The highest level of an Active Directory structure is the",
+  "options": [
+   "domain",
+   "OU",
+   "forest",
+   "group"
+  ],
+  "answer": 2,
+  "explanation": "Forest contains trees.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d22",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Share permission is Full Control and NTFS permission is Read. Over the network the user gets",
+  "options": [
+   "Full Control",
+   "Read",
+   "Modify",
+   "no access"
+  ],
+  "answer": 1,
+  "explanation": "More restrictive.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d23",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A user is allowed write through one group but explicitly denied write through another. The result is",
+  "options": [
+   "write is allowed",
+   "write is denied",
+   "read is removed too",
+   "the newest group wins"
+  ],
+  "answer": 1,
+  "explanation": "Explicit deny overrides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d24",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command lists listening TCP and UDP ports?",
+  "options": [
+   "ss -tuln",
+   "ip route",
+   "dig",
+   "id"
+  ],
+  "answer": 0,
+  "explanation": "Socket statistics.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d25",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which shows the routing table?",
+  "options": [
+   "ip addr",
+   "ps",
+   "df",
+   "ip route"
+  ],
+  "answer": 3,
+  "explanation": "Routes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d26",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which file maps names to addresses locally?",
+  "options": [
+   "/etc/group",
+   "/etc/shadow",
+   "/etc/hosts",
+   "/etc/fstab"
+  ],
+  "answer": 2,
+  "explanation": "Static entries.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d27",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A host can ping 8.8.8.8 but not open a site by name. The likely fault is",
+  "options": [
+   "network cable",
+   "default gateway",
+   "DNS configuration",
+   "power supply"
+  ],
+  "answer": 2,
+  "explanation": "IP connectivity works.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d28",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A host reaches local machines but nothing outside its subnet. Check",
+  "options": [
+   "the screen",
+   "the default gateway",
+   "the printer",
+   "file permissions"
+  ],
+  "answer": 1,
+  "explanation": "Off-subnet traffic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d29",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A safer alternative to SSH password login is",
+  "options": [
+   "key-based authentication",
+   "Telnet",
+   "anonymous FTP",
+   "blank passwords"
+  ],
+  "answer": 0,
+  "explanation": "Keys.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d30",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ufw is",
+  "options": [
+   "a text editor",
+   "a file system",
+   "a package",
+   "a front end for configuring the Linux firewall"
+  ],
+  "answer": 3,
+  "explanation": "Uncomplicated Firewall.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d31",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Removing unneeded services is part of",
+  "options": [
+   "load balancing",
+   "normalisation",
+   "compilation",
+   "system hardening"
+  ],
+  "answer": 3,
+  "explanation": "Reduce attack surface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d32",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Direct root login over SSH should be disabled.\nReason (R): It is a common target and loses individual accountability.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Use sudo.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d33",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Storing hashes in /etc/passwd is preferred.\nReason (R): /etc/passwd is world readable.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Hence shadow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d34",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Assigning permissions to groups simplifies administration.\nReason (R): Users gain or lose access by group membership.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Manage once.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d35",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) chmod (Q) chown (R) umask with (1) default permission mask (2) change mode (3) change owner.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Commands.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d36",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The command to delete a user and home directory is",
+  "options": [
+   "deluser -m only",
+   "rm user",
+   "usermod -L",
+   "userdel -r"
+  ],
+  "answer": 3,
+  "explanation": "-r removes home.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d37",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command sets password ageing?",
+  "options": [
+   "chgrp",
+   "chown",
+   "chage",
+   "crontab"
+  ],
+  "answer": 2,
+  "explanation": "Change age.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d38",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Group information is stored in",
+  "options": [
+   "/etc/passwd only",
+   "/etc/group",
+   "/etc/users.db",
+   "/var/groups"
+  ],
+  "answer": 1,
+  "explanation": "Group file.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d39",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In ls -l output a leading d indicates",
+  "options": [
+   "a device in every case",
+   "a directory",
+   "a deleted file",
+   "a daemon"
+  ],
+  "answer": 1,
+  "explanation": "File type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d40",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "setgid on a shared directory causes new files to",
+  "options": [
+   "inherit the directory's group",
+   "be owned by root",
+   "be read only",
+   "be hidden"
+  ],
+  "answer": 0,
+  "explanation": "Collaboration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d41",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Group Policy is used to",
+  "options": [
+   "assign IP addresses",
+   "resolve names",
+   "compile programs",
+   "apply configuration to users and computers centrally"
+  ],
+  "answer": 3,
+  "explanation": "Central management.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d42",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An account lockout policy defends against",
+  "options": [
+   "disk failure",
+   "power cuts",
+   "password guessing",
+   "packet loss"
+  ],
+  "answer": 2,
+  "explanation": "Brute force.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d43",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A workgroup differs from a domain in that",
+  "options": [
+   "a controller manages all accounts",
+   "it uses Kerberos centrally",
+   "accounts are managed on each computer",
+   "it has forests"
+  ],
+  "answer": 2,
+  "explanation": "Peer to peer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d44",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kerberos uses which well-known port?",
+  "options": [
+   "389",
+   "88",
+   "445",
+   "636"
+  ],
+  "answer": 1,
+  "explanation": "389 is LDAP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d45",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "LDAP over TLS (LDAPS) uses port",
+  "options": [
+   "636",
+   "389",
+   "88",
+   "53"
+  ],
+  "answer": 0,
+  "explanation": "Secure directory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-users-groups-networking-and-security-d46",
+  "topicId": "it08-users-groups-networking-and-security",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "When an employee leaves, the first step for the account is usually to",
+  "options": [
+   "delete all data at once",
+   "share the password",
+   "rename the server",
+   "disable it"
+  ],
+  "answer": 3,
+  "explanation": "Stops access but keeps evidence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d1",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which Windows tool shows system and security logs?",
+  "options": [
+   "Paint",
+   "Registry backup",
+   "Disk Cleanup",
+   "Event Viewer"
+  ],
+  "answer": 3,
+  "explanation": "Logs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d2",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which Linux command shows processes with live CPU and memory use?",
+  "options": [
+   "cat",
+   "pwd",
+   "top",
+   "tar"
+  ],
+  "answer": 2,
+  "explanation": "Live view.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d3",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A record of normal performance used for comparison is a",
+  "options": [
+   "snapshot of code",
+   "baseline",
+   "mirror",
+   "cron table"
+  ],
+  "answer": 1,
+  "explanation": "Baseline.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d4",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Nagios and Zabbix are",
+  "options": [
+   "monitoring tools",
+   "hypervisors",
+   "databases",
+   "compilers"
+  ],
+  "answer": 0,
+  "explanation": "Monitoring.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d5",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The first field of a cron entry is",
+  "options": [
+   "minute",
+   "hour",
+   "day of month",
+   "month"
+  ],
+  "answer": 0,
+  "explanation": "Order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d6",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "*/10 * * * * runs",
+  "options": [
+   "at 10:00 daily",
+   "every 10 hours",
+   "on the 10th of each month",
+   "every 10 minutes"
+  ],
+  "answer": 3,
+  "explanation": "Step in minutes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d7",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "0 0 * * 0 runs",
+  "options": [
+   "every hour",
+   "on the first of the month",
+   "at midnight every Sunday",
+   "at noon on Monday"
+  ],
+  "answer": 2,
+  "explanation": "Day 0 is Sunday.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d8",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "30 9 1 * * runs",
+  "options": [
+   "01:30 on the 9th",
+   "09:30 on the first day of each month",
+   "every 30 minutes on day 9",
+   "09:01 daily"
+  ],
+  "answer": 1,
+  "explanation": "Fields in order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d9",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which edits the current user's cron jobs?",
+  "options": [
+   "cron -rm",
+   "crontab -e",
+   "at -l",
+   "systemctl cron-edit"
+  ],
+  "answer": 1,
+  "explanation": "Edit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d10",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To run a command only once at a later time use",
+  "options": [
+   "at",
+   "cron with * * * * *",
+   "top",
+   "nice"
+  ],
+  "answer": 0,
+  "explanation": "One-off.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d11",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "RAID 1 is",
+  "options": [
+   "striping",
+   "parity",
+   "concatenation only",
+   "mirroring"
+  ],
+  "answer": 3,
+  "explanation": "Copies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d12",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "RAID 0 offers",
+  "options": [
+   "two-disk fault tolerance",
+   "mirroring",
+   "performance with no fault tolerance",
+   "distributed parity"
+  ],
+  "answer": 2,
+  "explanation": "Striping only.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d13",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Minimum disks for RAID 5 are",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Data plus parity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d14",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Six 1 TB disks in RAID 6 give usable capacity of",
+  "options": [
+   "5 TB",
+   "4 TB",
+   "3 TB",
+   "6 TB"
+  ],
+  "answer": 1,
+  "explanation": "n − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d15",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Four 4 TB disks in RAID 10 give",
+  "options": [
+   "8 TB",
+   "12 TB",
+   "16 TB",
+   "4 TB"
+  ],
+  "answer": 0,
+  "explanation": "Half.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d16",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Five 2 TB disks in RAID 5 give",
+  "options": [
+   "10 TB",
+   "6 TB",
+   "5 TB",
+   "8 TB"
+  ],
+  "answer": 3,
+  "explanation": "n − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d17",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which RAID level survives any two disk failures?",
+  "options": [
+   "RAID 5",
+   "RAID 0",
+   "RAID 10 for any two",
+   "RAID 6"
+  ],
+  "answer": 3,
+  "explanation": "Double parity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d18",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A hypervisor running directly on hardware is",
+  "options": [
+   "Type 2",
+   "a container",
+   "Type 1",
+   "an emulated app"
+  ],
+  "answer": 2,
+  "explanation": "Bare metal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d19",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a Type 2 hypervisor?",
+  "options": [
+   "VMware ESXi",
+   "Oracle VirtualBox",
+   "Xen",
+   "Hyper-V Server"
+  ],
+  "answer": 1,
+  "explanation": "Runs on a host OS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d20",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A saved state of a VM that can be returned to is a",
+  "options": [
+   "snapshot",
+   "symlink",
+   "cron job",
+   "stripe"
+  ],
+  "answer": 0,
+  "explanation": "Point in time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d21",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Moving a running VM to another host is",
+  "options": [
+   "live migration",
+   "cold boot",
+   "sharding",
+   "tunnelling"
+  ],
+  "answer": 0,
+  "explanation": "Minimal downtime.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d22",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kubernetes is used to",
+  "options": [
+   "edit images",
+   "write cron",
+   "format disks",
+   "orchestrate containers"
+  ],
+  "answer": 3,
+  "explanation": "Orchestration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d23",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Renting virtual machines, storage and networks is",
+  "options": [
+   "PaaS",
+   "SaaS",
+   "IaaS",
+   "DaaS only"
+  ],
+  "answer": 2,
+  "explanation": "Infrastructure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d24",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Web-based email used directly by end users is",
+  "options": [
+   "IaaS",
+   "SaaS",
+   "PaaS",
+   "bare metal"
+  ],
+  "answer": 1,
+  "explanation": "Software.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d25",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A platform where developers deploy code without managing servers is",
+  "options": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "RAID"
+  ],
+  "answer": 1,
+  "explanation": "Platform.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d26",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first step in structured troubleshooting is to",
+  "options": [
+   "identify the problem",
+   "replace hardware",
+   "reinstall the OS",
+   "close the ticket"
+  ],
+  "answer": 0,
+  "explanation": "Understand first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d27",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The last step is to",
+  "options": [
+   "guess again",
+   "reboot everything",
+   "change many settings",
+   "document the findings and actions"
+  ],
+  "answer": 3,
+  "explanation": "Record.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d28",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Why change one thing at a time?",
+  "options": [
+   "To save power",
+   "Because tools require it",
+   "To know which change fixed or broke it",
+   "To avoid logs"
+  ],
+  "answer": 2,
+  "explanation": "Isolation of cause.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d29",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A device giving battery power during an outage is a",
+  "options": [
+   "NIC",
+   "HBA",
+   "UPS",
+   "KVM switch"
+  ],
+  "answer": 2,
+  "explanation": "Uninterruptible supply.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d30",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Switching automatically to a standby server is",
+  "options": [
+   "sharding",
+   "failover",
+   "defragmentation",
+   "polling"
+  ],
+  "answer": 1,
+  "explanation": "High availability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d31",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): RAID 1 protects against accidental file deletion.\nReason (R): Every change is written to both disks.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Deletion is mirrored too.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d32",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Containers start faster than virtual machines.\nReason (R): They do not boot a separate operating system kernel.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Shared kernel.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d33",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Backups should be test restored.\nReason (R): A backup may be incomplete or corrupt without anyone noticing.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Verify.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d34",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: 1 test the theory, 2 identify problem, 3 document, 4 establish theory, 5 apply fix.",
+  "options": [
+   "4,2,1,5,3",
+   "2,1,4,5,3",
+   "2,4,1,5,3",
+   "2,4,5,1,3"
+  ],
+  "answer": 2,
+  "explanation": "Method.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d35",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "vmstat reports",
+  "options": [
+   "only disk labels",
+   "memory, process and CPU statistics",
+   "user passwords",
+   "DNS records"
+  ],
+  "answer": 1,
+  "explanation": "Virtual memory stats.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d36",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Heavy swapping usually indicates",
+  "options": [
+   "insufficient RAM",
+   "too much disk space",
+   "a fast CPU",
+   "a DNS fault"
+  ],
+  "answer": 0,
+  "explanation": "Memory pressure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d37",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Striping with parity on one dedicated disk is",
+  "options": [
+   "RAID 4",
+   "RAID 5",
+   "RAID 1",
+   "RAID 0"
+  ],
+  "answer": 0,
+  "explanation": "RAID 5 distributes it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d38",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consolidating many servers onto one host saves",
+  "options": [
+   "licences always to zero",
+   "the need for backups",
+   "administration entirely",
+   "hardware, power and space"
+  ],
+  "answer": 3,
+  "explanation": "Benefit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d39",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Docker images are used to",
+  "options": [
+   "partition disks",
+   "assign IPs to routers",
+   "create containers",
+   "sign emails"
+  ],
+  "answer": 2,
+  "explanation": "Templates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d40",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "0 */6 * * * runs",
+  "options": [
+   "every six minutes",
+   "every six hours on the hour",
+   "at 06:00 only",
+   "on the sixth day"
+  ],
+  "answer": 1,
+  "explanation": "Step in hours.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d41",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A maintenance window is",
+  "options": [
+   "a GUI dialog",
+   "an agreed time for planned changes",
+   "a disk partition",
+   "a firewall rule"
+  ],
+  "answer": 1,
+  "explanation": "Planned downtime.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d42",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Logs from many servers are best",
+  "options": [
+   "collected centrally",
+   "deleted hourly",
+   "kept only on paper",
+   "disabled"
+  ],
+  "answer": 0,
+  "explanation": "Correlation and safety.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d43",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A hot spare in a RAID array",
+  "options": [
+   "doubles capacity",
+   "stores backups",
+   "cools disks",
+   "takes over automatically when a disk fails"
+  ],
+  "answer": 3,
+  "explanation": "Standby disk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it08-monitoring-backup-virtualisation-and-troubleshooting-d44",
+  "topicId": "it08-monitoring-backup-virtualisation-and-troubleshooting",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "During a rebuild of a RAID 5 array, another disk failure",
+  "options": [
+   "is harmless",
+   "speeds rebuild",
+   "loses the array's data",
+   "converts it to RAID 6"
+  ],
+  "answer": 2,
+  "explanation": "No redundancy left.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
