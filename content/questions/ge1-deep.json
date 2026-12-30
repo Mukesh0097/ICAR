@@ -13,7 +13,7 @@
    "One of my friend live in Pune."
   ],
   "answer": 0,
-  "explanation": "The answer is One of my friends lives in Pune..",
+  "explanation": "\"One of\" takes a plural noun (friends) and a singular verb (lives).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "is"
   ],
   "answer": 3,
-  "explanation": "The answer is is.",
+  "explanation": "The subject is \"quality\", which is singular, so the verb is \"is\"; \"of these seeds\" only describes it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "have"
   ],
   "answer": 2,
-  "explanation": "The answer is is.",
+  "explanation": "\"Neither of\" followed by a plural noun takes a singular verb in formal English.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "has"
   ],
   "answer": 1,
-  "explanation": "The answer is are.",
+  "explanation": "With \"either ... or\", the verb agrees with the nearer subject, here the plural \"students\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "were"
   ],
   "answer": 1,
-  "explanation": "The answer is has.",
+  "explanation": "\"Along with the players\" does not change the subject; \"captain\" is singular, so \"has\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "were"
   ],
   "answer": 0,
-  "explanation": "The answer is has.",
+  "explanation": "\"The number of\" is singular and takes \"has\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "have"
   ],
   "answer": 3,
-  "explanation": "The answer is have.",
+  "explanation": "\"A number of\" means several and takes a plural verb.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "have been"
   ],
   "answer": 2,
-  "explanation": "The answer is is.",
+  "explanation": "A sum of money taken as one amount is singular.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "by"
   ],
   "answer": 2,
-  "explanation": "The answer is since.",
+  "explanation": "\"Since\" marks a starting point in time (2015).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "at"
   ],
   "answer": 1,
-  "explanation": "The answer is for.",
+  "explanation": "\"For\" marks a length of time (two hours).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "will leave"
   ],
   "answer": 0,
-  "explanation": "The answer is had left.",
+  "explanation": "The earlier of two past actions takes the past perfect.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "rains"
   ],
   "answer": 3,
-  "explanation": "The answer is rains.",
+  "explanation": "In a first conditional, the if-clause uses the simple present for a future event.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "were"
   ],
   "answer": 3,
-  "explanation": "The answer is were.",
+  "explanation": "Unreal conditions use \"were\" for all persons.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "mine"
   ],
   "answer": 2,
-  "explanation": "The answer is me.",
+  "explanation": "After a preposition such as \"between\", use the object form \"me\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "much"
   ],
   "answer": 1,
-  "explanation": "The answer is fewer.",
+  "explanation": "Use \"fewer\" with countable nouns and \"less\" with uncountable ones.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "no article needed"
   ],
   "answer": 0,
-  "explanation": "The answer is an.",
+  "explanation": "\"Honest\" begins with a vowel sound because the h is silent, so \"an\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "those"
   ],
   "answer": 0,
-  "explanation": "The answer is a.",
+  "explanation": "\"University\" begins with a \"yoo\" consonant sound, so \"a\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "He gave me some good advice."
   ],
   "answer": 3,
-  "explanation": "The answer is He gave me some good advice..",
+  "explanation": "\"Advice\" is uncountable: it takes \"some\", not \"an\", and has no plural.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "We discussed over about the problem."
   ],
   "answer": 2,
-  "explanation": "The answer is We discussed the problem..",
+  "explanation": "\"Discuss\" takes a direct object; \"discuss about\" is wrong.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "for"
   ],
   "answer": 1,
-  "explanation": "The answer is at.",
+  "explanation": "The idiom is \"good at\" a skill or subject.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "by"
   ],
   "answer": 1,
-  "explanation": "The answer is of.",
+  "explanation": "The idiom is \"afraid of\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "with"
   ],
   "answer": 0,
-  "explanation": "The answer is of.",
+  "explanation": "\"Consist of\" means to be made up of.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "with"
   ],
   "answer": 3,
-  "explanation": "The answer is with.",
+  "explanation": "\"Comply\" is followed by \"with\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "of"
   ],
   "answer": 2,
-  "explanation": "The answer is to.",
+  "explanation": "\"Senior\", \"junior\" and \"superior\" take \"to\", not \"than\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "from"
   ],
   "answer": 2,
-  "explanation": "The answer is to.",
+  "explanation": "\"Prefer\" one thing \"to\" another.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "that"
   ],
   "answer": 1,
-  "explanation": "The answer is than.",
+  "explanation": "The pair is \"no sooner ... than\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "that"
   ],
   "answer": 0,
-  "explanation": "The answer is when.",
+  "explanation": "The pair is \"hardly ... when\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "should"
   ],
   "answer": 3,
-  "explanation": "The answer is should.",
+  "explanation": "\"Lest\" already carries a negative sense and takes \"should\", not \"not\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "yet"
   ],
   "answer": 3,
-  "explanation": "The answer is yet.",
+  "explanation": "\"Though ... yet\" is the accepted pair; \"but\" would double the contrast.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "She likes reading, to write and swimming."
   ],
   "answer": 2,
-  "explanation": "The answer is She likes reading, writing and swimming..",
+  "explanation": "Items in a list should be parallel: reading, writing and swimming are all -ing forms.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -613,7 +613,7 @@
    "Walking down the road, a tree fell on my eyes."
   ],
   "answer": 1,
-  "explanation": "The answer is Walking down the road, I saw a snake..",
+  "explanation": "The opening phrase must describe the subject: \"I\" was walking, not the snake. This avoids a dangling modifier.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -633,7 +633,7 @@
    "My eldest than brother is a doctor."
   ],
   "answer": 0,
-  "explanation": "The answer is My elder brother is a doctor..",
+  "explanation": "\"Elder\" is used before a noun for family members; \"older than\" is used for comparison.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -653,7 +653,7 @@
    "The furnitures in this office is new."
   ],
   "answer": 0,
-  "explanation": "The answer is The furniture in this office is new..",
+  "explanation": "\"Furniture\" is uncountable, so it has no plural and takes a singular verb.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -673,7 +673,7 @@
    "B"
   ],
   "answer": 3,
-  "explanation": "The answer is B.",
+  "explanation": "\"Each\" is singular, so it should be \"has submitted\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -693,7 +693,7 @@
    "No error"
   ],
   "answer": 2,
-  "explanation": "The answer is B.",
+  "explanation": "The relative \"who\" refers to the plural \"men\", so it should be \"who are\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -713,7 +713,7 @@
    "No error"
   ],
   "answer": 1,
-  "explanation": "The answer is A.",
+  "explanation": "A past time word such as \"yesterday\" needs the simple past: \"I saw him\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -733,7 +733,7 @@
    "No error"
   ],
   "answer": 1,
-  "explanation": "The answer is B.",
+  "explanation": "\"Scenery\" is uncountable and singular: \"is beautiful\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -753,7 +753,7 @@
    "No error"
   ],
   "answer": 0,
-  "explanation": "The answer is B.",
+  "explanation": "The correct expression is \"married to\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -773,7 +773,7 @@
    "B"
   ],
   "answer": 3,
-  "explanation": "The answer is B.",
+  "explanation": "After \"did not\" use the base verb: \"go\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -793,7 +793,7 @@
    "C"
   ],
   "answer": 2,
-  "explanation": "The answer is No error.",
+  "explanation": "\"Police\" is treated as plural, so \"have arrested\" is correct.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -813,7 +813,7 @@
    "No error"
   ],
   "answer": 2,
-  "explanation": "The answer is B.",
+  "explanation": "\"Bread and butter\" is one dish, so it takes \"is\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -833,7 +833,7 @@
    "He said he will be busy."
   ],
   "answer": 1,
-  "explanation": "The answer is He said that he was busy..",
+  "explanation": "In indirect speech after \"said\", the present tense shifts back and \"I\" becomes \"he\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -853,7 +853,7 @@
    "The bridge was building by them."
   ],
   "answer": 0,
-  "explanation": "The answer is The bridge was built by them..",
+  "explanation": "The object \"the bridge\" becomes the subject, and the past tense becomes \"was built\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -873,7 +873,7 @@
    "aren't you"
   ],
   "answer": 3,
-  "explanation": "The answer is aren't you.",
+  "explanation": "A positive statement takes a negative tag, matching the auxiliary \"are\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -893,7 +893,7 @@
    "does he"
   ],
   "answer": 3,
-  "explanation": "The answer is does he.",
+  "explanation": "\"Never\" makes the statement negative, so the tag is positive.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1333,7 +1333,7 @@
    "brief"
   ],
   "answer": 2,
-  "explanation": "The answer is abundant.",
+  "explanation": "Plentiful and abundant both mean existing in large quantity.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1353,7 +1353,7 @@
    "limited"
   ],
   "answer": 1,
-  "explanation": "The answer is abundant.",
+  "explanation": "Scarce means in short supply; abundant is its opposite.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1373,7 +1373,7 @@
    "slow"
   ],
   "answer": 1,
-  "explanation": "The answer is industrious.",
+  "explanation": "Diligent and industrious both describe steady, careful hard work.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1393,7 +1393,7 @@
    "lazy"
   ],
   "answer": 0,
-  "explanation": "The answer is energetic.",
+  "explanation": "Lethargic means sluggish and without energy.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1413,7 +1413,7 @@
    "thrifty"
   ],
   "answer": 3,
-  "explanation": "The answer is thrifty.",
+  "explanation": "Frugal and thrifty mean careful with money and resources.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1433,7 +1433,7 @@
    "rich"
   ],
   "answer": 2,
-  "explanation": "The answer is meagre.",
+  "explanation": "Lavish means generous or extravagant; meagre means scanty.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1453,7 +1453,7 @@
    "timid"
   ],
   "answer": 2,
-  "explanation": "The answer is stubborn.",
+  "explanation": "Obstinate means unwilling to change one's mind.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1473,7 +1473,7 @@
    "aggressive"
   ],
   "answer": 1,
-  "explanation": "The answer is amicable.",
+  "explanation": "Hostile means unfriendly; amicable means friendly.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1493,7 +1493,7 @@
    "solid"
   ],
   "answer": 0,
-  "explanation": "The answer is temporary.",
+  "explanation": "Transient means lasting only a short time.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1513,7 +1513,7 @@
    "momentary"
   ],
   "answer": 3,
-  "explanation": "The answer is momentary.",
+  "explanation": "Perpetual means never ending; momentary lasts only a moment.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1533,7 +1533,7 @@
    "wise"
   ],
   "answer": 3,
-  "explanation": "The answer is wise.",
+  "explanation": "Prudent means showing care and good judgment.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1553,7 +1553,7 @@
    "bold"
   ],
   "answer": 2,
-  "explanation": "The answer is cautious.",
+  "explanation": "Reckless means acting without thought for danger.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1573,7 +1573,7 @@
    "dull"
   ],
   "answer": 1,
-  "explanation": "The answer is clear.",
+  "explanation": "Lucid means easy to understand.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1593,7 +1593,7 @@
    "dim"
   ],
   "answer": 0,
-  "explanation": "The answer is evident.",
+  "explanation": "Obscure means unclear or little known; evident means plainly seen.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1613,7 +1613,7 @@
    "rise"
   ],
   "answer": 0,
-  "explanation": "The answer is decrease.",
+  "explanation": "Diminish means to become or make smaller.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1633,7 +1633,7 @@
    "contract"
   ],
   "answer": 3,
-  "explanation": "The answer is contract.",
+  "explanation": "Contract means to become smaller.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1653,7 +1653,7 @@
    "stern"
   ],
   "answer": 2,
-  "explanation": "The answer is kind.",
+  "explanation": "Benevolent means well meaning and kindly.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1673,7 +1673,7 @@
    "true"
   ],
   "answer": 1,
-  "explanation": "The answer is spurious.",
+  "explanation": "Spurious means false or fake.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1693,7 +1693,7 @@
    "useless"
   ],
   "answer": 1,
-  "explanation": "The answer is sufficient.",
+  "explanation": "Adequate means enough for the purpose.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1713,7 +1713,7 @@
    "activist"
   ],
   "answer": 0,
-  "explanation": "The answer is pessimist.",
+  "explanation": "An optimist expects good outcomes; a pessimist expects bad ones.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1733,7 +1733,7 @@
    "alleviate"
   ],
   "answer": 3,
-  "explanation": "The answer is alleviate.",
+  "explanation": "To mitigate or alleviate is to make something less severe.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1753,7 +1753,7 @@
    "intensify"
   ],
   "answer": 2,
-  "explanation": "The answer is soothe.",
+  "explanation": "Aggravate means to make worse; soothe means to ease.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1773,7 +1773,7 @@
    "dull"
   ],
   "answer": 2,
-  "explanation": "The answer is watchful.",
+  "explanation": "Vigilant means alert to danger.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1793,7 +1793,7 @@
    "vain"
   ],
   "answer": 1,
-  "explanation": "The answer is humble.",
+  "explanation": "Arrogant means proud and overbearing.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1813,7 +1813,7 @@
    "unclear"
   ],
   "answer": 0,
-  "explanation": "The answer is practicable.",
+  "explanation": "Feasible means capable of being done.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1833,7 +1833,7 @@
    "rigid"
   ],
   "answer": 3,
-  "explanation": "The answer is rigid.",
+  "explanation": "Rigid means unable to bend or change.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1853,7 +1853,7 @@
    "eliminate"
   ],
   "answer": 3,
-  "explanation": "The answer is eliminate.",
+  "explanation": "To eradicate is to remove completely.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1873,7 +1873,7 @@
    "bleak"
   ],
   "answer": 2,
-  "explanation": "The answer is fertile.",
+  "explanation": "Barren land yields nothing; fertile land yields well.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1893,7 +1893,7 @@
    "past"
   ],
   "answer": 1,
-  "explanation": "The answer is impending.",
+  "explanation": "Imminent means about to happen.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1913,7 +1913,7 @@
    "free"
   ],
   "answer": 0,
-  "explanation": "The answer is compulsory.",
+  "explanation": "Voluntary is by choice; compulsory is required.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1933,7 +1933,7 @@
    "thin"
   ],
   "answer": 0,
-  "explanation": "The answer is ample.",
+  "explanation": "Copious means plentiful.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1953,7 +1953,7 @@
    "ornithologist"
   ],
   "answer": 3,
-  "explanation": "The answer is ornithologist.",
+  "explanation": "From Greek ornis, bird.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1973,7 +1973,7 @@
    "pilgrim"
   ],
   "answer": 2,
-  "explanation": "The answer is atheist.",
+  "explanation": "From \"a\" (without) and theos (god).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1993,7 +1993,7 @@
    "speechless"
   ],
   "answer": 1,
-  "explanation": "The answer is bilingual.",
+  "explanation": "\"Bi\" means two and \"lingua\" means tongue.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2013,7 +2013,7 @@
    "scavenger"
   ],
   "answer": 1,
-  "explanation": "The answer is herbivore.",
+  "explanation": "Latin herba (plant) and vorare (to devour).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2033,7 +2033,7 @@
    "autonomous"
   ],
   "answer": 0,
-  "explanation": "The answer is unanimous.",
+  "explanation": "From Latin unus (one) and animus (mind).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2053,7 +2053,7 @@
    "posthumous"
   ],
   "answer": 3,
-  "explanation": "The answer is posthumous.",
+  "explanation": "Posthumous refers to what happens after a person's death.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2073,7 +2073,7 @@
    "time"
   ],
   "answer": 2,
-  "explanation": "The answer is good.",
+  "explanation": "As in benefit and benevolent.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2093,7 +2093,7 @@
    "earth"
   ],
   "answer": 2,
-  "explanation": "The answer is time.",
+  "explanation": "From Greek chronos, as in chronology.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2113,7 +2113,7 @@
    "under"
   ],
   "answer": 1,
-  "explanation": "The answer is around.",
+  "explanation": "As in circumference and circumvent.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2133,7 +2133,7 @@
    "often"
   ],
   "answer": 0,
-  "explanation": "The answer is very rarely.",
+  "explanation": "The idiom refers to a rare event.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2153,7 +2153,7 @@
    "start a conversation"
   ],
   "answer": 3,
-  "explanation": "The answer is start a conversation.",
+  "explanation": "It means easing the awkwardness at the start of a meeting.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2173,7 +2173,7 @@
    "at the last moment"
   ],
   "answer": 3,
-  "explanation": "The answer is at the last moment.",
+  "explanation": "The idiom means just before it is too late.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2193,7 +2193,7 @@
    "a day of mourning"
   ],
   "answer": 2,
-  "explanation": "The answer is an important or happy day.",
+  "explanation": "Calendars once marked holy days in red.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2213,7 +2213,7 @@
    "to play cards"
   ],
   "answer": 1,
-  "explanation": "The answer is to speak plainly.",
+  "explanation": "It means being frank and direct.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2233,7 +2233,7 @@
    "to set fire"
   ],
   "answer": 0,
-  "explanation": "The answer is to study or work late.",
+  "explanation": "It refers to working by lamplight late at night.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2253,7 +2253,7 @@
    "lose money"
   ],
   "answer": 0,
-  "explanation": "The answer is reveal a secret.",
+  "explanation": "It means letting out information meant to be hidden.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"

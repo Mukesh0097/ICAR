@@ -13,7 +13,7 @@
    "Q-S-P-R"
   ],
   "answer": 3,
-  "explanation": "The answer is Q-S-P-R.",
+  "explanation": "Order by time: ploughing (First), then sowing and manure, watering (Then) and harvest (Finally).",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "Q-P-R"
   ],
   "answer": 3,
-  "explanation": "The answer is Q-P-R.",
+  "explanation": "The rain is the cause, \"This\" refers back to it, and \"So\" gives the last result.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "R-Q-P"
   ],
   "answer": 2,
-  "explanation": "The answer is P-Q-R.",
+  "explanation": "P introduces rice, \"It\" in Q refers to rice, and \"These fields\" in R refers to the wet fields.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "P-R-Q"
   ],
   "answer": 1,
-  "explanation": "The answer is P-Q-R.",
+  "explanation": "The pump is switched on, water flows, then the tank fills.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "Q-R-P"
   ],
   "answer": 0,
-  "explanation": "The answer is Q-P-R.",
+  "explanation": "State the growth, then the contrast with \"However\", then the remedy for that gap.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "Q-P-R"
   ],
   "answer": 0,
-  "explanation": "The answer is Q-R-P.",
+  "explanation": "Order, dispatch and delivery follow in time; \"Finally\" must come last.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "R-Q-P"
   ],
   "answer": 3,
-  "explanation": "The answer is R-Q-P.",
+  "explanation": "Lack of monitoring let pests attack, and \"As a result\" closes the chain.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "R-Q-P"
   ],
   "answer": 2,
-  "explanation": "The answer is Q-P-R.",
+  "explanation": "A seed first absorbs water, then germinates, then sends up a shoot.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "R-P-Q"
   ],
   "answer": 1,
-  "explanation": "The answer is Q-P-R.",
+  "explanation": "Q introduces the group that \"It\" in P refers to; \"Today\" in R brings the story up to date.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "P-R-Q"
   ],
   "answer": 1,
-  "explanation": "The answer is P-Q-R.",
+  "explanation": "P states the role of trees, \"they\" in Q refers to trees, and \"This\" in R refers to the washing away.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "S-P-Q-R"
   ],
   "answer": 0,
-  "explanation": "The answer is Q-P-S-R.",
+  "explanation": "Milk is collected, chilled (\"Then\"), pasteurised (\"Next\") and finally packed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "Q-R-P"
   ],
   "answer": 3,
-  "explanation": "The answer is Q-R-P.",
+  "explanation": "His work comes first, \"this\" refers to it, and \"therefore\" gives the outcome.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "was unable"
   ],
   "answer": 2,
-  "explanation": "The answer is went.",
+  "explanation": "\"Although\" signals that he did the unexpected: he went despite being ill.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "unless"
   ],
   "answer": 2,
-  "explanation": "The answer is so that.",
+  "explanation": "\"So that\" introduces the purpose of studying hard.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "Unless"
   ],
   "answer": 1,
-  "explanation": "The answer is Despite.",
+  "explanation": "\"Despite\" is followed by a noun phrase and shows contrast.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "lest"
   ],
   "answer": 0,
-  "explanation": "The answer is because.",
+  "explanation": "\"Because\" gives the reason.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "until"
   ],
   "answer": 3,
-  "explanation": "The answer is until.",
+  "explanation": "\"Until\" means not before the guests arrive.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "Unless"
   ],
   "answer": 3,
-  "explanation": "The answer is Unless.",
+  "explanation": "\"Unless\" means \"if you do not\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "so"
   ],
   "answer": 2,
-  "explanation": "The answer is nevertheless.",
+  "explanation": "\"Nevertheless\" joins two contrasting ideas.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "unless"
   ],
   "answer": 1,
-  "explanation": "The answer is moreover.",
+  "explanation": "\"Moreover\" adds a second, similar point.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "or else"
   ],
   "answer": 0,
-  "explanation": "The answer is yet.",
+  "explanation": "\"Yet\" shows a contrast between being rich and being unhappy.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "although"
   ],
   "answer": 0,
-  "explanation": "The answer is owing to.",
+  "explanation": "\"Owing to\" introduces a cause and is followed by a noun.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "give up"
   ],
   "answer": 3,
-  "explanation": "The answer is give up.",
+  "explanation": "\"Give up\" means to stop a habit.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "given"
   ],
   "answer": 2,
-  "explanation": "The answer is called.",
+  "explanation": "\"Call off\" means to cancel.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "do"
   ],
   "answer": 1,
-  "explanation": "The answer is pay.",
+  "explanation": "The collocation is \"pay attention\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "took"
   ],
   "answer": 1,
-  "explanation": "The answer is committed.",
+  "explanation": "We \"commit\" a mistake or \"make\" one; \"committed\" is the fitting option.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "put"
   ],
   "answer": 0,
-  "explanation": "The answer is make.",
+  "explanation": "The collocation is \"make a decision\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "do"
   ],
   "answer": 3,
-  "explanation": "The answer is do.",
+  "explanation": "We \"do\" homework.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "does"
   ],
   "answer": 2,
-  "explanation": "The answer is keeps.",
+  "explanation": "We \"keep\" a promise.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "deeply"
   ],
   "answer": 2,
-  "explanation": "The answer is heavily.",
+  "explanation": "\"Rain heavily\" is the natural collocation; the adverb modifies the verb.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -613,7 +613,7 @@
    "aroused"
   ],
   "answer": 1,
-  "explanation": "The answer is raised.",
+  "explanation": "We \"raise\" a question.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -633,7 +633,7 @@
    "raise"
   ],
   "answer": 0,
-  "explanation": "The answer is rises.",
+  "explanation": "A general truth takes the simple present, \"rises\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -653,7 +653,7 @@
    "put out"
   ],
   "answer": 3,
-  "explanation": "The answer is put out.",
+  "explanation": "\"Put out\" means to extinguish.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -673,7 +673,7 @@
    "put"
   ],
   "answer": 3,
-  "explanation": "The answer is put.",
+  "explanation": "\"Put up with\" means to tolerate.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -693,7 +693,7 @@
    "over at"
   ],
   "answer": 2,
-  "explanation": "The answer is into.",
+  "explanation": "\"Look into\" means to investigate.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -713,7 +713,7 @@
    "in"
   ],
   "answer": 1,
-  "explanation": "The answer is over.",
+  "explanation": "\"Take over\" means to assume charge.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -733,7 +733,7 @@
    "overthrown"
   ],
   "answer": 0,
-  "explanation": "The answer is overwhelmed.",
+  "explanation": "To be \"overwhelmed with joy\" is to be filled with it.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -753,7 +753,7 @@
    "raised"
   ],
   "answer": 0,
-  "explanation": "The answer is made.",
+  "explanation": "The collocation is \"make a start\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -773,7 +773,7 @@
    "risen"
   ],
   "answer": 3,
-  "explanation": "The answer is risen.",
+  "explanation": "\"Rise\" is intransitive: risen. \"Raise\" needs an object.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -793,7 +793,7 @@
    "for"
   ],
   "answer": 2,
-  "explanation": "The answer is to.",
+  "explanation": "The pattern is \"too ... to\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -813,7 +813,7 @@
    "as if"
   ],
   "answer": 1,
-  "explanation": "The answer is that.",
+  "explanation": "The pattern is \"so ... that\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -833,7 +833,7 @@
    "well"
   ],
   "answer": 1,
-  "explanation": "The answer is better.",
+  "explanation": "\"The more ..., the better ...\" uses comparatives in both halves.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -853,7 +853,7 @@
    "or"
   ],
   "answer": 0,
-  "explanation": "The answer is but.",
+  "explanation": "The pair is \"not only ... but also\".",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -873,7 +873,7 @@
    "than"
   ],
   "answer": 3,
-  "explanation": "The answer is than.",
+  "explanation": "\"Would rather ... than\" compares two choices.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -893,7 +893,7 @@
    "until"
   ],
   "answer": 2,
-  "explanation": "The answer is since.",
+  "explanation": "\"Since\" marks the point from which the action has continued.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
