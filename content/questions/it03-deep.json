@@ -1,0 +1,5362 @@
+[
+ {
+  "id": "it03-data-models-and-relational-algebra-d1",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A DBMS is",
+  "options": [
+   "software to define, store and manage databases",
+   "the stored data only",
+   "a programming language compiler",
+   "a type of disk"
+  ],
+  "answer": 0,
+  "explanation": "The database is the data; the DBMS manages it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d2",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which problem of file systems does a DBMS mainly reduce?",
+  "options": [
+   "Power consumption",
+   "Screen flicker",
+   "Network cabling",
+   "Data redundancy and inconsistency"
+  ],
+  "answer": 3,
+  "explanation": "Data is integrated.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d3",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The view level of the three-schema architecture is also called",
+  "options": [
+   "internal level",
+   "conceptual level",
+   "external level",
+   "physical level"
+  ],
+  "answer": 2,
+  "explanation": "What users see.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d4",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Adding a new column without rewriting existing application views illustrates",
+  "options": [
+   "physical data independence",
+   "logical data independence",
+   "data redundancy",
+   "referential integrity"
+  ],
+  "answer": 1,
+  "explanation": "The conceptual schema changed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d5",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The contents of a database at a particular moment form its",
+  "options": [
+   "schema",
+   "instance",
+   "domain",
+   "view definition"
+  ],
+  "answer": 1,
+  "explanation": "Schema is the design.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d6",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Metadata about tables and columns is kept in the",
+  "options": [
+   "data dictionary",
+   "redo log",
+   "buffer pool",
+   "index leaf"
+  ],
+  "answer": 0,
+  "explanation": "Also called the catalogue.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d7",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The relational model was proposed by",
+  "options": [
+   "Peter Chen",
+   "Charles Bachman",
+   "Larry Ellison",
+   "E. F. Codd"
+  ],
+  "answer": 3,
+  "explanation": "In 1970.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d8",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The entity-relationship model was introduced by",
+  "options": [
+   "E. F. Codd",
+   "Donald Knuth",
+   "Peter Chen",
+   "John McCarthy"
+  ],
+  "answer": 2,
+  "explanation": "In 1976.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d9",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In which model does each child record have exactly one parent?",
+  "options": [
+   "Network",
+   "Relational",
+   "Hierarchical",
+   "Graph"
+  ],
+  "answer": 2,
+  "explanation": "A tree structure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d10",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which ER diagram symbol stands for a relationship?",
+  "options": [
+   "rectangle",
+   "diamond",
+   "ellipse",
+   "triangle"
+  ],
+  "answer": 1,
+  "explanation": "Rectangle is an entity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d11",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Age calculated from date of birth is a",
+  "options": [
+   "derived attribute",
+   "multivalued attribute",
+   "composite attribute",
+   "key attribute"
+  ],
+  "answer": 0,
+  "explanation": "Drawn dashed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d12",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Several phone numbers for one person form a",
+  "options": [
+   "derived attribute",
+   "weak entity",
+   "composite key",
+   "multivalued attribute"
+  ],
+  "answer": 3,
+  "explanation": "Double ellipse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d13",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An entity that cannot be identified by its own attributes is",
+  "options": [
+   "strong",
+   "derived",
+   "abstract",
+   "weak"
+  ],
+  "answer": 3,
+  "explanation": "It needs the owner's key.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d14",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two entities in an M:N relationship with no other features need at least how many tables?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Two entities plus a junction table.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d15",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For a 1:N relationship Department–Employee, the foreign key is normally placed in",
+  "options": [
+   "Department",
+   "Employee",
+   "both tables",
+   "neither table"
+  ],
+  "answer": 1,
+  "explanation": "The many side.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d16",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Combining Car and Truck into a higher entity Vehicle is",
+  "options": [
+   "generalisation",
+   "specialisation",
+   "aggregation of rows",
+   "projection"
+  ],
+  "answer": 0,
+  "explanation": "Bottom up.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d17",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A row of a relation is called a",
+  "options": [
+   "tuple",
+   "attribute",
+   "domain",
+   "degree"
+  ],
+  "answer": 0,
+  "explanation": "Column is attribute.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d18",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The number of rows in a relation is its",
+  "options": [
+   "degree",
+   "domain",
+   "arity",
+   "cardinality"
+  ],
+  "answer": 3,
+  "explanation": "Degree counts columns.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d19",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A candidate key not chosen as primary key is an",
+  "options": [
+   "foreign key",
+   "composite index",
+   "alternate key",
+   "surrogate view"
+  ],
+  "answer": 2,
+  "explanation": "Still unique.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d20",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A foreign key value must",
+  "options": [
+   "always be unique",
+   "match a referenced key value or be null",
+   "never be null",
+   "be the primary key of its own table"
+  ],
+  "answer": 1,
+  "explanation": "Referential integrity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d21",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C) has only candidate key A. How many super keys does R have?",
+  "options": [
+   "3",
+   "4",
+   "7",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "A, AB, AC, ABC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d22",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which operator selects rows?",
+  "options": [
+   "σ (selection)",
+   "π (projection)",
+   "ρ (rename)",
+   "× (product)"
+  ],
+  "answer": 0,
+  "explanation": "Selection is horizontal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d23",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Projection in relational algebra",
+  "options": [
+   "keeps all duplicates",
+   "sorts rows",
+   "renames the relation",
+   "removes duplicate rows from the result"
+  ],
+  "answer": 3,
+  "explanation": "Relations are sets.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d24",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R has 8 rows and S has 5 rows with identical schemas and 3 common rows. |R ∪ S| is",
+  "options": [
+   "13",
+   "3",
+   "10",
+   "40"
+  ],
+  "answer": 2,
+  "explanation": "8+5-3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d25",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With the same R and S, |R − S| is",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "8-3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d26",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "R ∩ S can be written as",
+  "options": [
+   "(R − S) − R",
+   "R − (R − S)",
+   "R × S",
+   "π(R) ∪ S"
+  ],
+  "answer": 1,
+  "explanation": "Difference suffices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d27",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which join keeps all rows of the left relation?",
+  "options": [
+   "Left outer join",
+   "Natural join",
+   "Inner join",
+   "Cartesian product"
+  ],
+  "answer": 0,
+  "explanation": "Unmatched get nulls.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d28",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Union requires the two relations to be",
+  "options": [
+   "of equal size",
+   "indexed",
+   "in BCNF",
+   "union compatible"
+  ],
+  "answer": 3,
+  "explanation": "Same degree and matching domains.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d29",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is procedural?",
+  "options": [
+   "Tuple relational calculus",
+   "Domain relational calculus",
+   "None of them",
+   "Relational algebra"
+  ],
+  "answer": 3,
+  "explanation": "It states the steps.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d30",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "GRANT and REVOKE belong to",
+  "options": [
+   "DDL",
+   "DML",
+   "DCL",
+   "TCL"
+  ],
+  "answer": 2,
+  "explanation": "Data control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d31",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Every primary key is a candidate key.\n2. Every super key is a candidate key.\n3. A table can have only one primary key.\nWhich are correct?",
+  "options": [
+   "1 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "explanation": "Super keys need not be minimal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d32",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A primary key cannot contain null.\nReason (R): It must identify each tuple uniquely.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Entity integrity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d33",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Physical data independence is easier to achieve than logical.\nReason (R): Applications depend closely on the logical structure.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Storage changes are hidden more easily.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d34",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): Division is a fundamental operator.\nReason (R): Division can be expressed using projection, product and difference.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "So it is derived.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d35",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) σ (Q) π (R) ρ with (1) rename (2) row filter (3) column choice.",
+  "options": [
+   "P-3, Q-2, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Symbols.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d36",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Total participation is shown in an ER diagram by",
+  "options": [
+   "a dashed ellipse",
+   "a double line",
+   "a double diamond only",
+   "an arrow"
+  ],
+  "answer": 1,
+  "explanation": "Every entity takes part.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d37",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Who is responsible for authorisation and backup of a database?",
+  "options": [
+   "End user",
+   "Database administrator",
+   "Data entry operator",
+   "Web designer"
+  ],
+  "answer": 1,
+  "explanation": "DBA duties.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d38",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R has 6 rows and degree 3; S has 7 rows and degree 4. R × S has",
+  "options": [
+   "42 rows, degree 7",
+   "13 rows, degree 7",
+   "42 rows, degree 12",
+   "13 rows, degree 12"
+  ],
+  "answer": 0,
+  "explanation": "Rows multiply, columns add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d39",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Network data model was standardised by",
+  "options": [
+   "W3C",
+   "IETF",
+   "IEEE 802",
+   "CODASYL"
+  ],
+  "answer": 3,
+  "explanation": "Data Base Task Group.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d40",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Address made of street, city and PIN is a",
+  "options": [
+   "derived attribute",
+   "multivalued attribute",
+   "composite attribute",
+   "null attribute"
+  ],
+  "answer": 2,
+  "explanation": "It has parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d41",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A document database is an example of",
+  "options": [
+   "hierarchical file only",
+   "relational model",
+   "NoSQL model",
+   "network model"
+  ],
+  "answer": 2,
+  "explanation": "e.g. MongoDB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d42",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The set of permitted values of an attribute is its",
+  "options": [
+   "degree",
+   "domain",
+   "tuple",
+   "schema"
+  ],
+  "answer": 1,
+  "explanation": "For example valid ages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d43",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "\"Suppliers who supply every part\" is expressed with",
+  "options": [
+   "division",
+   "union",
+   "selection only",
+   "rename"
+  ],
+  "answer": 0,
+  "explanation": "For-all query.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d44",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Natural join may return no rows even when both inputs are non-empty.\nReason (R): No values may match on the common attributes.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Then nothing pairs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-data-models-and-relational-algebra-d45",
+  "topicId": "it03-data-models-and-relational-algebra",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Natural join of two relations with no common attribute gives",
+  "options": [
+   "an empty relation always",
+   "their union",
+   "an error in algebra",
+   "their Cartesian product"
+  ],
+  "answer": 3,
+  "explanation": "No condition to apply.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d1",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The main aim of normalisation is to",
+  "options": [
+   "increase disk usage",
+   "encrypt data",
+   "reduce redundancy and anomalies",
+   "add indexes"
+  ],
+  "answer": 2,
+  "explanation": "Store each fact once.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d2",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Being unable to add a new course until some student enrols is an",
+  "options": [
+   "update anomaly",
+   "insertion anomaly",
+   "deletion anomaly",
+   "isolation anomaly"
+  ],
+  "answer": 1,
+  "explanation": "A fact depends on another.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d3",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Losing course details when the last enrolled student is removed is a",
+  "options": [
+   "deletion anomaly",
+   "insertion anomaly",
+   "update anomaly",
+   "phantom read"
+  ],
+  "answer": 0,
+  "explanation": "Side effect of deletion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d4",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a trivial functional dependency?",
+  "options": [
+   "AB → A",
+   "A → B",
+   "A → BC",
+   "B → A"
+  ],
+  "answer": 0,
+  "explanation": "The right side is part of the left.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d5",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT one of Armstrong's three basic axioms?",
+  "options": [
+   "Reflexivity",
+   "Augmentation",
+   "Transitivity",
+   "Decomposition"
+  ],
+  "answer": 3,
+  "explanation": "Decomposition is derived.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d6",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C,D,E): A→B, B→C, CD→E. The closure of A is",
+  "options": [
+   "{A,B}",
+   "{A,B,C,E}",
+   "{A,B,C}",
+   "{A,B,C,D,E}"
+  ],
+  "answer": 2,
+  "explanation": "D is missing so E is not reached.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d7",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With the same dependencies the candidate key is",
+  "options": [
+   "A",
+   "AD",
+   "CD",
+   "ABD"
+  ],
+  "answer": 1,
+  "explanation": "(AD)+ covers all and is minimal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d8",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C) with A→B, B→C, C→A has how many candidate keys?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "A, B and C each determine all.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d9",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A prime attribute is one that",
+  "options": [
+   "belongs to some candidate key",
+   "is numeric",
+   "is never null only",
+   "is a foreign key"
+  ],
+  "answer": 0,
+  "explanation": "Definition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d10",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A table with a column holding a list of phone numbers violates",
+  "options": [
+   "2NF",
+   "3NF",
+   "BCNF",
+   "1NF"
+  ],
+  "answer": 3,
+  "explanation": "Values must be atomic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d11",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "2NF is concerned with dependencies on",
+  "options": [
+   "non-key attributes",
+   "multivalued facts",
+   "part of a composite key",
+   "join dependencies"
+  ],
+  "answer": 2,
+  "explanation": "Partial dependency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d12",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Enrol(rno, course, sname, fee), rno→sname, course→fee. Its highest normal form is",
+  "options": [
+   "2NF",
+   "3NF",
+   "1NF",
+   "BCNF"
+  ],
+  "answer": 2,
+  "explanation": "Partial dependencies exist.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d13",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Emp(eno, dept, dname), eno→dept, dept→dname. Its highest normal form is",
+  "options": [
+   "1NF",
+   "2NF",
+   "3NF",
+   "BCNF"
+  ],
+  "answer": 1,
+  "explanation": "Single key, but transitive.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d14",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Into how many tables is Enrol(rno, course, sname, fee) normally decomposed to reach 3NF?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Student, Course, Enrol.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d15",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "4NF deals with",
+  "options": [
+   "partial dependencies",
+   "transitive dependencies",
+   "atomicity",
+   "multivalued dependencies"
+  ],
+  "answer": 3,
+  "explanation": "Independent multivalued facts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d16",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "5NF is also called",
+  "options": [
+   "domain-key normal form",
+   "elementary key form",
+   "Boyce form",
+   "project-join normal form"
+  ],
+  "answer": 3,
+  "explanation": "Join dependencies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d17",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C) split into R1(A,B) and R2(B,C) is lossless if",
+  "options": [
+   "A → C",
+   "C → A only",
+   "B → C or B → A",
+   "no dependency holds"
+  ],
+  "answer": 2,
+  "explanation": "B must key one part.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d18",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A lossy decomposition shows itself when joining the parts gives",
+  "options": [
+   "fewer columns",
+   "spurious extra tuples",
+   "sorted rows",
+   "null keys only"
+  ],
+  "answer": 1,
+  "explanation": "Information about which pairs belonged is lost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d19",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which can always be achieved with lossless join and dependency preservation?",
+  "options": [
+   "3NF",
+   "BCNF",
+   "4NF",
+   "5NF"
+  ],
+  "answer": 0,
+  "explanation": "A known result.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d20",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Any relation with exactly two attributes is in",
+  "options": [
+   "BCNF",
+   "only 1NF",
+   "only 2NF",
+   "only 3NF"
+  ],
+  "answer": 0,
+  "explanation": "Any non-trivial FD has a key on the left.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d21",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Denormalisation is usually done to",
+  "options": [
+   "remove all redundancy",
+   "enforce constraints",
+   "save disk space",
+   "speed up reads"
+  ],
+  "answer": 3,
+  "explanation": "Fewer joins.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d22",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a star schema the central table is the",
+  "options": [
+   "dimension table",
+   "junction index",
+   "fact table",
+   "log table"
+  ],
+  "answer": 2,
+  "explanation": "Dimensions surround it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d23",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A snowflake schema differs from a star schema by having",
+  "options": [
+   "no fact table",
+   "normalised dimension tables",
+   "only one table",
+   "no keys"
+  ],
+  "answer": 1,
+  "explanation": "Dimensions are split.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d24",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which comes first in database design?",
+  "options": [
+   "Physical design",
+   "Requirement analysis",
+   "Normalisation",
+   "Index creation"
+  ],
+  "answer": 1,
+  "explanation": "Understand needs first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d25",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Every BCNF relation is in 3NF.\n2. Every 3NF relation is in BCNF.\n3. Every 2NF relation is in 1NF.\nWhich are correct?",
+  "options": [
+   "1 and 3 only",
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "3NF need not be BCNF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d26",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A relation with only single-attribute candidate keys is always in 2NF if it is in 1NF.\nReason (R): No part of a single-attribute key can exist to cause partial dependency.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Partial needs composite keys.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d27",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): BCNF decomposition may lose a dependency.\nReason (R): Its attributes can end up in different tables.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Then it cannot be checked locally.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d28",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Normalisation always improves query speed.\nReason (R): Normalised data often needs joins.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Joins can slow reads.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d29",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) 2NF (Q) 3NF (R) 4NF with (1) transitive (2) multivalued (3) partial.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-3, Q-2, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "What each removes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d30",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C,D) with AB→C, C→D, D→A. Which is a candidate key?",
+  "options": [
+   "AB",
+   "A",
+   "CD",
+   "AC"
+  ],
+  "answer": 0,
+  "explanation": "AB+ covers all four.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d31",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For the same R, how many candidate keys are there?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "AB, BC, BD.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d32",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A dependency X → Y where Y depends on all of composite X and not on part of it is",
+  "options": [
+   "partial",
+   "trivial",
+   "multivalued",
+   "full functional"
+  ],
+  "answer": 3,
+  "explanation": "Full dependency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d33",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The multivalued dependency symbol is",
+  "options": [
+   "X -> Y",
+   "X <-> Y",
+   "X ->> Y",
+   "X => Y"
+  ],
+  "answer": 2,
+  "explanation": "Double arrow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d34",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A set of dependencies with no redundancy, equivalent to the original, is a",
+  "options": [
+   "closure",
+   "minimal cover",
+   "join dependency",
+   "candidate key"
+  ],
+  "answer": 1,
+  "explanation": "Canonical cover.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d35",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A system-generated identifier with no business meaning is a",
+  "options": [
+   "surrogate key",
+   "natural key",
+   "foreign key",
+   "alternate key"
+  ],
+  "answer": 0,
+  "explanation": "Such as an auto number.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d36",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ER diagrams are mainly used in",
+  "options": [
+   "conceptual design",
+   "physical design",
+   "query execution",
+   "recovery"
+  ],
+  "answer": 0,
+  "explanation": "Before tables.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d37",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): An update anomaly can leave the database inconsistent.\nReason (R): The same fact is stored in several rows and only some may be changed.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Copies disagree.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d38",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choosing indexes and file organisation belongs to",
+  "options": [
+   "conceptual design",
+   "requirement analysis",
+   "physical design",
+   "normalisation"
+  ],
+  "answer": 2,
+  "explanation": "Storage level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d39",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "R(A,B,C) with AB→C and C→B violates BCNF because",
+  "options": [
+   "AB is not a key",
+   "C is not a super key",
+   "B is not atomic",
+   "there is a partial dependency"
+  ],
+  "answer": 1,
+  "explanation": "C determines B.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d40",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Union rule: if X→Y and X→Z then",
+  "options": [
+   "Y→Z",
+   "X→YZ",
+   "YZ→X",
+   "Z→Y"
+  ],
+  "answer": 1,
+  "explanation": "Derived from the axioms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d41",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Augmentation says that if X→Y then",
+  "options": [
+   "XZ→YZ",
+   "Y→X",
+   "X→Z",
+   "Z→XY"
+  ],
+  "answer": 0,
+  "explanation": "Add the same attributes to both.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d42",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Transitivity says X→Y and Y→Z imply",
+  "options": [
+   "Z→X",
+   "Y→X",
+   "XZ→Y only",
+   "X→Z"
+  ],
+  "answer": 3,
+  "explanation": "Chain rule.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d43",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Data warehouses are designed mainly for",
+  "options": [
+   "high volume short updates",
+   "device control",
+   "analysis queries",
+   "compiling"
+  ],
+  "answer": 2,
+  "explanation": "OLAP rather than OLTP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-database-design-and-normalisation-d44",
+  "topicId": "it03-database-design-and-normalisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "OLTP systems are usually",
+  "options": [
+   "fully denormalised",
+   "without keys",
+   "highly normalised",
+   "read only"
+  ],
+  "answer": 2,
+  "explanation": "Frequent updates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d1",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "SQL stands for",
+  "options": [
+   "Simple Question Language",
+   "Structured Query Language",
+   "Sequential Query Logic",
+   "System Query Library"
+  ],
+  "answer": 1,
+  "explanation": "Standard database language.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d2",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which command changes the structure of an existing table?",
+  "options": [
+   "ALTER",
+   "UPDATE",
+   "INSERT",
+   "COMMIT"
+  ],
+  "answer": 0,
+  "explanation": "UPDATE changes data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d3",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which removes both data and table definition?",
+  "options": [
+   "DELETE",
+   "TRUNCATE",
+   "REVOKE",
+   "DROP"
+  ],
+  "answer": 3,
+  "explanation": "The table ceases to exist.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d4",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "SAVEPOINT belongs to",
+  "options": [
+   "DDL",
+   "DCL",
+   "DML",
+   "TCL"
+  ],
+  "answer": 3,
+  "explanation": "Transaction control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d5",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which constraint allows the column to hold unique values but permits null?",
+  "options": [
+   "PRIMARY KEY",
+   "NOT NULL",
+   "UNIQUE",
+   "CHECK"
+  ],
+  "answer": 2,
+  "explanation": "Primary key forbids null.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d6",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "To restrict salary to positive values use",
+  "options": [
+   "DEFAULT",
+   "CHECK",
+   "UNIQUE",
+   "INDEX"
+  ],
+  "answer": 1,
+  "explanation": "A condition on values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d7",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which data type pads values to a fixed length?",
+  "options": [
+   "CHAR",
+   "VARCHAR",
+   "CLOB",
+   "TEXT"
+  ],
+  "answer": 0,
+  "explanation": "Fixed width.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d8",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which clause is evaluated first?",
+  "options": [
+   "FROM",
+   "SELECT",
+   "ORDER BY",
+   "HAVING"
+  ],
+  "answer": 0,
+  "explanation": "Source rows come first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d9",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which is evaluated just after GROUP BY?",
+  "options": [
+   "WHERE",
+   "ORDER BY",
+   "FROM",
+   "HAVING"
+  ],
+  "answer": 3,
+  "explanation": "Groups are filtered next.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d10",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which removes duplicate rows from a query result?",
+  "options": [
+   "UNIQUE INDEX",
+   "ORDER BY",
+   "DISTINCT",
+   "ALL"
+  ],
+  "answer": 2,
+  "explanation": "SELECT DISTINCT.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d11",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The default sort order of ORDER BY is",
+  "options": [
+   "descending",
+   "ascending",
+   "random",
+   "insertion order"
+  ],
+  "answer": 1,
+  "explanation": "ASC is implied.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d12",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "BETWEEN 10 AND 20 includes",
+  "options": [
+   "neither",
+   "both 10 and 20",
+   "only 10",
+   "only 20"
+  ],
+  "answer": 1,
+  "explanation": "Inclusive range.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d13",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which pattern matches names starting with A?",
+  "options": [
+   "LIKE 'A%'",
+   "LIKE '%A'",
+   "LIKE 'A_'",
+   "= 'A*'"
+  ],
+  "answer": 0,
+  "explanation": "% is any string.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d14",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "How many rows satisfy WHERE bonus = NULL in any table?",
+  "options": [
+   "All rows with null bonus",
+   "All rows",
+   "One",
+   "None"
+  ],
+  "answer": 3,
+  "explanation": "Comparison with null is unknown.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d15",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Values in column x are 10, NULL, 20. AVG(x) is",
+  "options": [
+   "10",
+   "NULL",
+   "15",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "Nulls ignored: 30/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d16",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Salaries are 50, 40, 40, 30. DENSE_RANK of 30 in descending order is",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "No gap after the tie.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d17",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For the same data, RANK of 30 is",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "A gap follows the tie.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d18",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Table T has 5 rows and U has 4 rows. CROSS JOIN gives",
+  "options": [
+   "20 rows",
+   "9 rows",
+   "4 rows",
+   "5 rows"
+  ],
+  "answer": 0,
+  "explanation": "Every pair.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d19",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Joining a table with itself is a",
+  "options": [
+   "outer join",
+   "cross apply",
+   "natural union",
+   "self join"
+  ],
+  "answer": 3,
+  "explanation": "e.g. employee and manager.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d20",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A subquery that refers to a column of the outer query is",
+  "options": [
+   "independent",
+   "materialised",
+   "static",
+   "correlated"
+  ],
+  "answer": 3,
+  "explanation": "Evaluated per outer row.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d21",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which operator is true if the subquery returns at least one row?",
+  "options": [
+   "IN ALL",
+   "BETWEEN",
+   "EXISTS",
+   "LIKE"
+  ],
+  "answer": 2,
+  "explanation": "Tests existence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d22",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which set operator returns rows common to both queries?",
+  "options": [
+   "UNION",
+   "INTERSECT",
+   "MINUS",
+   "UNION ALL"
+  ],
+  "answer": 1,
+  "explanation": "Intersection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d23",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An ordinary view",
+  "options": [
+   "stores the query, not the data",
+   "stores a separate copy of the data",
+   "is an index",
+   "cannot be queried"
+  ],
+  "answer": 0,
+  "explanation": "Materialised views store data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d24",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PL/SQL is associated mainly with",
+  "options": [
+   "Oracle",
+   "MongoDB",
+   "Redis",
+   "SQLite only"
+  ],
+  "answer": 0,
+  "explanation": "Oracle's procedural language.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d25",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which PL/SQL section handles run-time errors?",
+  "options": [
+   "DECLARE",
+   "BEGIN only",
+   "END",
+   "EXCEPTION"
+  ],
+  "answer": 3,
+  "explanation": "Handlers go there.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d26",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which cursor attribute gives the number of rows affected?",
+  "options": [
+   "%FOUND",
+   "%ISOPEN",
+   "%ROWCOUNT",
+   "%TYPE"
+  ],
+  "answer": 2,
+  "explanation": "Count.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d27",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The correct order for an explicit cursor is",
+  "options": [
+   "OPEN, DECLARE, FETCH, CLOSE",
+   "DECLARE, OPEN, FETCH, CLOSE",
+   "FETCH, OPEN, CLOSE, DECLARE",
+   "DECLARE, FETCH, OPEN, CLOSE"
+  ],
+  "answer": 1,
+  "explanation": "Lifecycle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d28",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "SELECT INTO that finds no row raises",
+  "options": [
+   "TOO_MANY_ROWS",
+   "NO_DATA_FOUND",
+   "ZERO_DIVIDE",
+   "CURSOR_ALREADY_OPEN"
+  ],
+  "answer": 1,
+  "explanation": "Predefined exception.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d29",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Declaring a variable with the same type as a column uses",
+  "options": [
+   "%TYPE",
+   "%ROWCOUNT",
+   "%FOUND",
+   "%COPY"
+  ],
+  "answer": 0,
+  "explanation": "%ROWTYPE copies a whole row.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d30",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which trigger type is used to make a complex view updatable?",
+  "options": [
+   "BEFORE statement only",
+   "AFTER row",
+   "system startup",
+   "INSTEAD OF"
+  ],
+  "answer": 3,
+  "explanation": "It replaces the operation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d31",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. A function must return a value.\n2. A procedure can have OUT parameters.\n3. A trigger is called explicitly like a procedure.\nWhich are correct?",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "explanation": "Triggers fire on events.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d32",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): HAVING can use aggregate functions.\nReason (R): HAVING is applied after rows are grouped.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Aggregates exist then.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d33",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Bind variables help prevent SQL injection.\nReason (R): Input is treated as data, not as SQL text.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "The statement structure is fixed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d34",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): UNION is usually faster than UNION ALL.\nReason (R): UNION must remove duplicates.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "The extra work makes it slower.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d35",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) DDL (Q) DCL (R) TCL with (1) ROLLBACK (2) CREATE (3) GRANT.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Command groups.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d36",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To add rows to a table use",
+  "options": [
+   "CREATE",
+   "ALTER",
+   "GRANT",
+   "INSERT"
+  ],
+  "answer": 3,
+  "explanation": "DML.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d37",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "COUNT(*) and COUNT(bonus) on rows with bonus 100, NULL, NULL, 50 give",
+  "options": [
+   "2 and 4",
+   "4 and 4",
+   "4 and 2",
+   "2 and 2"
+  ],
+  "answer": 2,
+  "explanation": "Nulls skipped by column count.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d38",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which keyword names an output column?",
+  "options": [
+   "BY",
+   "AS",
+   "ON",
+   "TO"
+  ],
+  "answer": 1,
+  "explanation": "Alias.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d39",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "WHERE dno IN (1,2) is the same as",
+  "options": [
+   "dno = 1 OR dno = 2",
+   "dno = 1 AND dno = 2",
+   "dno BETWEEN 2 AND 1",
+   "dno <> 1"
+  ],
+  "answer": 0,
+  "explanation": "Membership.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d40",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is true of TRUNCATE compared with DELETE?",
+  "options": [
+   "It has no WHERE clause",
+   "It removes the table definition",
+   "It is slower on large tables",
+   "It is a DCL command"
+  ],
+  "answer": 0,
+  "explanation": "It empties the whole table.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d41",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A collection of related procedures and functions stored together is a",
+  "options": [
+   "cursor",
+   "sequence",
+   "synonym",
+   "package"
+  ],
+  "answer": 3,
+  "explanation": "Specification and body.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d42",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which object generates successive numbers in Oracle?",
+  "options": [
+   "View",
+   "Cursor",
+   "Sequence",
+   "Trigger log"
+  ],
+  "answer": 2,
+  "explanation": "Used for keys.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d43",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ON DELETE CASCADE means that deleting a parent row",
+  "options": [
+   "is rejected",
+   "deletes the referencing child rows",
+   "sets the key to zero",
+   "drops the child table"
+  ],
+  "answer": 1,
+  "explanation": "The action cascades.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d44",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "NULL OR TRUE evaluates to",
+  "options": [
+   "UNKNOWN",
+   "TRUE",
+   "FALSE",
+   "an error"
+  ],
+  "answer": 1,
+  "explanation": "One true operand is enough.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-sql-and-pl-sql-d45",
+  "topicId": "it03-sql-and-pl-sql",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which statement undoes changes since the last COMMIT?",
+  "options": [
+   "ROLLBACK",
+   "REVOKE",
+   "DROP",
+   "TRUNCATE"
+  ],
+  "answer": 0,
+  "explanation": "Transaction control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d1",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The first step in processing a query is",
+  "options": [
+   "execution",
+   "optimisation",
+   "commit",
+   "parsing"
+  ],
+  "answer": 3,
+  "explanation": "Syntax and semantic check.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d2",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The component that chooses an execution plan is the",
+  "options": [
+   "lock manager",
+   "recovery manager",
+   "query optimiser",
+   "buffer flusher"
+  ],
+  "answer": 2,
+  "explanation": "It compares plans.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d3",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The dominant cost in evaluating queries on large disk tables is",
+  "options": [
+   "screen output",
+   "keyboard input",
+   "disk block I/O",
+   "parsing text"
+  ],
+  "answer": 2,
+  "explanation": "Disks are slow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d4",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With 2048-byte blocks and 100-byte unspanned records, the blocking factor is",
+  "options": [
+   "21",
+   "20",
+   "25",
+   "200"
+  ],
+  "answer": 1,
+  "explanation": "floor(2048/100).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d5",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A file of 30,000 records with blocking factor 15 occupies",
+  "options": [
+   "2000 blocks",
+   "450 blocks",
+   "1500 blocks",
+   "30000 blocks"
+  ],
+  "answer": 0,
+  "explanation": "30000/15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d6",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A linear search for a unique key in 800 blocks reads on average about",
+  "options": [
+   "800 blocks",
+   "10 blocks",
+   "1 block",
+   "400 blocks"
+  ],
+  "answer": 3,
+  "explanation": "Half the file.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d7",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Records stored in no particular order form a",
+  "options": [
+   "sequential file",
+   "hashed cluster",
+   "B+ tree",
+   "heap file"
+  ],
+  "answer": 3,
+  "explanation": "Inserted at the end.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d8",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A sparse index has",
+  "options": [
+   "an entry for every record",
+   "no search key",
+   "entries for only some records, such as one per block",
+   "only null entries"
+  ],
+  "answer": 2,
+  "explanation": "Needs ordered data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d9",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many clustering orders can the data of one file physically follow?",
+  "options": [
+   "Two",
+   "One",
+   "Any number",
+   "None"
+  ],
+  "answer": 1,
+  "explanation": "Data has one order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d10",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A secondary index on an unsorted field must be",
+  "options": [
+   "dense",
+   "sparse",
+   "empty",
+   "a hash of block numbers"
+  ],
+  "answer": 0,
+  "explanation": "Each value needs locating.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d11",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An index built on an index is a",
+  "options": [
+   "multilevel index",
+   "bitmap",
+   "clustered heap",
+   "composite key"
+  ],
+  "answer": 0,
+  "explanation": "Reduces search steps.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d12",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Why do databases prefer B+ trees to binary search trees on disk?",
+  "options": [
+   "They need no keys",
+   "They are never updated",
+   "They store data in RAM only",
+   "High fan-out gives small height"
+  ],
+  "answer": 3,
+  "explanation": "Fewer disk reads.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d13",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a B+ tree, the leaf nodes are",
+  "options": [
+   "at different depths",
+   "unsorted",
+   "linked together for sequential access",
+   "without keys"
+  ],
+  "answer": 2,
+  "explanation": "Range scans follow links.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d14",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "All leaves of a B tree are",
+  "options": [
+   "at random levels",
+   "at the same level",
+   "at level one",
+   "the root"
+  ],
+  "answer": 1,
+  "explanation": "The tree is balanced.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d15",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A B+ tree node with a maximum of 5 child pointers holds at most",
+  "options": [
+   "5 keys",
+   "4 keys",
+   "6 keys",
+   "2 keys"
+  ],
+  "answer": 1,
+  "explanation": "One fewer than pointers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d16",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With fan-out 100 and three levels of index, about how many leaf entries can be reached?",
+  "options": [
+   "1,000,000",
+   "300",
+   "10,000",
+   "100,000,000"
+  ],
+  "answer": 0,
+  "explanation": "100^3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d17",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hash indexes are unsuitable for",
+  "options": [
+   "equality lookups",
+   "primary key search",
+   "exact matches",
+   "range queries"
+  ],
+  "answer": 3,
+  "explanation": "Hashing destroys order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d18",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which hashing technique grows the file without full reorganisation?",
+  "options": [
+   "Static hashing",
+   "Division method alone",
+   "Extendible hashing",
+   "Perfect hashing of fixed keys"
+  ],
+  "answer": 2,
+  "explanation": "Dynamic hashing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d19",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A bitmap index is most suitable for",
+  "options": [
+   "a unique identifier",
+   "a timestamp with microseconds",
+   "a column with few distinct values",
+   "free text"
+  ],
+  "answer": 2,
+  "explanation": "e.g. gender or status.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d20",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which join method benefits if both inputs are already sorted on the join key?",
+  "options": [
+   "Hash join",
+   "Sort-merge join",
+   "Cross join",
+   "Nested loop without index"
+  ],
+  "answer": 1,
+  "explanation": "Only merging is needed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d21",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Block nested loop with 10 outer blocks and 50 inner blocks, with one buffer for each input, costs",
+  "options": [
+   "510 block reads",
+   "60",
+   "500",
+   "550"
+  ],
+  "answer": 0,
+  "explanation": "10 + 10×50.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d22",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For the same tables, choosing the larger as outer costs",
+  "options": [
+   "510",
+   "60",
+   "500",
+   "550 block reads"
+  ],
+  "answer": 3,
+  "explanation": "50 + 50×10, so smaller outer is better.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d23",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a good heuristic?\n1. Do selections early\n2. Do projections early\n3. Compute Cartesian products first",
+  "options": [
+   "1 only",
+   "3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answer": 3,
+  "explanation": "Products inflate results.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d24",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cost based optimisation relies on",
+  "options": [
+   "user passwords",
+   "screen size",
+   "statistics about tables and indexes",
+   "the file extension"
+  ],
+  "answer": 2,
+  "explanation": "Estimates need data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d25",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The command used to view a query plan is",
+  "options": [
+   "DESCRIBE DATABASE",
+   "EXPLAIN",
+   "GRANT",
+   "SAVEPOINT"
+  ],
+  "answer": 1,
+  "explanation": "Shows chosen operations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d26",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Passing rows from one operator to the next without writing a temporary table is",
+  "options": [
+   "pipelining",
+   "materialisation",
+   "checkpointing",
+   "hashing"
+  ],
+  "answer": 0,
+  "explanation": "Saves I/O.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d27",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A condition matching 0.1% of rows has",
+  "options": [
+   "high filtering power and suits an index",
+   "no use for an index",
+   "selectivity of 1",
+   "to be run without a plan"
+  ],
+  "answer": 0,
+  "explanation": "Few rows fetched.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d28",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A sparse index cannot be built on an unordered data file.\nReason (R): It locates a block and assumes following records are in key order.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Order is required.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d29",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Indexes speed up every operation.\nReason (R): Indexes must be maintained on insert, update and delete.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Writes get slower.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d30",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): B+ trees suit range queries.\nReason (R): Their leaves are linked in key order.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Scan along the leaves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d31",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) primary index (Q) clustering index (R) secondary index with (1) ordering non-key field (2) non-ordering field (3) ordering key field.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Definitions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d32",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Binary search on a sorted file of 4096 blocks needs at most about",
+  "options": [
+   "12 reads",
+   "4096 reads",
+   "64 reads",
+   "2048 reads"
+  ],
+  "answer": 0,
+  "explanation": "log2 4096.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d33",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The buffer manager",
+  "options": [
+   "parses SQL",
+   "grants privileges",
+   "draws ER diagrams",
+   "moves blocks between disk and memory"
+  ],
+  "answer": 3,
+  "explanation": "Caching.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d34",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An index on (last_name, first_name) helps most a search on",
+  "options": [
+   "first_name alone",
+   "a third column",
+   "last_name",
+   "no columns"
+  ],
+  "answer": 2,
+  "explanation": "Leftmost prefix.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d35",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A query answered entirely from the index uses a",
+  "options": [
+   "sparse heap",
+   "dirty read",
+   "covering index",
+   "cross join"
+  ],
+  "answer": 2,
+  "explanation": "No table access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d36",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hash join first",
+  "options": [
+   "sorts both inputs",
+   "builds a hash table on the smaller input",
+   "creates a B+ tree on disk always",
+   "takes the product"
+  ],
+  "answer": 1,
+  "explanation": "Then probes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d37",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The internal form to which SQL is translated is commonly",
+  "options": [
+   "relational algebra",
+   "assembly only",
+   "HTML",
+   "XML schema"
+  ],
+  "answer": 0,
+  "explanation": "Operator tree.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d38",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A full table scan can be the best plan when",
+  "options": [
+   "one row is needed by key",
+   "the table is huge and selective",
+   "never",
+   "most rows are needed"
+  ],
+  "answer": 3,
+  "explanation": "Index lookups would cost more.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d39",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Outdated statistics may cause",
+  "options": [
+   "data loss",
+   "syntax errors",
+   "a new primary key",
+   "a poor execution plan"
+  ],
+  "answer": 3,
+  "explanation": "Wrong estimates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d40",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "100,000 records of 100 bytes in 1000-byte blocks need",
+  "options": [
+   "1,000 blocks",
+   "100,000 blocks",
+   "10,000 blocks",
+   "100 blocks"
+  ],
+  "answer": 2,
+  "explanation": "10 records per block.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d41",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A dense index of those records with 100 entries per block occupies",
+  "options": [
+   "100 blocks",
+   "1000 blocks",
+   "10,000 blocks",
+   "10 blocks"
+  ],
+  "answer": 1,
+  "explanation": "100,000/100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d42",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A sparse index on the sorted file (one entry per data block, 100 per index block) occupies",
+  "options": [
+   "100 blocks",
+   "1000 blocks",
+   "10 blocks",
+   "10,000 blocks"
+  ],
+  "answer": 0,
+  "explanation": "10,000/100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d43",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Overflow chains are a problem of",
+  "options": [
+   "static hashing",
+   "B+ tree leaves only",
+   "views",
+   "relational calculus"
+  ],
+  "answer": 0,
+  "explanation": "Fixed bucket count.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d44",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which statement creates an index?",
+  "options": [
+   "ALTER INDEXING ON",
+   "MAKE KEY",
+   "GRANT INDEX TO",
+   "CREATE INDEX"
+  ],
+  "answer": 3,
+  "explanation": "DDL.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-query-processing-and-indexing-d45",
+  "topicId": "it03-query-processing-and-indexing",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a B+ tree, inserting into a full leaf causes",
+  "options": [
+   "a merge",
+   "deletion of the root",
+   "a split",
+   "a hash rebuild"
+  ],
+  "answer": 2,
+  "explanation": "Keys are divided.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d1",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A logical unit of database work is a",
+  "options": [
+   "tuple",
+   "transaction",
+   "trigger",
+   "tablespace"
+  ],
+  "answer": 1,
+  "explanation": "Committed or rolled back as one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d2",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Changes of a committed transaction surviving a power failure is",
+  "options": [
+   "atomicity",
+   "durability",
+   "isolation",
+   "consistency"
+  ],
+  "answer": 1,
+  "explanation": "The D in ACID.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d3",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Concurrency control mainly ensures",
+  "options": [
+   "isolation",
+   "durability",
+   "normalisation",
+   "compression"
+  ],
+  "answer": 0,
+  "explanation": "Transactions do not interfere.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d4",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "After its last statement executes but before changes are made permanent, a transaction is",
+  "options": [
+   "aborted",
+   "active only",
+   "terminated",
+   "partially committed"
+  ],
+  "answer": 3,
+  "explanation": "Commit still pending.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d5",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two transactions read the same balance and both write, one overwriting the other. This is",
+  "options": [
+   "dirty read",
+   "phantom",
+   "lost update",
+   "deadlock"
+  ],
+  "answer": 2,
+  "explanation": "One change disappears.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d6",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A repeated query returns extra rows inserted by another transaction. This is a",
+  "options": [
+   "dirty read",
+   "lost update",
+   "phantom read",
+   "non-repeatable read of one row"
+  ],
+  "answer": 2,
+  "explanation": "New rows.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d7",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which isolation level allows dirty reads?",
+  "options": [
+   "Read committed",
+   "Read uncommitted",
+   "Repeatable read",
+   "Serializable"
+  ],
+  "answer": 1,
+  "explanation": "The weakest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d8",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which isolation level prevents all three read anomalies?",
+  "options": [
+   "Serializable",
+   "Repeatable read",
+   "Read committed",
+   "Read uncommitted"
+  ],
+  "answer": 0,
+  "explanation": "The strongest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d9",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which pair of operations on item X by different transactions does NOT conflict?",
+  "options": [
+   "read and write",
+   "write and read",
+   "write and write",
+   "read and read"
+  ],
+  "answer": 3,
+  "explanation": "Reads commute.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d10",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Schedule r1(X) r2(X) w1(X) w2(X) is",
+  "options": [
+   "serial",
+   "conflict equivalent to T1 T2",
+   "conflict equivalent to T2 T1",
+   "not conflict serialisable"
+  ],
+  "answer": 3,
+  "explanation": "Edges go both ways, forming a cycle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d11",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Schedule r1(X) w1(X) r2(X) w2(X) is equivalent to",
+  "options": [
+   "T2 then T1",
+   "no serial order",
+   "T1 then T2",
+   "both orders"
+  ],
+  "answer": 2,
+  "explanation": "All conflicts go from T1 to T2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d12",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The nodes of a precedence graph are",
+  "options": [
+   "data items",
+   "transactions",
+   "disk blocks",
+   "locks"
+  ],
+  "answer": 1,
+  "explanation": "Edges show conflicts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d13",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which lock modes are compatible?",
+  "options": [
+   "Shared with shared",
+   "Shared with exclusive",
+   "Exclusive with exclusive",
+   "Exclusive with shared"
+  ],
+  "answer": 0,
+  "explanation": "Readers can share.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d14",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two-phase locking guarantees",
+  "options": [
+   "conflict serialisability",
+   "freedom from deadlock",
+   "no waiting",
+   "durability"
+  ],
+  "answer": 0,
+  "explanation": "Deadlock is still possible.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d15",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which variant holds all exclusive locks until commit or abort?",
+  "options": [
+   "Basic 2PL",
+   "Timestamp ordering",
+   "Optimistic control",
+   "Strict 2PL"
+  ],
+  "answer": 3,
+  "explanation": "Prevents cascading aborts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d16",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Deadlock is detected using a",
+  "options": [
+   "precedence list of files",
+   "B+ tree",
+   "wait-for graph",
+   "redo log"
+  ],
+  "answer": 2,
+  "explanation": "A cycle means deadlock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d17",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under wait-die, a younger transaction requesting a lock held by an older one",
+  "options": [
+   "waits",
+   "is rolled back",
+   "preempts the older",
+   "is granted the lock"
+  ],
+  "answer": 1,
+  "explanation": "Younger dies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d18",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under wound-wait, an older transaction requesting a lock held by a younger one",
+  "options": [
+   "waits",
+   "forces the younger to roll back",
+   "dies",
+   "is ignored"
+  ],
+  "answer": 1,
+  "explanation": "Older wounds.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d19",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method is free of deadlock because it never waits on locks?",
+  "options": [
+   "Timestamp ordering",
+   "Basic 2PL",
+   "Strict 2PL",
+   "Rigorous 2PL"
+  ],
+  "answer": 0,
+  "explanation": "Conflicting operations cause restart.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d20",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Optimistic concurrency control checks conflicts",
+  "options": [
+   "by locking at start",
+   "never",
+   "only after a crash",
+   "at validation before commit"
+  ],
+  "answer": 3,
+  "explanation": "Read, validate, write.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d21",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MVCC allows",
+  "options": [
+   "no transactions",
+   "dirty writes",
+   "readers to proceed without blocking writers",
+   "only one user"
+  ],
+  "answer": 2,
+  "explanation": "Old versions are read.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d22",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A schedule in which transactions read only committed data is",
+  "options": [
+   "unrecoverable",
+   "serial only",
+   "cascadeless",
+   "deadlocked"
+  ],
+  "answer": 2,
+  "explanation": "No cascading rollback.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d23",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "REVOKE is used to",
+  "options": [
+   "delete rows",
+   "withdraw privileges",
+   "undo a transaction",
+   "drop a view"
+  ],
+  "answer": 1,
+  "explanation": "Authorisation control.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d24",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A named set of privileges assigned to users is a",
+  "options": [
+   "role",
+   "cursor",
+   "schema instance",
+   "lock"
+  ],
+  "answer": 0,
+  "explanation": "Eases administration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d25",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To hide the salary column from clerks, a simple method is to",
+  "options": [
+   "drop the column",
+   "encrypt table names",
+   "disable indexes",
+   "grant access to a view without it"
+  ],
+  "answer": 3,
+  "explanation": "Views restrict columns.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d26",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which clause lets a user pass a privilege to others?",
+  "options": [
+   "WITH CHECK OPTION",
+   "ON DELETE CASCADE",
+   "WITH ADMIN ROLLBACK",
+   "WITH GRANT OPTION"
+  ],
+  "answer": 3,
+  "explanation": "Delegation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d27",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Referential integrity is enforced by",
+  "options": [
+   "indexes alone",
+   "views",
+   "foreign keys",
+   "sequences"
+  ],
+  "answer": 2,
+  "explanation": "Child must match parent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d28",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Two-phase locking may lead to deadlock.\nReason (R): A transaction can hold some locks while waiting for others.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Cycles of waiting form.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d29",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A precedence graph with a cycle shows a serialisable schedule.\nReason (R): Edges represent conflicting operation order.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "A cycle means not serialisable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d30",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Atomicity is supported by logging.\nReason (R): The log records old values needed to undo.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Partial work is removed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d31",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Strict 2PL avoids cascading rollbacks.\n2. Basic 2PL prevents deadlock.\n3. Timestamp ordering is deadlock free.\nWhich are correct?",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 3 only"
+  ],
+  "answer": 3,
+  "explanation": "Basic 2PL can deadlock.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d32",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) atomicity (Q) isolation (R) durability with (1) locks (2) redo log (3) undo log.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Mechanisms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d33",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A transaction that waits for ever while others proceed suffers",
+  "options": [
+   "atomicity",
+   "starvation",
+   "normalisation",
+   "checkpointing"
+  ],
+  "answer": 1,
+  "explanation": "Unfair scheduling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d34",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Locking a whole table rather than rows gives",
+  "options": [
+   "more concurrency",
+   "less concurrency but less overhead",
+   "no overhead at all",
+   "dirty reads"
+  ],
+  "answer": 1,
+  "explanation": "Coarse granularity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d35",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Changing a lock from shared to exclusive is",
+  "options": [
+   "upgrading",
+   "downgrading",
+   "escalating privileges",
+   "wounding"
+  ],
+  "answer": 0,
+  "explanation": "Lock conversion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d36",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Recording user actions for later review is",
+  "options": [
+   "granting",
+   "hashing",
+   "indexing",
+   "auditing"
+  ],
+  "answer": 3,
+  "explanation": "Accountability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d37",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Giving users only the access they need is",
+  "options": [
+   "full control",
+   "open access",
+   "least privilege",
+   "denormalisation"
+  ],
+  "answer": 2,
+  "explanation": "Security principle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d38",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A serial schedule",
+  "options": [
+   "interleaves all operations",
+   "is never correct",
+   "runs transactions one after another",
+   "needs a deadlock"
+  ],
+  "answer": 2,
+  "explanation": "No interleaving.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d39",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For n transactions the number of possible serial schedules is",
+  "options": [
+   "n²",
+   "n!",
+   "2n",
+   "n"
+  ],
+  "answer": 1,
+  "explanation": "Orderings.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d40",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Reading a value written by a transaction that later aborts is a",
+  "options": [
+   "dirty read",
+   "phantom",
+   "lost update",
+   "repeatable read"
+  ],
+  "answer": 0,
+  "explanation": "Uncommitted data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d41",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A constraint involving several tables can be declared in the SQL standard as",
+  "options": [
+   "an index",
+   "a sequence",
+   "a cursor",
+   "an assertion"
+  ],
+  "answer": 3,
+  "explanation": "CREATE ASSERTION.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d42",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The victim in deadlock resolution is",
+  "options": [
+   "committed early",
+   "given all locks",
+   "dropped from the schema",
+   "rolled back to release its locks"
+  ],
+  "answer": 3,
+  "explanation": "Breaks the cycle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d43",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Salted hashing in a user table protects",
+  "options": [
+   "foreign keys",
+   "query speed",
+   "stored passwords",
+   "transaction order"
+  ],
+  "answer": 2,
+  "explanation": "Stolen hashes are harder to crack.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-concurrency-security-and-integrity-d44",
+  "topicId": "it03-concurrency-security-and-integrity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rigorous two-phase locking holds",
+  "options": [
+   "only shared locks briefly",
+   "all locks until commit or abort",
+   "no locks",
+   "one lock at a time"
+  ],
+  "answer": 1,
+  "explanation": "Stricter than strict.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d1",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A backup copy is needed mainly to",
+  "options": [
+   "restore data after loss",
+   "speed up queries",
+   "normalise tables",
+   "grant privileges"
+  ],
+  "answer": 0,
+  "explanation": "Recovery.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d2",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Loss of main memory contents with disks intact is a",
+  "options": [
+   "system crash",
+   "media failure",
+   "logical design error",
+   "network partition"
+  ],
+  "answer": 0,
+  "explanation": "Volatile data lost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d3",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A disk head crash causes",
+  "options": [
+   "transaction failure only",
+   "deadlock",
+   "phantom",
+   "media failure"
+  ],
+  "answer": 3,
+  "explanation": "Stored data is lost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d4",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The log is kept on",
+  "options": [
+   "CPU registers",
+   "cache only",
+   "stable storage",
+   "the screen buffer"
+  ],
+  "answer": 2,
+  "explanation": "It must survive failures.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d5",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which recovery technique needs both undo and redo?",
+  "options": [
+   "Deferred modification",
+   "Immediate modification",
+   "Shadow paging",
+   "Full replication"
+  ],
+  "answer": 1,
+  "explanation": "Uncommitted data may reach disk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d6",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which technique maintains two page tables?",
+  "options": [
+   "Write-ahead logging",
+   "Shadow paging",
+   "Two-phase commit",
+   "Differential backup"
+  ],
+  "answer": 1,
+  "explanation": "Current and shadow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d7",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Log: T1 start, T1 commit, T2 start, crash. With immediate modification recovery should",
+  "options": [
+   "redo T1 and undo T2",
+   "undo T1 and redo T2",
+   "redo both",
+   "undo both"
+  ],
+  "answer": 0,
+  "explanation": "Only T1 committed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d8",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With deferred modification and the same log, recovery should",
+  "options": [
+   "undo T2 and ignore T1",
+   "redo both",
+   "undo both",
+   "redo T1 and ignore T2"
+  ],
+  "answer": 3,
+  "explanation": "T2 never wrote to the database.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d9",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ARIES recovery runs in the order",
+  "options": [
+   "undo, redo, analysis",
+   "redo, analysis, undo",
+   "analysis, redo, undo",
+   "analysis, undo, redo"
+  ],
+  "answer": 2,
+  "explanation": "Three passes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d10",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A differential backup contains changes since the",
+  "options": [
+   "last incremental",
+   "database creation",
+   "last full backup",
+   "last checkpoint"
+  ],
+  "answer": 2,
+  "explanation": "It grows until the next full.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d11",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Full on Sunday, differential daily. A failure on Thursday morning needs",
+  "options": [
+   "Sunday full and all differentials",
+   "Sunday full and Wednesday differential",
+   "Wednesday differential only",
+   "Sunday full only"
+  ],
+  "answer": 1,
+  "explanation": "One differential suffices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d12",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Full of 100 GB on day 0 and 5 GB of new changes each day. The day 3 differential is about",
+  "options": [
+   "15 GB",
+   "5 GB",
+   "115 GB",
+   "100 GB"
+  ],
+  "answer": 0,
+  "explanation": "Three days of changes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d13",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A backup taken while the database stays in use is",
+  "options": [
+   "cold backup",
+   "shadow copy of code",
+   "archive purge",
+   "hot backup"
+  ],
+  "answer": 3,
+  "explanation": "Online.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d14",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Restoring to 10:42 just before an accidental delete uses",
+  "options": [
+   "two-phase commit",
+   "horizontal fragmentation",
+   "denormalisation",
+   "point-in-time recovery"
+  ],
+  "answer": 3,
+  "explanation": "Backup plus log replay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d15",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Maximum tolerable downtime is the",
+  "options": [
+   "RPO",
+   "MTU",
+   "RTO",
+   "TTL"
+  ],
+  "answer": 2,
+  "explanation": "Recovery time objective.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d16",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The 3-2-1 rule asks for",
+  "options": [
+   "3 servers, 2 users, 1 disk",
+   "3 copies, 2 media, 1 off-site",
+   "3 logs, 2 pages, 1 lock",
+   "3 days, 2 weeks, 1 month"
+  ],
+  "answer": 1,
+  "explanation": "Backup practice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d17",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Storing rows of northern branches at one site and southern at another is",
+  "options": [
+   "horizontal fragmentation",
+   "vertical fragmentation",
+   "full replication",
+   "snowflaking"
+  ],
+  "answer": 0,
+  "explanation": "By rows.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d18",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Vertical fragments must each include",
+  "options": [
+   "the primary key",
+   "every column",
+   "a checkpoint",
+   "a trigger"
+  ],
+  "answer": 0,
+  "explanation": "To rejoin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d19",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Horizontal fragments are recombined by",
+  "options": [
+   "natural join",
+   "division",
+   "projection",
+   "union"
+  ],
+  "answer": 3,
+  "explanation": "Rows are added back.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d20",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Users not needing to know where data is stored is",
+  "options": [
+   "data independence of views only",
+   "fault tolerance",
+   "location transparency",
+   "normalisation"
+  ],
+  "answer": 2,
+  "explanation": "Distribution transparency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d21",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A drawback of full replication is",
+  "options": [
+   "slow reads",
+   "costly updates of every copy",
+   "low availability",
+   "no fault tolerance"
+  ],
+  "answer": 1,
+  "explanation": "All copies must change.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d22",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In two-phase commit, the first phase is",
+  "options": [
+   "commit",
+   "voting (prepare)",
+   "checkpoint",
+   "backup"
+  ],
+  "answer": 1,
+  "explanation": "Participants vote.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d23",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If one participant votes no, the coordinator",
+  "options": [
+   "sends abort to all",
+   "commits the rest",
+   "waits for ever",
+   "ignores the vote"
+  ],
+  "answer": 0,
+  "explanation": "Atomicity across sites.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d24",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The known weakness of 2PC is",
+  "options": [
+   "no atomicity",
+   "no voting",
+   "needing no log",
+   "blocking when the coordinator fails"
+  ],
+  "answer": 3,
+  "explanation": "Participants wait.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d25",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The CAP theorem refers to consistency, availability and",
+  "options": [
+   "performance",
+   "persistence",
+   "partition tolerance",
+   "privacy"
+  ],
+  "answer": 2,
+  "explanation": "Brewer's conjecture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d26",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "BASE includes",
+  "options": [
+   "strict serialisability",
+   "immediate durability only",
+   "eventual consistency",
+   "no availability"
+  ],
+  "answer": 2,
+  "explanation": "Contrasts with ACID.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d27",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A distributed database using different DBMS products at sites is",
+  "options": [
+   "homogeneous",
+   "heterogeneous",
+   "centralised",
+   "replicated only"
+  ],
+  "answer": 1,
+  "explanation": "Mixed systems.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d28",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): RAID removes the need for backups.\nReason (R): RAID can survive the failure of a disk in some levels.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Deletion or corruption is copied too.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d29",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Checkpoints shorten recovery.\nReason (R): Work already flushed before the checkpoint need not be redone.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Less log to process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d30",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Write-ahead logging is needed for undo.\nReason (R): The old value must be safe before the data page is overwritten.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Otherwise it could be lost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d31",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Incremental backups are quicker to take than full ones.\n2. Restoring from incrementals needs only the last one.\n3. Differential restore needs two backups.",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "explanation": "All incrementals are needed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d32",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) WAL (Q) 2PC (R) fragmentation with (1) atomic commit across sites (2) splitting a table (3) log before data.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Definitions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d33",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Redo is applied to transactions that",
+  "options": [
+   "committed before the crash",
+   "never started",
+   "were still active",
+   "were aborted earlier by choice only"
+  ],
+  "answer": 0,
+  "explanation": "Durability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d34",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Shipping log records to a standby server is",
+  "options": [
+   "log shipping",
+   "sharding",
+   "normalisation",
+   "wound-wait"
+  ],
+  "answer": 0,
+  "explanation": "Keeps a warm copy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d35",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Splitting a large table across many servers by key is called",
+  "options": [
+   "pipelining",
+   "auditing",
+   "shadowing",
+   "sharding"
+  ],
+  "answer": 3,
+  "explanation": "Horizontal partitioning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d36",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A cold backup requires the database to be",
+  "options": [
+   "replicated",
+   "sharded",
+   "shut down",
+   "in read uncommitted mode"
+  ],
+  "answer": 2,
+  "explanation": "Offline.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d37",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Three-phase commit adds a",
+  "options": [
+   "second coordinator vote on schema",
+   "pre-commit phase",
+   "backup phase",
+   "compression phase"
+  ],
+  "answer": 1,
+  "explanation": "To reduce blocking.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d38",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Keeping only some tables at several sites is",
+  "options": [
+   "full replication",
+   "partial replication",
+   "vertical fragmentation",
+   "centralisation"
+  ],
+  "answer": 1,
+  "explanation": "Selective copies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d39",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Full on Sunday and incrementals Monday to Thursday. Files needed for restore on Friday number",
+  "options": [
+   "5",
+   "2",
+   "1",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "One full plus four.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d40",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The component performing restart after a crash is the",
+  "options": [
+   "query parser",
+   "optimiser",
+   "report writer",
+   "recovery manager"
+  ],
+  "answer": 3,
+  "explanation": "Uses the log.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d41",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Acceptable data loss of 15 minutes is an",
+  "options": [
+   "RTO",
+   "MTBF",
+   "RPO",
+   "SLA uptime"
+  ],
+  "answer": 2,
+  "explanation": "Point objective.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d42",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Log: T1 start, T1 writes A, checkpoint, T1 commit, T2 start, T2 writes B, crash. After restart",
+  "options": [
+   "undo both",
+   "redo both",
+   "redo T1 and undo T2",
+   "ignore T1 and redo T2"
+  ],
+  "answer": 2,
+  "explanation": "T1 committed after the checkpoint.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d43",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which backup is usually quickest to take each day?",
+  "options": [
+   "Full",
+   "Incremental",
+   "Differential late in the week",
+   "Cold full copy"
+  ],
+  "answer": 1,
+  "explanation": "Only the latest changes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d44",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A weakness of an incremental chain is that",
+  "options": [
+   "one damaged file can prevent full restore",
+   "it copies everything daily",
+   "it cannot use a full backup",
+   "it needs no storage"
+  ],
+  "answer": 0,
+  "explanation": "Every link is needed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it03-backup-recovery-and-distributed-databases-d45",
+  "topicId": "it03-backup-recovery-and-distributed-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Log record <T2, B, 50, 70> with T2 uncommitted at crash means B must be set to",
+  "options": [
+   "70",
+   "120",
+   "0",
+   "50"
+  ],
+  "answer": 3,
+  "explanation": "Undo restores the old value.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
