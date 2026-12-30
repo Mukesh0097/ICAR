@@ -13,7 +13,7 @@
    "Odum"
   ],
   "answer": 0,
-  "explanation": "The answer is Ernst Haeckel.",
+  "explanation": "Ernst Haeckel coined \"ecology\" in the 1860s for the study of organisms and their surroundings.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "A. G. Tansley"
   ],
   "answer": 3,
-  "explanation": "The answer is A. G. Tansley.",
+  "explanation": "A. G. Tansley introduced \"ecosystem\" in 1935 for living and non-living parts acting as a unit.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "Fungi"
   ],
   "answer": 2,
-  "explanation": "The answer is Green plants.",
+  "explanation": "Green plants make food by photosynthesis, so they are the producers.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "deer"
   ],
   "answer": 1,
-  "explanation": "The answer is bacteria and fungi.",
+  "explanation": "Bacteria and fungi break down dead matter and return nutrients.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "Raunkiaer"
   ],
   "answer": 1,
-  "explanation": "The answer is Lindeman.",
+  "explanation": "Raymond Lindeman's work showed that only about 10% of energy passes to the next trophic level.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "5,000 kJ"
   ],
   "answer": 0,
-  "explanation": "The answer is 100 kJ.",
+  "explanation": "Primary consumers get about 10% (1,000 kJ) and secondary consumers about 10% of that, 100 kJ.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "Pyramid of energy"
   ],
   "answer": 3,
-  "explanation": "The answer is Pyramid of energy.",
+  "explanation": "Energy is lost at every step, so each higher level always has less.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "succession"
   ],
   "answer": 2,
-  "explanation": "The answer is biomagnification.",
+  "explanation": "Persistent chemicals are not broken down or excreted, so their concentration rises at each level.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "desertification"
   ],
   "answer": 2,
-  "explanation": "The answer is eutrophication.",
+  "explanation": "Extra nitrogen and phosphorus feed algae; their decay then uses up oxygen.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "no organic matter"
   ],
   "answer": 1,
-  "explanation": "The answer is heavily polluted water.",
+  "explanation": "BOD is the oxygen microbes need to decompose organic matter, so a high value means more pollution.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "water vapour alone"
   ],
   "answer": 0,
-  "explanation": "The answer is SO2 and nitrogen oxides.",
+  "explanation": "These gases form sulphuric and nitric acid in the atmosphere.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "stratosphere"
   ],
   "answer": 3,
-  "explanation": "The answer is stratosphere.",
+  "explanation": "The stratosphere, above the troposphere, holds most of the ozone, which absorbs ultraviolet rays.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "CFCs"
   ],
   "answer": 3,
-  "explanation": "The answer is CFCs.",
+  "explanation": "Chlorine released from CFCs destroys ozone catalytically.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "lux"
   ],
   "answer": 2,
-  "explanation": "The answer is decibels.",
+  "explanation": "The decibel is a logarithmic unit of sound level.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "1980"
   ],
   "answer": 1,
-  "explanation": "The answer is 1936.",
+  "explanation": "Hailey National Park, now Jim Corbett, was set up in 1936.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "Gulf of Mannar"
   ],
   "answer": 0,
-  "explanation": "The answer is Nilgiri.",
+  "explanation": "The Nilgiri Biosphere Reserve, 1986, was the first.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "Biosphere reserve"
   ],
   "answer": 0,
-  "explanation": "The answer is Seed gene bank.",
+  "explanation": "A gene bank keeps seed outside its natural habitat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "1973"
   ],
   "answer": 3,
-  "explanation": "The answer is 1973.",
+  "explanation": "Project Tiger was launched in 1973.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "2000"
   ],
   "answer": 2,
-  "explanation": "The answer is 1992.",
+  "explanation": "Project Elephant was launched in 1992.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "Periyar"
   ],
   "answer": 1,
-  "explanation": "The answer is Kuno National Park.",
+  "explanation": "The first cheetahs, from Namibia, were released at Kuno in Madhya Pradesh in September 2022.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "2018"
   ],
   "answer": 1,
-  "explanation": "The answer is 2010.",
+  "explanation": "The NGT was set up in 2010 to decide environmental cases.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "1972"
   ],
   "answer": 0,
-  "explanation": "The answer is 1974.",
+  "explanation": "The Water Act was passed in 1974.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "1981"
   ],
   "answer": 3,
-  "explanation": "The answer is 1981.",
+  "explanation": "The Air Act was passed in 1981.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "soil from mining"
   ],
   "answer": 2,
-  "explanation": "The answer is trees.",
+  "explanation": "Villagers in the Garhwal Himalaya hugged trees to stop felling in the 1970s.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "carbon credits"
   ],
   "answer": 2,
-  "explanation": "The answer is international trade in endangered species.",
+  "explanation": "The Convention on International Trade in Endangered Species controls cross-border trade.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "2000"
   ],
   "answer": 1,
-  "explanation": "The answer is 1971.",
+  "explanation": "The convention on wetlands was adopted at Ramsar, Iran, in 1971.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "literacy"
   ],
   "answer": 0,
-  "explanation": "The answer is lifestyle for the environment.",
+  "explanation": "Mission LiFE encourages everyday habits that save resources.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "Nitrogen"
   ],
   "answer": 3,
-  "explanation": "The answer is Nitrogen.",
+  "explanation": "Nitrogen is about 78% of dry air and oxygen about 21%.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "phosphorus"
   ],
   "answer": 3,
-  "explanation": "The answer is phosphorus.",
+  "explanation": "Phosphorus cycles mainly through rocks, soil and water.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "adaptation"
   ],
   "answer": 2,
-  "explanation": "The answer is ecological succession.",
+  "explanation": "Succession is the orderly replacement of one community by another until a stable stage.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -613,7 +613,7 @@
    "Natural gas"
   ],
   "answer": 1,
-  "explanation": "The answer is Solar energy.",
+  "explanation": "Sunlight is replenished continuously.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
