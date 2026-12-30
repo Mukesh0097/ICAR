@@ -1,0 +1,2942 @@
+[
+ {
+  "id": "qa7-prism-cone-and-cylinder-d1",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7) is",
+  "options": [
+   "1540 cm³",
+   "440 cm³",
+   "513.33 cm³",
+   "3080 cm³"
+  ],
+  "answer": 0,
+  "explanation": "πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d2",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cylinder of radius 7 cm and height 15 cm (π = 22/7) is",
+  "options": [
+   "660 cm³",
+   "770 cm³",
+   "4620 cm³",
+   "2310 cm³"
+  ],
+  "answer": 3,
+  "explanation": "πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d3",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cylinder of radius 14 cm and height 5 cm (π = 22/7) is",
+  "options": [
+   "440 cm³",
+   "1026.67 cm³",
+   "3080 cm³",
+   "6160 cm³"
+  ],
+  "answer": 2,
+  "explanation": "πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d4",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cylinder of radius 21 cm and height 4 cm (π = 22/7) is",
+  "options": [
+   "528 cm³",
+   "5544 cm³",
+   "1848 cm³",
+   "11088 cm³"
+  ],
+  "answer": 1,
+  "explanation": "πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d5",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cylinder of radius 3.5 cm and height 12 cm (π = 22/7) is",
+  "options": [
+   "264 cm³",
+   "462 cm³",
+   "154 cm³",
+   "924 cm³"
+  ],
+  "answer": 1,
+  "explanation": "πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d6",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cylinder of radius 10.5 cm and height 8 cm (π = 22/7) is",
+  "options": [
+   "2772 cm³",
+   "528 cm³",
+   "924 cm³",
+   "5544 cm³"
+  ],
+  "answer": 0,
+  "explanation": "πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d7",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The curved surface area of a cylinder with r = 7 cm, h = 12 cm (π = 22/7) is",
+  "options": [
+   "264 cm²",
+   "836 cm²",
+   "1848 cm²",
+   "528 cm²"
+  ],
+  "answer": 3,
+  "explanation": "2πrh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d8",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The curved surface area of a cylinder with r = 14 cm, h = 9 cm (π = 22/7) is",
+  "options": [
+   "396 cm²",
+   "2024 cm²",
+   "792 cm²",
+   "5544 cm²"
+  ],
+  "answer": 2,
+  "explanation": "2πrh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d9",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The curved surface area of a cylinder with r = 21 cm, h = 10 cm (π = 22/7) is",
+  "options": [
+   "660 cm²",
+   "4092 cm²",
+   "1320 cm²",
+   "13860 cm²"
+  ],
+  "answer": 2,
+  "explanation": "2πrh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d10",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The curved surface area of a cylinder with r = 3.5 cm, h = 20 cm (π = 22/7) is",
+  "options": [
+   "220 cm²",
+   "440 cm²",
+   "517 cm²",
+   "770 cm²"
+  ],
+  "answer": 1,
+  "explanation": "2πrh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d11",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The curved surface area of a cylinder with r = 28 cm, h = 6 cm (π = 22/7) is",
+  "options": [
+   "1056 cm²",
+   "528 cm²",
+   "5984 cm²",
+   "14784 cm²"
+  ],
+  "answer": 0,
+  "explanation": "2πrh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d12",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a closed cylinder with r = 7 cm, h = 3 cm (π = 22/7) is",
+  "options": [
+   "132 cm²",
+   "220 cm²",
+   "308 cm²",
+   "440 cm²"
+  ],
+  "answer": 3,
+  "explanation": "2πr(r+h).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d13",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a closed cylinder with r = 14 cm, h = 6 cm (π = 22/7) is",
+  "options": [
+   "528 cm²",
+   "880 cm²",
+   "1232 cm²",
+   "1760 cm²"
+  ],
+  "answer": 3,
+  "explanation": "2πr(r+h).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d14",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a closed cylinder with r = 7 cm, h = 18 cm (π = 22/7) is",
+  "options": [
+   "792 cm²",
+   "550 cm²",
+   "1100 cm²",
+   "308 cm²"
+  ],
+  "answer": 2,
+  "explanation": "2πr(r+h).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d15",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a closed cylinder with r = 21 cm, h = 5 cm (π = 22/7) is",
+  "options": [
+   "660 cm²",
+   "3432 cm²",
+   "1716 cm²",
+   "2772 cm²"
+  ],
+  "answer": 1,
+  "explanation": "2πr(r+h).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d16",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slant height of a cone with radius 3 cm and height 4 cm is",
+  "options": [
+   "5 cm",
+   "7 cm",
+   "1 cm",
+   "6 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(r²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d17",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slant height of a cone with radius 5 cm and height 12 cm is",
+  "options": [
+   "13 cm",
+   "17 cm",
+   "7 cm",
+   "15 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(r²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d18",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slant height of a cone with radius 6 cm and height 8 cm is",
+  "options": [
+   "14 cm",
+   "2 cm",
+   "12 cm",
+   "10 cm"
+  ],
+  "answer": 3,
+  "explanation": "√(r²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d19",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slant height of a cone with radius 8 cm and height 15 cm is",
+  "options": [
+   "23 cm",
+   "7 cm",
+   "17 cm",
+   "19 cm"
+  ],
+  "answer": 2,
+  "explanation": "√(r²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d20",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slant height of a cone with radius 7 cm and height 24 cm is",
+  "options": [
+   "31 cm",
+   "25 cm",
+   "17 cm",
+   "27 cm"
+  ],
+  "answer": 1,
+  "explanation": "√(r²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d21",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The slant height of a cone with radius 9 cm and height 12 cm is",
+  "options": [
+   "21 cm",
+   "15 cm",
+   "3 cm",
+   "17 cm"
+  ],
+  "answer": 1,
+  "explanation": "√(r²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d22",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A cone has radius 3 cm and height 4 cm. Its curved surface area is",
+  "options": [
+   "15π cm²",
+   "12π cm²",
+   "24π cm²",
+   "30π cm²"
+  ],
+  "answer": 0,
+  "explanation": "πrl with l = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d23",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A cone has radius 5 cm and height 12 cm. Its curved surface area is",
+  "options": [
+   "60π cm²",
+   "90π cm²",
+   "130π cm²",
+   "65π cm²"
+  ],
+  "answer": 3,
+  "explanation": "πrl with l = 13.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d24",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A cone has radius 6 cm and height 8 cm. Its curved surface area is",
+  "options": [
+   "48π cm²",
+   "96π cm²",
+   "60π cm²",
+   "120π cm²"
+  ],
+  "answer": 2,
+  "explanation": "πrl with l = 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d25",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A cone has radius 8 cm and height 15 cm. Its curved surface area is",
+  "options": [
+   "120π cm²",
+   "200π cm²",
+   "136π cm²",
+   "272π cm²"
+  ],
+  "answer": 2,
+  "explanation": "πrl with l = 17.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d26",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A cone has radius 9 cm and height 40 cm. Its curved surface area is",
+  "options": [
+   "360π cm²",
+   "369π cm²",
+   "450π cm²",
+   "738π cm²"
+  ],
+  "answer": 1,
+  "explanation": "πrl with l = 41.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d27",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a cone with radius 3 cm and height 7 cm is",
+  "options": [
+   "21π cm³",
+   "63π cm³",
+   "7π cm³",
+   "42π cm³"
+  ],
+  "answer": 0,
+  "explanation": "⅓πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d28",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a cone with radius 6 cm and height 5 cm is",
+  "options": [
+   "180π cm³",
+   "10π cm³",
+   "120π cm³",
+   "60π cm³"
+  ],
+  "answer": 3,
+  "explanation": "⅓πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d29",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a cone with radius 6 cm and height 14 cm is",
+  "options": [
+   "504π cm³",
+   "28π cm³",
+   "336π cm³",
+   "168π cm³"
+  ],
+  "answer": 3,
+  "explanation": "⅓πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d30",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a cone with radius 9 cm and height 8 cm is",
+  "options": [
+   "648π cm³",
+   "24π cm³",
+   "216π cm³",
+   "432π cm³"
+  ],
+  "answer": 2,
+  "explanation": "⅓πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d31",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a cone with radius 12 cm and height 10 cm is",
+  "options": [
+   "1440π cm³",
+   "480π cm³",
+   "40π cm³",
+   "960π cm³"
+  ],
+  "answer": 1,
+  "explanation": "⅓πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d32",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If both the radius and height of a cylinder are multiplied by 2, its volume becomes",
+  "options": [
+   "8 times",
+   "4 times",
+   "2 times",
+   "6 times"
+  ],
+  "answer": 0,
+  "explanation": "r² gives k², h gives k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d33",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If both the radius and height of a cylinder are multiplied by 3, its volume becomes",
+  "options": [
+   "27 times",
+   "9 times",
+   "3 times",
+   "28 times"
+  ],
+  "answer": 0,
+  "explanation": "r² gives k², h gives k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d34",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If both the radius and height of a cylinder are multiplied by 4, its volume becomes",
+  "options": [
+   "16 times",
+   "4 times",
+   "12 times",
+   "64 times"
+  ],
+  "answer": 3,
+  "explanation": "r² gives k², h gives k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d35",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If both the radius and height of a cylinder are multiplied by 5, its volume becomes",
+  "options": [
+   "25 times",
+   "5 times",
+   "125 times",
+   "15 times"
+  ],
+  "answer": 2,
+  "explanation": "r² gives k², h gives k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d36",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A prism has base area 30 cm² and height 8 cm. Its volume is",
+  "options": [
+   "80 cm³",
+   "240 cm³",
+   "38 cm³",
+   "480 cm³"
+  ],
+  "answer": 1,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d37",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A prism has base area 45 cm² and height 12 cm. Its volume is",
+  "options": [
+   "180 cm³",
+   "540 cm³",
+   "57 cm³",
+   "1080 cm³"
+  ],
+  "answer": 1,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d38",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A prism has base area 24 cm² and height 15 cm. Its volume is",
+  "options": [
+   "360 cm³",
+   "120 cm³",
+   "39 cm³",
+   "720 cm³"
+  ],
+  "answer": 0,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d39",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A prism has base area 60 cm² and height 10 cm. Its volume is",
+  "options": [
+   "200 cm³",
+   "70 cm³",
+   "1200 cm³",
+   "600 cm³"
+  ],
+  "answer": 3,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d40",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A prism has base area 84 cm² and height 5 cm. Its volume is",
+  "options": [
+   "140 cm³",
+   "89 cm³",
+   "420 cm³",
+   "840 cm³"
+  ],
+  "answer": 2,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d41",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A triangular prism has a right-triangle base with legs 12, 16 cm and height 10 cm. Its lateral surface area is",
+  "options": [
+   "960 cm²",
+   "280 cm²",
+   "480 cm²",
+   "672 cm²"
+  ],
+  "answer": 2,
+  "explanation": "perimeter 48 × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d42",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A triangular prism has a right-triangle base with legs 5, 12 cm and height 8 cm. Its lateral surface area is",
+  "options": [
+   "136 cm²",
+   "240 cm²",
+   "300 cm²",
+   "245 cm²"
+  ],
+  "answer": 1,
+  "explanation": "perimeter 30 × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d43",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A triangular prism has a right-triangle base with legs 6, 8 cm and height 15 cm. Its lateral surface area is",
+  "options": [
+   "360 cm²",
+   "210 cm²",
+   "408 cm²",
+   "365 cm²"
+  ],
+  "answer": 0,
+  "explanation": "perimeter 24 × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d44",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A triangular prism has a right-triangle base with legs 9, 12 cm and height 6 cm. Its lateral surface area is",
+  "options": [
+   "324 cm²",
+   "126 cm²",
+   "221 cm²",
+   "216 cm²"
+  ],
+  "answer": 3,
+  "explanation": "perimeter 36 × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d45",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A cone's volume compared with a cylinder of the same base and height is",
+  "options": [
+   "one half",
+   "equal",
+   "three times",
+   "one third"
+  ],
+  "answer": 3,
+  "explanation": "⅓πr²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-prism-cone-and-cylinder-d46",
+  "topicId": "qa7-prism-cone-and-cylinder",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The slant height of a cone exceeds its vertical height.\nReason (R): It is the hypotenuse of a right triangle with the radius.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "l² = r² + h².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d1",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The surface area of a sphere of radius 7 cm (π = 22/7) is",
+  "options": [
+   "308 cm²",
+   "616 cm²",
+   "462 cm²",
+   "154 cm²"
+  ],
+  "answer": 1,
+  "explanation": "4πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d2",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The surface area of a sphere of radius 14 cm (π = 22/7) is",
+  "options": [
+   "2464 cm²",
+   "1232 cm²",
+   "1848 cm²",
+   "616 cm²"
+  ],
+  "answer": 0,
+  "explanation": "4πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d3",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The surface area of a sphere of radius 21 cm (π = 22/7) is",
+  "options": [
+   "5544 cm²",
+   "2772 cm²",
+   "4158 cm²",
+   "1386 cm²"
+  ],
+  "answer": 0,
+  "explanation": "4πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d4",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The surface area of a sphere of radius 3.5 cm (π = 22/7) is",
+  "options": [
+   "77 cm²",
+   "115.5 cm²",
+   "38.5 cm²",
+   "154 cm²"
+  ],
+  "answer": 3,
+  "explanation": "4πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d5",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The surface area of a sphere of radius 28 cm (π = 22/7) is",
+  "options": [
+   "4928 cm²",
+   "7392 cm²",
+   "9856 cm²",
+   "2464 cm²"
+  ],
+  "answer": 2,
+  "explanation": "4πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d6",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The surface area of a sphere of radius 10.5 cm (π = 22/7) is",
+  "options": [
+   "693 cm²",
+   "1386 cm²",
+   "1039.5 cm²",
+   "346.5 cm²"
+  ],
+  "answer": 1,
+  "explanation": "4πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d7",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a sphere of radius 3 cm is",
+  "options": [
+   "18π cm³",
+   "36π cm³",
+   "27π cm³",
+   "37π cm³"
+  ],
+  "answer": 1,
+  "explanation": "4πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d8",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a sphere of radius 6 cm is",
+  "options": [
+   "288π cm³",
+   "144π cm³",
+   "216π cm³",
+   "293π cm³"
+  ],
+  "answer": 0,
+  "explanation": "4πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d9",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a sphere of radius 9 cm is",
+  "options": [
+   "486π cm³",
+   "324π cm³",
+   "729π cm³",
+   "972π cm³"
+  ],
+  "answer": 3,
+  "explanation": "4πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d10",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a sphere of radius 12 cm is",
+  "options": [
+   "1152π cm³",
+   "576π cm³",
+   "2304π cm³",
+   "1728π cm³"
+  ],
+  "answer": 2,
+  "explanation": "4πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d11",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a sphere of radius 15 cm is",
+  "options": [
+   "2250π cm³",
+   "900π cm³",
+   "4500π cm³",
+   "3375π cm³"
+  ],
+  "answer": 2,
+  "explanation": "4πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d12",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a sphere of radius 30 cm is",
+  "options": [
+   "18000π cm³",
+   "36000π cm³",
+   "3600π cm³",
+   "27000π cm³"
+  ],
+  "answer": 1,
+  "explanation": "4πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d13",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a hemisphere of radius 3 cm is",
+  "options": [
+   "18π cm³",
+   "36π cm³",
+   "9π cm³",
+   "27π cm³"
+  ],
+  "answer": 0,
+  "explanation": "2πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d14",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a hemisphere of radius 6 cm is",
+  "options": [
+   "288π cm³",
+   "72π cm³",
+   "108π cm³",
+   "144π cm³"
+  ],
+  "answer": 3,
+  "explanation": "2πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d15",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a hemisphere of radius 9 cm is",
+  "options": [
+   "972π cm³",
+   "243π cm³",
+   "491π cm³",
+   "486π cm³"
+  ],
+  "answer": 3,
+  "explanation": "2πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d16",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a hemisphere of radius 12 cm is",
+  "options": [
+   "2304π cm³",
+   "576π cm³",
+   "1152π cm³",
+   "432π cm³"
+  ],
+  "answer": 2,
+  "explanation": "2πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d17",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The volume of a hemisphere of radius 21 cm is",
+  "options": [
+   "12348π cm³",
+   "6174π cm³",
+   "3087π cm³",
+   "1323π cm³"
+  ],
+  "answer": 1,
+  "explanation": "2πr³/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d18",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a solid hemisphere of radius 5 cm is",
+  "options": [
+   "75π cm²",
+   "50π cm²",
+   "100π cm²",
+   "25π cm²"
+  ],
+  "answer": 0,
+  "explanation": "3πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d19",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a solid hemisphere of radius 7 cm is",
+  "options": [
+   "147π cm²",
+   "98π cm²",
+   "196π cm²",
+   "49π cm²"
+  ],
+  "answer": 0,
+  "explanation": "3πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d20",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a solid hemisphere of radius 10 cm is",
+  "options": [
+   "200π cm²",
+   "400π cm²",
+   "100π cm²",
+   "300π cm²"
+  ],
+  "answer": 3,
+  "explanation": "3πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d21",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a solid hemisphere of radius 12 cm is",
+  "options": [
+   "288π cm²",
+   "576π cm²",
+   "432π cm²",
+   "144π cm²"
+  ],
+  "answer": 2,
+  "explanation": "3πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d22",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a solid hemisphere of radius 14 cm is",
+  "options": [
+   "392π cm²",
+   "588π cm²",
+   "784π cm²",
+   "196π cm²"
+  ],
+  "answer": 1,
+  "explanation": "3πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d23",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A metal sphere of radius 6 cm is melted into balls of radius 1 cm. The number of balls is",
+  "options": [
+   "36",
+   "216",
+   "6",
+   "648"
+  ],
+  "answer": 1,
+  "explanation": "(R/r)³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d24",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A metal sphere of radius 8 cm is melted into balls of radius 2 cm. The number of balls is",
+  "options": [
+   "64",
+   "16",
+   "4",
+   "192"
+  ],
+  "answer": 0,
+  "explanation": "(R/r)³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d25",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A metal sphere of radius 12 cm is melted into balls of radius 3 cm. The number of balls is",
+  "options": [
+   "16",
+   "4",
+   "192",
+   "64"
+  ],
+  "answer": 3,
+  "explanation": "(R/r)³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d26",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A metal sphere of radius 10 cm is melted into balls of radius 2 cm. The number of balls is",
+  "options": [
+   "25",
+   "5",
+   "125",
+   "375"
+  ],
+  "answer": 2,
+  "explanation": "(R/r)³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d27",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A metal sphere of radius 9 cm is melted into balls of radius 1 cm. The number of balls is",
+  "options": [
+   "81",
+   "9",
+   "729",
+   "2187"
+  ],
+  "answer": 2,
+  "explanation": "(R/r)³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d28",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A metal sphere of radius 15 cm is melted into balls of radius 3 cm. The number of balls is",
+  "options": [
+   "25",
+   "125",
+   "5",
+   "375"
+  ],
+  "answer": 1,
+  "explanation": "(R/r)³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d29",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radii of two spheres are in the ratio 2:3. The ratio of their volumes is",
+  "options": [
+   "8:27",
+   "4:9",
+   "2:3",
+   "6:9"
+  ],
+  "answer": 0,
+  "explanation": "Cube the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d30",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radii of two spheres are in the ratio 1:2. The ratio of their volumes is",
+  "options": [
+   "1:4",
+   "1:2",
+   "3:6",
+   "1:8"
+  ],
+  "answer": 3,
+  "explanation": "Cube the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d31",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radii of two spheres are in the ratio 3:4. The ratio of their volumes is",
+  "options": [
+   "9:16",
+   "3:4",
+   "9:12",
+   "27:64"
+  ],
+  "answer": 3,
+  "explanation": "Cube the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d32",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radii of two spheres are in the ratio 3:5. The ratio of their volumes is",
+  "options": [
+   "9:25",
+   "3:5",
+   "27:125",
+   "9:15"
+  ],
+  "answer": 2,
+  "explanation": "Cube the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d33",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radii of two spheres are in the ratio 4:5. The ratio of their volumes is",
+  "options": [
+   "16:25",
+   "64:125",
+   "4:5",
+   "12:15"
+  ],
+  "answer": 1,
+  "explanation": "Cube the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d34",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The surface areas of two spheres are in the ratio 16:25. Their volumes are in the ratio",
+  "options": [
+   "64:125",
+   "16:25",
+   "4:5",
+   "256:625"
+  ],
+  "answer": 0,
+  "explanation": "Radii 4:5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d35",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The surface areas of two spheres are in the ratio 9:49. Their volumes are in the ratio",
+  "options": [
+   "27:343",
+   "9:49",
+   "3:7",
+   "81:2401"
+  ],
+  "answer": 0,
+  "explanation": "Radii 3:7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d36",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The surface areas of two spheres are in the ratio 4:9. Their volumes are in the ratio",
+  "options": [
+   "4:9",
+   "2:3",
+   "16:81",
+   "8:27"
+  ],
+  "answer": 3,
+  "explanation": "Radii 2:3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d37",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The surface areas of two spheres are in the ratio 64:81. Their volumes are in the ratio",
+  "options": [
+   "64:81",
+   "8:9",
+   "512:729",
+   "4096:6561"
+  ],
+  "answer": 2,
+  "explanation": "Radii 8:9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d38",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radius of a sphere increases by 100%. Its surface area increases by",
+  "options": [
+   "100%",
+   "300%",
+   "200%",
+   "700%"
+  ],
+  "answer": 1,
+  "explanation": "(1+100/100)² − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d39",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radius of a sphere increases by 20%. Its surface area increases by",
+  "options": [
+   "20%",
+   "44%",
+   "40%",
+   "72.8%"
+  ],
+  "answer": 1,
+  "explanation": "(1+20/100)² − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d40",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radius of a sphere increases by 50%. Its surface area increases by",
+  "options": [
+   "125%",
+   "50%",
+   "100%",
+   "237.5%"
+  ],
+  "answer": 0,
+  "explanation": "(1+50/100)² − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d41",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The radius of a sphere increases by 10%. Its surface area increases by",
+  "options": [
+   "10%",
+   "20%",
+   "33.1%",
+   "21%"
+  ],
+  "answer": 3,
+  "explanation": "(1+10/100)² − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d42",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A hollow sphere has outer radius 6 cm and inner radius 4 cm. The volume of material is",
+  "options": [
+   "10.67π cm³",
+   "80π cm³",
+   "202.67π cm³",
+   "101.33π cm³"
+  ],
+  "answer": 2,
+  "explanation": "4π(R³−r³)/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d43",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A hollow sphere has outer radius 5 cm and inner radius 3 cm. The volume of material is",
+  "options": [
+   "10.67π cm³",
+   "64π cm³",
+   "130.67π cm³",
+   "65.33π cm³"
+  ],
+  "answer": 2,
+  "explanation": "4π(R³−r³)/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d44",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A hollow sphere has outer radius 9 cm and inner radius 6 cm. The volume of material is",
+  "options": [
+   "36π cm³",
+   "684π cm³",
+   "180π cm³",
+   "342π cm³"
+  ],
+  "answer": 1,
+  "explanation": "4π(R³−r³)/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d45",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A hollow sphere has outer radius 10 cm and inner radius 8 cm. The volume of material is",
+  "options": [
+   "650.67π cm³",
+   "10.67π cm³",
+   "144π cm³",
+   "325.33π cm³"
+  ],
+  "answer": 0,
+  "explanation": "4π(R³−r³)/3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d46",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A solid sphere of radius 3 cm is recast into a cylinder of radius 3 cm. The height of the cylinder is",
+  "options": [
+   "3 cm",
+   "2 cm",
+   "2.25 cm",
+   "4 cm"
+  ],
+  "answer": 3,
+  "explanation": "4πr³/3 = πr²H.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d47",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A solid sphere of radius 6 cm is recast into a cylinder of radius 6 cm. The height of the cylinder is",
+  "options": [
+   "6 cm",
+   "4 cm",
+   "4.5 cm",
+   "8 cm"
+  ],
+  "answer": 3,
+  "explanation": "4πr³/3 = πr²H.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d48",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A solid sphere of radius 9 cm is recast into a cylinder of radius 9 cm. The height of the cylinder is",
+  "options": [
+   "9 cm",
+   "6 cm",
+   "12 cm",
+   "6.75 cm"
+  ],
+  "answer": 2,
+  "explanation": "4πr³/3 = πr²H.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d49",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A solid sphere of radius 12 cm is recast into a cylinder of radius 12 cm. The height of the cylinder is",
+  "options": [
+   "12 cm",
+   "16 cm",
+   "8 cm",
+   "9 cm"
+  ],
+  "answer": 1,
+  "explanation": "4πr³/3 = πr²H.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d50",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a solid hemisphere is",
+  "options": [
+   "3πr²",
+   "2πr²",
+   "4πr²",
+   "πr²"
+  ],
+  "answer": 0,
+  "explanation": "Curved plus the flat face.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-sphere-and-hemisphere-d51",
+  "topicId": "qa7-sphere-and-hemisphere",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Melting a solid keeps its volume the same.\nReason (R): No material is added or removed.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Conservation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d1",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cuboid 5 × 4 × 3 cm is",
+  "options": [
+   "94 cm³",
+   "27 cm³",
+   "20 cm³",
+   "60 cm³"
+  ],
+  "answer": 3,
+  "explanation": "lbh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d2",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cuboid 10 × 8 × 6 cm is",
+  "options": [
+   "376 cm³",
+   "108 cm³",
+   "480 cm³",
+   "160 cm³"
+  ],
+  "answer": 2,
+  "explanation": "lbh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d3",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cuboid 12 × 5 × 4 cm is",
+  "options": [
+   "256 cm³",
+   "240 cm³",
+   "68 cm³",
+   "80 cm³"
+  ],
+  "answer": 1,
+  "explanation": "lbh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d4",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cuboid 15 × 10 × 2 cm is",
+  "options": [
+   "400 cm³",
+   "300 cm³",
+   "50 cm³",
+   "100 cm³"
+  ],
+  "answer": 1,
+  "explanation": "lbh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d5",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cuboid 9 × 7 × 5 cm is",
+  "options": [
+   "315 cm³",
+   "286 cm³",
+   "80 cm³",
+   "105 cm³"
+  ],
+  "answer": 0,
+  "explanation": "lbh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d6",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cuboid 20 × 12 × 8 cm is",
+  "options": [
+   "992 cm³",
+   "256 cm³",
+   "640 cm³",
+   "1920 cm³"
+  ],
+  "answer": 3,
+  "explanation": "lbh.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d7",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The total surface area of a 5 × 4 × 3 cm cuboid is",
+  "options": [
+   "47 cm²",
+   "60 cm²",
+   "94 cm²",
+   "54 cm²"
+  ],
+  "answer": 2,
+  "explanation": "2(lb+bh+hl).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d8",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The total surface area of a 8 × 6 × 4 cm cuboid is",
+  "options": [
+   "104 cm²",
+   "192 cm²",
+   "208 cm²",
+   "112 cm²"
+  ],
+  "answer": 2,
+  "explanation": "2(lb+bh+hl).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d9",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The total surface area of a 10 × 5 × 2 cm cuboid is",
+  "options": [
+   "80 cm²",
+   "160 cm²",
+   "100 cm²",
+   "60 cm²"
+  ],
+  "answer": 1,
+  "explanation": "2(lb+bh+hl).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d10",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The total surface area of a 7 × 6 × 5 cm cuboid is",
+  "options": [
+   "214 cm²",
+   "107 cm²",
+   "210 cm²",
+   "130 cm²"
+  ],
+  "answer": 0,
+  "explanation": "2(lb+bh+hl).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d11",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The total surface area of a 12 × 9 × 4 cm cuboid is",
+  "options": [
+   "192 cm²",
+   "432 cm²",
+   "168 cm²",
+   "384 cm²"
+  ],
+  "answer": 3,
+  "explanation": "2(lb+bh+hl).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d12",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a cuboid 3 × 4 × 12 cm is",
+  "options": [
+   "19 cm",
+   "15 cm",
+   "5 cm",
+   "13 cm"
+  ],
+  "answer": 3,
+  "explanation": "√(l²+b²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d13",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a cuboid 2 × 3 × 6 cm is",
+  "options": [
+   "11 cm",
+   "9 cm",
+   "7 cm",
+   "3.61 cm"
+  ],
+  "answer": 2,
+  "explanation": "√(l²+b²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d14",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a cuboid 6 × 6 × 7 cm is",
+  "options": [
+   "19 cm",
+   "11 cm",
+   "13 cm",
+   "8.49 cm"
+  ],
+  "answer": 1,
+  "explanation": "√(l²+b²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d15",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a cuboid 2 × 10 × 11 cm is",
+  "options": [
+   "15 cm",
+   "23 cm",
+   "17 cm",
+   "10.2 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(l²+b²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d16",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a cuboid 9 × 12 × 8 cm is",
+  "options": [
+   "17 cm",
+   "29 cm",
+   "19 cm",
+   "15 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(l²+b²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d17",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a cuboid 12 × 16 × 21 cm is",
+  "options": [
+   "49 cm",
+   "31 cm",
+   "20 cm",
+   "29 cm"
+  ],
+  "answer": 3,
+  "explanation": "√(l²+b²+h²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d18",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cube of edge 4 cm is",
+  "options": [
+   "96 cm³",
+   "16 cm³",
+   "64 cm³",
+   "12 cm³"
+  ],
+  "answer": 2,
+  "explanation": "a³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d19",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cube of edge 6 cm is",
+  "options": [
+   "36 cm³",
+   "216 cm³",
+   "18 cm³",
+   "221 cm³"
+  ],
+  "answer": 1,
+  "explanation": "a³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d20",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cube of edge 7 cm is",
+  "options": [
+   "294 cm³",
+   "343 cm³",
+   "49 cm³",
+   "21 cm³"
+  ],
+  "answer": 1,
+  "explanation": "a³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d21",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cube of edge 9 cm is",
+  "options": [
+   "729 cm³",
+   "486 cm³",
+   "81 cm³",
+   "27 cm³"
+  ],
+  "answer": 0,
+  "explanation": "a³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d22",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The volume of a cube of edge 11 cm is",
+  "options": [
+   "726 cm³",
+   "121 cm³",
+   "33 cm³",
+   "1331 cm³"
+  ],
+  "answer": 3,
+  "explanation": "a³.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d23",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a cube is 54 cm². Its volume is",
+  "options": [
+   "9 cm³",
+   "162 cm³",
+   "27 cm³",
+   "18 cm³"
+  ],
+  "answer": 2,
+  "explanation": "Edge √(54/6) = 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d24",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a cube is 96 cm². Its volume is",
+  "options": [
+   "16 cm³",
+   "384 cm³",
+   "64 cm³",
+   "24 cm³"
+  ],
+  "answer": 2,
+  "explanation": "Edge √(96/6) = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d25",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a cube is 150 cm². Its volume is",
+  "options": [
+   "25 cm³",
+   "125 cm³",
+   "750 cm³",
+   "30 cm³"
+  ],
+  "answer": 1,
+  "explanation": "Edge √(150/6) = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d26",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a cube is 294 cm². Its volume is",
+  "options": [
+   "343 cm³",
+   "49 cm³",
+   "2058 cm³",
+   "42 cm³"
+  ],
+  "answer": 0,
+  "explanation": "Edge √(294/6) = 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d27",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The total surface area of a cube is 384 cm². Its volume is",
+  "options": [
+   "64 cm³",
+   "3072 cm³",
+   "48 cm³",
+   "512 cm³"
+  ],
+  "answer": 3,
+  "explanation": "Edge √(384/6) = 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d28",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of the four walls of a room 8 m × 6 m × 3 m is",
+  "options": [
+   "144 m²",
+   "180 m²",
+   "42 m²",
+   "84 m²"
+  ],
+  "answer": 3,
+  "explanation": "2h(l+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d29",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of the four walls of a room 10 m × 7 m × 4 m is",
+  "options": [
+   "280 m²",
+   "276 m²",
+   "136 m²",
+   "68 m²"
+  ],
+  "answer": 2,
+  "explanation": "2h(l+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d30",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of the four walls of a room 12 m × 9 m × 5 m is",
+  "options": [
+   "540 m²",
+   "210 m²",
+   "426 m²",
+   "105 m²"
+  ],
+  "answer": 1,
+  "explanation": "2h(l+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d31",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of the four walls of a room 15 m × 10 m × 3 m is",
+  "options": [
+   "150 m²",
+   "450 m²",
+   "75 m²",
+   "155 m²"
+  ],
+  "answer": 0,
+  "explanation": "2h(l+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d32",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of the four walls of a room 6 m × 5 m × 4 m is",
+  "options": [
+   "88 m²",
+   "120 m²",
+   "148 m²",
+   "44 m²"
+  ],
+  "answer": 0,
+  "explanation": "2h(l+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d33",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pyramid with a square base of side 6 cm and height 7 cm has volume",
+  "options": [
+   "252 cm³",
+   "14 cm³",
+   "126 cm³",
+   "84 cm³"
+  ],
+  "answer": 3,
+  "explanation": "⅓a²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d34",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pyramid with a square base of side 10 cm and height 12 cm has volume",
+  "options": [
+   "1200 cm³",
+   "40 cm³",
+   "400 cm³",
+   "600 cm³"
+  ],
+  "answer": 2,
+  "explanation": "⅓a²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d35",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pyramid with a square base of side 9 cm and height 8 cm has volume",
+  "options": [
+   "648 cm³",
+   "216 cm³",
+   "24 cm³",
+   "324 cm³"
+  ],
+  "answer": 1,
+  "explanation": "⅓a²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d36",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pyramid with a square base of side 12 cm and height 5 cm has volume",
+  "options": [
+   "720 cm³",
+   "240 cm³",
+   "20 cm³",
+   "360 cm³"
+  ],
+  "answer": 1,
+  "explanation": "⅓a²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d37",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pyramid with a square base of side 15 cm and height 4 cm has volume",
+  "options": [
+   "300 cm³",
+   "900 cm³",
+   "20 cm³",
+   "450 cm³"
+  ],
+  "answer": 0,
+  "explanation": "⅓a²h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d38",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A square pyramid has base side 10 cm and height 12 cm. Its lateral surface area is",
+  "options": [
+   "520 cm²",
+   "400 cm²",
+   "240 cm²",
+   "260 cm²"
+  ],
+  "answer": 3,
+  "explanation": "½ × 4a × slant 13.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d39",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A square pyramid has base side 16 cm and height 15 cm. Its lateral surface area is",
+  "options": [
+   "1088 cm²",
+   "1280 cm²",
+   "544 cm²",
+   "480 cm²"
+  ],
+  "answer": 2,
+  "explanation": "½ × 4a × slant 17.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d40",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A square pyramid has base side 14 cm and height 24 cm. Its lateral surface area is",
+  "options": [
+   "1400 cm²",
+   "1568 cm²",
+   "700 cm²",
+   "672 cm²"
+  ],
+  "answer": 2,
+  "explanation": "½ × 4a × slant 25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d41",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A square pyramid has base side 18 cm and height 12 cm. Its lateral surface area is",
+  "options": [
+   "1080 cm²",
+   "540 cm²",
+   "1296 cm²",
+   "432 cm²"
+  ],
+  "answer": 1,
+  "explanation": "½ × 4a × slant 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d42",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Each edge of a cube is multiplied by 2. Its surface area becomes",
+  "options": [
+   "4 times",
+   "2 times",
+   "8 times",
+   "12 times"
+  ],
+  "answer": 0,
+  "explanation": "Area scales with k².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d43",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Each edge of a cube is multiplied by 3. Its surface area becomes",
+  "options": [
+   "3 times",
+   "27 times",
+   "18 times",
+   "9 times"
+  ],
+  "answer": 3,
+  "explanation": "Area scales with k².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d44",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Each edge of a cube is multiplied by 4. Its surface area becomes",
+  "options": [
+   "4 times",
+   "64 times",
+   "24 times",
+   "16 times"
+  ],
+  "answer": 3,
+  "explanation": "Area scales with k².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d45",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Three cubes of edges 3, 4, 5 cm are melted into one cube. Its volume is",
+  "options": [
+   "1728 cm³",
+   "60 cm³",
+   "216 cm³",
+   "50 cm³"
+  ],
+  "answer": 2,
+  "explanation": "Volumes add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d46",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Three cubes of edges 6, 8, 10 cm are melted into one cube. Its volume is",
+  "options": [
+   "13824 cm³",
+   "1728 cm³",
+   "480 cm³",
+   "200 cm³"
+  ],
+  "answer": 1,
+  "explanation": "Volumes add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d47",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Three cubes of edges 1, 6, 8 cm are melted into one cube. Its volume is",
+  "options": [
+   "729 cm³",
+   "3375 cm³",
+   "48 cm³",
+   "101 cm³"
+  ],
+  "answer": 0,
+  "explanation": "Volumes add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d48",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Three cubes of edges 5, 6, 7 cm are melted into one cube. Its volume is",
+  "options": [
+   "684 cm³",
+   "5832 cm³",
+   "210 cm³",
+   "110 cm³"
+  ],
+  "answer": 0,
+  "explanation": "Volumes add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d49",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A cube has how many edges?",
+  "options": [
+   "6",
+   "8",
+   "24",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "6 faces, 8 vertices, 12 edges.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa7-parallelepiped-and-pyramid-d50",
+  "topicId": "qa7-parallelepiped-and-pyramid",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The space diagonal of a cube is a√3.\nReason (R): By Pythagoras twice it equals √(a²+a²+a²).",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Direct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

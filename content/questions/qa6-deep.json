@@ -1,0 +1,3882 @@
+[
+ {
+  "id": "qa6-triangles-and-their-centres-d1",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Two angles of a triangle are 50° and 60°. The third is",
+  "options": [
+   "70°",
+   "110°",
+   "130°",
+   "80°"
+  ],
+  "answer": 0,
+  "explanation": "180 − (50+60).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d2",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Two angles of a triangle are 35° and 75°. The third is",
+  "options": [
+   "110°",
+   "145°",
+   "80°",
+   "70°"
+  ],
+  "answer": 3,
+  "explanation": "180 − (35+75).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d3",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Two angles of a triangle are 40° and 95°. The third is",
+  "options": [
+   "135°",
+   "140°",
+   "45°",
+   "55°"
+  ],
+  "answer": 2,
+  "explanation": "180 − (40+95).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d4",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Two angles of a triangle are 28° and 62°. The third is",
+  "options": [
+   "152°",
+   "90°",
+   "100°",
+   "91°"
+  ],
+  "answer": 1,
+  "explanation": "180 − (28+62).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d5",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Two angles of a triangle are 72° and 44°. The third is",
+  "options": [
+   "116°",
+   "64°",
+   "108°",
+   "74°"
+  ],
+  "answer": 1,
+  "explanation": "180 − (72+44).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d6",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Two angles of a triangle are 81° and 33°. The third is",
+  "options": [
+   "66°",
+   "114°",
+   "99°",
+   "76°"
+  ],
+  "answer": 0,
+  "explanation": "180 − (81+33).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d7",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angles of a triangle are in the ratio 2:3:4. The largest angle is",
+  "options": [
+   "60°",
+   "40°",
+   "160°",
+   "80°"
+  ],
+  "answer": 3,
+  "explanation": "Divide 180 in the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d8",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angles of a triangle are in the ratio 1:2:3. The largest angle is",
+  "options": [
+   "60°",
+   "30°",
+   "90°",
+   "180°"
+  ],
+  "answer": 2,
+  "explanation": "Divide 180 in the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d9",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angles of a triangle are in the ratio 3:4:5. The largest angle is",
+  "options": [
+   "60°",
+   "45°",
+   "75°",
+   "150°"
+  ],
+  "answer": 2,
+  "explanation": "Divide 180 in the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d10",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angles of a triangle are in the ratio 2:3:5. The largest angle is",
+  "options": [
+   "54°",
+   "90°",
+   "36°",
+   "180°"
+  ],
+  "answer": 1,
+  "explanation": "Divide 180 in the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d11",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angles of a triangle are in the ratio 4:5:9. The largest angle is",
+  "options": [
+   "90°",
+   "50°",
+   "40°",
+   "180°"
+  ],
+  "answer": 0,
+  "explanation": "Divide 180 in the ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d12",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, I is the incentre and ∠A = 40°. ∠BIC is",
+  "options": [
+   "80°",
+   "140°",
+   "70°",
+   "110°"
+  ],
+  "answer": 3,
+  "explanation": "90 + A/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d13",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, I is the incentre and ∠A = 50°. ∠BIC is",
+  "options": [
+   "100°",
+   "130°",
+   "65°",
+   "115°"
+  ],
+  "answer": 3,
+  "explanation": "90 + A/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d14",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, I is the incentre and ∠A = 64°. ∠BIC is",
+  "options": [
+   "128°",
+   "116°",
+   "122°",
+   "58°"
+  ],
+  "answer": 2,
+  "explanation": "90 + A/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d15",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, I is the incentre and ∠A = 70°. ∠BIC is",
+  "options": [
+   "140°",
+   "125°",
+   "110°",
+   "55°"
+  ],
+  "answer": 1,
+  "explanation": "90 + A/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d16",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, I is the incentre and ∠A = 82°. ∠BIC is",
+  "options": [
+   "131°",
+   "164°",
+   "98°",
+   "49°"
+  ],
+  "answer": 0,
+  "explanation": "90 + A/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d17",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, I is the incentre and ∠A = 96°. ∠BIC is",
+  "options": [
+   "138°",
+   "192°",
+   "84°",
+   "42°"
+  ],
+  "answer": 0,
+  "explanation": "90 + A/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d18",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "O is the circumcentre of an acute triangle ABC with ∠A = 35°. ∠BOC is",
+  "options": [
+   "107.5°",
+   "145°",
+   "35°",
+   "70°"
+  ],
+  "answer": 3,
+  "explanation": "Angle at centre = 2A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d19",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "O is the circumcentre of an acute triangle ABC with ∠A = 48°. ∠BOC is",
+  "options": [
+   "114°",
+   "132°",
+   "96°",
+   "48°"
+  ],
+  "answer": 2,
+  "explanation": "Angle at centre = 2A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d20",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "O is the circumcentre of an acute triangle ABC with ∠A = 55°. ∠BOC is",
+  "options": [
+   "117.5°",
+   "110°",
+   "125°",
+   "55°"
+  ],
+  "answer": 1,
+  "explanation": "Angle at centre = 2A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d21",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "O is the circumcentre of an acute triangle ABC with ∠A = 66°. ∠BOC is",
+  "options": [
+   "123°",
+   "132°",
+   "114°",
+   "66°"
+  ],
+  "answer": 1,
+  "explanation": "Angle at centre = 2A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d22",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "O is the circumcentre of an acute triangle ABC with ∠A = 72°. ∠BOC is",
+  "options": [
+   "144°",
+   "126°",
+   "108°",
+   "72°"
+  ],
+  "answer": 0,
+  "explanation": "Angle at centre = 2A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d23",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "H is the orthocentre of an acute triangle ABC with ∠A = 45°. ∠BHC is",
+  "options": [
+   "90°",
+   "112.5°",
+   "45°",
+   "135°"
+  ],
+  "answer": 3,
+  "explanation": "180 − A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d24",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "H is the orthocentre of an acute triangle ABC with ∠A = 58°. ∠BHC is",
+  "options": [
+   "116°",
+   "119°",
+   "122°",
+   "32°"
+  ],
+  "answer": 2,
+  "explanation": "180 − A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d25",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "H is the orthocentre of an acute triangle ABC with ∠A = 63°. ∠BHC is",
+  "options": [
+   "126°",
+   "121.5°",
+   "117°",
+   "27°"
+  ],
+  "answer": 2,
+  "explanation": "180 − A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d26",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "H is the orthocentre of an acute triangle ABC with ∠A = 70°. ∠BHC is",
+  "options": [
+   "140°",
+   "110°",
+   "125°",
+   "20°"
+  ],
+  "answer": 1,
+  "explanation": "180 − A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d27",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "H is the orthocentre of an acute triangle ABC with ∠A = 84°. ∠BHC is",
+  "options": [
+   "96°",
+   "168°",
+   "132°",
+   "6°"
+  ],
+  "answer": 0,
+  "explanation": "180 − A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d28",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A median of a triangle is 9 cm long. The distance of the centroid from the vertex on it is",
+  "options": [
+   "3 cm",
+   "4.5 cm",
+   "6.75 cm",
+   "6 cm"
+  ],
+  "answer": 3,
+  "explanation": "2:1 from the vertex.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d29",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A median of a triangle is 12 cm long. The distance of the centroid from the vertex on it is",
+  "options": [
+   "4 cm",
+   "6 cm",
+   "9 cm",
+   "8 cm"
+  ],
+  "answer": 3,
+  "explanation": "2:1 from the vertex.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d30",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A median of a triangle is 15 cm long. The distance of the centroid from the vertex on it is",
+  "options": [
+   "5 cm",
+   "7.5 cm",
+   "10 cm",
+   "11.25 cm"
+  ],
+  "answer": 2,
+  "explanation": "2:1 from the vertex.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d31",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A median of a triangle is 18 cm long. The distance of the centroid from the vertex on it is",
+  "options": [
+   "6 cm",
+   "12 cm",
+   "9 cm",
+   "13.5 cm"
+  ],
+  "answer": 1,
+  "explanation": "2:1 from the vertex.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d32",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A median of a triangle is 24 cm long. The distance of the centroid from the vertex on it is",
+  "options": [
+   "16 cm",
+   "8 cm",
+   "12 cm",
+   "18 cm"
+  ],
+  "answer": 0,
+  "explanation": "2:1 from the vertex.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d33",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The inradius of a triangle with sides 3, 4, 5 cm is",
+  "options": [
+   "1 cm",
+   "2.5 cm",
+   "6 cm",
+   "2.4 cm"
+  ],
+  "answer": 0,
+  "explanation": "Right triangle: (a+b−c)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d34",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The inradius of a triangle with sides 6, 8, 10 cm is",
+  "options": [
+   "5 cm",
+   "12 cm",
+   "4.8 cm",
+   "2 cm"
+  ],
+  "answer": 3,
+  "explanation": "Right triangle: (a+b−c)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d35",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The inradius of a triangle with sides 5, 12, 13 cm is",
+  "options": [
+   "6.5 cm",
+   "15 cm",
+   "2 cm",
+   "4.62 cm"
+  ],
+  "answer": 2,
+  "explanation": "Right triangle: (a+b−c)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d36",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The inradius of a triangle with sides 9, 12, 15 cm is",
+  "options": [
+   "7.5 cm",
+   "3 cm",
+   "18 cm",
+   "7.2 cm"
+  ],
+  "answer": 1,
+  "explanation": "Right triangle: (a+b−c)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d37",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The inradius of a triangle with sides 8, 15, 17 cm is",
+  "options": [
+   "8.5 cm",
+   "3 cm",
+   "20 cm",
+   "7.06 cm"
+  ],
+  "answer": 1,
+  "explanation": "Right triangle: (a+b−c)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d38",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The inradius of a triangle with sides 7, 24, 25 cm is",
+  "options": [
+   "3 cm",
+   "12.5 cm",
+   "28 cm",
+   "6.72 cm"
+  ],
+  "answer": 0,
+  "explanation": "Right triangle: (a+b−c)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d39",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The area of a triangle with sides 13, 14, 15 cm is",
+  "options": [
+   "168 cm²",
+   "90 cm²",
+   "63 cm²",
+   "84 cm²"
+  ],
+  "answer": 3,
+  "explanation": "Heron's formula with s = 21.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d40",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The area of a triangle with sides 5, 5, 6 cm is",
+  "options": [
+   "24 cm²",
+   "18 cm²",
+   "12 cm²",
+   "13 cm²"
+  ],
+  "answer": 2,
+  "explanation": "Heron's formula with s = 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d41",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The area of a triangle with sides 9, 10, 17 cm is",
+  "options": [
+   "72 cm²",
+   "42 cm²",
+   "36 cm²",
+   "54 cm²"
+  ],
+  "answer": 2,
+  "explanation": "Heron's formula with s = 18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d42",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The area of a triangle with sides 10, 13, 13 cm is",
+  "options": [
+   "120 cm²",
+   "60 cm²",
+   "66 cm²",
+   "54 cm²"
+  ],
+  "answer": 1,
+  "explanation": "Heron's formula with s = 18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d43",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The area of a triangle with sides 25, 17, 12 cm is",
+  "options": [
+   "90 cm²",
+   "180 cm²",
+   "96 cm²",
+   "81 cm²"
+  ],
+  "answer": 0,
+  "explanation": "Heron's formula with s = 27.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d44",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of an equilateral triangle of side 4 cm is",
+  "options": [
+   "8√3 cm²",
+   "4 cm²",
+   "5√3 cm²",
+   "4√3 cm²"
+  ],
+  "answer": 3,
+  "explanation": "√3a²/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d45",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of an equilateral triangle of side 6 cm is",
+  "options": [
+   "18√3 cm²",
+   "6√3 cm²",
+   "9 cm²",
+   "9√3 cm²"
+  ],
+  "answer": 3,
+  "explanation": "√3a²/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d46",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of an equilateral triangle of side 8 cm is",
+  "options": [
+   "32√3 cm²",
+   "8√3 cm²",
+   "16√3 cm²",
+   "16 cm²"
+  ],
+  "answer": 2,
+  "explanation": "√3a²/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d47",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of an equilateral triangle of side 10 cm is",
+  "options": [
+   "50√3 cm²",
+   "25√3 cm²",
+   "10√3 cm²",
+   "25 cm²"
+  ],
+  "answer": 1,
+  "explanation": "√3a²/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d48",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The area of an equilateral triangle of side 12 cm is",
+  "options": [
+   "36√3 cm²",
+   "72√3 cm²",
+   "12√3 cm²",
+   "36 cm²"
+  ],
+  "answer": 0,
+  "explanation": "√3a²/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d49",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The centroid of a triangle is where its",
+  "options": [
+   "medians meet",
+   "altitudes meet",
+   "angle bisectors meet",
+   "perpendicular bisectors meet"
+  ],
+  "answer": 0,
+  "explanation": "Definition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-triangles-and-their-centres-d50",
+  "topicId": "qa6-triangles-and-their-centres",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): In an obtuse triangle the circumcentre lies outside the triangle.\nReason (R): The perpendicular bisectors meet beyond the longest side.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Standard property.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d1",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Corresponding sides of two similar triangles are in the ratio 2:3. Their areas are in the ratio",
+  "options": [
+   "2:3",
+   "8:27",
+   "4:9",
+   "4:6"
+  ],
+  "answer": 2,
+  "explanation": "Square of the side ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d2",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Corresponding sides of two similar triangles are in the ratio 3:5. Their areas are in the ratio",
+  "options": [
+   "3:5",
+   "9:25",
+   "27:125",
+   "6:10"
+  ],
+  "answer": 1,
+  "explanation": "Square of the side ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d3",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Corresponding sides of two similar triangles are in the ratio 4:7. Their areas are in the ratio",
+  "options": [
+   "4:7",
+   "16:49",
+   "64:343",
+   "8:14"
+  ],
+  "answer": 1,
+  "explanation": "Square of the side ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d4",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Corresponding sides of two similar triangles are in the ratio 5:8. Their areas are in the ratio",
+  "options": [
+   "25:64",
+   "5:8",
+   "125:512",
+   "10:16"
+  ],
+  "answer": 0,
+  "explanation": "Square of the side ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d5",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Corresponding sides of two similar triangles are in the ratio 1:4. Their areas are in the ratio",
+  "options": [
+   "1:4",
+   "1:64",
+   "2:8",
+   "1:16"
+  ],
+  "answer": 3,
+  "explanation": "Square of the side ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d6",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Corresponding sides of two similar triangles are in the ratio 6:11. Their areas are in the ratio",
+  "options": [
+   "6:11",
+   "216:1331",
+   "36:121",
+   "12:22"
+  ],
+  "answer": 2,
+  "explanation": "Square of the side ratio.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d7",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The areas of two similar triangles are 16 cm² and 25 cm². The ratio of corresponding sides is",
+  "options": [
+   "16:25",
+   "25:16",
+   "4:5",
+   "5:4"
+  ],
+  "answer": 2,
+  "explanation": "Square roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d8",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The areas of two similar triangles are 9 cm² and 49 cm². The ratio of corresponding sides is",
+  "options": [
+   "9:49",
+   "3:7",
+   "49:9",
+   "7:3"
+  ],
+  "answer": 1,
+  "explanation": "Square roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d9",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The areas of two similar triangles are 36 cm² and 121 cm². The ratio of corresponding sides is",
+  "options": [
+   "6:11",
+   "36:121",
+   "121:36",
+   "11:6"
+  ],
+  "answer": 0,
+  "explanation": "Square roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d10",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The areas of two similar triangles are 64 cm² and 81 cm². The ratio of corresponding sides is",
+  "options": [
+   "64:81",
+   "81:64",
+   "9:8",
+   "8:9"
+  ],
+  "answer": 3,
+  "explanation": "Square roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d11",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The areas of two similar triangles are 4 cm² and 9 cm². The ratio of corresponding sides is",
+  "options": [
+   "4:9",
+   "9:4",
+   "3:2",
+   "2:3"
+  ],
+  "answer": 3,
+  "explanation": "Square roots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d12",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, DE ∥ BC with AD = 4, DB = 6, AE = 5 cm. EC is",
+  "options": [
+   "3.33 cm",
+   "7 cm",
+   "7.5 cm",
+   "3 cm"
+  ],
+  "answer": 2,
+  "explanation": "AD/DB = AE/EC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d13",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, DE ∥ BC with AD = 3, DB = 9, AE = 4 cm. EC is",
+  "options": [
+   "1.33 cm",
+   "12 cm",
+   "10 cm",
+   "3 cm"
+  ],
+  "answer": 1,
+  "explanation": "AD/DB = AE/EC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d14",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, DE ∥ BC with AD = 5, DB = 10, AE = 7 cm. EC is",
+  "options": [
+   "14 cm",
+   "3.5 cm",
+   "12 cm",
+   "4.67 cm"
+  ],
+  "answer": 0,
+  "explanation": "AD/DB = AE/EC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d15",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, DE ∥ BC with AD = 6, DB = 4, AE = 9 cm. EC is",
+  "options": [
+   "6 cm",
+   "13.5 cm",
+   "7 cm",
+   "3.6 cm"
+  ],
+  "answer": 0,
+  "explanation": "AD/DB = AE/EC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d16",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, DE ∥ BC with AD = 8, DB = 12, AE = 10 cm. EC is",
+  "options": [
+   "6.67 cm",
+   "14 cm",
+   "6 cm",
+   "15 cm"
+  ],
+  "answer": 3,
+  "explanation": "AD/DB = AE/EC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d17",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In triangle ABC, DE ∥ BC with AD = 2, DB = 5, AE = 6 cm. EC is",
+  "options": [
+   "2.4 cm",
+   "9 cm",
+   "15 cm",
+   "4.29 cm"
+  ],
+  "answer": 2,
+  "explanation": "AD/DB = AE/EC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d18",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "DE ∥ BC, AD:DB = 3:2 and BC = 15 cm. DE is",
+  "options": [
+   "22.5 cm",
+   "9 cm",
+   "6 cm",
+   "7.5 cm"
+  ],
+  "answer": 1,
+  "explanation": "DE/BC = AD/AB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d19",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "DE ∥ BC, AD:DB = 2:3 and BC = 20 cm. DE is",
+  "options": [
+   "13.33 cm",
+   "8 cm",
+   "12 cm",
+   "10 cm"
+  ],
+  "answer": 1,
+  "explanation": "DE/BC = AD/AB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d20",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "DE ∥ BC, AD:DB = 4:1 and BC = 25 cm. DE is",
+  "options": [
+   "20 cm",
+   "100 cm",
+   "5 cm",
+   "12.5 cm"
+  ],
+  "answer": 0,
+  "explanation": "DE/BC = AD/AB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d21",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "DE ∥ BC, AD:DB = 1:2 and BC = 18 cm. DE is",
+  "options": [
+   "9 cm",
+   "12 cm",
+   "7 cm",
+   "6 cm"
+  ],
+  "answer": 3,
+  "explanation": "DE/BC = AD/AB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d22",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "DE ∥ BC, AD:DB = 5:3 and BC = 24 cm. DE is",
+  "options": [
+   "40 cm",
+   "9 cm",
+   "15 cm",
+   "12 cm"
+  ],
+  "answer": 2,
+  "explanation": "DE/BC = AD/AB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d23",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "AD bisects ∠A of triangle ABC; AB = 8, AC = 12, BC = 10 cm. BD is",
+  "options": [
+   "6 cm",
+   "5 cm",
+   "4 cm",
+   "6.67 cm"
+  ],
+  "answer": 2,
+  "explanation": "BD:DC = AB:AC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d24",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "AD bisects ∠A of triangle ABC; AB = 6, AC = 9, BC = 10 cm. BD is",
+  "options": [
+   "6 cm",
+   "4 cm",
+   "5 cm",
+   "6.67 cm"
+  ],
+  "answer": 1,
+  "explanation": "BD:DC = AB:AC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d25",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "AD bisects ∠A of triangle ABC; AB = 9, AC = 12, BC = 14 cm. BD is",
+  "options": [
+   "6 cm",
+   "8 cm",
+   "7 cm",
+   "10.5 cm"
+  ],
+  "answer": 0,
+  "explanation": "BD:DC = AB:AC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d26",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "AD bisects ∠A of triangle ABC; AB = 10, AC = 15, BC = 20 cm. BD is",
+  "options": [
+   "12 cm",
+   "10 cm",
+   "13.33 cm",
+   "8 cm"
+  ],
+  "answer": 3,
+  "explanation": "BD:DC = AB:AC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d27",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "AD bisects ∠A of triangle ABC; AB = 7, AC = 14, BC = 12 cm. BD is",
+  "options": [
+   "8 cm",
+   "6 cm",
+   "5 cm",
+   "4 cm"
+  ],
+  "answer": 3,
+  "explanation": "BD:DC = AB:AC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d28",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "D and E are midpoints of AB and AC with BC = 10 cm. DE is",
+  "options": [
+   "10 cm",
+   "3.33 cm",
+   "5 cm",
+   "20 cm"
+  ],
+  "answer": 2,
+  "explanation": "Midpoint theorem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d29",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "D and E are midpoints of AB and AC with BC = 14 cm. DE is",
+  "options": [
+   "14 cm",
+   "7 cm",
+   "4.67 cm",
+   "28 cm"
+  ],
+  "answer": 1,
+  "explanation": "Midpoint theorem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d30",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "D and E are midpoints of AB and AC with BC = 18 cm. DE is",
+  "options": [
+   "9 cm",
+   "18 cm",
+   "6 cm",
+   "36 cm"
+  ],
+  "answer": 0,
+  "explanation": "Midpoint theorem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d31",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "D and E are midpoints of AB and AC with BC = 26 cm. DE is",
+  "options": [
+   "13 cm",
+   "26 cm",
+   "8.67 cm",
+   "52 cm"
+  ],
+  "answer": 0,
+  "explanation": "Midpoint theorem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d32",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "D and E are midpoints of AB and AC with BC = 31 cm. DE is",
+  "options": [
+   "31 cm",
+   "10.33 cm",
+   "62 cm",
+   "15.5 cm"
+  ],
+  "answer": 3,
+  "explanation": "Midpoint theorem.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d33",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 6 m pole casts a 4 m shadow. At the same time a tower casts a 28 m shadow. Its height is",
+  "options": [
+   "18.67 m",
+   "30 m",
+   "42 m",
+   "21 m"
+  ],
+  "answer": 2,
+  "explanation": "Similar triangles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d34",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 9 m pole casts a 6 m shadow. At the same time a tower casts a 40 m shadow. Its height is",
+  "options": [
+   "26.67 m",
+   "60 m",
+   "43 m",
+   "30 m"
+  ],
+  "answer": 1,
+  "explanation": "Similar triangles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d35",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 5 m pole casts a 2 m shadow. At the same time a tower casts a 18 m shadow. Its height is",
+  "options": [
+   "7.2 m",
+   "45 m",
+   "21 m",
+   "22.5 m"
+  ],
+  "answer": 1,
+  "explanation": "Similar triangles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d36",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 12 m pole casts a 9 m shadow. At the same time a tower casts a 36 m shadow. Its height is",
+  "options": [
+   "48 m",
+   "27 m",
+   "39 m",
+   "24 m"
+  ],
+  "answer": 0,
+  "explanation": "Similar triangles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d37",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 8 m pole casts a 5 m shadow. At the same time a tower casts a 45 m shadow. Its height is",
+  "options": [
+   "28.13 m",
+   "48 m",
+   "36 m",
+   "72 m"
+  ],
+  "answer": 3,
+  "explanation": "Similar triangles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d38",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two similar triangles have sides in ratio 3:4. The smaller has perimeter 24 cm. The larger's perimeter is",
+  "options": [
+   "18 cm",
+   "42.67 cm",
+   "32 cm",
+   "25 cm"
+  ],
+  "answer": 2,
+  "explanation": "Perimeters follow sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d39",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two similar triangles have sides in ratio 2:5. The smaller has perimeter 30 cm. The larger's perimeter is",
+  "options": [
+   "12 cm",
+   "187.5 cm",
+   "75 cm",
+   "33 cm"
+  ],
+  "answer": 2,
+  "explanation": "Perimeters follow sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d40",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two similar triangles have sides in ratio 5:7. The smaller has perimeter 60 cm. The larger's perimeter is",
+  "options": [
+   "42.86 cm",
+   "84 cm",
+   "117.6 cm",
+   "62 cm"
+  ],
+  "answer": 1,
+  "explanation": "Perimeters follow sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d41",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two similar triangles have sides in ratio 4:9. The smaller has perimeter 48 cm. The larger's perimeter is",
+  "options": [
+   "108 cm",
+   "21.33 cm",
+   "243 cm",
+   "53 cm"
+  ],
+  "answer": 0,
+  "explanation": "Perimeters follow sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d42",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Similar triangles have sides 2:3; the smaller area is 64 cm². The larger area is",
+  "options": [
+   "96 cm²",
+   "48 cm²",
+   "149 cm²",
+   "144 cm²"
+  ],
+  "answer": 3,
+  "explanation": "Multiply by (3/2)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d43",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Similar triangles have sides 3:4; the smaller area is 243 cm². The larger area is",
+  "options": [
+   "324 cm²",
+   "108 cm²",
+   "437 cm²",
+   "432 cm²"
+  ],
+  "answer": 3,
+  "explanation": "Multiply by (4/3)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d44",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Similar triangles have sides 1:3; the smaller area is 5 cm². The larger area is",
+  "options": [
+   "15 cm²",
+   "46 cm²",
+   "45 cm²",
+   "44 cm²"
+  ],
+  "answer": 2,
+  "explanation": "Multiply by (3/1)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d45",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Similar triangles have sides 2:5; the smaller area is 32 cm². The larger area is",
+  "options": [
+   "80 cm²",
+   "200 cm²",
+   "40 cm²",
+   "205 cm²"
+  ],
+  "answer": 1,
+  "explanation": "Multiply by (5/2)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d46",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Triangles with all three pairs of angles equal are necessarily",
+  "options": [
+   "similar but not always congruent",
+   "congruent",
+   "equal in area",
+   "right angled"
+  ],
+  "answer": 0,
+  "explanation": "Size is not fixed by angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-congruence-and-similarity-d47",
+  "topicId": "qa6-congruence-and-similarity",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): All equilateral triangles are similar.\nReason (R): Each of their angles is 60°.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "AA test.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d1",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The circumference of a circle of radius 7 cm (π = 22/7) is",
+  "options": [
+   "22 cm",
+   "154 cm",
+   "88 cm",
+   "44 cm"
+  ],
+  "answer": 3,
+  "explanation": "2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d2",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The circumference of a circle of radius 14 cm (π = 22/7) is",
+  "options": [
+   "44 cm",
+   "616 cm",
+   "88 cm",
+   "176 cm"
+  ],
+  "answer": 2,
+  "explanation": "2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d3",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The circumference of a circle of radius 21 cm (π = 22/7) is",
+  "options": [
+   "66 cm",
+   "132 cm",
+   "1386 cm",
+   "264 cm"
+  ],
+  "answer": 1,
+  "explanation": "2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d4",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The circumference of a circle of radius 28 cm (π = 22/7) is",
+  "options": [
+   "88 cm",
+   "176 cm",
+   "2464 cm",
+   "352 cm"
+  ],
+  "answer": 1,
+  "explanation": "2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d5",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The circumference of a circle of radius 35 cm (π = 22/7) is",
+  "options": [
+   "220 cm",
+   "110 cm",
+   "3850 cm",
+   "440 cm"
+  ],
+  "answer": 0,
+  "explanation": "2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d6",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The circumference of a circle of radius 10.5 cm (π = 22/7) is",
+  "options": [
+   "33 cm",
+   "346.5 cm",
+   "132 cm",
+   "66 cm"
+  ],
+  "answer": 3,
+  "explanation": "2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d7",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a circle of radius 7 cm (π = 22/7) is",
+  "options": [
+   "44 cm²",
+   "77 cm²",
+   "154 cm²",
+   "308 cm²"
+  ],
+  "answer": 2,
+  "explanation": "πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d8",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a circle of radius 14 cm (π = 22/7) is",
+  "options": [
+   "88 cm²",
+   "308 cm²",
+   "616 cm²",
+   "1232 cm²"
+  ],
+  "answer": 2,
+  "explanation": "πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d9",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a circle of radius 21 cm (π = 22/7) is",
+  "options": [
+   "132 cm²",
+   "1386 cm²",
+   "693 cm²",
+   "2772 cm²"
+  ],
+  "answer": 1,
+  "explanation": "πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d10",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a circle of radius 3.5 cm (π = 22/7) is",
+  "options": [
+   "38.5 cm²",
+   "22 cm²",
+   "19.25 cm²",
+   "77 cm²"
+  ],
+  "answer": 0,
+  "explanation": "πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d11",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a circle of radius 28 cm (π = 22/7) is",
+  "options": [
+   "176 cm²",
+   "1232 cm²",
+   "4928 cm²",
+   "2464 cm²"
+  ],
+  "answer": 3,
+  "explanation": "πr².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d12",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A circle has radius 5 cm and a chord of 8 cm. The chord's distance from the centre is",
+  "options": [
+   "1 cm",
+   "4 cm",
+   "2 cm",
+   "3 cm"
+  ],
+  "answer": 3,
+  "explanation": "√(r² − (c/2)²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d13",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A circle has radius 10 cm and a chord of 16 cm. The chord's distance from the centre is",
+  "options": [
+   "2 cm",
+   "8 cm",
+   "6 cm",
+   "4 cm"
+  ],
+  "answer": 2,
+  "explanation": "√(r² − (c/2)²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d14",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A circle has radius 13 cm and a chord of 24 cm. The chord's distance from the centre is",
+  "options": [
+   "1 cm",
+   "5 cm",
+   "12 cm",
+   "8 cm"
+  ],
+  "answer": 1,
+  "explanation": "√(r² − (c/2)²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d15",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A circle has radius 17 cm and a chord of 30 cm. The chord's distance from the centre is",
+  "options": [
+   "8 cm",
+   "2 cm",
+   "15 cm",
+   "9 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(r² − (c/2)²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d16",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A circle has radius 25 cm and a chord of 48 cm. The chord's distance from the centre is",
+  "options": [
+   "7 cm",
+   "1 cm",
+   "24 cm",
+   "18 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(r² − (c/2)²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d17",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A circle has radius 15 cm and a chord of 18 cm. The chord's distance from the centre is",
+  "options": [
+   "6 cm",
+   "9 cm",
+   "3 cm",
+   "12 cm"
+  ],
+  "answer": 3,
+  "explanation": "√(r² − (c/2)²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d18",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An arc subtends 100° at the centre. The angle it subtends on the remaining circle is",
+  "options": [
+   "100°",
+   "80°",
+   "50°",
+   "200°"
+  ],
+  "answer": 2,
+  "explanation": "Half the central angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d19",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An arc subtends 84° at the centre. The angle it subtends on the remaining circle is",
+  "options": [
+   "84°",
+   "42°",
+   "96°",
+   "168°"
+  ],
+  "answer": 1,
+  "explanation": "Half the central angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d20",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An arc subtends 136° at the centre. The angle it subtends on the remaining circle is",
+  "options": [
+   "136°",
+   "68°",
+   "44°",
+   "272°"
+  ],
+  "answer": 1,
+  "explanation": "Half the central angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d21",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An arc subtends 150° at the centre. The angle it subtends on the remaining circle is",
+  "options": [
+   "75°",
+   "150°",
+   "30°",
+   "300°"
+  ],
+  "answer": 0,
+  "explanation": "Half the central angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d22",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An arc subtends 72° at the centre. The angle it subtends on the remaining circle is",
+  "options": [
+   "72°",
+   "108°",
+   "144°",
+   "36°"
+  ],
+  "answer": 3,
+  "explanation": "Half the central angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d23",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ABCD is a cyclic quadrilateral with ∠A = 75°. ∠C is",
+  "options": [
+   "75°",
+   "285°",
+   "105°",
+   "127.5°"
+  ],
+  "answer": 2,
+  "explanation": "Opposite angles sum to 180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d24",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ABCD is a cyclic quadrilateral with ∠A = 88°. ∠C is",
+  "options": [
+   "88°",
+   "272°",
+   "92°",
+   "134°"
+  ],
+  "answer": 2,
+  "explanation": "Opposite angles sum to 180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d25",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ABCD is a cyclic quadrilateral with ∠A = 102°. ∠C is",
+  "options": [
+   "102°",
+   "78°",
+   "258°",
+   "141°"
+  ],
+  "answer": 1,
+  "explanation": "Opposite angles sum to 180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d26",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ABCD is a cyclic quadrilateral with ∠A = 115°. ∠C is",
+  "options": [
+   "65°",
+   "115°",
+   "245°",
+   "147.5°"
+  ],
+  "answer": 0,
+  "explanation": "Opposite angles sum to 180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d27",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ABCD is a cyclic quadrilateral with ∠A = 64°. ∠C is",
+  "options": [
+   "64°",
+   "296°",
+   "122°",
+   "116°"
+  ],
+  "answer": 3,
+  "explanation": "Opposite angles sum to 180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d28",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of a tangent from a point 13 cm from the centre of a circle of radius 5 cm is",
+  "options": [
+   "8 cm",
+   "18 cm",
+   "13.93 cm",
+   "12 cm"
+  ],
+  "answer": 3,
+  "explanation": "√(d² − r²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d29",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of a tangent from a point 10 cm from the centre of a circle of radius 6 cm is",
+  "options": [
+   "4 cm",
+   "16 cm",
+   "8 cm",
+   "11.66 cm"
+  ],
+  "answer": 2,
+  "explanation": "√(d² − r²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d30",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of a tangent from a point 17 cm from the centre of a circle of radius 8 cm is",
+  "options": [
+   "9 cm",
+   "15 cm",
+   "25 cm",
+   "18.79 cm"
+  ],
+  "answer": 1,
+  "explanation": "√(d² − r²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d31",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of a tangent from a point 25 cm from the centre of a circle of radius 7 cm is",
+  "options": [
+   "24 cm",
+   "18 cm",
+   "32 cm",
+   "25.96 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(d² − r²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d32",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of a tangent from a point 41 cm from the centre of a circle of radius 9 cm is",
+  "options": [
+   "40 cm",
+   "32 cm",
+   "50 cm",
+   "41.98 cm"
+  ],
+  "answer": 0,
+  "explanation": "√(d² − r²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d33",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PT is a tangent and PAB a secant with PA = 4, PB = 9 cm. PT is",
+  "options": [
+   "6.5 cm",
+   "36 cm",
+   "5 cm",
+   "6 cm"
+  ],
+  "answer": 3,
+  "explanation": "PT² = PA·PB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d34",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PT is a tangent and PAB a secant with PA = 3, PB = 12 cm. PT is",
+  "options": [
+   "7.5 cm",
+   "36 cm",
+   "6 cm",
+   "9 cm"
+  ],
+  "answer": 2,
+  "explanation": "PT² = PA·PB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d35",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PT is a tangent and PAB a secant with PA = 2, PB = 8 cm. PT is",
+  "options": [
+   "5 cm",
+   "4 cm",
+   "16 cm",
+   "6 cm"
+  ],
+  "answer": 1,
+  "explanation": "PT² = PA·PB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d36",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PT is a tangent and PAB a secant with PA = 4, PB = 16 cm. PT is",
+  "options": [
+   "10 cm",
+   "8 cm",
+   "64 cm",
+   "12 cm"
+  ],
+  "answer": 1,
+  "explanation": "PT² = PA·PB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d37",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "PT is a tangent and PAB a secant with PA = 5, PB = 20 cm. PT is",
+  "options": [
+   "10 cm",
+   "12.5 cm",
+   "100 cm",
+   "15 cm"
+  ],
+  "answer": 0,
+  "explanation": "PT² = PA·PB.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d38",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Chords AB and CD meet at P inside a circle. PA = 3, PB = 8, PC = 4 cm. PD is",
+  "options": [
+   "1.5 cm",
+   "7 cm",
+   "10.67 cm",
+   "6 cm"
+  ],
+  "answer": 3,
+  "explanation": "PA·PB = PC·PD.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d39",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Chords AB and CD meet at P inside a circle. PA = 6, PB = 4, PC = 8 cm. PD is",
+  "options": [
+   "12 cm",
+   "2 cm",
+   "3 cm",
+   "5.33 cm"
+  ],
+  "answer": 2,
+  "explanation": "PA·PB = PC·PD.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d40",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Chords AB and CD meet at P inside a circle. PA = 5, PB = 6, PC = 3 cm. PD is",
+  "options": [
+   "2.5 cm",
+   "8 cm",
+   "10 cm",
+   "3.6 cm"
+  ],
+  "answer": 2,
+  "explanation": "PA·PB = PC·PD.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d41",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Chords AB and CD meet at P inside a circle. PA = 9, PB = 2, PC = 6 cm. PD is",
+  "options": [
+   "27 cm",
+   "3 cm",
+   "5 cm",
+   "1.33 cm"
+  ],
+  "answer": 1,
+  "explanation": "PA·PB = PC·PD.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d42",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Chords AB and CD meet at P inside a circle. PA = 8, PB = 5, PC = 10 cm. PD is",
+  "options": [
+   "4 cm",
+   "16 cm",
+   "3 cm",
+   "6.25 cm"
+  ],
+  "answer": 0,
+  "explanation": "PA·PB = PC·PD.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d43",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of an arc of angle 60° in a circle of radius 21 cm is",
+  "options": [
+   "231 cm",
+   "44 cm",
+   "11 cm",
+   "22 cm"
+  ],
+  "answer": 3,
+  "explanation": "θ/360 × 2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d44",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of an arc of angle 90° in a circle of radius 14 cm is",
+  "options": [
+   "154 cm",
+   "44 cm",
+   "11 cm",
+   "22 cm"
+  ],
+  "answer": 3,
+  "explanation": "θ/360 × 2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d45",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of an arc of angle 120° in a circle of radius 21 cm is",
+  "options": [
+   "462 cm",
+   "88 cm",
+   "44 cm",
+   "22 cm"
+  ],
+  "answer": 2,
+  "explanation": "θ/360 × 2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d46",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of an arc of angle 45° in a circle of radius 28 cm is",
+  "options": [
+   "308 cm",
+   "22 cm",
+   "44 cm",
+   "11 cm"
+  ],
+  "answer": 1,
+  "explanation": "θ/360 × 2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d47",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The length of an arc of angle 30° in a circle of radius 42 cm is",
+  "options": [
+   "22 cm",
+   "462 cm",
+   "44 cm",
+   "11 cm"
+  ],
+  "answer": 0,
+  "explanation": "θ/360 × 2πr.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d48",
+  "topicId": "qa6-circles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The longest chord of a circle is the",
+  "options": [
+   "diameter",
+   "radius",
+   "tangent",
+   "secant outside"
+  ],
+  "answer": 0,
+  "explanation": "Passes through the centre.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-circles-d49",
+  "topicId": "qa6-circles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A tangent is perpendicular to the radius at the point of contact.\nReason (R): The radius is the shortest distance from the centre to the tangent.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Shortest distance is perpendicular.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d1",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Each exterior angle of a regular 5-sided polygon is",
+  "options": [
+   "108°",
+   "36°",
+   "72°",
+   "90°"
+  ],
+  "answer": 2,
+  "explanation": "360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d2",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Each exterior angle of a regular 6-sided polygon is",
+  "options": [
+   "120°",
+   "60°",
+   "30°",
+   "72°"
+  ],
+  "answer": 1,
+  "explanation": "360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d3",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Each exterior angle of a regular 8-sided polygon is",
+  "options": [
+   "135°",
+   "45°",
+   "22.5°",
+   "51.43°"
+  ],
+  "answer": 1,
+  "explanation": "360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d4",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Each exterior angle of a regular 9-sided polygon is",
+  "options": [
+   "40°",
+   "140°",
+   "20°",
+   "45°"
+  ],
+  "answer": 0,
+  "explanation": "360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d5",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Each exterior angle of a regular 10-sided polygon is",
+  "options": [
+   "144°",
+   "18°",
+   "40°",
+   "36°"
+  ],
+  "answer": 3,
+  "explanation": "360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d6",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Each exterior angle of a regular 12-sided polygon is",
+  "options": [
+   "150°",
+   "15°",
+   "30°",
+   "32.73°"
+  ],
+  "answer": 2,
+  "explanation": "360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d7",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each interior angle of a regular 5-sided polygon is",
+  "options": [
+   "72°",
+   "540°",
+   "108°",
+   "144°"
+  ],
+  "answer": 2,
+  "explanation": "180 − 360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d8",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each interior angle of a regular 6-sided polygon is",
+  "options": [
+   "60°",
+   "120°",
+   "720°",
+   "150°"
+  ],
+  "answer": 1,
+  "explanation": "180 − 360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d9",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each interior angle of a regular 8-sided polygon is",
+  "options": [
+   "135°",
+   "45°",
+   "1080°",
+   "157.5°"
+  ],
+  "answer": 0,
+  "explanation": "180 − 360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d10",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each interior angle of a regular 10-sided polygon is",
+  "options": [
+   "36°",
+   "1440°",
+   "162°",
+   "144°"
+  ],
+  "answer": 3,
+  "explanation": "180 − 360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d11",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each interior angle of a regular 12-sided polygon is",
+  "options": [
+   "30°",
+   "1800°",
+   "165°",
+   "150°"
+  ],
+  "answer": 3,
+  "explanation": "180 − 360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d12",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each interior angle of a regular 15-sided polygon is",
+  "options": [
+   "24°",
+   "2340°",
+   "156°",
+   "168°"
+  ],
+  "answer": 2,
+  "explanation": "180 − 360/n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d13",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of diagonals of a polygon with 6 sides is",
+  "options": [
+   "15",
+   "9",
+   "18",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "n(n−3)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d14",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of diagonals of a polygon with 8 sides is",
+  "options": [
+   "20",
+   "28",
+   "40",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "n(n−3)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d15",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of diagonals of a polygon with 9 sides is",
+  "options": [
+   "27",
+   "36",
+   "54",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "n(n−3)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d16",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of diagonals of a polygon with 10 sides is",
+  "options": [
+   "45",
+   "70",
+   "7",
+   "35"
+  ],
+  "answer": 3,
+  "explanation": "n(n−3)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d17",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of diagonals of a polygon with 15 sides is",
+  "options": [
+   "105",
+   "180",
+   "90",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "n(n−3)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d18",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each exterior angle of a regular polygon is 24°. The number of sides is",
+  "options": [
+   "7.5",
+   "15",
+   "17",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "360 ÷ exterior angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d19",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each exterior angle of a regular polygon is 30°. The number of sides is",
+  "options": [
+   "6",
+   "12",
+   "14",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "360 ÷ exterior angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d20",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each exterior angle of a regular polygon is 36°. The number of sides is",
+  "options": [
+   "10",
+   "5",
+   "12",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "360 ÷ exterior angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d21",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each exterior angle of a regular polygon is 40°. The number of sides is",
+  "options": [
+   "4.5",
+   "11",
+   "8",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "360 ÷ exterior angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d22",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each exterior angle of a regular polygon is 18°. The number of sides is",
+  "options": [
+   "10",
+   "22",
+   "20",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "360 ÷ exterior angle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d23",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonals of a rhombus are 6 and 8 cm. Its side is",
+  "options": [
+   "7 cm",
+   "10 cm",
+   "5 cm",
+   "3.5 cm"
+  ],
+  "answer": 2,
+  "explanation": "Half diagonals form a right triangle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d24",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonals of a rhombus are 10 and 24 cm. Its side is",
+  "options": [
+   "17 cm",
+   "13 cm",
+   "26 cm",
+   "8.5 cm"
+  ],
+  "answer": 1,
+  "explanation": "Half diagonals form a right triangle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d25",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonals of a rhombus are 16 and 30 cm. Its side is",
+  "options": [
+   "17 cm",
+   "23 cm",
+   "34 cm",
+   "11.5 cm"
+  ],
+  "answer": 0,
+  "explanation": "Half diagonals form a right triangle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d26",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonals of a rhombus are 12 and 16 cm. Its side is",
+  "options": [
+   "14 cm",
+   "20 cm",
+   "7 cm",
+   "10 cm"
+  ],
+  "answer": 3,
+  "explanation": "Half diagonals form a right triangle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d27",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonals of a rhombus are 14 and 48 cm. Its side is",
+  "options": [
+   "31 cm",
+   "50 cm",
+   "15.5 cm",
+   "25 cm"
+  ],
+  "answer": 3,
+  "explanation": "Half diagonals form a right triangle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d28",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a trapezium with parallel sides 8, 12 cm and height 5 cm is",
+  "options": [
+   "100 cm²",
+   "96 cm²",
+   "50 cm²",
+   "10 cm²"
+  ],
+  "answer": 2,
+  "explanation": "½(a+b)h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d29",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a trapezium with parallel sides 10, 16 cm and height 6 cm is",
+  "options": [
+   "156 cm²",
+   "78 cm²",
+   "160 cm²",
+   "18 cm²"
+  ],
+  "answer": 1,
+  "explanation": "½(a+b)h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d30",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a trapezium with parallel sides 7, 9 cm and height 4 cm is",
+  "options": [
+   "32 cm²",
+   "64 cm²",
+   "63 cm²",
+   "4 cm²"
+  ],
+  "answer": 0,
+  "explanation": "½(a+b)h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d31",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a trapezium with parallel sides 15, 25 cm and height 8 cm is",
+  "options": [
+   "160 cm²",
+   "320 cm²",
+   "375 cm²",
+   "40 cm²"
+  ],
+  "answer": 0,
+  "explanation": "½(a+b)h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d32",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of a trapezium with parallel sides 11, 19 cm and height 10 cm is",
+  "options": [
+   "300 cm²",
+   "209 cm²",
+   "40 cm²",
+   "150 cm²"
+  ],
+  "answer": 3,
+  "explanation": "½(a+b)h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d33",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A parallelogram of base 10 cm and height 6 cm has area",
+  "options": [
+   "30 cm²",
+   "32 cm²",
+   "60 cm²",
+   "16 cm²"
+  ],
+  "answer": 2,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d34",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A parallelogram of base 15 cm and height 8 cm has area",
+  "options": [
+   "60 cm²",
+   "120 cm²",
+   "46 cm²",
+   "23 cm²"
+  ],
+  "answer": 1,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d35",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A parallelogram of base 12 cm and height 9 cm has area",
+  "options": [
+   "54 cm²",
+   "108 cm²",
+   "42 cm²",
+   "21 cm²"
+  ],
+  "answer": 1,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d36",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A parallelogram of base 20 cm and height 7 cm has area",
+  "options": [
+   "140 cm²",
+   "70 cm²",
+   "54 cm²",
+   "27 cm²"
+  ],
+  "answer": 0,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d37",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A parallelogram of base 18 cm and height 11 cm has area",
+  "options": [
+   "99 cm²",
+   "58 cm²",
+   "29 cm²",
+   "198 cm²"
+  ],
+  "answer": 3,
+  "explanation": "base × height.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d38",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a 3 cm by 4 cm rectangle is",
+  "options": [
+   "7 cm",
+   "12 cm",
+   "5 cm",
+   "1 cm"
+  ],
+  "answer": 2,
+  "explanation": "Pythagoras.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d39",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a 5 cm by 12 cm rectangle is",
+  "options": [
+   "17 cm",
+   "60 cm",
+   "13 cm",
+   "7 cm"
+  ],
+  "answer": 2,
+  "explanation": "Pythagoras.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d40",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a 8 cm by 15 cm rectangle is",
+  "options": [
+   "23 cm",
+   "17 cm",
+   "120 cm",
+   "7 cm"
+  ],
+  "answer": 1,
+  "explanation": "Pythagoras.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d41",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a 7 cm by 24 cm rectangle is",
+  "options": [
+   "25 cm",
+   "31 cm",
+   "168 cm",
+   "17 cm"
+  ],
+  "answer": 0,
+  "explanation": "Pythagoras.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d42",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diagonal of a 9 cm by 12 cm rectangle is",
+  "options": [
+   "21 cm",
+   "108 cm",
+   "3 cm",
+   "15 cm"
+  ],
+  "answer": 3,
+  "explanation": "Pythagoras.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d43",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Three angles of a quadrilateral are 80°, 110° and 70°. The fourth is",
+  "options": [
+   "80°",
+   "110°",
+   "105°",
+   "100°"
+  ],
+  "answer": 3,
+  "explanation": "Sum is 360.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d44",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Three angles of a quadrilateral are 95°, 85° and 120°. The fourth is",
+  "options": [
+   "85°",
+   "120°",
+   "60°",
+   "70°"
+  ],
+  "answer": 2,
+  "explanation": "Sum is 360.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d45",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Three angles of a quadrilateral are 60°, 130° and 90°. The fourth is",
+  "options": [
+   "120°",
+   "80°",
+   "100°",
+   "90°"
+  ],
+  "answer": 1,
+  "explanation": "Sum is 360.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d46",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Three angles of a quadrilateral are 100°, 100° and 75°. The fourth is",
+  "options": [
+   "85°",
+   "80°",
+   "95°",
+   "86°"
+  ],
+  "answer": 0,
+  "explanation": "Sum is 360.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d47",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Every square is",
+  "options": [
+   "both a rectangle and a rhombus",
+   "a rhombus but not a rectangle",
+   "not a parallelogram",
+   "a trapezium only"
+  ],
+  "answer": 0,
+  "explanation": "It has both properties.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa6-quadrilaterals-and-regular-polygons-d48",
+  "topicId": "qa6-quadrilaterals-and-regular-polygons",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The exterior angles of a convex polygon add to 360°.\nReason (R): Walking round the boundary turns through one full revolution.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Independent of n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

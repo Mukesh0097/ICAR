@@ -1,0 +1,3742 @@
+[
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d1",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The study of weather in relation to crop production is",
+  "options": [
+   "agricultural meteorology",
+   "agrostology",
+   "pedology",
+   "limnology"
+  ],
+  "answer": 0,
+  "explanation": "The answer is agricultural meteorology.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d2",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Climate is usually described by averages over about",
+  "options": [
+   "1 year",
+   "3 months",
+   "100 days",
+   "30 years"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 30 years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d3",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which instrument measures relative humidity?",
+  "options": [
+   "Anemometer",
+   "Barometer",
+   "Psychrometer",
+   "Lysimeter"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Psychrometer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d4",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Atmospheric pressure is measured with a",
+  "options": [
+   "hygrometer",
+   "barometer",
+   "pyranometer",
+   "rain gauge"
+  ],
+  "answer": 1,
+  "explanation": "The answer is barometer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d5",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Wind direction is shown by a",
+  "options": [
+   "anemometer",
+   "wind vane",
+   "altimeter",
+   "lysimeter"
+  ],
+  "answer": 1,
+  "explanation": "The answer is wind vane.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d6",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Campbell-Stokes recorder measures",
+  "options": [
+   "duration of bright sunshine",
+   "soil moisture",
+   "rainfall",
+   "dew"
+  ],
+  "answer": 0,
+  "explanation": "The answer is duration of bright sunshine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d7",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Total solar radiation is measured by a",
+  "options": [
+   "psychrometer",
+   "tensiometer",
+   "anemometer",
+   "pyranometer"
+  ],
+  "answer": 3,
+  "explanation": "The answer is pyranometer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d8",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Open pan evaporimeters are used to estimate",
+  "options": [
+   "wind speed",
+   "pressure",
+   "evaporation",
+   "frost"
+  ],
+  "answer": 2,
+  "explanation": "The answer is evaporation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d9",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Lines on a map joining places of equal rainfall are",
+  "options": [
+   "isotherms",
+   "isobars",
+   "isohyets",
+   "contours"
+  ],
+  "answer": 2,
+  "explanation": "The answer is isohyets.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d10",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Lines joining places of equal pressure are",
+  "options": [
+   "isohyets",
+   "isobars",
+   "isotherms",
+   "isohels"
+  ],
+  "answer": 1,
+  "explanation": "The answer is isobars.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d11",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Winter rain in north-west India is brought by",
+  "options": [
+   "western disturbances",
+   "the north-east monsoon alone",
+   "tropical cyclones of June",
+   "mango showers"
+  ],
+  "answer": 0,
+  "explanation": "The answer is western disturbances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d12",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The north-east monsoon gives most of the rain to coastal",
+  "options": [
+   "Gujarat",
+   "Punjab",
+   "Rajasthan",
+   "Tamil Nadu"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Tamil Nadu.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d13",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a kharif crop?",
+  "options": [
+   "Wheat",
+   "Gram",
+   "Mustard",
+   "Cotton"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Cotton.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d14",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which is a zaid crop?",
+  "options": [
+   "Wheat",
+   "Soybean",
+   "Watermelon",
+   "Linseed"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Watermelon.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d15",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Number of agro-ecological regions mapped by NBSS&LUP is",
+  "options": [
+   "15",
+   "20",
+   "127",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d16",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Number of zones identified under the National Agricultural Research Project is",
+  "options": [
+   "127",
+   "15",
+   "20",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 127.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d17",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A short-day plant among these is",
+  "options": [
+   "soybean",
+   "wheat",
+   "barley",
+   "oat"
+  ],
+  "answer": 0,
+  "explanation": "Flowers when nights are long.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d18",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A long-day plant among these is",
+  "options": [
+   "rice",
+   "soybean",
+   "cotton",
+   "wheat"
+  ],
+  "answer": 3,
+  "explanation": "The answer is wheat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d19",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The requirement of a cold period to induce flowering is",
+  "options": [
+   "photoperiodism",
+   "stratification of soil",
+   "vernalisation",
+   "etiolation"
+  ],
+  "answer": 2,
+  "explanation": "The answer is vernalisation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d20",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Daily mean temperature 26 °C with base 10 °C gives how many growing degree days?",
+  "options": [
+   "36",
+   "16",
+   "26",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "26 − 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d21",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Producers in an agro-ecosystem are mainly",
+  "options": [
+   "soil fungi",
+   "crop plants",
+   "grazing animals",
+   "insects"
+  ],
+  "answer": 1,
+  "explanation": "The answer is crop plants.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d22",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which act as decomposers?",
+  "options": [
+   "Bacteria and fungi",
+   "Cattle",
+   "Hawks",
+   "Crops"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Bacteria and fungi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d23",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Compared with a forest, a wheat field has",
+  "options": [
+   "higher diversity",
+   "no external inputs",
+   "closed nutrient cycling",
+   "lower species diversity"
+  ],
+  "answer": 3,
+  "explanation": "The answer is lower species diversity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d24",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The India Meteorological Department was established in",
+  "options": [
+   "1905",
+   "1947",
+   "1875",
+   "1966"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1875.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d25",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "IMD functions under the Ministry of",
+  "options": [
+   "Agriculture and Farmers Welfare",
+   "Environment",
+   "Earth Sciences",
+   "Jal Shakti"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Earth Sciences.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d26",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The farmer weather advisory mobile app of IMD and partners is",
+  "options": [
+   "UMANG only",
+   "Meghdoot",
+   "BHIM",
+   "DigiLocker"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Meghdoot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d27",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An app that warns of lightning is",
+  "options": [
+   "Damini",
+   "Kisan Suvidha",
+   "e-NAM",
+   "Aarogya Setu"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Damini.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d28",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Rainfed farming in India is risky.\nReason (R): Monsoon rainfall varies in onset, amount and distribution.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Variability drives risk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d29",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Weather and climate mean the same thing.\nReason (R): Both describe the atmosphere.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "They differ in time scale.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d30",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The south-west monsoon provides most of India's annual rainfall.\n2. An anemometer measures wind direction only.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: The south-west monsoon provides most of India's annual rainfall. An anemometer measures wind speed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d31",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Agro-ecosystems need no external inputs.\n2. Rabi crops are sown in October-November.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Agro-ecosystems depend on external inputs. Rabi crops are sown in October-November.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d32",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. A lysimeter measures evapotranspiration.\n2. Isotherms join places of equal temperature.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: A lysimeter measures evapotranspiration. Isotherms join places of equal temperature.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d33",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Wheat is a short-day plant.\n2. The Planning Commission delineated 30 agro-climatic zones.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Wheat is a long-day plant. The Planning Commission delineated 15 agro-climatic zones.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d34",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Barometer, (Q) Hygrometer, (R) Anemometer with (1) wind speed, (2) air pressure, (3) humidity.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Barometer: air pressure; Hygrometer: humidity; Anemometer: wind speed",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d35",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Kharif, (Q) Rabi, (R) Zaid with (1) gram, (2) cucumber, (3) cotton.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Kharif: cotton; Rabi: gram; Zaid: cucumber",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d36",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Isohyet, (Q) Isobar, (R) Isotherm with (1) pressure, (2) rainfall, (3) temperature.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Isohyet: rainfall; Isobar: pressure; Isotherm: temperature",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d37",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Rain gauge, (Q) Pyranometer, (R) Wind vane with (1) precipitation, (2) wind direction, (3) solar radiation.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Rain gauge: precipitation; Pyranometer: solar radiation; Wind vane: wind direction",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d38",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The south-west monsoon provides most of India's annual rainfall.",
+   "An anemometer measures wind direction only.",
+   "Agro-ecosystems need no external inputs.",
+   "Rabi crops are sown in June-July."
+  ],
+  "answer": 0,
+  "explanation": "The south-west monsoon provides most of India's annual rainfall.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d39",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Agro-ecosystems need no external inputs.",
+   "Rabi crops are sown in June-July.",
+   "A lysimeter measures atmospheric pressure.",
+   "An anemometer measures wind speed."
+  ],
+  "answer": 3,
+  "explanation": "An anemometer measures wind speed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d40",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Rabi crops are sown in June-July.",
+   "A lysimeter measures atmospheric pressure.",
+   "Agro-ecosystems depend on external inputs.",
+   "Isotherms join places of equal rainfall."
+  ],
+  "answer": 2,
+  "explanation": "Agro-ecosystems depend on external inputs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d41",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "A lysimeter measures atmospheric pressure.",
+   "Isotherms join places of equal rainfall.",
+   "Rabi crops are sown in October-November.",
+   "Wheat is a short-day plant."
+  ],
+  "answer": 2,
+  "explanation": "Rabi crops are sown in October-November.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d42",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Isotherms join places of equal rainfall.",
+   "A lysimeter measures evapotranspiration.",
+   "Wheat is a short-day plant.",
+   "The Planning Commission delineated 30 agro-climatic zones."
+  ],
+  "answer": 1,
+  "explanation": "A lysimeter measures evapotranspiration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d43",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Isotherms join places of equal temperature.",
+   "Wheat is a short-day plant.",
+   "The Planning Commission delineated 30 agro-climatic zones.",
+   "The north-east monsoon provides most of India's annual rainfall."
+  ],
+  "answer": 0,
+  "explanation": "Isotherms join places of equal temperature.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d44",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Planning Commission delineated 30 agro-climatic zones.",
+   "The north-east monsoon provides most of India's annual rainfall.",
+   "An anemometer measures wind direction only.",
+   "Wheat is a long-day plant."
+  ],
+  "answer": 3,
+  "explanation": "Wheat is a long-day plant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d45",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The north-east monsoon provides most of India's annual rainfall.",
+   "An anemometer measures wind direction only.",
+   "Agro-ecosystems need no external inputs.",
+   "The Planning Commission delineated 15 agro-climatic zones."
+  ],
+  "answer": 3,
+  "explanation": "The Planning Commission delineated 15 agro-climatic zones.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d46",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "An anemometer measures wind speed.",
+   "Rabi crops are sown in October-November.",
+   "The north-east monsoon provides most of India's annual rainfall.",
+   "Isotherms join places of equal temperature."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: The south-west monsoon provides most of India's annual rainfall.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d47",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Rabi crops are sown in October-November.",
+   "Agro-ecosystems need no external inputs.",
+   "Isotherms join places of equal temperature.",
+   "The Planning Commission delineated 15 agro-climatic zones."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Agro-ecosystems depend on external inputs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d48",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "A lysimeter measures atmospheric pressure.",
+   "Isotherms join places of equal temperature.",
+   "The Planning Commission delineated 15 agro-climatic zones.",
+   "An anemometer measures wind speed."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: A lysimeter measures evapotranspiration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-agro-ecosystems-and-agro-meteorology-d49",
+  "topicId": "ga1-agro-ecosystems-and-agro-meteorology",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Wheat is a short-day plant.",
+   "The Planning Commission delineated 15 agro-climatic zones.",
+   "An anemometer measures wind speed.",
+   "Rabi crops are sown in October-November."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Wheat is a long-day plant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d1",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many elements are generally considered essential for plants?",
+  "options": [
+   "12",
+   "20",
+   "9",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 17.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d2",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ideal soil has about what share of mineral matter by volume?",
+  "options": [
+   "25%",
+   "5%",
+   "45%",
+   "75%"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 45%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d3",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Soil texture refers to the proportion of",
+  "options": [
+   "water and air",
+   "sand, silt and clay",
+   "N, P and K",
+   "roots and worms"
+  ],
+  "answer": 1,
+  "explanation": "The answer is sand, silt and clay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d4",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a micronutrient?",
+  "options": [
+   "Calcium",
+   "Zinc",
+   "Sulphur",
+   "Potassium"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Zinc.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d5",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Purplish leaves commonly indicate a shortage of",
+  "options": [
+   "phosphorus",
+   "boron",
+   "chlorine",
+   "copper"
+  ],
+  "answer": 0,
+  "explanation": "The answer is phosphorus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d6",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Marginal scorching of older leaves indicates shortage of",
+  "options": [
+   "iron",
+   "calcium",
+   "sulphur",
+   "potassium"
+  ],
+  "answer": 3,
+  "explanation": "The answer is potassium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d7",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Heart rot of sugar beet is due to shortage of",
+  "options": [
+   "zinc",
+   "molybdenum",
+   "boron",
+   "manganese"
+  ],
+  "answer": 2,
+  "explanation": "The answer is boron.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d8",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Grey speck of oats is caused by shortage of",
+  "options": [
+   "nitrogen",
+   "boron",
+   "manganese",
+   "magnesium"
+  ],
+  "answer": 2,
+  "explanation": "The answer is manganese.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d9",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Die-back in citrus is linked to shortage of",
+  "options": [
+   "potassium",
+   "copper",
+   "phosphorus",
+   "sodium"
+  ],
+  "answer": 1,
+  "explanation": "The answer is copper.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d10",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Deficiency symptoms of an immobile nutrient appear first on",
+  "options": [
+   "young leaves",
+   "old leaves",
+   "roots only",
+   "seeds"
+  ],
+  "answer": 0,
+  "explanation": "The answer is young leaves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d11",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The central atom of chlorophyll is",
+  "options": [
+   "iron",
+   "zinc",
+   "calcium",
+   "magnesium"
+  ],
+  "answer": 3,
+  "explanation": "The answer is magnesium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d12",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Nodule nitrogen fixation particularly needs",
+  "options": [
+   "chlorine",
+   "sodium",
+   "silicon",
+   "molybdenum"
+  ],
+  "answer": 3,
+  "explanation": "The answer is molybdenum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d13",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "P2O5 content of DAP is",
+  "options": [
+   "18%",
+   "60%",
+   "46%",
+   "16%"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 46%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d14",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "K2O content of muriate of potash is about",
+  "options": [
+   "46%",
+   "60%",
+   "18%",
+   "21%"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 60%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d15",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Nitrogen in ammonium sulphate is about",
+  "options": [
+   "21%",
+   "46%",
+   "33%",
+   "11%"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 21%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d16",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which fertiliser also supplies sulphur and calcium along with phosphorus?",
+  "options": [
+   "Single super phosphate",
+   "Urea",
+   "MOP",
+   "Anhydrous ammonia"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Single super phosphate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d17",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Acid soils are commonly corrected with",
+  "options": [
+   "gypsum",
+   "sulphur",
+   "common salt",
+   "lime"
+  ],
+  "answer": 3,
+  "explanation": "The answer is lime.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d18",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Saline soils are mainly reclaimed by",
+  "options": [
+   "adding lime",
+   "burning residue",
+   "leaching with good drainage",
+   "adding salt"
+  ],
+  "answer": 2,
+  "explanation": "The answer is leaching with good drainage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d19",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A soil with pH above 8.5 and ESP above 15 is",
+  "options": [
+   "saline",
+   "sodic",
+   "acidic",
+   "peaty"
+  ],
+  "answer": 1,
+  "explanation": "The answer is sodic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d20",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Organic carbon in soil is commonly estimated by the method of",
+  "options": [
+   "Olsen",
+   "Walkley and Black",
+   "Kjeldahl for potassium",
+   "Bouyoucos"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Walkley and Black.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d21",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Available phosphorus in alkaline soils is estimated by the method of",
+  "options": [
+   "Olsen",
+   "Bray only",
+   "Walkley-Black",
+   "pipette"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Olsen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d22",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The usual sampling depth for field crops is",
+  "options": [
+   "0-2 cm",
+   "60-90 cm",
+   "100 cm only",
+   "0-15 cm"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 0-15 cm.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d23",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To reduce a composite soil sample we use",
+  "options": [
+   "distillation",
+   "sieving out all soil",
+   "quartering",
+   "boiling"
+  ],
+  "answer": 2,
+  "explanation": "The answer is quartering.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d24",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Soil Health Card scheme reports how many parameters?",
+  "options": [
+   "6",
+   "17",
+   "12",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d25",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "How many kg of urea supply 46 kg of nitrogen?",
+  "options": [
+   "46 kg",
+   "100 kg",
+   "200 kg",
+   "50 kg"
+  ],
+  "answer": 1,
+  "explanation": "Urea is 46% N.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d26",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The black soil of the Deccan is also called",
+  "options": [
+   "regur",
+   "khadar",
+   "bhangar",
+   "usar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is regur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d27",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "New alluvium is known as",
+  "options": [
+   "bhangar",
+   "regur",
+   "laterite",
+   "khadar"
+  ],
+  "answer": 3,
+  "explanation": "The answer is khadar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d28",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Laterite soils develop typically under",
+  "options": [
+   "cold deserts",
+   "permanent snow",
+   "very low rainfall",
+   "high rainfall with intense leaching"
+  ],
+  "answer": 3,
+  "explanation": "The answer is high rainfall with intense leaching.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d29",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Soil testing should precede fertiliser application.\nReason (R): It shows the nutrient status so doses can be matched to need.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Balanced nutrition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d30",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Samples should not be taken near manure heaps.\nReason (R): Such spots do not represent the whole field.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Avoid atypical patches.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d31",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Zinc deficiency causes khaira disease of rice.\n2. Lime is used to reclaim sodic soils.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Zinc deficiency causes khaira disease of rice. Gypsum is used to reclaim sodic soils.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d32",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Urea contains about 18 per cent nitrogen.\n2. Nitrogen deficiency shows first on older leaves.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Urea contains about 46 per cent nitrogen. Nitrogen deficiency shows first on older leaves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d33",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Black soils are suited to cotton.\n2. Soil pH 7 is neutral.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Black soils are suited to cotton. Soil pH 7 is neutral.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d34",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Zinc, (Q) Molybdenum, (R) Boron with (1) hollow stem, (2) khaira of rice, (3) whiptail of cauliflower.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Zinc: khaira of rice; Molybdenum: whiptail of cauliflower; Boron: hollow stem",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d35",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Urea, (Q) MOP, (R) SSP with (1) potassium, (2) phosphorus, (3) nitrogen.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Urea: nitrogen; MOP: potassium; SSP: phosphorus",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d36",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Saline soil, (Q) Sodic soil, (R) Acid soil with (1) gypsum, (2) leaching, (3) lime.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Saline soil: leaching; Sodic soil: gypsum; Acid soil: lime",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d37",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Olsen, (Q) Walkley-Black, (R) Ammonium acetate with (1) phosphorus, (2) potassium, (3) organic carbon.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Olsen: phosphorus; Walkley-Black: organic carbon; Ammonium acetate: potassium",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d38",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Lime is used to reclaim sodic soils.",
+   "Urea contains about 18 per cent nitrogen.",
+   "Nitrogen deficiency shows first on the youngest leaves.",
+   "Zinc deficiency causes khaira disease of rice."
+  ],
+  "answer": 3,
+  "explanation": "Zinc deficiency causes khaira disease of rice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d39",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Urea contains about 18 per cent nitrogen.",
+   "Nitrogen deficiency shows first on the youngest leaves.",
+   "Gypsum is used to reclaim sodic soils.",
+   "Black soils hold very little moisture."
+  ],
+  "answer": 2,
+  "explanation": "Gypsum is used to reclaim sodic soils.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d40",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Nitrogen deficiency shows first on the youngest leaves.",
+   "Black soils hold very little moisture.",
+   "Urea contains about 46 per cent nitrogen.",
+   "Soil pH 7 is strongly acidic."
+  ],
+  "answer": 2,
+  "explanation": "Urea contains about 46 per cent nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d41",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Black soils hold very little moisture.",
+   "Nitrogen deficiency shows first on older leaves.",
+   "Soil pH 7 is strongly acidic.",
+   "Boron deficiency causes khaira disease of rice."
+  ],
+  "answer": 1,
+  "explanation": "Nitrogen deficiency shows first on older leaves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d42",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Black soils are suited to cotton.",
+   "Soil pH 7 is strongly acidic.",
+   "Boron deficiency causes khaira disease of rice.",
+   "Lime is used to reclaim sodic soils."
+  ],
+  "answer": 0,
+  "explanation": "Black soils are suited to cotton.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d43",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Boron deficiency causes khaira disease of rice.",
+   "Lime is used to reclaim sodic soils.",
+   "Urea contains about 18 per cent nitrogen.",
+   "Soil pH 7 is neutral."
+  ],
+  "answer": 3,
+  "explanation": "Soil pH 7 is neutral.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d44",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Gypsum is used to reclaim sodic soils.",
+   "Nitrogen deficiency shows first on older leaves.",
+   "Soil pH 7 is neutral.",
+   "Boron deficiency causes khaira disease of rice."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Zinc deficiency causes khaira disease of rice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d45",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Nitrogen deficiency shows first on older leaves.",
+   "Soil pH 7 is neutral.",
+   "Urea contains about 18 per cent nitrogen.",
+   "Gypsum is used to reclaim sodic soils."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Urea contains about 46 per cent nitrogen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-soil-testing-and-fertility-d46",
+  "topicId": "ga1-soil-testing-and-fertility",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Soil pH 7 is neutral.",
+   "Black soils hold very little moisture.",
+   "Gypsum is used to reclaim sodic soils.",
+   "Nitrogen deficiency shows first on older leaves."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Black soils are suited to cotton.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d1",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rainfed farming, in the common classification, refers to annual rainfall above",
+  "options": [
+   "1150 mm",
+   "750 mm",
+   "500 mm",
+   "250 mm"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1150 mm.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d2",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dryland farming is associated with annual rainfall of",
+  "options": [
+   "750 to 1150 mm",
+   "below 250 mm",
+   "1500 to 2000 mm",
+   "above 3000 mm"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 750 to 1150 mm.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d3",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The central problem of dry farming areas is",
+  "options": [
+   "waterlogging",
+   "salinity from canals",
+   "frost",
+   "moisture stress"
+  ],
+  "answer": 3,
+  "explanation": "The answer is moisture stress.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d4",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which practice reduces evaporation from the soil surface?",
+  "options": [
+   "Deep flooding",
+   "Burning stubble",
+   "Mulching",
+   "Removing cover"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Mulching.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d5",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Kaolin sprayed on leaves acts as an antitranspirant by",
+  "options": [
+   "closing roots",
+   "reflecting radiation",
+   "adding nitrogen",
+   "killing stomata"
+  ],
+  "answer": 1,
+  "explanation": "The answer is reflecting radiation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d6",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Phenyl mercuric acetate reduces transpiration mainly by",
+  "options": [
+   "reflecting light",
+   "closing stomata",
+   "cooling soil",
+   "shedding leaves"
+  ],
+  "answer": 1,
+  "explanation": "The answer is closing stomata.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d7",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Developing land and water resources of a drainage area as one unit is",
+  "options": [
+   "watershed management",
+   "crop rotation",
+   "land levelling only",
+   "ratooning"
+  ],
+  "answer": 0,
+  "explanation": "The answer is watershed management.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d8",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The correct sequence of water erosion is",
+  "options": [
+   "gully, rill, sheet, splash",
+   "sheet, splash, gully, rill",
+   "rill, splash, sheet, gully",
+   "splash, sheet, rill, gully"
+  ],
+  "answer": 3,
+  "explanation": "The answer is splash, sheet, rill, gully.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d9",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rows of trees planted to check wind erosion form a",
+  "options": [
+   "contour bund",
+   "check dam",
+   "shelter belt",
+   "ridge"
+  ],
+  "answer": 2,
+  "explanation": "The answer is shelter belt.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d10",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A small structure across a stream to store water and slow flow is a",
+  "options": [
+   "wind break",
+   "mulch",
+   "check dam",
+   "terrace wall of a house"
+  ],
+  "answer": 2,
+  "explanation": "The answer is check dam.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d11",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A crop well suited to low rainfall areas is",
+  "options": [
+   "paddy",
+   "pearl millet",
+   "sugarcane",
+   "jute"
+  ],
+  "answer": 1,
+  "explanation": "The answer is pearl millet.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d12",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Growing crops in alleys between hedgerows of trees or shrubs is",
+  "options": [
+   "alley cropping",
+   "relay cropping",
+   "monoculture",
+   "ratooning"
+  ],
+  "answer": 0,
+  "explanation": "The answer is alley cropping.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d13",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Raising field crops in the early years of a forest plantation is the",
+  "options": [
+   "jhum system",
+   "sandwich system",
+   "strip system",
+   "taungya system"
+  ],
+  "answer": 3,
+  "explanation": "The answer is taungya system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d14",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Trees with pasture and grazing animals form a",
+  "options": [
+   "agri-silviculture",
+   "apiculture",
+   "aquaculture",
+   "silvi-pastoral system"
+  ],
+  "answer": 3,
+  "explanation": "The answer is silvi-pastoral system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d15",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Crops with trees only is called",
+  "options": [
+   "silvi-pasture",
+   "sericulture",
+   "agri-silviculture",
+   "pisciculture"
+  ],
+  "answer": 2,
+  "explanation": "The answer is agri-silviculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d16",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Shifting cultivation in north-east India is known as",
+  "options": [
+   "taungya",
+   "jhum",
+   "podu in Kerala only",
+   "ley"
+  ],
+  "answer": 1,
+  "explanation": "The answer is jhum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d17",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Agroforestry Research Institute is located at",
+  "options": [
+   "Jhansi",
+   "Jodhpur",
+   "Dehradun",
+   "Karnal"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Jhansi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d18",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Arid Zone Research Institute is at",
+  "options": [
+   "Jodhpur",
+   "Jaipur",
+   "Jhansi",
+   "Hisar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Jodhpur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d19",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICRISAT headquarters is at",
+  "options": [
+   "New Delhi",
+   "Manila",
+   "Bengaluru",
+   "Patancheru near Hyderabad"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Patancheru near Hyderabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d20",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A popular multipurpose tree of arid Rajasthan is",
+  "options": [
+   "teak",
+   "deodar",
+   "khejri (Prosopis cineraria)",
+   "sandalwood"
+  ],
+  "answer": 2,
+  "explanation": "The answer is khejri (Prosopis cineraria).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d21",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Poplar is widely grown with wheat in",
+  "options": [
+   "Kerala",
+   "western Uttar Pradesh, Punjab and Haryana",
+   "coastal Andhra",
+   "Nagaland"
+  ],
+  "answer": 1,
+  "explanation": "The answer is western Uttar Pradesh, Punjab and Haryana.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d22",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A nitrogen-fixing tree used in agroforestry is",
+  "options": [
+   "Eucalyptus",
+   "Leucaena (subabul)",
+   "teak",
+   "neem"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Leucaena (subabul).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d23",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The practice of irrigating once at a critical stage using harvested water is",
+  "options": [
+   "life-saving irrigation",
+   "flood irrigation",
+   "fertigation",
+   "leaching"
+  ],
+  "answer": 0,
+  "explanation": "The answer is life-saving irrigation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d24",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ploughing across the slope mainly helps to",
+  "options": [
+   "increase erosion",
+   "raise salinity",
+   "stop photosynthesis",
+   "reduce runoff"
+  ],
+  "answer": 3,
+  "explanation": "The answer is reduce runoff.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d25",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Stubble mulching means leaving",
+  "options": [
+   "plastic in seed",
+   "soil bare",
+   "crop residue on the surface",
+   "water standing"
+  ],
+  "answer": 2,
+  "explanation": "The answer is crop residue on the surface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d26",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Agroforestry spreads risk on rainfed farms.\nReason (R): Tree products give income even when the crop fails.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Diversification.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d27",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Early sowing is useful in dryland areas.\nReason (R): It lets the crop use early monsoon moisture.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Escapes terminal drought.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d28",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Contour bunding reduces runoff on sloping land.\n2. India adopted its National Agroforestry Policy in 1988.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: Contour bunding reduces runoff on sloping land. India adopted a National Agroforestry Policy in 2014.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d29",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. CRIDA is at Jodhpur.\n2. Gully erosion is more advanced than rill erosion.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: CRIDA is at Hyderabad. Gully erosion is more advanced than rill erosion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d30",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Mulching conserves soil moisture.\n2. Silvi-pastoral systems combine trees and pasture.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Mulching conserves soil moisture. Silvi-pastoral systems combine trees and pasture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d31",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Paddy is the best crop for very dry tracts.\n2. Agroforestry always removes all soil organic matter.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2",
+   "Both 1 and 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Pearl millet tolerates drought well. Agroforestry can improve farm income and soil organic matter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d32",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) CAFRI, (Q) CAZRI, (R) CRIDA with (1) Hyderabad, (2) Jhansi, (3) Jodhpur.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "CAFRI: Jhansi; CAZRI: Jodhpur; CRIDA: Hyderabad",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d33",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Agri-silviculture, (Q) Silvi-pasture, (R) Agri-horticulture with (1) trees and grazing, (2) crops and fruit trees, (3) crops and trees.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Agri-silviculture: crops and trees; Silvi-pasture: trees and grazing; Agri-horticulture: crops and fruit trees",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d34",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Mulch, (Q) Shelter belt, (R) Check dam with (1) wind erosion, (2) evaporation control, (3) water harvesting.",
+  "options": [
+   "P-2, Q-1, R-3",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Mulch: evaporation control; Shelter belt: wind erosion; Check dam: water harvesting",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d35",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "India adopted its National Agroforestry Policy in 1988.",
+   "CRIDA is at Jodhpur.",
+   "Gully erosion comes before splash erosion.",
+   "Contour bunding reduces runoff on sloping land."
+  ],
+  "answer": 3,
+  "explanation": "Contour bunding reduces runoff on sloping land.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d36",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "CRIDA is at Jodhpur.",
+   "Gully erosion comes before splash erosion.",
+   "India adopted a National Agroforestry Policy in 2014.",
+   "Mulching increases evaporation losses."
+  ],
+  "answer": 2,
+  "explanation": "India adopted a National Agroforestry Policy in 2014.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d37",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Gully erosion comes before splash erosion.",
+   "CRIDA is at Hyderabad.",
+   "Mulching increases evaporation losses.",
+   "Silvi-pastoral systems combine fish and paddy."
+  ],
+  "answer": 1,
+  "explanation": "CRIDA is at Hyderabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d38",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Mulching increases evaporation losses.",
+   "Gully erosion is more advanced than rill erosion.",
+   "Silvi-pastoral systems combine fish and paddy.",
+   "Paddy is the best crop for very dry tracts."
+  ],
+  "answer": 1,
+  "explanation": "Gully erosion is more advanced than rill erosion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d39",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Mulching conserves soil moisture.",
+   "Silvi-pastoral systems combine fish and paddy.",
+   "Paddy is the best crop for very dry tracts.",
+   "Agroforestry always removes all soil organic matter."
+  ],
+  "answer": 0,
+  "explanation": "Mulching conserves soil moisture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d40",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Paddy is the best crop for very dry tracts.",
+   "Agroforestry always removes all soil organic matter.",
+   "Contour bunding increases runoff on sloping land.",
+   "Silvi-pastoral systems combine trees and pasture."
+  ],
+  "answer": 3,
+  "explanation": "Silvi-pastoral systems combine trees and pasture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d41",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Agroforestry always removes all soil organic matter.",
+   "Contour bunding increases runoff on sloping land.",
+   "Pearl millet tolerates drought well.",
+   "India adopted its National Agroforestry Policy in 1988."
+  ],
+  "answer": 2,
+  "explanation": "Pearl millet tolerates drought well.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d42",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Contour bunding increases runoff on sloping land.",
+   "India adopted its National Agroforestry Policy in 1988.",
+   "Agroforestry can improve farm income and soil organic matter.",
+   "CRIDA is at Jodhpur."
+  ],
+  "answer": 2,
+  "explanation": "Agroforestry can improve farm income and soil organic matter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d43",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "India adopted a National Agroforestry Policy in 2014.",
+   "Contour bunding increases runoff on sloping land.",
+   "Gully erosion is more advanced than rill erosion.",
+   "Silvi-pastoral systems combine trees and pasture."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Contour bunding reduces runoff on sloping land.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d44",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "CRIDA is at Jodhpur.",
+   "Gully erosion is more advanced than rill erosion.",
+   "Silvi-pastoral systems combine trees and pasture.",
+   "Agroforestry can improve farm income and soil organic matter."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: CRIDA is at Hyderabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d45",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Silvi-pastoral systems combine trees and pasture.",
+   "Agroforestry can improve farm income and soil organic matter.",
+   "India adopted a National Agroforestry Policy in 2014.",
+   "Mulching increases evaporation losses."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Mulching conserves soil moisture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-dryland-farming-and-agroforestry-d46",
+  "topicId": "ga1-dryland-farming-and-agroforestry",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Agroforestry can improve farm income and soil organic matter.",
+   "India adopted a National Agroforestry Policy in 2014.",
+   "Gully erosion is more advanced than rill erosion.",
+   "Paddy is the best crop for very dry tracts."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Pearl millet tolerates drought well.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d1",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A key principle of integrated farming systems is",
+  "options": [
+   "growing one crop repeatedly",
+   "removing all livestock",
+   "recycling by-products between enterprises",
+   "buying all inputs"
+  ],
+  "answer": 2,
+  "explanation": "The answer is recycling by-products between enterprises.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d2",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rice with fish and ducks in the same field is an example of",
+  "options": [
+   "monoculture",
+   "integrated farming",
+   "shifting cultivation",
+   "hydroponics"
+  ],
+  "answer": 1,
+  "explanation": "The answer is integrated farming.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d3",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Slurry from a biogas plant is mainly used as",
+  "options": [
+   "manure",
+   "fuel oil",
+   "animal drug",
+   "pesticide solvent"
+  ],
+  "answer": 0,
+  "explanation": "The answer is manure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d4",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Vermicompost is prepared with the help of",
+  "options": [
+   "earthworms",
+   "termites only",
+   "snails",
+   "honey bees"
+  ],
+  "answer": 0,
+  "explanation": "The answer is earthworms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d5",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which gas is the main emission from enteric fermentation in cattle?",
+  "options": [
+   "Nitrous oxide",
+   "Oxygen",
+   "Ozone",
+   "Methane"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Methane.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d6",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is the major anthropogenic greenhouse gas by volume of emissions?",
+  "options": [
+   "Argon",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Helium"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Carbon dioxide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d7",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Alternate wetting and drying of rice mainly reduces",
+  "options": [
+   "rainfall",
+   "methane emission",
+   "seed viability",
+   "soil pH to zero"
+  ],
+  "answer": 1,
+  "explanation": "The answer is methane emission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d8",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Neem-coated urea helps by",
+  "options": [
+   "adding potassium",
+   "slowing nitrification and reducing losses",
+   "killing all soil life",
+   "raising methane"
+  ],
+  "answer": 1,
+  "explanation": "The answer is slowing nitrification and reducing losses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d9",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Actions that help farming cope with climate impacts are called",
+  "options": [
+   "adaptation",
+   "mitigation",
+   "sequestration only",
+   "emission trading"
+  ],
+  "answer": 0,
+  "explanation": "The answer is adaptation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d10",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Storing carbon in soils and trees is",
+  "options": [
+   "eutrophication",
+   "nitrification",
+   "salinisation",
+   "carbon sequestration"
+  ],
+  "answer": 3,
+  "explanation": "The answer is carbon sequestration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d11",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Intergovernmental Panel on Climate Change was set up in",
+  "options": [
+   "1972",
+   "1997",
+   "1988",
+   "2015"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1988.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d12",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The UNFCCC was adopted in",
+  "options": [
+   "1985",
+   "2005",
+   "1992",
+   "2010"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d13",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Kyoto Protocol was adopted in",
+  "options": [
+   "1992",
+   "1997",
+   "2015",
+   "1987"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1997.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d14",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Paris Agreement was adopted in",
+  "options": [
+   "2015",
+   "1997",
+   "2009",
+   "2021"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2015.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d15",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Montreal Protocol deals with",
+  "options": [
+   "biodiversity trade",
+   "desertification",
+   "wetlands",
+   "ozone depleting substances"
+  ],
+  "answer": 3,
+  "explanation": "The answer is ozone depleting substances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d16",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's National Action Plan on Climate Change was released in",
+  "options": [
+   "1998",
+   "2014",
+   "2020",
+   "2008"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2008.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d17",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NICRA was launched by ICAR in",
+  "options": [
+   "2001",
+   "2016",
+   "2011",
+   "2020"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 2011.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d18",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India pledged net zero emissions by",
+  "options": [
+   "2030",
+   "2070",
+   "2050",
+   "2100"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2070.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d19",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The international day observed as World Environment Day is",
+  "options": [
+   "5 June",
+   "22 April",
+   "16 September",
+   "5 December"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 5 June.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d20",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Soil Day is observed on",
+  "options": [
+   "5 December",
+   "22 March",
+   "5 June",
+   "16 October"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 5 December.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d21",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which is NOT a principle of conservation agriculture?",
+  "options": [
+   "Minimum soil disturbance",
+   "Permanent soil cover",
+   "Crop rotation",
+   "Intensive repeated tillage"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Intensive repeated tillage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d22",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Zero-till wheat after rice helps mainly by",
+  "options": [
+   "increasing ploughing",
+   "removing all residue",
+   "saving time and residue burning",
+   "needing more diesel"
+  ],
+  "answer": 2,
+  "explanation": "The answer is saving time and residue burning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d23",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Happy Seeder is used to",
+  "options": [
+   "harvest fish",
+   "sow wheat into standing rice residue",
+   "dry grain",
+   "spray orchards"
+  ],
+  "answer": 1,
+  "explanation": "The answer is sow wheat into standing rice residue.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d24",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Burning crop residue mainly causes",
+  "options": [
+   "higher organic matter",
+   "air pollution and nutrient loss",
+   "more earthworms",
+   "lower emissions"
+  ],
+  "answer": 1,
+  "explanation": "The answer is air pollution and nutrient loss.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d25",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Higher night temperatures in wheat grain filling tend to",
+  "options": [
+   "reduce yield",
+   "raise yield greatly",
+   "have no effect",
+   "stop weeds"
+  ],
+  "answer": 0,
+  "explanation": "The answer is reduce yield.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d26",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Residue burning should be avoided.\nReason (R): It loses nutrients and pollutes the air.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Both effects.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d27",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Integrated farming improves year-round employment.\nReason (R): Different enterprises need labour at different times.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Spread of work.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d28",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Methane is emitted from flooded rice fields.\n2. Nitrogen fertilisers lead to helium emissions.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Methane is emitted from flooded rice fields. Nitrogen fertilisers lead to nitrous oxide emissions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d29",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Mitigation means only adjusting to climate impacts.\n2. The Paris Agreement was adopted in 2015.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Mitigation means reducing greenhouse gas emissions or increasing sinks. The Paris Agreement was adopted in 2015.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d30",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. IFS can reduce farm risk.\n2. Conservation agriculture keeps soil covered.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: IFS can reduce farm risk. Conservation agriculture keeps soil covered.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d31",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The Kyoto Protocol was made to protect the ozone layer.\n2. Biogas is mainly oxygen.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Ozone protection is covered by the Montreal Protocol. Biogas is mainly methane.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d32",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Flooded rice, (Q) Nitrogen fertiliser, (R) Diesel pump with (1) carbon dioxide, (2) methane, (3) nitrous oxide.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Flooded rice: methane; Nitrogen fertiliser: nitrous oxide; Diesel pump: carbon dioxide",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d33",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) IPCC, (Q) UNFCCC, (R) Paris Agreement with (1) 1992, (2) 2015, (3) 1988.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "IPCC: 1988; UNFCCC: 1992; Paris Agreement: 2015",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d34",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Vermicompost, (Q) Apiary, (R) Sericulture with (1) honey bees, (2) earthworms, (3) silkworms.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Vermicompost: earthworms; Apiary: honey bees; Sericulture: silkworms",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d35",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Methane is emitted from flooded rice fields.",
+   "Nitrogen fertilisers lead to helium emissions.",
+   "Mitigation means only adjusting to climate impacts.",
+   "The Paris Agreement was adopted in 1997."
+  ],
+  "answer": 0,
+  "explanation": "Methane is emitted from flooded rice fields.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d36",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Nitrogen fertilisers lead to nitrous oxide emissions.",
+   "Mitigation means only adjusting to climate impacts.",
+   "The Paris Agreement was adopted in 1997.",
+   "IFS increases dependence on a single enterprise."
+  ],
+  "answer": 0,
+  "explanation": "Nitrogen fertilisers lead to nitrous oxide emissions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d37",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Paris Agreement was adopted in 1997.",
+   "IFS increases dependence on a single enterprise.",
+   "Conservation agriculture requires bare soil.",
+   "Mitigation means reducing greenhouse gas emissions or increasing sinks."
+  ],
+  "answer": 3,
+  "explanation": "Mitigation means reducing greenhouse gas emissions or increasing sinks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d38",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "IFS increases dependence on a single enterprise.",
+   "Conservation agriculture requires bare soil.",
+   "The Paris Agreement was adopted in 2015.",
+   "The Kyoto Protocol was made to protect the ozone layer."
+  ],
+  "answer": 2,
+  "explanation": "The Paris Agreement was adopted in 2015.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d39",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Conservation agriculture requires bare soil.",
+   "IFS can reduce farm risk.",
+   "The Kyoto Protocol was made to protect the ozone layer.",
+   "Biogas is mainly oxygen."
+  ],
+  "answer": 1,
+  "explanation": "IFS can reduce farm risk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d40",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Kyoto Protocol was made to protect the ozone layer.",
+   "Conservation agriculture keeps soil covered.",
+   "Biogas is mainly oxygen.",
+   "Flooded rice fields are a major source of CFCs."
+  ],
+  "answer": 1,
+  "explanation": "Conservation agriculture keeps soil covered.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d41",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Ozone protection is covered by the Montreal Protocol.",
+   "Biogas is mainly oxygen.",
+   "Flooded rice fields are a major source of CFCs.",
+   "Nitrogen fertilisers lead to helium emissions."
+  ],
+  "answer": 0,
+  "explanation": "Ozone protection is covered by the Montreal Protocol.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d42",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Flooded rice fields are a major source of CFCs.",
+   "Nitrogen fertilisers lead to helium emissions.",
+   "Mitigation means only adjusting to climate impacts.",
+   "Biogas is mainly methane."
+  ],
+  "answer": 3,
+  "explanation": "Biogas is mainly methane.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d43",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Nitrogen fertilisers lead to nitrous oxide emissions.",
+   "The Paris Agreement was adopted in 2015.",
+   "Flooded rice fields are a major source of CFCs.",
+   "Conservation agriculture keeps soil covered."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Methane is emitted from flooded rice fields.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d44",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The Paris Agreement was adopted in 2015.",
+   "Conservation agriculture keeps soil covered.",
+   "Mitigation means only adjusting to climate impacts.",
+   "Biogas is mainly methane."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Mitigation means reducing greenhouse gas emissions or increasing sinks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d45",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Conservation agriculture keeps soil covered.",
+   "IFS increases dependence on a single enterprise.",
+   "Biogas is mainly methane.",
+   "Nitrogen fertilisers lead to nitrous oxide emissions."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: IFS can reduce farm risk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga1-integrated-farming-systems-and-climate-change-d46",
+  "topicId": "ga1-integrated-farming-systems-and-climate-change",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The Kyoto Protocol was made to protect the ozone layer.",
+   "Biogas is mainly methane.",
+   "Nitrogen fertilisers lead to nitrous oxide emissions.",
+   "The Paris Agreement was adopted in 2015."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Ozone protection is covered by the Montreal Protocol.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

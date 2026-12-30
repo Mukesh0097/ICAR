@@ -1,0 +1,1942 @@
+[
+ {
+  "id": "qa4-time-and-distance-d1",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "36 km/h in metres per second is",
+  "options": [
+   "10 m/s",
+   "129.6 m/s",
+   "15 m/s",
+   "3.6 m/s"
+  ],
+  "answer": 0,
+  "explanation": "× 5/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d2",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "54 km/h in metres per second is",
+  "options": [
+   "194.4 m/s",
+   "20 m/s",
+   "5.4 m/s",
+   "15 m/s"
+  ],
+  "answer": 3,
+  "explanation": "× 5/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d3",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "72 km/h in metres per second is",
+  "options": [
+   "259.2 m/s",
+   "25 m/s",
+   "20 m/s",
+   "7.2 m/s"
+  ],
+  "answer": 2,
+  "explanation": "× 5/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d4",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "90 km/h in metres per second is",
+  "options": [
+   "324 m/s",
+   "25 m/s",
+   "30 m/s",
+   "9 m/s"
+  ],
+  "answer": 1,
+  "explanation": "× 5/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d5",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "108 km/h in metres per second is",
+  "options": [
+   "388.8 m/s",
+   "30 m/s",
+   "35 m/s",
+   "10.8 m/s"
+  ],
+  "answer": 1,
+  "explanation": "× 5/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d6",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "126 km/h in metres per second is",
+  "options": [
+   "35 m/s",
+   "453.6 m/s",
+   "40 m/s",
+   "12.6 m/s"
+  ],
+  "answer": 0,
+  "explanation": "× 5/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d7",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A bus covers 240 km in 4 hours. The time to cover 600 km at the same speed is",
+  "options": [
+   "8 h",
+   "12 h",
+   "11 h",
+   "10 h"
+  ],
+  "answer": 3,
+  "explanation": "Speed 60 km/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d8",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A bus covers 350 km in 5 hours. The time to cover 875 km at the same speed is",
+  "options": [
+   "10 h",
+   "15 h",
+   "12.5 h",
+   "13.5 h"
+  ],
+  "answer": 2,
+  "explanation": "Speed 70 km/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d9",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A bus covers 432 km in 6 hours. The time to cover 1080 km at the same speed is",
+  "options": [
+   "12 h",
+   "18 h",
+   "15 h",
+   "16 h"
+  ],
+  "answer": 2,
+  "explanation": "Speed 72 km/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d10",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A bus covers 560 km in 8 hours. The time to cover 1400 km at the same speed is",
+  "options": [
+   "16 h",
+   "20 h",
+   "24 h",
+   "21 h"
+  ],
+  "answer": 1,
+  "explanation": "Speed 70 km/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d11",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A bus covers 675 km in 9 hours. The time to cover 1687.5 km at the same speed is",
+  "options": [
+   "22.5 h",
+   "18 h",
+   "27 h",
+   "23.5 h"
+  ],
+  "answer": 0,
+  "explanation": "Speed 75 km/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d12",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A bus covers 198 km in 3 hours. The time to cover 495 km at the same speed is",
+  "options": [
+   "6 h",
+   "9 h",
+   "8.5 h",
+   "7.5 h"
+  ],
+  "answer": 3,
+  "explanation": "Speed 66 km/h.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d13",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 150 m long train running at 54 km/h crosses a pole in",
+  "options": [
+   "2.78 s",
+   "20 s",
+   "15 s",
+   "10 s"
+  ],
+  "answer": 3,
+  "explanation": "Length ÷ speed in m/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d14",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 200 m long train running at 72 km/h crosses a pole in",
+  "options": [
+   "2.78 s",
+   "20 s",
+   "10 s",
+   "15 s"
+  ],
+  "answer": 2,
+  "explanation": "Length ÷ speed in m/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d15",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 180 m long train running at 36 km/h crosses a pole in",
+  "options": [
+   "5 s",
+   "18 s",
+   "36 s",
+   "23 s"
+  ],
+  "answer": 1,
+  "explanation": "Length ÷ speed in m/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d16",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 250 m long train running at 90 km/h crosses a pole in",
+  "options": [
+   "10 s",
+   "2.78 s",
+   "20 s",
+   "15 s"
+  ],
+  "answer": 0,
+  "explanation": "Length ÷ speed in m/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d17",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 120 m long train running at 48 km/h crosses a pole in",
+  "options": [
+   "9 s",
+   "2.5 s",
+   "18 s",
+   "14 s"
+  ],
+  "answer": 0,
+  "explanation": "Length ÷ speed in m/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d18",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 300 m long train running at 108 km/h crosses a pole in",
+  "options": [
+   "2.78 s",
+   "20 s",
+   "15 s",
+   "10 s"
+  ],
+  "answer": 3,
+  "explanation": "Length ÷ speed in m/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d19",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 120 m train at 54 km/h crosses a 180 m platform in",
+  "options": [
+   "8 s",
+   "12 s",
+   "20 s",
+   "5.56 s"
+  ],
+  "answer": 2,
+  "explanation": "Add the lengths.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d20",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 150 m train at 72 km/h crosses a 250 m platform in",
+  "options": [
+   "7.5 s",
+   "20 s",
+   "12.5 s",
+   "5.56 s"
+  ],
+  "answer": 1,
+  "explanation": "Add the lengths.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d21",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 200 m train at 36 km/h crosses a 160 m platform in",
+  "options": [
+   "20 s",
+   "36 s",
+   "16 s",
+   "10 s"
+  ],
+  "answer": 1,
+  "explanation": "Add the lengths.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d22",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 100 m train at 90 km/h crosses a 300 m platform in",
+  "options": [
+   "16 s",
+   "4 s",
+   "12 s",
+   "4.44 s"
+  ],
+  "answer": 0,
+  "explanation": "Add the lengths.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d23",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A 180 m train at 108 km/h crosses a 120 m platform in",
+  "options": [
+   "6 s",
+   "4 s",
+   "2.78 s",
+   "10 s"
+  ],
+  "answer": 3,
+  "explanation": "Add the lengths.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d24",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Trains of length 140 m and 160 m run in opposite directions at 60 and 48 km/h. They cross each other in",
+  "options": [
+   "90 s",
+   "4.67 s",
+   "10 s",
+   "2.78 s"
+  ],
+  "answer": 2,
+  "explanation": "Relative speed is the sum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d25",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Trains of length 200 m and 100 m run in opposite directions at 54 and 36 km/h. They cross each other in",
+  "options": [
+   "60 s",
+   "8 s",
+   "12 s",
+   "3.33 s"
+  ],
+  "answer": 2,
+  "explanation": "Relative speed is the sum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d26",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Trains of length 120 m and 130 m run in opposite directions at 42 and 48 km/h. They cross each other in",
+  "options": [
+   "150 s",
+   "10 s",
+   "4.8 s",
+   "2.78 s"
+  ],
+  "answer": 1,
+  "explanation": "Relative speed is the sum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d27",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Trains of length 150 m and 150 m run in opposite directions at 70 and 38 km/h. They cross each other in",
+  "options": [
+   "10 s",
+   "33.75 s",
+   "5 s",
+   "2.78 s"
+  ],
+  "answer": 0,
+  "explanation": "Relative speed is the sum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d28",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Trains of length 110 m and 90 m run in opposite directions at 45 and 27 km/h. They cross each other in",
+  "options": [
+   "40 s",
+   "5.5 s",
+   "2.78 s",
+   "10 s"
+  ],
+  "answer": 3,
+  "explanation": "Relative speed is the sum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d29",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat's speed in still water is 12 km/h and the stream 3 km/h. The time to go 45 km downstream is",
+  "options": [
+   "5 h",
+   "3.75 h",
+   "15 h",
+   "3 h"
+  ],
+  "answer": 3,
+  "explanation": "Downstream speed 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d30",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat's speed in still water is 15 km/h and the stream 5 km/h. The time to go 60 km downstream is",
+  "options": [
+   "6 h",
+   "4 h",
+   "3 h",
+   "12 h"
+  ],
+  "answer": 2,
+  "explanation": "Downstream speed 20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d31",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat's speed in still water is 18 km/h and the stream 4 km/h. The time to go 70 km downstream is",
+  "options": [
+   "5 h",
+   "3.18 h",
+   "3.89 h",
+   "17.5 h"
+  ],
+  "answer": 1,
+  "explanation": "Downstream speed 22.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d32",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat's speed in still water is 10 km/h and the stream 2 km/h. The time to go 48 km downstream is",
+  "options": [
+   "4 h",
+   "6 h",
+   "4.8 h",
+   "24 h"
+  ],
+  "answer": 0,
+  "explanation": "Downstream speed 12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d33",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat's speed in still water is 20 km/h and the stream 6 km/h. The time to go 78 km downstream is",
+  "options": [
+   "3 h",
+   "5.57 h",
+   "3.9 h",
+   "13 h"
+  ],
+  "answer": 0,
+  "explanation": "Downstream speed 26.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d34",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat goes 16 km/h downstream and 10 km/h upstream. The speed of the stream is",
+  "options": [
+   "13 km/h",
+   "6 km/h",
+   "4 km/h",
+   "3 km/h"
+  ],
+  "answer": 3,
+  "explanation": "(down − up)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d35",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat goes 21 km/h downstream and 13 km/h upstream. The speed of the stream is",
+  "options": [
+   "17 km/h",
+   "8 km/h",
+   "4 km/h",
+   "5 km/h"
+  ],
+  "answer": 2,
+  "explanation": "(down − up)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d36",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat goes 14 km/h downstream and 8 km/h upstream. The speed of the stream is",
+  "options": [
+   "11 km/h",
+   "3 km/h",
+   "6 km/h",
+   "4 km/h"
+  ],
+  "answer": 1,
+  "explanation": "(down − up)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d37",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat goes 25 km/h downstream and 15 km/h upstream. The speed of the stream is",
+  "options": [
+   "20 km/h",
+   "5 km/h",
+   "10 km/h",
+   "6 km/h"
+  ],
+  "answer": 1,
+  "explanation": "(down − up)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d38",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A boat goes 30 km/h downstream and 18 km/h upstream. The speed of the stream is",
+  "options": [
+   "6 km/h",
+   "24 km/h",
+   "12 km/h",
+   "7 km/h"
+  ],
+  "answer": 0,
+  "explanation": "(down − up)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d39",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Walking at 3/4 of the usual speed, a person is 20 minutes late. The usual time is",
+  "options": [
+   "80 minutes",
+   "26.67 minutes",
+   "61 minutes",
+   "60 minutes"
+  ],
+  "answer": 3,
+  "explanation": "Time becomes 4/3 of usual.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d40",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Walking at 4/5 of the usual speed, a person is 15 minutes late. The usual time is",
+  "options": [
+   "75 minutes",
+   "18.75 minutes",
+   "60 minutes",
+   "61 minutes"
+  ],
+  "answer": 2,
+  "explanation": "Time becomes 5/4 of usual.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d41",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Walking at 5/6 of the usual speed, a person is 12 minutes late. The usual time is",
+  "options": [
+   "72 minutes",
+   "14.4 minutes",
+   "60 minutes",
+   "61 minutes"
+  ],
+  "answer": 2,
+  "explanation": "Time becomes 6/5 of usual.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d42",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Walking at 2/3 of the usual speed, a person is 30 minutes late. The usual time is",
+  "options": [
+   "90 minutes",
+   "60 minutes",
+   "45 minutes",
+   "61 minutes"
+  ],
+  "answer": 1,
+  "explanation": "Time becomes 3/2 of usual.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d43",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Walking at 5/7 of the usual speed, a person is 8 minutes late. The usual time is",
+  "options": [
+   "20 minutes",
+   "28 minutes",
+   "11.2 minutes",
+   "21 minutes"
+  ],
+  "answer": 0,
+  "explanation": "Time becomes 7/5 of usual.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d44",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two cars start together from the same point in the same direction at 40 and 60 km/h. After 3 hours they are apart by",
+  "options": [
+   "300 km",
+   "20 km",
+   "180 km",
+   "60 km"
+  ],
+  "answer": 3,
+  "explanation": "Relative speed 20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d45",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two cars start together from the same point in the same direction at 30 and 70 km/h. After 3 hours they are apart by",
+  "options": [
+   "300 km",
+   "40 km",
+   "210 km",
+   "120 km"
+  ],
+  "answer": 3,
+  "explanation": "Relative speed 40.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d46",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two cars start together from the same point in the same direction at 45 and 55 km/h. After 3 hours they are apart by",
+  "options": [
+   "300 km",
+   "10 km",
+   "30 km",
+   "165 km"
+  ],
+  "answer": 2,
+  "explanation": "Relative speed 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d47",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two cars start together from the same point in the same direction at 60 and 80 km/h. After 3 hours they are apart by",
+  "options": [
+   "420 km",
+   "60 km",
+   "20 km",
+   "240 km"
+  ],
+  "answer": 1,
+  "explanation": "Relative speed 20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d48",
+  "topicId": "qa4-time-and-distance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For a fixed distance, speed and time are",
+  "options": [
+   "inversely proportional",
+   "directly proportional",
+   "unrelated",
+   "equal"
+  ],
+  "answer": 0,
+  "explanation": "Their product is constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-distance-d49",
+  "topicId": "qa4-time-and-distance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Two bodies moving in opposite directions approach at the sum of their speeds.\nReason (R): Each closes the gap independently.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Contributions add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d1",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A can do a job in 12 days and B in 24 days. Working together they take",
+  "options": [
+   "18 days",
+   "36 days",
+   "24 days",
+   "8 days"
+  ],
+  "answer": 3,
+  "explanation": "ab/(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d2",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A can do a job in 10 days and B in 15 days. Working together they take",
+  "options": [
+   "12.5 days",
+   "25 days",
+   "6 days",
+   "30 days"
+  ],
+  "answer": 2,
+  "explanation": "ab/(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d3",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A can do a job in 20 days and B in 30 days. Working together they take",
+  "options": [
+   "25 days",
+   "12 days",
+   "50 days",
+   "60 days"
+  ],
+  "answer": 1,
+  "explanation": "ab/(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d4",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A can do a job in 18 days and B in 36 days. Working together they take",
+  "options": [
+   "27 days",
+   "12 days",
+   "54 days",
+   "36 days"
+  ],
+  "answer": 1,
+  "explanation": "ab/(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d5",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A can do a job in 6 days and B in 12 days. Working together they take",
+  "options": [
+   "4 days",
+   "9 days",
+   "18 days",
+   "12 days"
+  ],
+  "answer": 0,
+  "explanation": "ab/(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d6",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A can do a job in 15 days and B in 30 days. Working together they take",
+  "options": [
+   "22.5 days",
+   "45 days",
+   "30 days",
+   "10 days"
+  ],
+  "answer": 3,
+  "explanation": "ab/(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d7",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A and B together finish a job in 8 days; A alone takes 12 days. B alone takes",
+  "options": [
+   "4 days",
+   "20 days",
+   "24 days",
+   "4.8 days"
+  ],
+  "answer": 2,
+  "explanation": "1/B = 1/8 − 1/12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d8",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A and B together finish a job in 10 days; A alone takes 15 days. B alone takes",
+  "options": [
+   "5 days",
+   "25 days",
+   "30 days",
+   "6 days"
+  ],
+  "answer": 2,
+  "explanation": "1/B = 1/10 − 1/15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d9",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A and B together finish a job in 6 days; A alone takes 24 days. B alone takes",
+  "options": [
+   "18 days",
+   "8 days",
+   "30 days",
+   "4.8 days"
+  ],
+  "answer": 1,
+  "explanation": "1/B = 1/6 − 1/24.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d10",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A and B together finish a job in 12 days; A alone takes 20 days. B alone takes",
+  "options": [
+   "30 days",
+   "8 days",
+   "32 days",
+   "7.5 days"
+  ],
+  "answer": 0,
+  "explanation": "1/B = 1/12 − 1/20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d11",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A and B together finish a job in 9 days; A alone takes 18 days. B alone takes",
+  "options": [
+   "9 days",
+   "27 days",
+   "6 days",
+   "18 days"
+  ],
+  "answer": 3,
+  "explanation": "1/B = 1/9 − 1/18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d12",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A, B and C can do a job in 6, 8 and 12 days. All together they take",
+  "options": [
+   "8.67 days",
+   "12/5 days",
+   "16/3 days",
+   "8/3 days"
+  ],
+  "answer": 3,
+  "explanation": "Work 24 units at 9 per day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d13",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A, B and C can do a job in 10, 12 and 15 days. All together they take",
+  "options": [
+   "12.33 days",
+   "15/4 days",
+   "4 days",
+   "8 days"
+  ],
+  "answer": 2,
+  "explanation": "Work 60 units at 15 per day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d14",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A, B and C can do a job in 12, 15 and 20 days. All together they take",
+  "options": [
+   "15.67 days",
+   "5 days",
+   "60/13 days",
+   "10 days"
+  ],
+  "answer": 1,
+  "explanation": "Work 60 units at 12 per day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d15",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A, B and C can do a job in 9, 18 and 6 days. All together they take",
+  "options": [
+   "3 days",
+   "11 days",
+   "18/7 days",
+   "6 days"
+  ],
+  "answer": 0,
+  "explanation": "Work 18 units at 6 per day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d16",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A, B and C can do a job in 20, 30 and 60 days. All together they take",
+  "options": [
+   "10 days",
+   "36.67 days",
+   "60/7 days",
+   "20 days"
+  ],
+  "answer": 0,
+  "explanation": "Work 60 units at 6 per day.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d17",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "15 men can finish a work in 20 days. 25 men will finish it in",
+  "options": [
+   "33.33 days",
+   "15 days",
+   "30 days",
+   "12 days"
+  ],
+  "answer": 3,
+  "explanation": "M1D1 = M2D2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d18",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "24 men can finish a work in 15 days. 36 men will finish it in",
+  "options": [
+   "22.5 days",
+   "13 days",
+   "10 days",
+   "27 days"
+  ],
+  "answer": 2,
+  "explanation": "M1D1 = M2D2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d19",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "40 men can finish a work in 12 days. 30 men will finish it in",
+  "options": [
+   "9 days",
+   "16 days",
+   "19 days",
+   "2 days"
+  ],
+  "answer": 1,
+  "explanation": "M1D1 = M2D2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d20",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "18 men can finish a work in 28 days. 24 men will finish it in",
+  "options": [
+   "37.33 days",
+   "21 days",
+   "24 days",
+   "34 days"
+  ],
+  "answer": 1,
+  "explanation": "M1D1 = M2D2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d21",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "35 men can finish a work in 16 days. 20 men will finish it in",
+  "options": [
+   "28 days",
+   "9.14 days",
+   "31 days",
+   "1 days"
+  ],
+  "answer": 0,
+  "explanation": "M1D1 = M2D2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d22",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "12 workers working 6 hours a day finish a job in 8 days. 9 workers working 6 hours a day need",
+  "options": [
+   "6 days",
+   "64 days",
+   "12.67 days",
+   "10.67 days"
+  ],
+  "answer": 3,
+  "explanation": "Man-hours are constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d23",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "10 workers working 8 hours a day finish a job in 6 days. 5 workers working 8 hours a day need",
+  "options": [
+   "3 days",
+   "96 days",
+   "12 days",
+   "14 days"
+  ],
+  "answer": 2,
+  "explanation": "Man-hours are constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d24",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "20 workers working 9 hours a day finish a job in 12 days. 16 workers working 9 hours a day need",
+  "options": [
+   "9.6 days",
+   "135 days",
+   "15 days",
+   "17 days"
+  ],
+  "answer": 2,
+  "explanation": "Man-hours are constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d25",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "15 workers working 8 hours a day finish a job in 10 days. 12 workers working 8 hours a day need",
+  "options": [
+   "8 days",
+   "12.5 days",
+   "100 days",
+   "14.5 days"
+  ],
+  "answer": 1,
+  "explanation": "Man-hours are constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d26",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "16 workers working 6 hours a day finish a job in 9 days. 12 workers working 6 hours a day need",
+  "options": [
+   "12 days",
+   "6.75 days",
+   "72 days",
+   "14 days"
+  ],
+  "answer": 0,
+  "explanation": "Man-hours are constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d27",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pipe fills a tank in 4 hours and a leak empties it in 6 hours. With both open the tank fills in",
+  "options": [
+   "2.4 hours",
+   "2 hours",
+   "10 hours",
+   "12 hours"
+  ],
+  "answer": 3,
+  "explanation": "Net rate 1/4 − 1/6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d28",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pipe fills a tank in 3 hours and a leak empties it in 12 hours. With both open the tank fills in",
+  "options": [
+   "2.4 hours",
+   "9 hours",
+   "15 hours",
+   "4 hours"
+  ],
+  "answer": 3,
+  "explanation": "Net rate 1/3 − 1/12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d29",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pipe fills a tank in 5 hours and a leak empties it in 20 hours. With both open the tank fills in",
+  "options": [
+   "4 hours",
+   "15 hours",
+   "6.67 hours",
+   "25 hours"
+  ],
+  "answer": 2,
+  "explanation": "Net rate 1/5 − 1/20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d30",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pipe fills a tank in 6 hours and a leak empties it in 8 hours. With both open the tank fills in",
+  "options": [
+   "3.43 hours",
+   "24 hours",
+   "2 hours",
+   "14 hours"
+  ],
+  "answer": 1,
+  "explanation": "Net rate 1/6 − 1/8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d31",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pipe fills a tank in 10 hours and a leak empties it in 15 hours. With both open the tank fills in",
+  "options": [
+   "30 hours",
+   "6 hours",
+   "5 hours",
+   "25 hours"
+  ],
+  "answer": 0,
+  "explanation": "Net rate 1/10 − 1/15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d32",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A can do a job in 10 days and B in 15. They do it together for ₹1500. A's share is",
+  "options": [
+   "₹900",
+   "₹600",
+   "₹750",
+   "₹1000"
+  ],
+  "answer": 0,
+  "explanation": "Shares ∝ rates, 15:10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d33",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A can do a job in 12 days and B in 6. They do it together for ₹900. A's share is",
+  "options": [
+   "₹600",
+   "₹450",
+   "₹400",
+   "₹300"
+  ],
+  "answer": 3,
+  "explanation": "Shares ∝ rates, 6:12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d34",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A can do a job in 8 days and B in 24. They do it together for ₹2400. A's share is",
+  "options": [
+   "₹600",
+   "₹1200",
+   "₹1800",
+   "₹1900"
+  ],
+  "answer": 2,
+  "explanation": "Shares ∝ rates, 24:8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d35",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A can do a job in 20 days and B in 30. They do it together for ₹4000. A's share is",
+  "options": [
+   "₹1600",
+   "₹2400",
+   "₹2000",
+   "₹2500"
+  ],
+  "answer": 1,
+  "explanation": "Shares ∝ rates, 30:20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d36",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A can do a job in 9 days and B in 18. They do it together for ₹2700. A's share is",
+  "options": [
+   "₹900",
+   "₹1800",
+   "₹1350",
+   "₹1900"
+  ],
+  "answer": 1,
+  "explanation": "Shares ∝ rates, 18:9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d37",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A (20 days) and B (30 days) work together for 5 days, then A leaves. B finishes the rest in",
+  "options": [
+   "17.5 days",
+   "11.67 days",
+   "25 days",
+   "22.5 days"
+  ],
+  "answer": 0,
+  "explanation": "Remaining fraction × 30.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d38",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A (15 days) and B (10 days) work together for 2 days, then A leaves. B finishes the rest in",
+  "options": [
+   "10 days",
+   "8 days",
+   "8.67 days",
+   "6.67 days"
+  ],
+  "answer": 3,
+  "explanation": "Remaining fraction × 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d39",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A (24 days) and B (36 days) work together for 6 days, then A leaves. B finishes the rest in",
+  "options": [
+   "14 days",
+   "30 days",
+   "21 days",
+   "27 days"
+  ],
+  "answer": 2,
+  "explanation": "Remaining fraction × 36.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d40",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A (30 days) and B (45 days) work together for 9 days, then A leaves. B finishes the rest in",
+  "options": [
+   "15 days",
+   "36 days",
+   "22.5 days",
+   "31.5 days"
+  ],
+  "answer": 2,
+  "explanation": "Remaining fraction × 45.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d41",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A (18 days) and B (9 days) work together for 3 days, then A leaves. B finishes the rest in",
+  "options": [
+   "9 days",
+   "4.5 days",
+   "6 days",
+   "7.5 days"
+  ],
+  "answer": 1,
+  "explanation": "Remaining fraction × 9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d42",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A is 2 times as efficient as B, who alone takes 90 days for a job. Working together they take",
+  "options": [
+   "30 days",
+   "60 days",
+   "45 days",
+   "32 days"
+  ],
+  "answer": 0,
+  "explanation": "Rates 2+1; 90/(2+1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d43",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A is 3 times as efficient as B, who alone takes 96 days for a job. Working together they take",
+  "options": [
+   "72 days",
+   "48 days",
+   "27 days",
+   "24 days"
+  ],
+  "answer": 3,
+  "explanation": "Rates 3+1; 96/(3+1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d44",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A is 2 times as efficient as B, who alone takes 135 days for a job. Working together they take",
+  "options": [
+   "90 days",
+   "67.5 days",
+   "47 days",
+   "45 days"
+  ],
+  "answer": 3,
+  "explanation": "Rates 2+1; 135/(2+1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d45",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A is 4 times as efficient as B, who alone takes 175 days for a job. Working together they take",
+  "options": [
+   "140 days",
+   "87.5 days",
+   "35 days",
+   "39 days"
+  ],
+  "answer": 2,
+  "explanation": "Rates 4+1; 175/(4+1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d46",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A is 3 times as efficient as B, who alone takes 192 days for a job. Working together they take",
+  "options": [
+   "144 days",
+   "48 days",
+   "96 days",
+   "51 days"
+  ],
+  "answer": 1,
+  "explanation": "Rates 3+1; 192/(3+1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d47",
+  "topicId": "qa4-time-and-work",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "If a person finishes a job in 8 days, the part done in one day is",
+  "options": [
+   "1/8",
+   "8",
+   "1/4",
+   "7/8"
+  ],
+  "answer": 0,
+  "explanation": "Unit work rate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa4-time-and-work-d48",
+  "topicId": "qa4-time-and-work",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Wages for a joint job are shared in the ratio of work done.\nReason (R): Payment is for work, not merely presence.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Standard rule.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

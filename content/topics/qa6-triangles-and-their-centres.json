@@ -1,7 +1,7 @@
 {
  "id": "qa6-triangles-and-their-centres",
- "explanation": "## Basics\nA **triangle** has three sides and angles summing to 180°.\n\n## Going deeper\n| Centre | Meeting point of | Fact |\n|---|---|---|\n| Centroid | Medians | Divides each 2 : 1 from the vertex |\n| Incentre | Angle bisectors | Inradius r = Area/s |\n| Circumcentre | Perpendicular bisectors | R = abc/(4 × Area) |\n| Orthocentre | Altitudes | At the right angle in a right triangle |\n\n## Example\nIn a 3-4-5 triangle, r = 6/6 = 1 and R = 2.5.\n\n## Important for the exam\n- Equilateral: all four centres coincide\n- ∠BIC = 90° + A/2",
- "revisionNote": "- Centroid 2:1\n- Right triangle: circumcentre at midpoint of hypotenuse",
+ "explanation": "## Basics\nThe angles of a triangle add to 180°; an exterior angle equals the sum of the two opposite interior angles. Any two sides together exceed the third.\n\n## 1. Centres\n| Centre | Where lines meet | Property |\n|---|---|---|\n| Centroid | Medians | Divides each median 2:1 |\n| Incentre | Angle bisectors | Equidistant from sides; ∠BIC = 90° + A/2 |\n| Circumcentre | Perpendicular bisectors | Equidistant from vertices; ∠BOC = 2A |\n| Orthocentre | Altitudes | ∠BHC = 180° − A |\n\n## 2. Right triangle\nCircumcentre is the midpoint of the hypotenuse (R = c/2); orthocentre is at the right angle; inradius r = (a+b−c)/2.\n\n## 3. Area\n½ × base × height; Heron √(s(s−a)(s−b)(s−c)). Equilateral: area √3a²/4, height √3a/2, r = a/(2√3), R = a/√3.\n\n## Worked examples\n1. **Angles in ratio 2:3:4** are **40°, 60°, 80°**.\n2. **Median 9 cm:** centroid is **6 cm** from the vertex.\n3. **∠A = 70°:** ∠BIC = **125°**, ∠BOC = **140°**, ∠BHC = **110°**.\n4. **Sides 6, 8, 10:** r = (6+8−10)/2 = **2**, R = **5**.",
+ "revisionNote": "- Centroid 2:1\n- ∠BIC = 90+A/2\n- ∠BOC = 2A\n- Right triangle R = c/2",
  "probableTypes": [
   {
    "type": "Which centre",

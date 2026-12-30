@@ -1,0 +1,3702 @@
+[
+ {
+  "id": "qa2-percentage-d1",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 15% of 240?",
+  "options": [
+   "36",
+   "360",
+   "48",
+   "31.2"
+  ],
+  "answer": 0,
+  "explanation": "15/100 × 240.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d2",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 35% of 860?",
+  "options": [
+   "3010",
+   "344",
+   "283.8",
+   "301"
+  ],
+  "answer": 3,
+  "explanation": "35/100 × 860.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d3",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 12.5% of 640?",
+  "options": [
+   "800",
+   "112",
+   "80",
+   "67.2"
+  ],
+  "answer": 2,
+  "explanation": "12.5/100 × 640.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d4",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 45% of 380?",
+  "options": [
+   "1710",
+   "171",
+   "190",
+   "163.4"
+  ],
+  "answer": 1,
+  "explanation": "45/100 × 380.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d5",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 22% of 750?",
+  "options": [
+   "1650",
+   "165",
+   "202.5",
+   "150"
+  ],
+  "answer": 1,
+  "explanation": "22/100 × 750.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d6",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "What is 8% of 1250?",
+  "options": [
+   "100",
+   "1000",
+   "162.5",
+   "75"
+  ],
+  "answer": 0,
+  "explanation": "8/100 × 1250.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d7",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A price rises by 20% and then falls by 30%. The net change is",
+  "options": [
+   "10% decrease",
+   "-4% increase",
+   "36% decrease",
+   "16% decrease"
+  ],
+  "answer": 3,
+  "explanation": "a + b + ab/100 with a=20, b=−30.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d8",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A price rises by 25% and then falls by 20%. The net change is",
+  "options": [
+   "5% increase",
+   "10% increase",
+   "0% increase",
+   "25% decrease"
+  ],
+  "answer": 2,
+  "explanation": "a + b + ab/100 with a=25, b=−20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d9",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A price rises by 10% and then falls by 10%. The net change is",
+  "options": [
+   "0% increase",
+   "1% increase",
+   "1% decrease",
+   "11% decrease"
+  ],
+  "answer": 2,
+  "explanation": "a + b + ab/100 with a=10, b=−10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d10",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A price rises by 40% and then falls by 25%. The net change is",
+  "options": [
+   "15% increase",
+   "5% increase",
+   "25% increase",
+   "35% decrease"
+  ],
+  "answer": 1,
+  "explanation": "a + b + ab/100 with a=40, b=−25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d11",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A price rises by 50% and then falls by 40%. The net change is",
+  "options": [
+   "10% decrease",
+   "10% increase",
+   "30% increase",
+   "60% decrease"
+  ],
+  "answer": 0,
+  "explanation": "a + b + ab/100 with a=50, b=−40.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d12",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A price rises by 30% and then falls by 10%. The net change is",
+  "options": [
+   "20% increase",
+   "23% increase",
+   "13% decrease",
+   "17% increase"
+  ],
+  "answer": 3,
+  "explanation": "a + b + ab/100 with a=30, b=−10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d13",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price of sugar rises by 25%. By what percent must consumption fall to keep expenditure unchanged?",
+  "options": [
+   "25%",
+   "33.33%",
+   "12.5%",
+   "20%"
+  ],
+  "answer": 3,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d14",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price of sugar rises by 20%. By what percent must consumption fall to keep expenditure unchanged?",
+  "options": [
+   "20%",
+   "25%",
+   "16.67%",
+   "10%"
+  ],
+  "answer": 2,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d15",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price of sugar rises by 60%. By what percent must consumption fall to keep expenditure unchanged?",
+  "options": [
+   "60%",
+   "37.5%",
+   "150%",
+   "30%"
+  ],
+  "answer": 1,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d16",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price of sugar rises by 100%. By what percent must consumption fall to keep expenditure unchanged?",
+  "options": [
+   "50%",
+   "100%",
+   "200%",
+   "51%"
+  ],
+  "answer": 0,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d17",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The price of sugar rises by 50%. By what percent must consumption fall to keep expenditure unchanged?",
+  "options": [
+   "33.33%",
+   "50%",
+   "100%",
+   "25%"
+  ],
+  "answer": 0,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d18",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A's income is 20% more than B's. B's income is less than A's by",
+  "options": [
+   "20%",
+   "14.29%",
+   "10%",
+   "16.67%"
+  ],
+  "answer": 3,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d19",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A's income is 25% more than B's. B's income is less than A's by",
+  "options": [
+   "25%",
+   "16.67%",
+   "20%",
+   "12.5%"
+  ],
+  "answer": 2,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d20",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A's income is 60% more than B's. B's income is less than A's by",
+  "options": [
+   "60%",
+   "37.5%",
+   "27.27%",
+   "30%"
+  ],
+  "answer": 1,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d21",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A's income is 150% more than B's. B's income is less than A's by",
+  "options": [
+   "150%",
+   "60%",
+   "37.5%",
+   "75%"
+  ],
+  "answer": 1,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d22",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A's income is 10% more than B's. B's income is less than A's by",
+  "options": [
+   "9.09%",
+   "10%",
+   "8.33%",
+   "5%"
+  ],
+  "answer": 0,
+  "explanation": "r/(100+r) × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d23",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A town of 8000 people grows 10% a year. Its population after 2 years is",
+  "options": [
+   "9600",
+   "8800",
+   "10648",
+   "9680"
+  ],
+  "answer": 3,
+  "explanation": "P(1+r/100)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d24",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A town of 12500 people grows 20% a year. Its population after 2 years is",
+  "options": [
+   "17500",
+   "15000",
+   "18000",
+   "21600"
+  ],
+  "answer": 2,
+  "explanation": "P(1+r/100)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d25",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A town of 20000 people grows 5% a year. Its population after 2 years is",
+  "options": [
+   "22000",
+   "21000",
+   "22050",
+   "23152.5"
+  ],
+  "answer": 2,
+  "explanation": "P(1+r/100)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d26",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A town of 64000 people grows 25% a year. Its population after 2 years is",
+  "options": [
+   "96000",
+   "100000",
+   "80000",
+   "125000"
+  ],
+  "answer": 1,
+  "explanation": "P(1+r/100)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d27",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A town of 5000 people grows 8% a year. Its population after 2 years is",
+  "options": [
+   "5832",
+   "5800",
+   "5400",
+   "6298.56"
+  ],
+  "answer": 0,
+  "explanation": "P(1+r/100)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d28",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A student needs 33% to pass, scores 150 and fails by 15 marks. The maximum marks are",
+  "options": [
+   "550",
+   "450",
+   "409.09",
+   "500"
+  ],
+  "answer": 3,
+  "explanation": "33% of M = 165.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d29",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A student needs 40% to pass, scores 185 and fails by 35 marks. The maximum marks are",
+  "options": [
+   "600",
+   "500",
+   "375",
+   "550"
+  ],
+  "answer": 3,
+  "explanation": "40% of M = 220.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d30",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A student needs 35% to pass, scores 142 and fails by 33 marks. The maximum marks are",
+  "options": [
+   "550",
+   "450",
+   "500",
+   "311.43"
+  ],
+  "answer": 2,
+  "explanation": "35% of M = 175.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d31",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A student needs 30% to pass, scores 100 and fails by 20 marks. The maximum marks are",
+  "options": [
+   "450",
+   "400",
+   "350",
+   "266.67"
+  ],
+  "answer": 1,
+  "explanation": "30% of M = 120.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d32",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A student needs 36% to pass, scores 190 and fails by 26 marks. The maximum marks are",
+  "options": [
+   "600",
+   "650",
+   "550",
+   "455.56"
+  ],
+  "answer": 0,
+  "explanation": "36% of M = 216.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d33",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In a two-candidate election the winner gets 60% of 4000 valid votes. The winning margin is",
+  "options": [
+   "800",
+   "2400",
+   "1600",
+   "400"
+  ],
+  "answer": 0,
+  "explanation": "(60% − 40%) of 4000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d34",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In a two-candidate election the winner gets 55% of 12000 valid votes. The winning margin is",
+  "options": [
+   "6600",
+   "5400",
+   "600",
+   "1200"
+  ],
+  "answer": 3,
+  "explanation": "(55% − 45%) of 12000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d35",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In a two-candidate election the winner gets 65% of 9000 valid votes. The winning margin is",
+  "options": [
+   "5850",
+   "3150",
+   "2700",
+   "1350"
+  ],
+  "answer": 2,
+  "explanation": "(65% − 35%) of 9000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d36",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In a two-candidate election the winner gets 58% of 25000 valid votes. The winning margin is",
+  "options": [
+   "14500",
+   "4000",
+   "10500",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "(58% − 42%) of 25000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d37",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In a two-candidate election the winner gets 70% of 5000 valid votes. The winning margin is",
+  "options": [
+   "3500",
+   "2000",
+   "1500",
+   "1000"
+  ],
+  "answer": 1,
+  "explanation": "(70% − 30%) of 5000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d38",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "45 is what percent of 180?",
+  "options": [
+   "25%",
+   "400%",
+   "2.5%",
+   "75%"
+  ],
+  "answer": 0,
+  "explanation": "45/180 × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d39",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "36 is what percent of 48?",
+  "options": [
+   "133.33%",
+   "7.5%",
+   "25%",
+   "75%"
+  ],
+  "answer": 3,
+  "explanation": "36/48 × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d40",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "18 is what percent of 120?",
+  "options": [
+   "666.67%",
+   "1.5%",
+   "15%",
+   "85%"
+  ],
+  "answer": 2,
+  "explanation": "18/120 × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d41",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "75 is what percent of 60?",
+  "options": [
+   "80%",
+   "12.5%",
+   "125%",
+   "-25%"
+  ],
+  "answer": 2,
+  "explanation": "75/60 × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d42",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "210 is what percent of 840?",
+  "options": [
+   "400%",
+   "25%",
+   "2.5%",
+   "75%"
+  ],
+  "answer": 1,
+  "explanation": "210/840 × 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d43",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A value of 100 is increased by 20%, then by 30%, then decreased by 40%. The final value is",
+  "options": [
+   "93.6",
+   "110",
+   "98.6",
+   "88.6"
+  ],
+  "answer": 0,
+  "explanation": "Multiply the factors.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d44",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A value of 100 is increased by 10%, then by 20%, then decreased by 25%. The final value is",
+  "options": [
+   "105",
+   "104",
+   "94",
+   "99"
+  ],
+  "answer": 3,
+  "explanation": "Multiply the factors.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d45",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A value of 100 is increased by 30%, then by 10%, then decreased by 50%. The final value is",
+  "options": [
+   "90",
+   "76.5",
+   "66.5",
+   "71.5"
+  ],
+  "answer": 3,
+  "explanation": "Multiply the factors.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d46",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A value of 100 is increased by 25%, then by 20%, then decreased by 20%. The final value is",
+  "options": [
+   "125",
+   "115",
+   "120",
+   "130"
+  ],
+  "answer": 2,
+  "explanation": "Multiply the factors.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d47",
+  "topicId": "qa2-percentage",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If x% of y equals z, then y% of x equals",
+  "options": [
+   "100z",
+   "z",
+   "z/100",
+   "xyz"
+  ],
+  "answer": 1,
+  "explanation": "Both are xy/100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-percentage-d48",
+  "topicId": "qa2-percentage",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A 10% rise followed by a 10% fall leaves a value below the start.\nReason (R): The fall is taken on a larger base.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Net −1%.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d1",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of 12, 18, 25, 31, 14 is",
+  "options": [
+   "20",
+   "25",
+   "22.5",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "Sum ÷ 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d2",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of 45, 52, 39, 60, 54 is",
+  "options": [
+   "62.5",
+   "39",
+   "50.5",
+   "50"
+  ],
+  "answer": 3,
+  "explanation": "Sum ÷ 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d3",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of 7, 11, 13, 17, 22 is",
+  "options": [
+   "17.5",
+   "13",
+   "14",
+   "15.5"
+  ],
+  "answer": 2,
+  "explanation": "Sum ÷ 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d4",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of 88, 92, 75, 81, 94 is",
+  "options": [
+   "107.5",
+   "86",
+   "75",
+   "85.5"
+  ],
+  "answer": 1,
+  "explanation": "Sum ÷ 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d5",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of 105, 120, 135, 99, 141 is",
+  "options": [
+   "150",
+   "120",
+   "135",
+   "121"
+  ],
+  "answer": 1,
+  "explanation": "Sum ÷ 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d6",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of the first 25 natural numbers is",
+  "options": [
+   "13",
+   "12.5",
+   "26",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d7",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of the first 40 natural numbers is",
+  "options": [
+   "20",
+   "41",
+   "19.5",
+   "20.5"
+  ],
+  "answer": 3,
+  "explanation": "(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d8",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of the first 99 natural numbers is",
+  "options": [
+   "49.5",
+   "100",
+   "50",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d9",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average of the first 60 natural numbers is",
+  "options": [
+   "30",
+   "61",
+   "30.5",
+   "29.5"
+  ],
+  "answer": 2,
+  "explanation": "(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d10",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average weight of 8 persons rises by 2 kg when a person of 65 kg is replaced. The new person weighs",
+  "options": [
+   "49",
+   "81",
+   "67",
+   "79"
+  ],
+  "answer": 1,
+  "explanation": "Old + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d11",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average weight of 10 persons rises by 3 kg when a person of 50 kg is replaced. The new person weighs",
+  "options": [
+   "80",
+   "20",
+   "53",
+   "77"
+  ],
+  "answer": 0,
+  "explanation": "Old + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d12",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average weight of 12 persons rises by 1.5 kg when a person of 42 kg is replaced. The new person weighs",
+  "options": [
+   "24",
+   "43.5",
+   "58.5",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "Old + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d13",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average weight of 20 persons rises by 0.5 kg when a person of 36 kg is replaced. The new person weighs",
+  "options": [
+   "26",
+   "36.5",
+   "45.5",
+   "46"
+  ],
+  "answer": 3,
+  "explanation": "Old + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d14",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average weight of 6 persons rises by 4 kg when a person of 58 kg is replaced. The new person weighs",
+  "options": [
+   "34",
+   "62",
+   "82",
+   "78"
+  ],
+  "answer": 2,
+  "explanation": "Old + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d15",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average age of 30 students is 14 years. Including the teacher, it rises by 1 year. The teacher's age is",
+  "options": [
+   "42",
+   "45",
+   "44",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "New average + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d16",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average age of 24 students is 21 years. Including the teacher, it rises by 1 year. The teacher's age is",
+  "options": [
+   "46",
+   "43",
+   "45",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "New average + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d17",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average age of 40 students is 15 years. Including the teacher, it rises by 0.5 year. The teacher's age is",
+  "options": [
+   "35.5",
+   "34",
+   "55",
+   "15.5"
+  ],
+  "answer": 0,
+  "explanation": "New average + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d18",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average age of 19 students is 11 years. Including the teacher, it rises by 1 year. The teacher's age is",
+  "options": [
+   "28",
+   "30",
+   "12",
+   "31"
+  ],
+  "answer": 3,
+  "explanation": "New average + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d19",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average age of 35 students is 16 years. Including the teacher, it rises by 0.5 year. The teacher's age is",
+  "options": [
+   "32.5",
+   "51",
+   "34",
+   "16.5"
+  ],
+  "answer": 2,
+  "explanation": "New average + n × rise.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d20",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "30 students average 40 marks and 70 students average 50. The combined average is",
+  "options": [
+   "45",
+   "47",
+   "43",
+   "49"
+  ],
+  "answer": 1,
+  "explanation": "Weighted mean.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d21",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "20 students average 55 marks and 30 students average 65. The combined average is",
+  "options": [
+   "60",
+   "61",
+   "59",
+   "63"
+  ],
+  "answer": 1,
+  "explanation": "Weighted mean.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d22",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "25 students average 60 marks and 15 students average 44. The combined average is",
+  "options": [
+   "54",
+   "52",
+   "50",
+   "56"
+  ],
+  "answer": 0,
+  "explanation": "Weighted mean.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d23",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "40 students average 72 marks and 60 students average 62. The combined average is",
+  "options": [
+   "67",
+   "68",
+   "65",
+   "66"
+  ],
+  "answer": 3,
+  "explanation": "Weighted mean.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d24",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "18 students average 30 marks and 12 students average 45. The combined average is",
+  "options": [
+   "37.5",
+   "39",
+   "36",
+   "38"
+  ],
+  "answer": 2,
+  "explanation": "Weighted mean.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d25",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A car goes to a place at 40 km/h and returns at 60 km/h. Its average speed is",
+  "options": [
+   "50 km/h",
+   "48.99 km/h",
+   "48 km/h",
+   "24 km/h"
+  ],
+  "answer": 2,
+  "explanation": "2xy/(x+y) for equal distances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d26",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A car goes to a place at 30 km/h and returns at 45 km/h. Its average speed is",
+  "options": [
+   "37.5 km/h",
+   "36 km/h",
+   "36.74 km/h",
+   "18 km/h"
+  ],
+  "answer": 1,
+  "explanation": "2xy/(x+y) for equal distances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d27",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A car goes to a place at 20 km/h and returns at 30 km/h. Its average speed is",
+  "options": [
+   "24 km/h",
+   "25 km/h",
+   "24.49 km/h",
+   "12 km/h"
+  ],
+  "answer": 0,
+  "explanation": "2xy/(x+y) for equal distances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d28",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A car goes to a place at 50 km/h and returns at 75 km/h. Its average speed is",
+  "options": [
+   "62.5 km/h",
+   "61.24 km/h",
+   "30 km/h",
+   "60 km/h"
+  ],
+  "answer": 3,
+  "explanation": "2xy/(x+y) for equal distances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d29",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A car goes to a place at 36 km/h and returns at 45 km/h. Its average speed is",
+  "options": [
+   "40.5 km/h",
+   "40.25 km/h",
+   "20 km/h",
+   "40 km/h"
+  ],
+  "answer": 3,
+  "explanation": "2xy/(x+y) for equal distances.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d30",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 5 numbers is 40. Removing one number leaves an average of 35. The removed number is",
+  "options": [
+   "5",
+   "25",
+   "60",
+   "64"
+  ],
+  "answer": 2,
+  "explanation": "5×40 − 4×35.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d31",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 9 numbers is 50. Removing one number leaves an average of 48. The removed number is",
+  "options": [
+   "2",
+   "66",
+   "18",
+   "74"
+  ],
+  "answer": 1,
+  "explanation": "9×50 − 8×48.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d32",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 11 numbers is 60. Removing one number leaves an average of 57. The removed number is",
+  "options": [
+   "90",
+   "3",
+   "33",
+   "100"
+  ],
+  "answer": 0,
+  "explanation": "11×60 − 10×57.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d33",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 6 numbers is 24. Removing one number leaves an average of 23. The removed number is",
+  "options": [
+   "29",
+   "1",
+   "6",
+   "34"
+  ],
+  "answer": 0,
+  "explanation": "6×24 − 5×23.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d34",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 8 numbers is 45. Removing one number leaves an average of 42. The removed number is",
+  "options": [
+   "3",
+   "24",
+   "73",
+   "66"
+  ],
+  "answer": 3,
+  "explanation": "8×45 − 7×42.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d35",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 11 results is 50. The average of the first 6 is 49 and of the last 6 is 52. The 6th result is",
+  "options": [
+   "62",
+   "54",
+   "56",
+   "50"
+  ],
+  "answer": 2,
+  "explanation": "Sum of both halves minus total.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d36",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 11 results is 36. The average of the first 6 is 30 and of the last 6 is 40. The 6th result is",
+  "options": [
+   "30",
+   "24",
+   "22",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Sum of both halves minus total.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d37",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 9 results is 45. The average of the first 5 is 42 and of the last 5 is 47. The 5th result is",
+  "options": [
+   "45",
+   "40",
+   "38",
+   "41"
+  ],
+  "answer": 1,
+  "explanation": "Sum of both halves minus total.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d38",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 7 results is 20. The average of the first 4 is 18 and of the last 4 is 23. The 4th result is",
+  "options": [
+   "24",
+   "28",
+   "22",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "Sum of both halves minus total.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d39",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The average of 13 results is 60. The average of the first 7 is 58 and of the last 7 is 64. The 7th result is",
+  "options": [
+   "81",
+   "72",
+   "60",
+   "74"
+  ],
+  "answer": 3,
+  "explanation": "Sum of both halves minus total.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d40",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average of some numbers is 12. If each is multiplied by 3, the new average is",
+  "options": [
+   "15",
+   "12",
+   "36",
+   "39"
+  ],
+  "answer": 2,
+  "explanation": "Average scales with the data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d41",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average of some numbers is 20. If each is multiplied by 5, the new average is",
+  "options": [
+   "25",
+   "20",
+   "100",
+   "105"
+  ],
+  "answer": 2,
+  "explanation": "Average scales with the data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d42",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average of some numbers is 18. If each is multiplied by 4, the new average is",
+  "options": [
+   "22",
+   "72",
+   "18",
+   "76"
+  ],
+  "answer": 1,
+  "explanation": "Average scales with the data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d43",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average of some numbers is 35. If each is multiplied by 7, the new average is",
+  "options": [
+   "245",
+   "42",
+   "35",
+   "252"
+  ],
+  "answer": 0,
+  "explanation": "Average scales with the data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d44",
+  "topicId": "qa2-averages",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The average of a set can",
+  "options": [
+   "exceed the largest",
+   "be below the smallest",
+   "never equal a member",
+   "lie only between its smallest and largest values"
+  ],
+  "answer": 3,
+  "explanation": "A mean is bounded by the data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-averages-d45",
+  "topicId": "qa2-averages",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Adding 5 to every observation raises the average by 5.\nReason (R): The total rises by 5 times the number of observations.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Divide by n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d1",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Divide ₹840 in the ratio 3:4. The larger share is",
+  "options": [
+   "₹360",
+   "₹120",
+   "₹480",
+   "₹420"
+  ],
+  "answer": 2,
+  "explanation": "Divide into 7 parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d2",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Divide ₹1200 in the ratio 7:5. The larger share is",
+  "options": [
+   "₹500",
+   "₹700",
+   "₹100",
+   "₹646.15"
+  ],
+  "answer": 1,
+  "explanation": "Divide into 12 parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d3",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Divide ₹960 in the ratio 5:11. The larger share is",
+  "options": [
+   "₹660",
+   "₹300",
+   "₹60",
+   "₹621.18"
+  ],
+  "answer": 0,
+  "explanation": "Divide into 16 parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d4",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Divide ₹2250 in the ratio 4:5. The larger share is",
+  "options": [
+   "₹1250",
+   "₹1000",
+   "₹250",
+   "₹1125"
+  ],
+  "answer": 0,
+  "explanation": "Divide into 9 parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d5",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Divide ₹720 in the ratio 1:5. The larger share is",
+  "options": [
+   "₹120",
+   "₹514.29",
+   "₹605",
+   "₹600"
+  ],
+  "answer": 3,
+  "explanation": "Divide into 6 parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d6",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If A:B = 2:3 and B:C = 4:5, then A:B:C is",
+  "options": [
+   "2:3:5",
+   "2:4:5",
+   "8:12:15",
+   "12:8:15"
+  ],
+  "answer": 2,
+  "explanation": "Make B equal in both ratios.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d7",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If A:B = 3:4 and B:C = 6:7, then A:B:C is",
+  "options": [
+   "3:4:7",
+   "9:12:14",
+   "3:6:7",
+   "12:9:14"
+  ],
+  "answer": 1,
+  "explanation": "Make B equal in both ratios.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d8",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If A:B = 5:6 and B:C = 9:10, then A:B:C is",
+  "options": [
+   "5:6:10",
+   "15:18:20",
+   "5:9:10",
+   "18:15:20"
+  ],
+  "answer": 1,
+  "explanation": "Make B equal in both ratios.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d9",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If A:B = 1:2 and B:C = 3:5, then A:B:C is",
+  "options": [
+   "3:6:10",
+   "1:2:5",
+   "1:3:5",
+   "6:3:10"
+  ],
+  "answer": 0,
+  "explanation": "Make B equal in both ratios.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d10",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If A:B = 4:7 and B:C = 14:9, then A:B:C is",
+  "options": [
+   "4:7:9",
+   "4:14:9",
+   "14:8:9",
+   "8:14:9"
+  ],
+  "answer": 3,
+  "explanation": "Make B equal in both ratios.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d11",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The fourth proportional to 4, 6 and 10 is",
+  "options": [
+   "6.67",
+   "2.4",
+   "15",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "bc/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d12",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The fourth proportional to 5, 8 and 15 is",
+  "options": [
+   "9.38",
+   "2.67",
+   "24",
+   "29"
+  ],
+  "answer": 2,
+  "explanation": "bc/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d13",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The fourth proportional to 3, 7 and 12 is",
+  "options": [
+   "5.14",
+   "28",
+   "1.75",
+   "31"
+  ],
+  "answer": 1,
+  "explanation": "bc/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d14",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The fourth proportional to 9, 12 and 21 is",
+  "options": [
+   "28",
+   "15.75",
+   "5.14",
+   "37"
+  ],
+  "answer": 0,
+  "explanation": "bc/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d15",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The fourth proportional to 2, 5 and 18 is",
+  "options": [
+   "7.2",
+   "0.56",
+   "47",
+   "45"
+  ],
+  "answer": 3,
+  "explanation": "bc/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d16",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mean proportional between 4 and 9 is",
+  "options": [
+   "6.5",
+   "36",
+   "20.25",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d17",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mean proportional between 16 and 25 is",
+  "options": [
+   "20.5",
+   "400",
+   "20",
+   "39.06"
+  ],
+  "answer": 2,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d18",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mean proportional between 8 and 18 is",
+  "options": [
+   "13",
+   "12",
+   "144",
+   "40.5"
+  ],
+  "answer": 1,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d19",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mean proportional between 5 and 45 is",
+  "options": [
+   "15",
+   "25",
+   "225",
+   "405"
+  ],
+  "answer": 0,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d20",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The mean proportional between 12 and 27 is",
+  "options": [
+   "18",
+   "19.5",
+   "324",
+   "60.75"
+  ],
+  "answer": 0,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d21",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The third proportional to 4 and 12 is",
+  "options": [
+   "1.33",
+   "6.93",
+   "24",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "b²/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d22",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The third proportional to 9 and 15 is",
+  "options": [
+   "5.4",
+   "11.62",
+   "25",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "b²/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d23",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The third proportional to 6 and 18 is",
+  "options": [
+   "2",
+   "54",
+   "10.39",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "b²/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d24",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The third proportional to 5 and 20 is",
+  "options": [
+   "1.25",
+   "80",
+   "10",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "b²/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d25",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The third proportional to 8 and 28 is",
+  "options": [
+   "98",
+   "2.29",
+   "14.97",
+   "56"
+  ],
+  "answer": 0,
+  "explanation": "b²/a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d26",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two numbers are in the ratio 3:5. Adding 8 to each makes it 5:7. The smaller number is",
+  "options": [
+   "20",
+   "24",
+   "13",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "(3x+8)/(5x+8) = 5/7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d27",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two numbers are in the ratio 2:3. Adding 6 to each makes it 3:4. The smaller number is",
+  "options": [
+   "18",
+   "24",
+   "12",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "(2x+6)/(3x+6) = 3/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d28",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two numbers are in the ratio 4:5. Adding 10 to each makes it 9:11. The smaller number is",
+  "options": [
+   "100",
+   "90",
+   "80",
+   "160"
+  ],
+  "answer": 2,
+  "explanation": "(4x+10)/(5x+10) = 9/11.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d29",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two numbers are in the ratio 5:7. Adding 4 to each makes it 3:4. The smaller number is",
+  "options": [
+   "28",
+   "20",
+   "24",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "(5x+4)/(7x+4) = 3/4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d30",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 1:2:3 worth ₹275. The number of 50-paise coins is",
+  "options": [
+   "200",
+   "100",
+   "300",
+   "400"
+  ],
+  "answer": 0,
+  "explanation": "Value of one ratio set is ₹2.75.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d31",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 2:3:5 worth ₹475. The number of 50-paise coins is",
+  "options": [
+   "200",
+   "500",
+   "600",
+   "300"
+  ],
+  "answer": 3,
+  "explanation": "Value of one ratio set is ₹4.75.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d32",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 5:4:2 worth ₹600. The number of 50-paise coins is",
+  "options": [
+   "400",
+   "160",
+   "640",
+   "320"
+  ],
+  "answer": 3,
+  "explanation": "Value of one ratio set is ₹7.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d33",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 3:2:1 worth ₹425. The number of 50-paise coins is",
+  "options": [
+   "300",
+   "100",
+   "200",
+   "400"
+  ],
+  "answer": 2,
+  "explanation": "Value of one ratio set is ₹4.25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d34",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "15 workers finish a job in 8 days. 12 workers of the same efficiency will take",
+  "options": [
+   "6.4 days",
+   "10 days",
+   "12 days",
+   "8 days"
+  ],
+  "answer": 1,
+  "explanation": "Inverse proportion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d35",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "24 workers finish a job in 10 days. 16 workers of the same efficiency will take",
+  "options": [
+   "15 days",
+   "6.67 days",
+   "17 days",
+   "10 days"
+  ],
+  "answer": 0,
+  "explanation": "Inverse proportion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d36",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "36 workers finish a job in 5 days. 9 workers of the same efficiency will take",
+  "options": [
+   "20 days",
+   "1.25 days",
+   "22 days",
+   "5 days"
+  ],
+  "answer": 0,
+  "explanation": "Inverse proportion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d37",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "20 workers finish a job in 18 days. 30 workers of the same efficiency will take",
+  "options": [
+   "27 days",
+   "14 days",
+   "18 days",
+   "12 days"
+  ],
+  "answer": 3,
+  "explanation": "Inverse proportion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d38",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "14 workers finish a job in 27 days. 21 workers of the same efficiency will take",
+  "options": [
+   "40.5 days",
+   "20 days",
+   "18 days",
+   "27 days"
+  ],
+  "answer": 2,
+  "explanation": "Inverse proportion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d39",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The duplicate ratio of 3:4 is",
+  "options": [
+   "6:8",
+   "9:16",
+   "27:64",
+   "4:3"
+  ],
+  "answer": 1,
+  "explanation": "Square both terms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d40",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The duplicate ratio of 5:7 is",
+  "options": [
+   "10:14",
+   "25:49",
+   "125:343",
+   "7:5"
+  ],
+  "answer": 1,
+  "explanation": "Square both terms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d41",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The duplicate ratio of 2:9 is",
+  "options": [
+   "4:81",
+   "4:18",
+   "8:729",
+   "9:2"
+  ],
+  "answer": 0,
+  "explanation": "Square both terms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d42",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The duplicate ratio of 6:11 is",
+  "options": [
+   "12:22",
+   "216:1331",
+   "11:6",
+   "36:121"
+  ],
+  "answer": 3,
+  "explanation": "Square both terms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d43",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a:b = c:d, the terms b and c are called the",
+  "options": [
+   "extremes",
+   "antecedents",
+   "means",
+   "consequents"
+  ],
+  "answer": 2,
+  "explanation": "a and d are extremes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-ratio-and-proportion-d44",
+  "topicId": "qa2-ratio-and-proportion",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Multiplying both terms of a ratio by the same non-zero number leaves it unchanged.\nReason (R): A ratio is a quotient of its terms.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "The factor cancels.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d1",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√529 =",
+  "options": [
+   "25",
+   "23",
+   "21",
+   "33"
+  ],
+  "answer": 1,
+  "explanation": "23² = 529.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d2",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√1225 =",
+  "options": [
+   "35",
+   "37",
+   "33",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "35² = 1225.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d3",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√2304 =",
+  "options": [
+   "50",
+   "46",
+   "58",
+   "48"
+  ],
+  "answer": 3,
+  "explanation": "48² = 2304.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d4",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√4761 =",
+  "options": [
+   "71",
+   "67",
+   "79",
+   "69"
+  ],
+  "answer": 3,
+  "explanation": "69² = 4761.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d5",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√7056 =",
+  "options": [
+   "86",
+   "82",
+   "84",
+   "94"
+  ],
+  "answer": 2,
+  "explanation": "84² = 7056.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d6",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√9801 =",
+  "options": [
+   "101",
+   "99",
+   "97",
+   "109"
+  ],
+  "answer": 1,
+  "explanation": "99² = 9801.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d7",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√3249 =",
+  "options": [
+   "57",
+   "59",
+   "55",
+   "67"
+  ],
+  "answer": 0,
+  "explanation": "57² = 3249.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d8",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√5776 =",
+  "options": [
+   "76",
+   "78",
+   "74",
+   "86"
+  ],
+  "answer": 0,
+  "explanation": "76² = 5776.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d9",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√0.0625 =",
+  "options": [
+   "2.5",
+   "0.025",
+   "25",
+   "0.25"
+  ],
+  "answer": 3,
+  "explanation": "0.25² = 0.0625.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d10",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√0.0049 =",
+  "options": [
+   "0.7",
+   "0.007",
+   "0.07",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "0.07² = 0.0049.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d11",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√1.44 =",
+  "options": [
+   "12",
+   "1.2",
+   "0.12",
+   "120"
+  ],
+  "answer": 1,
+  "explanation": "1.2² = 1.44.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d12",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√0.000121 =",
+  "options": [
+   "0.11",
+   "0.011",
+   "0.0011",
+   "1.1"
+  ],
+  "answer": 1,
+  "explanation": "0.011² = 0.000121.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d13",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√2.56 =",
+  "options": [
+   "1.6",
+   "16",
+   "0.16",
+   "160"
+  ],
+  "answer": 0,
+  "explanation": "1.6² = 2.56.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d14",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest number by which 180 must be multiplied to make a perfect square is",
+  "options": [
+   "10",
+   "6",
+   "25",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Multiply by each unpaired prime factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d15",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest number by which 252 must be multiplied to make a perfect square is",
+  "options": [
+   "14",
+   "8",
+   "7",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "Multiply by each unpaired prime factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d16",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest number by which 1008 must be multiplied to make a perfect square is",
+  "options": [
+   "14",
+   "8",
+   "7",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "Multiply by each unpaired prime factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d17",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest number by which 2028 must be multiplied to make a perfect square is",
+  "options": [
+   "6",
+   "3",
+   "4",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "Multiply by each unpaired prime factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d18",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest number by which 147 must be multiplied to make a perfect square is",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "Multiply by each unpaired prime factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d19",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The smallest number by which 1575 must be multiplied to make a perfect square is",
+  "options": [
+   "14",
+   "8",
+   "49",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Multiply by each unpaired prime factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d20",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be subtracted from 1000 to make it a perfect square is",
+  "options": [
+   "24",
+   "100",
+   "40",
+   "39"
+  ],
+  "answer": 3,
+  "explanation": "31² = 961 is the largest square not above 1000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d21",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be subtracted from 2000 to make it a perfect square is",
+  "options": [
+   "25",
+   "151",
+   "64",
+   "65"
+  ],
+  "answer": 2,
+  "explanation": "44² = 1936 is the largest square not above 2000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d22",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be subtracted from 5000 to make it a perfect square is",
+  "options": [
+   "41",
+   "100",
+   "239",
+   "101"
+  ],
+  "answer": 1,
+  "explanation": "70² = 4900 is the largest square not above 5000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d23",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be subtracted from 830 to make it a perfect square is",
+  "options": [
+   "46",
+   "11",
+   "101",
+   "47"
+  ],
+  "answer": 0,
+  "explanation": "28² = 784 is the largest square not above 830.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d24",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be subtracted from 4400 to make it a perfect square is",
+  "options": [
+   "44",
+   "89",
+   "175",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "66² = 4356 is the largest square not above 4400.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d25",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be added to 500 to make it a perfect square is",
+  "options": [
+   "16",
+   "76",
+   "30",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "Next square is 23² = 529.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d26",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be added to 1500 to make it a perfect square is",
+  "options": [
+   "56",
+   "100",
+   "21",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "Next square is 39² = 1521.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d27",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be added to 3000 to make it a perfect square is",
+  "options": [
+   "84",
+   "25",
+   "136",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "Next square is 55² = 3025.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d28",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be added to 887 to make it a perfect square is",
+  "options": [
+   "46",
+   "13",
+   "74",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "Next square is 30² = 900.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d29",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number to be added to 6200 to make it a perfect square is",
+  "options": [
+   "41",
+   "116",
+   "200",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "Next square is 79² = 6241.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d30",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of √(6 + √(6 + √(6 + …))) is",
+  "options": [
+   "2",
+   "2.45",
+   "4",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "x² = 6 + x gives x = 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d31",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of √(12 + √(12 + √(12 + …))) is",
+  "options": [
+   "3",
+   "3.46",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "x² = 12 + x gives x = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d32",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of √(20 + √(20 + √(20 + …))) is",
+  "options": [
+   "4",
+   "4.47",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "x² = 20 + x gives x = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d33",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of √(30 + √(30 + √(30 + …))) is",
+  "options": [
+   "5",
+   "6",
+   "5.48",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "x² = 30 + x gives x = 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d34",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of √(42 + √(42 + √(42 + …))) is",
+  "options": [
+   "7",
+   "6",
+   "6.48",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "x² = 42 + x gives x = 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d35",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of √(56 + √(56 + √(56 + …))) is",
+  "options": [
+   "7",
+   "7.48",
+   "9",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "x² = 56 + x gives x = 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d36",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of √(72 + √(72 + √(72 + …))) is",
+  "options": [
+   "8",
+   "8.49",
+   "10",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "x² = 72 + x gives x = 9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d37",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Rationalise: 1/(√3 − √2)",
+  "options": [
+   "√3 − √2",
+   "1(√3 + √2) / 2",
+   "√3 + √2",
+   "(√3 + √2) / 5"
+  ],
+  "answer": 2,
+  "explanation": "Multiply by the conjugate; the denominator is 3−2 = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d38",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Rationalise: 1/(√6 − √5)",
+  "options": [
+   "√6 − √5",
+   "√6 + √5",
+   "1(√6 + √5) / 2",
+   "(√6 + √5) / 11"
+  ],
+  "answer": 1,
+  "explanation": "Multiply by the conjugate; the denominator is 6−5 = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d39",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Rationalise: 1/(√7 − √6)",
+  "options": [
+   "√7 + √6",
+   "√7 − √6",
+   "1(√7 + √6) / 2",
+   "(√7 + √6) / 13"
+  ],
+  "answer": 0,
+  "explanation": "Multiply by the conjugate; the denominator is 7−6 = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d40",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Rationalise: 1/(√11 − √10)",
+  "options": [
+   "√11 + √10",
+   "√11 − √10",
+   "1(√11 + √10) / 2",
+   "(√11 + √10) / 21"
+  ],
+  "answer": 0,
+  "explanation": "Multiply by the conjugate; the denominator is 11−10 = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d41",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Rationalise: 1/(√2 − √1)",
+  "options": [
+   "√2 − √1",
+   "1(√2 + √1) / 2",
+   "(√2 + √1) / 3",
+   "√2 + √1"
+  ],
+  "answer": 3,
+  "explanation": "Multiply by the conjugate; the denominator is 2−1 = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d42",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√(36 + 64) =",
+  "options": [
+   "14",
+   "2",
+   "10",
+   "100"
+  ],
+  "answer": 2,
+  "explanation": "Add first, then take the root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d43",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√(9 + 16) =",
+  "options": [
+   "7",
+   "5",
+   "1",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "Add first, then take the root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d44",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√(25 + 144) =",
+  "options": [
+   "17",
+   "13",
+   "7",
+   "169"
+  ],
+  "answer": 1,
+  "explanation": "Add first, then take the root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d45",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√(49 + 576) =",
+  "options": [
+   "25",
+   "31",
+   "17",
+   "625"
+  ],
+  "answer": 0,
+  "explanation": "Add first, then take the root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d46",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "√(81 + 1600) =",
+  "options": [
+   "49",
+   "31",
+   "1681",
+   "41"
+  ],
+  "answer": 3,
+  "explanation": "Add first, then take the root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d47",
+  "topicId": "qa2-square-roots",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which number cannot be a perfect square?",
+  "options": [
+   "2304",
+   "2401",
+   "2347",
+   "2025"
+  ],
+  "answer": 2,
+  "explanation": "Squares never end in 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa2-square-roots-d48",
+  "topicId": "qa2-square-roots",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): √(9 + 16) equals 7.\nReason (R): Square root does not distribute over addition.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "√25 = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

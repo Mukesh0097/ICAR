@@ -1,0 +1,4402 @@
+[
+ {
+  "id": "it02-network-types-topologies-and-management-d1",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT one of the five components of data communication?",
+  "options": [
+   "Compiler",
+   "Sender",
+   "Medium",
+   "Protocol"
+  ],
+  "answer": 0,
+  "explanation": "Message, sender, receiver, medium, protocol.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d2",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A walkie-talkie is an example of",
+  "options": [
+   "simplex",
+   "full duplex",
+   "multiplexing",
+   "half duplex"
+  ],
+  "answer": 3,
+  "explanation": "Both directions, one at a time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d3",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Keyboard to CPU communication is",
+  "options": [
+   "half duplex",
+   "full duplex",
+   "simplex",
+   "broadcast"
+  ],
+  "answer": 2,
+  "explanation": "One direction only.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d4",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A Bluetooth link between a phone and earphones forms a",
+  "options": [
+   "LAN",
+   "PAN",
+   "MAN",
+   "WAN"
+  ],
+  "answer": 1,
+  "explanation": "Personal area.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d5",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A private network carried across the public internet using tunnelling is a",
+  "options": [
+   "VLAN",
+   "VPN",
+   "DMZ",
+   "PAN"
+  ],
+  "answer": 1,
+  "explanation": "Virtual private network.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d6",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Terminators are needed at both ends in",
+  "options": [
+   "bus topology",
+   "star topology",
+   "mesh topology",
+   "tree with switches"
+  ],
+  "answer": 0,
+  "explanation": "They stop signal reflection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d7",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a full mesh of 10 nodes each node needs how many I/O ports?",
+  "options": [
+   "10",
+   "45",
+   "2",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "One per other node.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d8",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The number of cables in a full mesh of 6 nodes is",
+  "options": [
+   "12",
+   "30",
+   "15",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "6×5/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d9",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ethernet using a hub is physically a star and logically a",
+  "options": [
+   "ring",
+   "mesh",
+   "bus",
+   "tree"
+  ],
+  "answer": 2,
+  "explanation": "Every frame reaches all.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d10",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Token passing is associated with",
+  "options": [
+   "star with a switch",
+   "ring topology",
+   "full mesh",
+   "point to point"
+  ],
+  "answer": 1,
+  "explanation": "Only the token holder sends.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d11",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Optical fibre carries light by the principle of",
+  "options": [
+   "total internal reflection",
+   "diffraction",
+   "induction",
+   "polarisation only"
+  ],
+  "answer": 0,
+  "explanation": "Light stays within the core.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d12",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For very long distance links the preferred medium is",
+  "options": [
+   "multimode fibre",
+   "UTP",
+   "infrared",
+   "single mode fibre"
+  ],
+  "answer": 3,
+  "explanation": "Least dispersion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d13",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum length of a standard UTP Ethernet segment is",
+  "options": [
+   "500 m",
+   "25 m",
+   "2 km",
+   "100 m"
+  ],
+  "answer": 3,
+  "explanation": "Beyond that the signal degrades.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d14",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The connector used with UTP Ethernet cable is",
+  "options": [
+   "RJ-11",
+   "BNC",
+   "RJ-45",
+   "DB-9"
+  ],
+  "answer": 2,
+  "explanation": "RJ-11 is for telephones.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d15",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which device works at layer 2 and learns MAC addresses?",
+  "options": [
+   "Hub",
+   "Switch",
+   "Repeater",
+   "Router"
+  ],
+  "answer": 1,
+  "explanation": "It builds a MAC table.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d16",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An 8-port switch with no VLANs has how many collision and broadcast domains?",
+  "options": [
+   "8 and 1",
+   "1 and 8",
+   "8 and 8",
+   "1 and 1"
+  ],
+  "answer": 0,
+  "explanation": "Each port is a collision domain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d17",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A router connects three switches, each with 5 hosts. The number of broadcast domains is",
+  "options": [
+   "3",
+   "1",
+   "15",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "One per router interface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d18",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Logically separating ports of one switch into different broadcast domains uses",
+  "options": [
+   "NAT",
+   "DNS",
+   "ARP",
+   "VLANs"
+  ],
+  "answer": 3,
+  "explanation": "Virtual LANs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d19",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which switching method reserves a dedicated path for the whole session?",
+  "options": [
+   "Datagram switching",
+   "Message switching",
+   "Circuit switching",
+   "Cell broadcast"
+  ],
+  "answer": 2,
+  "explanation": "As in old telephony.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d20",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Variation in packet delay is called",
+  "options": [
+   "latency",
+   "jitter",
+   "bandwidth",
+   "attenuation"
+  ],
+  "answer": 1,
+  "explanation": "It harms voice and video.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d21",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Time to transmit a 2 MB file (1 MB = 10^6 bytes) on a 16 Mbit/s link is",
+  "options": [
+   "0.125 s",
+   "1 s",
+   "8 s",
+   "2 s"
+  ],
+  "answer": 1,
+  "explanation": "16 million bits at 16 Mbit/s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d22",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Propagation delay over 2000 km at 2×10^8 m/s is",
+  "options": [
+   "10 ms",
+   "1 ms",
+   "100 ms",
+   "4 ms"
+  ],
+  "answer": 0,
+  "explanation": "2×10^6 / 2×10^8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d23",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The database of manageable objects used by SNMP is the",
+  "options": [
+   "FIB",
+   "ARP cache",
+   "DNS zone",
+   "MIB"
+  ],
+  "answer": 3,
+  "explanation": "Management information base.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d24",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which SNMP version adds authentication and encryption?",
+  "options": [
+   "SNMPv1",
+   "SNMPv2c",
+   "SNMPv3",
+   "None of them"
+  ],
+  "answer": 2,
+  "explanation": "Earlier ones use community strings.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d25",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An SNMP agent reports an event without being asked using a",
+  "options": [
+   "Get",
+   "Set",
+   "trap",
+   "GetNext"
+  ],
+  "answer": 2,
+  "explanation": "Unsolicited notification.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d26",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command shows the routers along the path to a host?",
+  "options": [
+   "ping",
+   "traceroute",
+   "ipconfig",
+   "nslookup"
+  ],
+  "answer": 1,
+  "explanation": "It uses rising TTL values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d27",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The ping utility uses",
+  "options": [
+   "ICMP",
+   "SNMP",
+   "SMTP",
+   "FTP"
+  ],
+  "answer": 0,
+  "explanation": "Echo request and reply.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d28",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. A hub forwards frames to all ports.\n2. A switch forwards by MAC address.\n3. A router forwards by MAC address between networks.\nWhich are correct?",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answer": 3,
+  "explanation": "Routers use IP addresses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d29",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A star network keeps working if one node's cable fails.\nReason (R): Each node has its own link to the centre.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Only that node is cut off.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d30",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A hub reduces collisions.\nReason (R): A hub repeats incoming signals to every port.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Repeating to all keeps one collision domain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d31",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Full mesh is rarely used for large LANs.\nReason (R): The number of links grows roughly with the square of the nodes.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Cost becomes prohibitive.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d32",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) Repeater (Q) Router (R) Gateway with (1) protocol translation (2) signal regeneration (3) path selection.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Each device's role.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d33",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which cable normally joins a PC to a switch?",
+  "options": [
+   "Straight-through",
+   "Crossover",
+   "Rollover",
+   "Coaxial drop"
+  ],
+  "answer": 0,
+  "explanation": "Unlike devices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d34",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An extranet is",
+  "options": [
+   "the public internet",
+   "a network with no access control",
+   "a single computer",
+   "a private network partly opened to partners"
+  ],
+  "answer": 3,
+  "explanation": "Controlled external access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d35",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is unguided media?",
+  "options": [
+   "Coaxial cable",
+   "Twisted pair",
+   "Microwave",
+   "Optical fibre"
+  ],
+  "answer": 2,
+  "explanation": "It travels through air.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d36",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In FCAPS, tracking usage for billing falls under",
+  "options": [
+   "performance",
+   "accounting",
+   "configuration",
+   "fault"
+  ],
+  "answer": 1,
+  "explanation": "Usage records.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d37",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Syslog messages are sent by default over UDP port",
+  "options": [
+   "161",
+   "514",
+   "53",
+   "69"
+  ],
+  "answer": 1,
+  "explanation": "161 is SNMP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d38",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A network has 7 nodes in a full mesh. Adding one node needs how many new links?",
+  "options": [
+   "7",
+   "8",
+   "1",
+   "28"
+  ],
+  "answer": 0,
+  "explanation": "One to each existing node.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d39",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Twisting the wire pairs reduces interference.\nReason (R): Noise couples almost equally into both wires and cancels.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Differential signalling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d40",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Weakening of a signal with distance is",
+  "options": [
+   "modulation",
+   "multiplexing",
+   "attenuation",
+   "encapsulation"
+  ],
+  "answer": 2,
+  "explanation": "Repeaters counter it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d41",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sharing one link among many signals is",
+  "options": [
+   "routing",
+   "tunnelling",
+   "multiplexing",
+   "fragmentation"
+  ],
+  "answer": 2,
+  "explanation": "By frequency, time or wavelength.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d42",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which multiplexing is used on optical fibre by colour of light?",
+  "options": [
+   "TDM",
+   "WDM",
+   "CDMA",
+   "PCM"
+  ],
+  "answer": 1,
+  "explanation": "Wavelength division.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d43",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A modem performs",
+  "options": [
+   "modulation and demodulation",
+   "routing",
+   "switching by MAC",
+   "name resolution"
+  ],
+  "answer": 0,
+  "explanation": "Digital to analog and back.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-network-types-topologies-and-management-d44",
+  "topicId": "it02-network-types-topologies-and-management",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The internet is the best example of a",
+  "options": [
+   "LAN",
+   "PAN",
+   "intranet",
+   "WAN"
+  ],
+  "answer": 3,
+  "explanation": "Worldwide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d1",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The OSI model was developed by",
+  "options": [
+   "IETF",
+   "IEEE",
+   "W3C",
+   "ISO"
+  ],
+  "answer": 3,
+  "explanation": "International Organization for Standardization.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d2",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "How many layers does the OSI model have?",
+  "options": [
+   "4",
+   "5",
+   "7",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "TCP/IP is often given as four.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d3",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Routing is the function of which OSI layer?",
+  "options": [
+   "Transport",
+   "Network",
+   "Data link",
+   "Session"
+  ],
+  "answer": 1,
+  "explanation": "Layer 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d4",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dialogue control and checkpointing belong to the",
+  "options": [
+   "session layer",
+   "presentation layer",
+   "transport layer",
+   "physical layer"
+  ],
+  "answer": 0,
+  "explanation": "Layer 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d5",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Process to process delivery is provided by the",
+  "options": [
+   "transport layer",
+   "network layer",
+   "data link layer",
+   "presentation layer"
+  ],
+  "answer": 0,
+  "explanation": "Ports identify processes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d6",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The correct encapsulation order when sending is",
+  "options": [
+   "data, packet, segment, frame, bits",
+   "bits, frame, packet, segment, data",
+   "data, frame, packet, segment, bits",
+   "data, segment, packet, frame, bits"
+  ],
+  "answer": 3,
+  "explanation": "Headers are added going down.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d7",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A MAC address is how long?",
+  "options": [
+   "32 bits",
+   "64 bytes",
+   "48 bits",
+   "128 bits"
+  ],
+  "answer": 2,
+  "explanation": "Six bytes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d8",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Port numbers are how many bits long?",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "0 to 65535.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d9",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ethernet's traditional access method is",
+  "options": [
+   "CSMA/CA",
+   "CSMA/CD",
+   "token passing",
+   "polling"
+  ],
+  "answer": 1,
+  "explanation": "Collision detection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d10",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Wireless LANs use CSMA/CA mainly because",
+  "options": [
+   "a radio cannot easily detect collisions while sending",
+   "there is no shared medium",
+   "frames have no address",
+   "cables are absent from routers"
+  ],
+  "answer": 0,
+  "explanation": "So they avoid them.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d11",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which error detection method is used in Ethernet frames?",
+  "options": [
+   "Hamming correction",
+   "simple parity only",
+   "MD5",
+   "CRC"
+  ],
+  "answer": 3,
+  "explanation": "The frame check sequence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d12",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The class of IP address 150.10.2.3 is",
+  "options": [
+   "A",
+   "C",
+   "B",
+   "D"
+  ],
+  "answer": 2,
+  "explanation": "128 to 191.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d13",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a private IPv4 address?",
+  "options": [
+   "172.32.0.1",
+   "192.169.1.1",
+   "172.20.4.1",
+   "11.0.0.1"
+  ],
+  "answer": 2,
+  "explanation": "172.16 to 172.31.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d14",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An address beginning 169.254 indicates that the host",
+  "options": [
+   "is a public server",
+   "got no DHCP lease",
+   "is a multicast group",
+   "is the loopback"
+  ],
+  "answer": 1,
+  "explanation": "Automatic private addressing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d15",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Class D addresses are used for",
+  "options": [
+   "multicast",
+   "loopback",
+   "private LANs",
+   "broadcast only"
+  ],
+  "answer": 0,
+  "explanation": "224 to 239.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d16",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The network address of 192.168.1.77/27 is",
+  "options": [
+   "192.168.1.32",
+   "192.168.1.0",
+   "192.168.1.72",
+   "192.168.1.64"
+  ],
+  "answer": 3,
+  "explanation": "Blocks of 32.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d17",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The broadcast address of 10.0.0.130/26 is",
+  "options": [
+   "10.0.0.255",
+   "10.0.0.127",
+   "10.0.0.159",
+   "10.0.0.191"
+  ],
+  "answer": 3,
+  "explanation": "Block 128 to 191.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d18",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The smallest subnet prefix that holds 100 hosts is",
+  "options": [
+   "/26",
+   "/24",
+   "/25",
+   "/27"
+  ],
+  "answer": 2,
+  "explanation": "/25 gives 126.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d19",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The subnet mask for /28 is",
+  "options": [
+   "255.255.255.224",
+   "255.255.255.240",
+   "255.255.255.248",
+   "255.255.255.192"
+  ],
+  "answer": 1,
+  "explanation": "Four host bits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d20",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A /24 is split into /27 subnets. The number of subnets is",
+  "options": [
+   "8",
+   "4",
+   "16",
+   "32"
+  ],
+  "answer": 0,
+  "explanation": "Three borrowed bits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d21",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The field that stops a packet looping for ever is",
+  "options": [
+   "TTL",
+   "checksum",
+   "offset",
+   "protocol"
+  ],
+  "answer": 0,
+  "explanation": "Each router decrements it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d22",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is true of IPv6?\n1. No broadcast\n2. Header is 40 bytes\n3. Routers fragment packets",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answer": 3,
+  "explanation": "Only the source fragments.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d23",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The IPv6 loopback address is",
+  "options": [
+   "127.0.0.1",
+   "fe80::1",
+   "::1",
+   "ff02::1"
+  ],
+  "answer": 2,
+  "explanation": "127.0.0.1 is IPv4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d24",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Running IPv4 and IPv6 together on a host is",
+  "options": [
+   "tunnelling",
+   "dual stack",
+   "NAT only",
+   "subnetting"
+  ],
+  "answer": 1,
+  "explanation": "Both stacks active.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d25",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which protocol maintains flow control with a window?",
+  "options": [
+   "UDP",
+   "TCP",
+   "IP",
+   "ARP"
+  ],
+  "answer": 1,
+  "explanation": "The receiver advertises it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d26",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which application typically prefers UDP?",
+  "options": [
+   "Live voice call",
+   "File transfer",
+   "Email delivery",
+   "Web page over HTTP/1.1"
+  ],
+  "answer": 0,
+  "explanation": "Delay matters more than loss.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d27",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): UDP is faster to start than TCP.\nReason (R): UDP needs no connection setup.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "No handshake.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d28",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): NAT conserves public IPv4 addresses.\nReason (R): Many private hosts can share one public address.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Ports distinguish them.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d29",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): A switch uses ARP to route between networks.\nReason (R): ARP maps IP addresses to MAC addresses.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Routing between networks is done by routers using IP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d30",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) RIP (Q) OSPF (R) BGP with (1) link state (2) between autonomous systems (3) hop count.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Protocol types.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d31",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum usable hop count in RIP is",
+  "options": [
+   "15",
+   "16",
+   "255",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "16 means unreachable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d32",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "OSPF computes routes using",
+  "options": [
+   "Bellman-Ford only",
+   "Kruskal's algorithm",
+   "round robin",
+   "Dijkstra's algorithm"
+  ],
+  "answer": 3,
+  "explanation": "Shortest path first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d33",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The standard Ethernet MTU is",
+  "options": [
+   "64 bytes",
+   "9000 bits",
+   "65535 bytes",
+   "1500 bytes"
+  ],
+  "answer": 3,
+  "explanation": "Payload limit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d34",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which sliding window method resends only the lost frames?",
+  "options": [
+   "Go-Back-N",
+   "Stop-and-wait",
+   "Selective Repeat",
+   "Simplex"
+  ],
+  "answer": 2,
+  "explanation": "Receiver buffers the rest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d35",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TCP slow start is part of",
+  "options": [
+   "routing",
+   "congestion control",
+   "name resolution",
+   "framing"
+  ],
+  "answer": 1,
+  "explanation": "The window grows from small.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d36",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The protocol that reports delivery errors in IP is",
+  "options": [
+   "ICMP",
+   "ARP",
+   "SMTP",
+   "SNMP"
+  ],
+  "answer": 0,
+  "explanation": "Control messages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d37",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Usable hosts in a /22 network are",
+  "options": [
+   "1022",
+   "1024",
+   "510",
+   "2046"
+  ],
+  "answer": 0,
+  "explanation": "2^10 - 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d38",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which layer in TCP/IP corresponds to OSI layer 3?",
+  "options": [
+   "Transport",
+   "Application",
+   "Network access",
+   "Internet"
+  ],
+  "answer": 3,
+  "explanation": "IP lives there.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d39",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The presentation layer can handle encryption.\nReason (R): It deals with how data is represented.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Representation includes encryption.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d40",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): IPv4 has about 4.3 billion addresses.\nReason (R): An IPv4 address is 32 bits.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "2^32.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d41",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many segments does a normal TCP connection close use?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "FIN and ACK each way.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d42",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which address changes at every router hop?",
+  "options": [
+   "MAC address",
+   "Destination IP address",
+   "Destination port",
+   "Application data"
+  ],
+  "answer": 0,
+  "explanation": "Frames are rebuilt per link.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d43",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "2001:0db8:0000:0000:0000:0000:0000:0001 shortens to",
+  "options": [
+   "2001:db8:1",
+   "2001::db8::1",
+   "21:db8::1",
+   "2001:db8::1"
+  ],
+  "answer": 3,
+  "explanation": "One double colon for the zero run.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-osi-and-tcp-ip-models-d44",
+  "topicId": "it02-osi-and-tcp-ip-models",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The minimum Ethernet frame size is",
+  "options": [
+   "46 bytes",
+   "128 bytes",
+   "64 bytes",
+   "1518 bytes"
+  ],
+  "answer": 2,
+  "explanation": "46 is the minimum payload.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d1",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The forerunner of the internet was",
+  "options": [
+   "ETHERNET",
+   "NSFNET only",
+   "ARPANET",
+   "INTRANET"
+  ],
+  "answer": 2,
+  "explanation": "Started in 1969.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d2",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The World Wide Web was proposed by",
+  "options": [
+   "Vint Cerf",
+   "Tim Berners-Lee",
+   "Ray Tomlinson",
+   "Bill Gates"
+  ],
+  "answer": 1,
+  "explanation": "At CERN in 1989.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d3",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TCP/IP became the ARPANET standard in",
+  "options": [
+   "1983",
+   "1969",
+   "1991",
+   "1975"
+  ],
+  "answer": 0,
+  "explanation": "On 1 January.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d4",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which body is responsible for HTML and CSS standards?",
+  "options": [
+   "IEEE",
+   "ICANN",
+   "ITU",
+   "W3C"
+  ],
+  "answer": 3,
+  "explanation": "World Wide Web Consortium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d5",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Domain names and IP address allocation are coordinated by",
+  "options": [
+   "W3C",
+   "IEEE",
+   "UNESCO",
+   "ICANN and IANA"
+  ],
+  "answer": 3,
+  "explanation": "Names and numbers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d6",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The .in country code domain is managed by",
+  "options": [
+   "TRAI",
+   "BSNL",
+   "NIXI",
+   "CERT-In"
+  ],
+  "answer": 2,
+  "explanation": "National Internet Exchange of India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d7",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "DNS mainly translates",
+  "options": [
+   "MAC addresses to ports",
+   "domain names to IP addresses",
+   "files to folders",
+   "HTML to text"
+  ],
+  "answer": 1,
+  "explanation": "Name resolution.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d8",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The DNS record used for reverse lookup is",
+  "options": [
+   "PTR",
+   "CNAME",
+   "MX",
+   "SOA"
+  ],
+  "answer": 0,
+  "explanation": "Address to name.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d9",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An alias for another domain name is given by a",
+  "options": [
+   "CNAME record",
+   "A record",
+   "NS record",
+   "TXT record"
+  ],
+  "answer": 0,
+  "explanation": "Canonical name.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d10",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DNS zone transfers use",
+  "options": [
+   "ICMP",
+   "ARP",
+   "SMTP",
+   "TCP"
+  ],
+  "answer": 3,
+  "explanation": "Reliable transfer on port 53.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d11",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In https://site.in:8080/notes?id=5 the query part is",
+  "options": [
+   "/notes",
+   "8080",
+   "id=5",
+   "https"
+  ],
+  "answer": 2,
+  "explanation": "After the question mark.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d12",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HTTP is described as",
+  "options": [
+   "connectionless at the IP layer only",
+   "stateless",
+   "encrypted by default",
+   "a routing protocol"
+  ],
+  "answer": 1,
+  "explanation": "Each request stands alone.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d13",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which status code means permanent redirection?",
+  "options": [
+   "200",
+   "301",
+   "404",
+   "500"
+  ],
+  "answer": 1,
+  "explanation": "302 is temporary.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d14",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which status code means access is forbidden?",
+  "options": [
+   "403",
+   "401",
+   "404",
+   "503"
+  ],
+  "answer": 0,
+  "explanation": "401 asks for authentication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d15",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A server temporarily unable to handle requests returns",
+  "options": [
+   "201",
+   "302",
+   "400",
+   "503"
+  ],
+  "answer": 3,
+  "explanation": "Service unavailable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d16",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HTTP/3 runs over",
+  "options": [
+   "TCP only",
+   "SCTP",
+   "QUIC on UDP",
+   "raw Ethernet"
+  ],
+  "answer": 2,
+  "explanation": "It avoids TCP head-of-line blocking.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d17",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The default port of HTTPS is",
+  "options": [
+   "80",
+   "8080",
+   "443",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "HTTP uses 80.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d18",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which protocol keeps mail on the server and synchronises folders across devices?",
+  "options": [
+   "POP3",
+   "IMAP",
+   "SMTP",
+   "FTP"
+  ],
+  "answer": 1,
+  "explanation": "POP3 usually downloads.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d19",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The standard that lets email carry attachments is",
+  "options": [
+   "MIME",
+   "SNMP",
+   "DHCP",
+   "NTP"
+  ],
+  "answer": 0,
+  "explanation": "Multipurpose internet mail extensions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d20",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "SPF, DKIM and DMARC are used to",
+  "options": [
+   "compress web pages",
+   "assign IP addresses",
+   "route packets",
+   "counter email spoofing"
+  ],
+  "answer": 3,
+  "explanation": "Sender authentication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d21",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "FTP uses which port for control commands?",
+  "options": [
+   "20",
+   "22",
+   "23",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "20 carries data in active mode.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d22",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which service sends passwords in clear text?",
+  "options": [
+   "SSH",
+   "SFTP",
+   "Telnet",
+   "HTTPS"
+  ],
+  "answer": 2,
+  "explanation": "No encryption.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d23",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Time synchronisation on the internet uses",
+  "options": [
+   "SMTP on port 25",
+   "NTP on port 123",
+   "LDAP on port 389",
+   "RDP on port 3389"
+  ],
+  "answer": 1,
+  "explanation": "Network Time Protocol.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d24",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The default port of Remote Desktop Protocol is",
+  "options": [
+   "3389",
+   "389",
+   "5900",
+   "1433"
+  ],
+  "answer": 0,
+  "explanation": "389 is LDAP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d25",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of these is supplied by DHCP?\n1. IP address\n2. Default gateway\n3. DNS server",
+  "options": [
+   "1, 2 and 3",
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "answer": 0,
+  "explanation": "All three options.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d26",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Signalling for VoIP calls is commonly done by",
+  "options": [
+   "POP3",
+   "ARP",
+   "TFTP",
+   "SIP"
+  ],
+  "answer": 3,
+  "explanation": "RTP carries the media.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d27",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Cookies are used with HTTP.\nReason (R): HTTP by itself keeps no memory of earlier requests.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Cookies add state.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d28",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): DNS answers are cached.\nReason (R): Caching reduces lookup time and load on name servers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "For the record's TTL.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d29",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): POP3 is used to send mail.\nReason (R): SMTP transfers mail between servers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "POP3 retrieves.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d30",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) 802.3 (Q) 802.11 (R) 802.15 with (1) Wi-Fi (2) personal area (3) Ethernet.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 0,
+  "explanation": "IEEE working groups.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d31",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A server that fetches pages on behalf of clients and can filter them is a",
+  "options": [
+   "name server",
+   "time server",
+   "print server",
+   "proxy server"
+  ],
+  "answer": 3,
+  "explanation": "An intermediary.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d32",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "RFC stands for",
+  "options": [
+   "Rule for Connection",
+   "Registered Format Code",
+   "Request for Comments",
+   "Remote File Call"
+  ],
+  "answer": 2,
+  "explanation": "IETF documents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d33",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A resolver that receives referrals and follows them itself is making",
+  "options": [
+   "recursive answers only",
+   "zone transfers",
+   "iterative queries",
+   "broadcasts"
+  ],
+  "answer": 2,
+  "explanation": "Each server points onward.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d34",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The top of the DNS hierarchy is the",
+  "options": [
+   ".com domain",
+   "root",
+   "local resolver",
+   "host name"
+  ],
+  "answer": 1,
+  "explanation": "Written as a trailing dot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d35",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mail submission by clients commonly uses port",
+  "options": [
+   "587",
+   "110",
+   "143",
+   "53"
+  ],
+  "answer": 0,
+  "explanation": "Authenticated submission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d36",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TFTP uses",
+  "options": [
+   "TCP port 21",
+   "TCP port 22",
+   "UDP port 161",
+   "UDP port 69"
+  ],
+  "answer": 3,
+  "explanation": "Trivial file transfer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d37",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The HEAD method returns",
+  "options": [
+   "only the body",
+   "a redirect",
+   "nothing",
+   "headers without the body"
+  ],
+  "answer": 3,
+  "explanation": "Useful for checks.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d38",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT part of the web's core technologies?",
+  "options": [
+   "HTML",
+   "HTTP",
+   "SNMP",
+   "URL"
+  ],
+  "answer": 2,
+  "explanation": "SNMP manages devices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d39",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The Web and the internet are the same thing.\nReason (R): Email uses the internet.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "The Web is one service on the internet.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d40",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A CDN mainly reduces",
+  "options": [
+   "latency for distant users",
+   "the number of domain names",
+   "password length",
+   "the need for IP"
+  ],
+  "answer": 0,
+  "explanation": "Copies are nearer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d41",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which sequence is right for opening https://example.in first time?",
+  "options": [
+   "DNS lookup, TCP handshake, TLS handshake, HTTP request",
+   "HTTP request, DNS lookup, TCP, TLS",
+   "TLS, DNS, HTTP, TCP",
+   "TCP, DNS, HTTP, TLS"
+  ],
+  "answer": 0,
+  "explanation": "Resolve, connect, secure, request.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d42",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An ISP is an organisation that",
+  "options": [
+   "writes HTML standards",
+   "makes processors",
+   "certifies seeds",
+   "provides internet access"
+  ],
+  "answer": 3,
+  "explanation": "Internet service provider.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d43",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which port does LDAP use by default?",
+  "options": [
+   "443",
+   "3389",
+   "389",
+   "123"
+  ],
+  "answer": 2,
+  "explanation": "Directory access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-internet-standards-and-services-d44",
+  "topicId": "it02-internet-standards-and-services",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "SFTP runs over",
+  "options": [
+   "Telnet",
+   "SSH",
+   "SMTP",
+   "DNS"
+  ],
+  "answer": 1,
+  "explanation": "Encrypted transfer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d1",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The unreadable output of encryption is called",
+  "options": [
+   "plaintext",
+   "ciphertext",
+   "digest key",
+   "cookie"
+  ],
+  "answer": 1,
+  "explanation": "Plaintext is the input.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d2",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Caesar cipher is a",
+  "options": [
+   "substitution cipher",
+   "transposition cipher",
+   "public key cipher",
+   "hash function"
+  ],
+  "answer": 0,
+  "explanation": "Letters are shifted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d3",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Using a Caesar shift of 3, DATA becomes",
+  "options": [
+   "EBUB",
+   "FCVC",
+   "AXQX",
+   "GDWD"
+  ],
+  "answer": 3,
+  "explanation": "Each letter moves three places.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d4",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The rail fence cipher is a",
+  "options": [
+   "substitution cipher",
+   "block hash",
+   "transposition cipher",
+   "key exchange"
+  ],
+  "answer": 2,
+  "explanation": "It reorders letters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d5",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which service stops a sender from later denying a message?",
+  "options": [
+   "Confidentiality",
+   "Availability",
+   "Non-repudiation",
+   "Compression"
+  ],
+  "answer": 2,
+  "explanation": "Signatures provide it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d6",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The effective key length of DES is",
+  "options": [
+   "64 bits",
+   "56 bits",
+   "128 bits",
+   "48 bits"
+  ],
+  "answer": 1,
+  "explanation": "Eight of 64 are parity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d7",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The block size of AES is",
+  "options": [
+   "128 bits",
+   "64 bits",
+   "192 bits",
+   "256 bits"
+  ],
+  "answer": 0,
+  "explanation": "Regardless of key size.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d8",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which block mode leaks patterns because equal plaintext blocks give equal ciphertext blocks?",
+  "options": [
+   "CBC",
+   "GCM",
+   "CTR",
+   "ECB"
+  ],
+  "answer": 3,
+  "explanation": "No chaining or counter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d9",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "RSA security mainly relies on the difficulty of",
+  "options": [
+   "sorting large lists",
+   "searching a tree",
+   "compressing data",
+   "factoring large numbers"
+  ],
+  "answer": 3,
+  "explanation": "Product of two primes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d10",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Compared with RSA, elliptic curve cryptography offers",
+  "options": [
+   "no public key",
+   "weaker security at any size",
+   "similar strength with shorter keys",
+   "only hashing"
+  ],
+  "answer": 2,
+  "explanation": "Efficient on small devices.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d11",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In RSA with p = 3 and q = 11, the value of φ(n) is",
+  "options": [
+   "33",
+   "20",
+   "30",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "(3-1)(11-1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d12",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In RSA with n = 33 and e = 3, encrypting message 4 gives",
+  "options": [
+   "31",
+   "12",
+   "64",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "64 mod 33.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d13",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To keep a message secret for Ravi, Sita encrypts it with",
+  "options": [
+   "Ravi's public key",
+   "Ravi's private key",
+   "Sita's public key",
+   "Sita's private key"
+  ],
+  "answer": 0,
+  "explanation": "Only Ravi can decrypt.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d14",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A public key certificate is issued by a",
+  "options": [
+   "DNS root only",
+   "firewall",
+   "compiler",
+   "Certificate Authority"
+  ],
+  "answer": 3,
+  "explanation": "It vouches for the binding.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d15",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many keys in total does a public key system need for 50 users?",
+  "options": [
+   "1225",
+   "50",
+   "100",
+   "2450"
+  ],
+  "answer": 2,
+  "explanation": "One pair each.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d16",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Symmetric keys needed for 20 users to talk privately in pairs are",
+  "options": [
+   "40",
+   "190",
+   "400",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "20×19/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d17",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a property of a good cryptographic hash?",
+  "options": [
+   "Output can be decrypted with a key",
+   "Infeasible to find two inputs with the same digest",
+   "Output length equals input length",
+   "Similar inputs give similar outputs"
+  ],
+  "answer": 1,
+  "explanation": "Collision resistance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d18",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which hash function is considered broken for collisions?",
+  "options": [
+   "MD5",
+   "SHA-256",
+   "SHA-3",
+   "SHA-512"
+  ],
+  "answer": 0,
+  "explanation": "Collisions are cheap to build.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d19",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Electronic signatures get legal recognition in India under the",
+  "options": [
+   "Contract Act, 1872 only",
+   "Patent Act, 1970",
+   "Copyright Act, 1957",
+   "IT Act, 2000"
+  ],
+  "answer": 3,
+  "explanation": "Amended in 2008.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d20",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which pair is correctly matched?\n1. JPEG: lossy\n2. PNG: lossless\n3. MP3: lossless",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "explanation": "MP3 is lossy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d21",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Run length encoding of WWWWBBB is",
+  "options": [
+   "7WB",
+   "WB43",
+   "4W3B",
+   "3W4B"
+  ],
+  "answer": 2,
+  "explanation": "Count then symbol.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d22",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "LZW compression is based on",
+  "options": [
+   "discarding high frequencies",
+   "building a dictionary of repeated strings",
+   "public keys",
+   "parity bits"
+  ],
+  "answer": 1,
+  "explanation": "Used in GIF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d23",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The entropy of a source with two equally likely symbols is",
+  "options": [
+   "1 bit",
+   "0.5 bit",
+   "2 bits",
+   "0 bits"
+  ],
+  "answer": 0,
+  "explanation": "-2×0.5 log2 0.5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d24",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Original size 12 MB compresses to 3 MB. The compression ratio is",
+  "options": [
+   "1 : 4",
+   "3 : 1",
+   "9 : 1",
+   "4 : 1"
+  ],
+  "answer": 3,
+  "explanation": "12 / 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d25",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "JPEG's main lossy step is",
+  "options": [
+   "Huffman coding",
+   "colour labelling",
+   "file naming",
+   "quantisation"
+  ],
+  "answer": 3,
+  "explanation": "Fine detail is rounded away.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d26",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Hybrid encryption is used in TLS.\nReason (R): Asymmetric operations are much slower than symmetric ones.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "So only the key setup uses them.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d27",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Encrypted data compresses very well.\nReason (R): Good ciphertext looks random.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Randomness leaves nothing to compress.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d28",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): No Huffman code is a prefix of another.\nReason (R): Symbols are placed only at the leaves of the Huffman tree.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "So decoding is unambiguous.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d29",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) AES (Q) RSA (R) SHA-256 with (1) hash (2) symmetric (3) asymmetric.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Algorithm families.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d30",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hiding a message inside an image so that its existence is concealed is",
+  "options": [
+   "cryptanalysis",
+   "hashing",
+   "quantisation",
+   "steganography"
+  ],
+  "answer": 3,
+  "explanation": "It hides presence, not just meaning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d31",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The study of breaking ciphers is",
+  "options": [
+   "steganography",
+   "compression",
+   "cryptanalysis",
+   "modulation"
+  ],
+  "answer": 2,
+  "explanation": "Attack side of cryptology.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d32",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A digital signature is created using the",
+  "options": [
+   "sender's public key",
+   "sender's private key",
+   "receiver's private key",
+   "shared group password"
+  ],
+  "answer": 1,
+  "explanation": "Only the sender has it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d33",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Diffie-Hellman without authentication is open to",
+  "options": [
+   "buffer overflow",
+   "man-in-the-middle attack",
+   "SQL injection",
+   "disk failure"
+  ],
+  "answer": 1,
+  "explanation": "Neither side verifies the other.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d34",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A keyed hash used to check integrity and origin is",
+  "options": [
+   "HMAC",
+   "ECB",
+   "DCT",
+   "RLE"
+  ],
+  "answer": 0,
+  "explanation": "Hash based message authentication code.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d35",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "X.509 is a standard for",
+  "options": [
+   "wireless LANs",
+   "image compression",
+   "email retrieval",
+   "public key certificates"
+  ],
+  "answer": 3,
+  "explanation": "Certificate format.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d36",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which compression must be used for a program's executable file?",
+  "options": [
+   "Lossy",
+   "Either",
+   "Lossless",
+   "Neither can be used"
+  ],
+  "answer": 2,
+  "explanation": "Every bit matters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d37",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In RSA with φ = 20 and e = 3, the private exponent d is",
+  "options": [
+   "3",
+   "17",
+   "7",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "3×7 = 21 ≡ 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d38",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): MD5 should not be used for signatures.\nReason (R): Practical collisions can be constructed.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "A signature could cover two documents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d39",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a stream cipher?",
+  "options": [
+   "ChaCha20",
+   "AES in ECB",
+   "DES",
+   "SHA-1"
+  ],
+  "answer": 0,
+  "explanation": "It produces a keystream.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d40",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Vigenère cipher differs from Caesar by using",
+  "options": [
+   "two private keys",
+   "no key",
+   "a hash of the text",
+   "a keyword for varying shifts"
+  ],
+  "answer": 3,
+  "explanation": "Polyalphabetic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d41",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In India the authority that licenses certifying authorities is the",
+  "options": [
+   "TRAI",
+   "SEBI",
+   "NIXI",
+   "Controller of Certifying Authorities"
+  ],
+  "answer": 3,
+  "explanation": "Under the IT Act.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d42",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MPEG is a family of standards for",
+  "options": [
+   "routing",
+   "encryption",
+   "video and audio compression",
+   "database queries"
+  ],
+  "answer": 2,
+  "explanation": "Moving Picture Experts Group.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d43",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method is suitable for storing login passwords?",
+  "options": [
+   "Reversible encryption with a shared key",
+   "Salted slow hashing",
+   "Run length coding",
+   "Plain text in a protected table"
+  ],
+  "answer": 1,
+  "explanation": "The original need not be recovered.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d44",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Why can HMAC not provide non-repudiation?",
+  "options": [
+   "Both parties hold the same secret key",
+   "It produces no digest",
+   "It uses a public key only",
+   "It compresses the message"
+  ],
+  "answer": 0,
+  "explanation": "Either party could have made it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-cryptography-and-data-compression-d45",
+  "topicId": "it02-cryptography-and-data-compression",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is true of lossless compression?\n1. The original is recovered exactly\n2. It can shrink every possible input",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Some inputs must grow or stay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d1",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Deciding what an authenticated user may do is",
+  "options": [
+   "identification",
+   "accounting",
+   "encryption",
+   "authorisation"
+  ],
+  "answer": 3,
+  "explanation": "Permission follows proof.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d2",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A fingerprint is which authentication factor?",
+  "options": [
+   "Knowledge",
+   "Possession",
+   "Inherence",
+   "Location"
+  ],
+  "answer": 2,
+  "explanation": "Something you are.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d3",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A smart card is",
+  "options": [
+   "something you know",
+   "something you have",
+   "something you are",
+   "somewhere you are"
+  ],
+  "answer": 1,
+  "explanation": "Possession.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d4",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Accepting an impostor in a biometric system is measured by",
+  "options": [
+   "FRR",
+   "FAR",
+   "MTBF",
+   "RPO"
+  ],
+  "answer": 1,
+  "explanation": "False acceptance rate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d5",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Raising a biometric system's matching threshold generally",
+  "options": [
+   "lowers FAR and raises FRR",
+   "raises FAR and lowers FRR",
+   "lowers both",
+   "raises both"
+  ],
+  "answer": 0,
+  "explanation": "Stricter matching.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d6",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kerberos issues the ticket-granting ticket from the",
+  "options": [
+   "file server",
+   "DNS server",
+   "firewall",
+   "Authentication Server"
+  ],
+  "answer": 3,
+  "explanation": "Part of the KDC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d7",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which protocol is mainly for delegated authorisation?",
+  "options": [
+   "CHAP",
+   "ARP",
+   "OAuth 2.0",
+   "SNMP"
+  ],
+  "answer": 2,
+  "explanation": "Apps get limited access without the password.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d8",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Central authentication, authorisation and accounting for network users is commonly provided by",
+  "options": [
+   "SMTP",
+   "NTP",
+   "RADIUS",
+   "TFTP"
+  ],
+  "answer": 2,
+  "explanation": "Used with 802.1X.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d9",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TACACS+ uses",
+  "options": [
+   "UDP port 53",
+   "TCP port 49",
+   "TCP port 25",
+   "UDP port 69"
+  ],
+  "answer": 1,
+  "explanation": "It encrypts the whole body.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d10",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In challenge-response authentication",
+  "options": [
+   "the password itself is not transmitted",
+   "the password is sent in clear",
+   "no secret is needed",
+   "the challenge is reused"
+  ],
+  "answer": 0,
+  "explanation": "Only a computed reply is sent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d11",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Trying leaked username-password pairs from one site on another is",
+  "options": [
+   "ARP poisoning",
+   "SYN flooding",
+   "bluejacking",
+   "credential stuffing"
+  ],
+  "answer": 3,
+  "explanation": "Password reuse enables it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d12",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A time-based one-time password is called",
+  "options": [
+   "HOTP",
+   "CHAP",
+   "SAML",
+   "TOTP"
+  ],
+  "answer": 3,
+  "explanation": "HOTP uses a counter.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d13",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A packet filtering firewall makes decisions using",
+  "options": [
+   "file contents on disk",
+   "user's fingerprint",
+   "addresses, ports and protocol",
+   "screen resolution"
+  ],
+  "answer": 2,
+  "explanation": "Header fields.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d14",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A firewall that protects web applications from injection and XSS is a",
+  "options": [
+   "packet filter",
+   "WAF",
+   "circuit gateway",
+   "modem"
+  ],
+  "answer": 1,
+  "explanation": "Web application firewall.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d15",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a rule list, a packet is handled by",
+  "options": [
+   "the first matching rule",
+   "the last matching rule",
+   "all matching rules",
+   "a random rule"
+  ],
+  "answer": 0,
+  "explanation": "Order matters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d16",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Blocking everything not explicitly allowed is",
+  "options": [
+   "default deny",
+   "default permit",
+   "stateful bypass",
+   "port forwarding"
+  ],
+  "answer": 0,
+  "explanation": "Safest base rule.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d17",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A decoy system set up to attract attackers is a",
+  "options": [
+   "DMZ",
+   "proxy",
+   "sandbox router",
+   "honeypot"
+  ],
+  "answer": 3,
+  "explanation": "It is studied.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d18",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which detection approach can find previously unknown attacks?",
+  "options": [
+   "Signature based",
+   "Port based allow list only",
+   "Anomaly based",
+   "Static routing"
+  ],
+  "answer": 2,
+  "explanation": "At the cost of false positives.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d19",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A SYN flood exploits",
+  "options": [
+   "DNS caching",
+   "the TCP three-way handshake",
+   "ARP replies",
+   "UDP checksums"
+  ],
+  "answer": 1,
+  "explanation": "Connections are left half open.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d20",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Capturing valid data and sending it again later is a",
+  "options": [
+   "brute force attack",
+   "replay attack",
+   "phishing attack",
+   "logic bomb"
+  ],
+  "answer": 1,
+  "explanation": "Nonces and timestamps counter it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d21",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sending false ARP messages to redirect LAN traffic is",
+  "options": [
+   "ARP poisoning",
+   "DNS zone transfer",
+   "smurfing only",
+   "war driving"
+  ],
+  "answer": 0,
+  "explanation": "Wrong IP-MAC mapping.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d22",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A targeted deceptive email aimed at a particular person is",
+  "options": [
+   "vishing",
+   "pharming",
+   "spamming at random",
+   "spear phishing"
+  ],
+  "answer": 3,
+  "explanation": "Tailored to the victim.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d23",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which IPsec protocol provides encryption?",
+  "options": [
+   "AH",
+   "IKE alone",
+   "ESP",
+   "ICMP"
+  ],
+  "answer": 2,
+  "explanation": "AH gives no confidentiality.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d24",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which Wi-Fi security standard is broken and should not be used?",
+  "options": [
+   "WPA2",
+   "WPA3",
+   "WEP",
+   "802.1X"
+  ],
+  "answer": 2,
+  "explanation": "Its keys can be recovered quickly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d25",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Port-based network access control is defined by",
+  "options": [
+   "IEEE 802.3",
+   "IEEE 802.1X",
+   "RFC 791",
+   "ISO 9001"
+  ],
+  "answer": 1,
+  "explanation": "A device authenticates before access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d26",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The security model that verifies every request regardless of network location is",
+  "options": [
+   "zero trust",
+   "perimeter only",
+   "security by obscurity",
+   "open access"
+  ],
+  "answer": 0,
+  "explanation": "Never trust, always verify.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d27",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A stateful firewall can allow return traffic automatically.\nReason (R): It keeps a table of established connections.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Replies match an entry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d28",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): An IDS placed on a mirror port can block packets in line.\nReason (R): It receives a copy of the traffic.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "A copy cannot be stopped there.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d29",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Salting defeats all brute force attacks on one weak password.\nReason (R): A salt is a random value stored with the hash.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "A weak password can still be guessed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d30",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which pairs are two-factor?\n1. Card and PIN\n2. Password and PIN\n3. Fingerprint and OTP",
+  "options": [
+   "1 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "explanation": "Pair 2 is knowledge twice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d31",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) DMZ (Q) VPN (R) IPS with (1) encrypted tunnel (2) blocks attacks in line (3) zone for public servers.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 0,
+  "explanation": "Definitions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d32",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Signing in once to use many services is",
+  "options": [
+   "single sign-on",
+   "multiplexing",
+   "port knocking",
+   "tunnelling"
+  ],
+  "answer": 0,
+  "explanation": "Kerberos and SAML support it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d33",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A firewall installed on one computer to protect only it is",
+  "options": [
+   "network-based",
+   "a DMZ",
+   "a honeynet",
+   "host-based"
+  ],
+  "answer": 3,
+  "explanation": "Software on the host.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d34",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Many compromised machines controlled by an attacker form a",
+  "options": [
+   "intranet",
+   "cluster grid",
+   "botnet",
+   "VLAN"
+  ],
+  "answer": 2,
+  "explanation": "Used for DDoS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d35",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A firewall that terminates the client's connection and makes its own to the server is a",
+  "options": [
+   "stateless filter",
+   "proxy",
+   "switch",
+   "repeater"
+  ],
+  "answer": 1,
+  "explanation": "Application gateway.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d36",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an example of an identification step?",
+  "options": [
+   "Entering a password",
+   "Entering a user name",
+   "Checking file permissions",
+   "Writing an audit log"
+  ],
+  "answer": 1,
+  "explanation": "A claim of identity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d37",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Recording who did what and when belongs to",
+  "options": [
+   "accounting",
+   "authorisation",
+   "identification",
+   "compression"
+  ],
+  "answer": 0,
+  "explanation": "Audit trail.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d38",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Phishing cannot be stopped by firewalls alone.\nReason (R): It deceives the user into giving away information.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Training and MFA are needed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d39",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In IPsec, tunnel mode protects",
+  "options": [
+   "only the Ethernet header",
+   "only the port numbers",
+   "the whole original IP packet",
+   "nothing"
+  ],
+  "answer": 2,
+  "explanation": "A new outer header is added.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d40",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "SOCKS is an example of a",
+  "options": [
+   "hash function",
+   "wireless standard",
+   "circuit-level gateway",
+   "biometric"
+  ],
+  "answer": 2,
+  "explanation": "It relays sessions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d41",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which attack tries every possible password?",
+  "options": [
+   "Replay",
+   "Brute force",
+   "Spoofing",
+   "Tailgating"
+  ],
+  "answer": 1,
+  "explanation": "Exhaustive search.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d42",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Following an authorised person through a secured door is",
+  "options": [
+   "tailgating",
+   "phishing",
+   "spoofing",
+   "pharming"
+  ],
+  "answer": 0,
+  "explanation": "A physical social engineering attack.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it02-authentication-and-firewalls-d43",
+  "topicId": "it02-authentication-and-firewalls",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's national agency for responding to cyber security incidents is",
+  "options": [
+   "NIXI",
+   "TRAI",
+   "C-DOT",
+   "CERT-In"
+  ],
+  "answer": 3,
+  "explanation": "Computer Emergency Response Team.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

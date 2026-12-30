@@ -1,0 +1,2262 @@
+[
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d1",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Simplify: 18 + 12 ÷ 4 × 3 − 5",
+  "options": [
+   "22",
+   "17.5",
+   "14",
+   "32"
+  ],
+  "answer": 0,
+  "explanation": "Divide, then multiply, then add and subtract: 18 + 9 − 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d2",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Simplify: 25 + 36 ÷ 6 × 4 − 7",
+  "options": [
+   "33.67",
+   "19.5",
+   "56",
+   "42"
+  ],
+  "answer": 3,
+  "explanation": "Divide, then multiply, then add and subtract: 25 + 24 − 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d3",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Simplify: 40 + 24 ÷ 8 × 5 − 9",
+  "options": [
+   "31",
+   "31.6",
+   "46",
+   "64"
+  ],
+  "answer": 2,
+  "explanation": "Divide, then multiply, then add and subtract: 40 + 15 − 9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d4",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Simplify: 7 + 45 ÷ 9 × 6 − 11",
+  "options": [
+   "23.67",
+   "26",
+   "-3.17",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "Divide, then multiply, then add and subtract: 7 + 30 − 11.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d5",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Simplify: 60 + 56 ÷ 7 × 3 − 13",
+  "options": [
+   "36.71",
+   "71",
+   "49.67",
+   "97"
+  ],
+  "answer": 1,
+  "explanation": "Divide, then multiply, then add and subtract: 60 + 24 − 13.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d6",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Simplify: 33 + 48 ÷ 6 × 7 − 2",
+  "options": [
+   "87",
+   "92.5",
+   "32.14",
+   "91"
+  ],
+  "answer": 0,
+  "explanation": "Divide, then multiply, then add and subtract: 33 + 56 − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d7",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Simplify: 5 × [3 + {4 × (2 + 6)}]",
+  "options": [
+   "47",
+   "85",
+   "152",
+   "175"
+  ],
+  "answer": 3,
+  "explanation": "Innermost bracket first: 2+6 = 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d8",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Simplify: 9 × [2 + {7 × (3 + 4)}]",
+  "options": [
+   "67",
+   "243",
+   "459",
+   "175"
+  ],
+  "answer": 2,
+  "explanation": "Innermost bracket first: 3+4 = 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d9",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Simplify: 12 × [4 + {5 × (2 + 8)}]",
+  "options": [
+   "98",
+   "264",
+   "648",
+   "530"
+  ],
+  "answer": 2,
+  "explanation": "Innermost bracket first: 2+8 = 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d10",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Simplify: 15 × [5 + {3 × (4 + 9)}]",
+  "options": [
+   "114",
+   "660",
+   "390",
+   "1014"
+  ],
+  "answer": 1,
+  "explanation": "Innermost bracket first: 4+9 = 13.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d11",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Simplify: 8 × [6 + {2 × (5 + 3)}]",
+  "options": [
+   "176",
+   "64",
+   "152",
+   "400"
+  ],
+  "answer": 0,
+  "explanation": "Innermost bracket first: 5+3 = 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d12",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "What is the least number that must be added to 4529 to make it divisible by 9?",
+  "options": [
+   "8",
+   "9",
+   "2",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "4529 leaves remainder 2 on division by 9; add 9 − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d13",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "What is the least number that must be added to 8635 to make it divisible by 9?",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "8635 leaves remainder 4 on division by 9; add 9 − 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d14",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "What is the least number that must be added to 7214 to make it divisible by 3?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "7214 leaves remainder 2 on division by 3; add 3 − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d15",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "What is the least number that must be added to 4918 to make it divisible by 11?",
+  "options": [
+   "11",
+   "10",
+   "12",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "4918 leaves remainder 1 on division by 11; add 11 − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d16",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "What is the least number that must be added to 9275 to make it divisible by 11?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "9275 leaves remainder 2 on division by 11; add 11 − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d17",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "What is the least number that must be added to 6127 to make it divisible by 9?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "6127 leaves remainder 7 on division by 9; add 9 − 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d18",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 2^45 is",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 45 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d19",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 3^62 is",
+  "options": [
+   "1",
+   "3",
+   "9",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 62 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d20",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 7^35 is",
+  "options": [
+   "5",
+   "3",
+   "7",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 35 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d21",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 8^26 is",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 26 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d22",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 4^53 is",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 53 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d23",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 9^28 is",
+  "options": [
+   "3",
+   "5",
+   "7",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 28 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d24",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 12^33 is",
+  "options": [
+   "4",
+   "6",
+   "2",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 33 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d25",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unit digit of 13^41 is",
+  "options": [
+   "5",
+   "7",
+   "3",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Powers of the unit digit repeat in a short cycle; reduce 41 by the cycle length.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d26",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many factors does 72 have?",
+  "options": [
+   "6",
+   "12",
+   "10",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "72 = 2^3 × 3^2; multiply (power + 1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d27",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many factors does 80 have?",
+  "options": [
+   "10",
+   "4",
+   "8",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "80 = 2^4 × 5^1; multiply (power + 1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d28",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many factors does 1323 have?",
+  "options": [
+   "6",
+   "10",
+   "14",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "1323 = 3^3 × 7^2; multiply (power + 1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d29",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many factors does 480 have?",
+  "options": [
+   "5",
+   "22",
+   "26",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "480 = 2^5 × 3^1 × 5^1; multiply (power + 1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d30",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many factors does 900 have?",
+  "options": [
+   "8",
+   "25",
+   "27",
+   "29"
+  ],
+  "answer": 2,
+  "explanation": "900 = 2^2 × 3^2 × 5^2; multiply (power + 1).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d31",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is greater: 3/7 or 5/11?",
+  "options": [
+   "3/7",
+   "5/11",
+   "They are equal",
+   "Cannot be decided"
+  ],
+  "answer": 1,
+  "explanation": "Cross multiply: 3×11 = 33, 5×7 = 35.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d32",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is greater: 5/8 or 7/12?",
+  "options": [
+   "5/8",
+   "7/12",
+   "They are equal",
+   "Cannot be decided"
+  ],
+  "answer": 0,
+  "explanation": "Cross multiply: 5×12 = 60, 7×8 = 56.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d33",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is greater: 4/9 or 3/7?",
+  "options": [
+   "4/9",
+   "3/7",
+   "They are equal",
+   "Cannot be decided"
+  ],
+  "answer": 0,
+  "explanation": "Cross multiply: 4×7 = 28, 3×9 = 27.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d34",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is greater: 11/15 or 7/10?",
+  "options": [
+   "7/10",
+   "They are equal",
+   "Cannot be decided",
+   "11/15"
+  ],
+  "answer": 3,
+  "explanation": "Cross multiply: 11×10 = 110, 7×15 = 105.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d35",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is greater: 2/5 or 3/8?",
+  "options": [
+   "3/8",
+   "They are equal",
+   "2/5",
+   "Cannot be decided"
+  ],
+  "answer": 2,
+  "explanation": "Cross multiply: 2×8 = 16, 3×5 = 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d36",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The recurring decimal 0.272727… equals",
+  "options": [
+   "27/100",
+   "3/11",
+   "3/10",
+   "28/99"
+  ],
+  "answer": 1,
+  "explanation": "The repeating block over as many 9s as its length: 27/99.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d37",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The recurring decimal 0.454545… equals",
+  "options": [
+   "9/20",
+   "5/11",
+   "1/2",
+   "46/99"
+  ],
+  "answer": 1,
+  "explanation": "The repeating block over as many 9s as its length: 45/99.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d38",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The recurring decimal 0.818181… equals",
+  "options": [
+   "9/11",
+   "81/100",
+   "9/10",
+   "82/99"
+  ],
+  "answer": 0,
+  "explanation": "The repeating block over as many 9s as its length: 81/99.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d39",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The recurring decimal 0.363636… equals",
+  "options": [
+   "9/25",
+   "2/5",
+   "37/99",
+   "4/11"
+  ],
+  "answer": 3,
+  "explanation": "The repeating block over as many 9s as its length: 36/99.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d40",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The recurring decimal 0.777… equals",
+  "options": [
+   "7/100",
+   "7/90",
+   "7/9",
+   "8/9"
+  ],
+  "answer": 2,
+  "explanation": "The repeating block over as many 9s as its length: 7/9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d41",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Evaluate 1/2 + 1/3 − 1/6",
+  "options": [
+   "-1",
+   "1",
+   "2/3",
+   "5/6"
+  ],
+  "answer": 2,
+  "explanation": "Take the LCM of the denominators.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d42",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Evaluate 3/4 + 2/5 − 1/10",
+  "options": [
+   "-4",
+   "21/20",
+   "5/4",
+   "23/20"
+  ],
+  "answer": 1,
+  "explanation": "Take the LCM of the denominators.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d43",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Evaluate 5/6 + 1/4 − 2/3",
+  "options": [
+   "5/12",
+   "4/7",
+   "7/4",
+   "13/12"
+  ],
+  "answer": 0,
+  "explanation": "Take the LCM of the denominators.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d44",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Evaluate 7/8 + 1/2 − 3/4",
+  "options": [
+   "5/6",
+   "17/8",
+   "11/8",
+   "5/8"
+  ],
+  "answer": 3,
+  "explanation": "Take the LCM of the denominators.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d45",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Evaluate 2/9 + 5/6 − 1/3",
+  "options": [
+   "1/2",
+   "25/18",
+   "19/18",
+   "13/18"
+  ],
+  "answer": 3,
+  "explanation": "Take the LCM of the denominators.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d46",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of the first 50 natural numbers is",
+  "options": [
+   "1250",
+   "1225",
+   "1275",
+   "2550"
+  ],
+  "answer": 2,
+  "explanation": "n(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d47",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of the first 75 natural numbers is",
+  "options": [
+   "2812.5",
+   "2850",
+   "2775",
+   "5700"
+  ],
+  "answer": 1,
+  "explanation": "n(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d48",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of the first 120 natural numbers is",
+  "options": [
+   "7260",
+   "7200",
+   "7140",
+   "14520"
+  ],
+  "answer": 0,
+  "explanation": "n(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d49",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of the first 40 natural numbers is",
+  "options": [
+   "820",
+   "800",
+   "780",
+   "1640"
+  ],
+  "answer": 0,
+  "explanation": "n(n+1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d50",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (0.25 × 0.04) ÷ 0.5",
+  "options": [
+   "0.2",
+   "0.005",
+   "3.125",
+   "0.02"
+  ],
+  "answer": 3,
+  "explanation": "Multiply first, then divide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d51",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (1.2 × 0.3) ÷ 0.6",
+  "options": [
+   "6",
+   "0.216",
+   "0.6",
+   "2.4"
+  ],
+  "answer": 2,
+  "explanation": "Multiply first, then divide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d52",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (4.8 × 1.6) ÷ 0.2",
+  "options": [
+   "384",
+   "38.4",
+   "1.536",
+   "0.6"
+  ],
+  "answer": 1,
+  "explanation": "Multiply first, then divide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d53",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (0.09 × 0.03) ÷ 0.5",
+  "options": [
+   "0.054",
+   "0.0054",
+   "0.00135",
+   "1.5"
+  ],
+  "answer": 1,
+  "explanation": "Multiply first, then divide.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d54",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The only even prime number is",
+  "options": [
+   "2",
+   "4",
+   "0",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Every other even number has 2 as an extra factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d55",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of these is irrational?",
+  "options": [
+   "0.333…",
+   "22/7",
+   "√49",
+   "√7"
+  ],
+  "answer": 3,
+  "explanation": "√7 is not a ratio of integers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d56",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. 1 is a prime number.\n2. 0 is a whole number.\n3. Every integer is rational.",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "explanation": "1 has only one factor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-whole-numbers-decimals-and-fractions-d57",
+  "topicId": "qa1-whole-numbers-decimals-and-fractions",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): 7/20 has a terminating decimal.\nReason (R): 20 has no prime factor other than 2 and 5.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "7/20 = 0.35.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d1",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The HCF of 36 and 48 is",
+  "options": [
+   "24",
+   "12",
+   "6",
+   "144"
+  ],
+  "answer": 1,
+  "explanation": "Common prime factors with lowest powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d2",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The HCF of 84 and 120 is",
+  "options": [
+   "12",
+   "24",
+   "6",
+   "840"
+  ],
+  "answer": 0,
+  "explanation": "Common prime factors with lowest powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d3",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The HCF of 45 and 75 is",
+  "options": [
+   "30",
+   "7.5",
+   "225",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Common prime factors with lowest powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d4",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The HCF of 96 and 144 is",
+  "options": [
+   "96",
+   "24",
+   "288",
+   "48"
+  ],
+  "answer": 3,
+  "explanation": "Common prime factors with lowest powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d5",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The HCF of 56 and 98 is",
+  "options": [
+   "28",
+   "7",
+   "14",
+   "392"
+  ],
+  "answer": 2,
+  "explanation": "Common prime factors with lowest powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d6",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The HCF of 108 and 162 is",
+  "options": [
+   "108",
+   "54",
+   "27",
+   "324"
+  ],
+  "answer": 1,
+  "explanation": "Common prime factors with lowest powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d7",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The LCM of 12 and 18 is",
+  "options": [
+   "36",
+   "216",
+   "6",
+   "72"
+  ],
+  "answer": 0,
+  "explanation": "LCM = product ÷ HCF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d8",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The LCM of 15 and 25 is",
+  "options": [
+   "75",
+   "375",
+   "5",
+   "150"
+  ],
+  "answer": 0,
+  "explanation": "LCM = product ÷ HCF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d9",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The LCM of 24 and 36 is",
+  "options": [
+   "864",
+   "12",
+   "144",
+   "72"
+  ],
+  "answer": 3,
+  "explanation": "LCM = product ÷ HCF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d10",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The LCM of 16 and 28 is",
+  "options": [
+   "448",
+   "4",
+   "112",
+   "224"
+  ],
+  "answer": 2,
+  "explanation": "LCM = product ÷ HCF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d11",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The LCM of 21 and 35 is",
+  "options": [
+   "735",
+   "105",
+   "7",
+   "210"
+  ],
+  "answer": 1,
+  "explanation": "LCM = product ÷ HCF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d12",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The LCM of 18 and 32 is",
+  "options": [
+   "576",
+   "288",
+   "2",
+   "293"
+  ],
+  "answer": 1,
+  "explanation": "LCM = product ÷ HCF.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d13",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The HCF and LCM of two numbers are 12 and 360. If one number is 60, the other is",
+  "options": [
+   "72",
+   "6",
+   "30",
+   "84"
+  ],
+  "answer": 0,
+  "explanation": "Other = HCF × LCM ÷ given.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d14",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The HCF and LCM of two numbers are 8 and 240. If one number is 48, the other is",
+  "options": [
+   "5",
+   "30",
+   "48",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "Other = HCF × LCM ÷ given.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d15",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The HCF and LCM of two numbers are 15 and 450. If one number is 90, the other is",
+  "options": [
+   "5",
+   "30",
+   "75",
+   "90"
+  ],
+  "answer": 2,
+  "explanation": "Other = HCF × LCM ÷ given.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d16",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The HCF and LCM of two numbers are 9 and 270. If one number is 45, the other is",
+  "options": [
+   "6",
+   "30",
+   "54",
+   "63"
+  ],
+  "answer": 2,
+  "explanation": "Other = HCF × LCM ÷ given.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d17",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The HCF and LCM of two numbers are 14 and 420. If one number is 70, the other is",
+  "options": [
+   "6",
+   "84",
+   "30",
+   "98"
+  ],
+  "answer": 1,
+  "explanation": "Other = HCF × LCM ÷ given.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d18",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number which when divided by 6, 8 and 12 leaves remainder 3 in each case is",
+  "options": [
+   "27",
+   "24",
+   "21",
+   "51"
+  ],
+  "answer": 0,
+  "explanation": "LCM 24 plus 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d19",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number which when divided by 5, 10 and 15 leaves remainder 2 in each case is",
+  "options": [
+   "30",
+   "28",
+   "62",
+   "32"
+  ],
+  "answer": 3,
+  "explanation": "LCM 30 plus 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d20",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number which when divided by 12, 15 and 20 leaves remainder 7 in each case is",
+  "options": [
+   "60",
+   "53",
+   "127",
+   "67"
+  ],
+  "answer": 3,
+  "explanation": "LCM 60 plus 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d21",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number which when divided by 8, 9 and 12 leaves remainder 5 in each case is",
+  "options": [
+   "72",
+   "67",
+   "77",
+   "149"
+  ],
+  "answer": 2,
+  "explanation": "LCM 72 plus 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d22",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The least number which when divided by 14, 21 and 28 leaves remainder 4 in each case is",
+  "options": [
+   "84",
+   "88",
+   "80",
+   "172"
+  ],
+  "answer": 1,
+  "explanation": "LCM 84 plus 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d23",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The greatest number that divides 63, 87 and 159 leaving remainder 3 each time is",
+  "options": [
+   "12",
+   "15",
+   "24",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "HCF of the numbers each reduced by 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d24",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The greatest number that divides 75, 165 and 255 leaving remainder 3 each time is",
+  "options": [
+   "18",
+   "21",
+   "36",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "HCF of the numbers each reduced by 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d25",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The greatest number that divides 78, 203 and 303 leaving remainder 3 each time is",
+  "options": [
+   "28",
+   "50",
+   "22",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "HCF of the numbers each reduced by 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d26",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The greatest number that divides 115, 179 and 307 leaving remainder 3 each time is",
+  "options": [
+   "19",
+   "32",
+   "16",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "HCF of the numbers each reduced by 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d27",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The greatest number that divides 333, 393 and 753 leaving remainder 3 each time is",
+  "options": [
+   "33",
+   "30",
+   "60",
+   "27"
+  ],
+  "answer": 1,
+  "explanation": "HCF of the numbers each reduced by 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d28",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of two numbers is 50 and their difference is 14. The larger number is",
+  "options": [
+   "18",
+   "32",
+   "36",
+   "39"
+  ],
+  "answer": 1,
+  "explanation": "(sum + difference) ÷ 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d29",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of two numbers is 84 and their difference is 18. The larger number is",
+  "options": [
+   "51",
+   "33",
+   "66",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "(sum + difference) ÷ 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d30",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of two numbers is 120 and their difference is 46. The larger number is",
+  "options": [
+   "37",
+   "74",
+   "106",
+   "83"
+  ],
+  "answer": 3,
+  "explanation": "(sum + difference) ÷ 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d31",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of two numbers is 95 and their difference is 25. The larger number is",
+  "options": [
+   "35",
+   "70",
+   "60",
+   "72.5"
+  ],
+  "answer": 2,
+  "explanation": "(sum + difference) ÷ 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d32",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of two numbers is 73 and their difference is 17. The larger number is",
+  "options": [
+   "28",
+   "56",
+   "45",
+   "53.5"
+  ],
+  "answer": 2,
+  "explanation": "(sum + difference) ÷ 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d33",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of two numbers is 200 and their difference is 64. The larger number is",
+  "options": [
+   "68",
+   "132",
+   "136",
+   "164"
+  ],
+  "answer": 1,
+  "explanation": "(sum + difference) ÷ 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d34",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers have sum 15 and product 56. The sum of their squares is",
+  "options": [
+   "113",
+   "169",
+   "337",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "x² + y² = (x+y)² − 2xy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d35",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers have sum 17 and product 72. The sum of their squares is",
+  "options": [
+   "217",
+   "433",
+   "1",
+   "145"
+  ],
+  "answer": 3,
+  "explanation": "x² + y² = (x+y)² − 2xy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d36",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers have sum 21 and product 108. The sum of their squares is",
+  "options": [
+   "333",
+   "657",
+   "9",
+   "225"
+  ],
+  "answer": 3,
+  "explanation": "x² + y² = (x+y)² − 2xy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d37",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers have sum 13 and product 40. The sum of their squares is",
+  "options": [
+   "129",
+   "249",
+   "89",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "x² + y² = (x+y)² − 2xy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d38",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers have sum 25 and product 144. The sum of their squares is",
+  "options": [
+   "481",
+   "337",
+   "913",
+   "49"
+  ],
+  "answer": 1,
+  "explanation": "x² + y² = (x+y)² − 2xy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d39",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of three consecutive integers is 72. The largest is",
+  "options": [
+   "25",
+   "24",
+   "23",
+   "26"
+  ],
+  "answer": 0,
+  "explanation": "Middle number is 24.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d40",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of three consecutive integers is 111. The largest is",
+  "options": [
+   "38",
+   "37",
+   "36",
+   "39"
+  ],
+  "answer": 0,
+  "explanation": "Middle number is 37.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d41",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of three consecutive integers is 156. The largest is",
+  "options": [
+   "52",
+   "51",
+   "54",
+   "53"
+  ],
+  "answer": 3,
+  "explanation": "Middle number is 52.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d42",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of three consecutive integers is 243. The largest is",
+  "options": [
+   "81",
+   "80",
+   "82",
+   "83"
+  ],
+  "answer": 2,
+  "explanation": "Middle number is 81.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d43",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of three consecutive integers is 300. The largest is",
+  "options": [
+   "100",
+   "101",
+   "99",
+   "102"
+  ],
+  "answer": 1,
+  "explanation": "Middle number is 100.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d44",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers are in the ratio 3:5 and their sum is 96. The smaller number is",
+  "options": [
+   "60",
+   "36",
+   "12",
+   "39"
+  ],
+  "answer": 1,
+  "explanation": "Divide the sum into 8 equal parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d45",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers are in the ratio 3:4 and their sum is 140. The smaller number is",
+  "options": [
+   "60",
+   "80",
+   "20",
+   "63"
+  ],
+  "answer": 0,
+  "explanation": "Divide the sum into 7 equal parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d46",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers are in the ratio 4:5 and their sum is 180. The smaller number is",
+  "options": [
+   "100",
+   "20",
+   "84",
+   "80"
+  ],
+  "answer": 3,
+  "explanation": "Divide the sum into 9 equal parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d47",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers are in the ratio 3:7 and their sum is 210. The smaller number is",
+  "options": [
+   "147",
+   "21",
+   "63",
+   "66"
+  ],
+  "answer": 2,
+  "explanation": "Divide the sum into 10 equal parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d48",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers are in the ratio 4:7 and their sum is 99. The smaller number is",
+  "options": [
+   "63",
+   "9",
+   "36",
+   "40"
+  ],
+  "answer": 2,
+  "explanation": "Divide the sum into 11 equal parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d49",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The digits of a two-digit number add to 9. Reversing the digits reduces it by 27. The number is",
+  "options": [
+   "36",
+   "63",
+   "72",
+   "54"
+  ],
+  "answer": 1,
+  "explanation": "Digit difference = 27/9 = 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d50",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The digits of a two-digit number add to 11. Reversing the digits reduces it by 45. The number is",
+  "options": [
+   "83",
+   "38",
+   "92",
+   "74"
+  ],
+  "answer": 0,
+  "explanation": "Digit difference = 45/9 = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d51",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The digits of a two-digit number add to 7. Reversing the digits reduces it by 9. The number is",
+  "options": [
+   "34",
+   "52",
+   "44",
+   "43"
+  ],
+  "answer": 3,
+  "explanation": "Digit difference = 9/9 = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d52",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The digits of a two-digit number add to 13. Reversing the digits reduces it by 45. The number is",
+  "options": [
+   "49",
+   "103",
+   "85",
+   "94"
+  ],
+  "answer": 3,
+  "explanation": "Digit difference = 45/9 = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d53",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The digits of a two-digit number add to 12. Reversing the digits reduces it by 36. The number is",
+  "options": [
+   "48",
+   "93",
+   "84",
+   "75"
+  ],
+  "answer": 2,
+  "explanation": "Digit difference = 36/9 = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d54",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Two numbers are co-prime when their",
+  "options": [
+   "LCM is 1",
+   "HCF is 1",
+   "difference is 1 always",
+   "sum is prime"
+  ],
+  "answer": 1,
+  "explanation": "Definition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d55",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. The HCF of two numbers divides their LCM.\n2. The LCM of two co-prime numbers is their product.",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither"
+  ],
+  "answer": 0,
+  "explanation": "Both are standard results.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa1-relationships-between-numbers-d56",
+  "topicId": "qa1-relationships-between-numbers",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): The difference of a two-digit number and its reverse is divisible by 9.\nReason (R): (10a+b) − (10b+a) = 9(a−b).",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Direct algebra.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

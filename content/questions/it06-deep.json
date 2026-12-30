@@ -1,0 +1,4462 @@
+[
+ {
+  "id": "it06-html-and-css-d1",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "HTML stands for",
+  "options": [
+   "HyperText Markup Language",
+   "High Transfer Machine Language",
+   "Hyper Tool Multi Language",
+   "Home Text Mark Line"
+  ],
+  "answer": 0,
+  "explanation": "Markup language.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d2",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which tag makes a hyperlink?",
+  "options": [
+   "<link>",
+   "<href>",
+   "<url>",
+   "<a>"
+  ],
+  "answer": 3,
+  "explanation": "link is for resources.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d3",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is the largest default heading?",
+  "options": [
+   "<h6>",
+   "<head>",
+   "<h1>",
+   "<heading>"
+  ],
+  "answer": 2,
+  "explanation": "h1 to h6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d4",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which element is void (has no end tag)?",
+  "options": [
+   "<div>",
+   "<br>",
+   "<p>",
+   "<span>"
+  ],
+  "answer": 1,
+  "explanation": "Void element.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d5",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an inline element by default?",
+  "options": [
+   "<div>",
+   "<span>",
+   "<p>",
+   "<h2>"
+  ],
+  "answer": 1,
+  "explanation": "Flows in text.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d6",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An ordered list uses",
+  "options": [
+   "<ol>",
+   "<ul>",
+   "<dl>",
+   "<li> alone"
+  ],
+  "answer": 0,
+  "explanation": "li is the item.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d7",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To make a table cell stretch across two columns use",
+  "options": [
+   "rowspan=\"2\"",
+   "span=\"col\"",
+   "width=\"2\"",
+   "colspan=\"2\""
+  ],
+  "answer": 3,
+  "explanation": "Column span.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d8",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which element should hold the main navigation links?",
+  "options": [
+   "<aside>",
+   "<footer> only",
+   "<nav>",
+   "<section id> only"
+  ],
+  "answer": 2,
+  "explanation": "Semantic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d9",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The declaration <!DOCTYPE html> tells the browser to",
+  "options": [
+   "load a script",
+   "encrypt the page",
+   "use standards mode for HTML5",
+   "use XML only"
+  ],
+  "answer": 2,
+  "explanation": "Avoids quirks mode.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d10",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which attribute forces a form field to be filled before submission?",
+  "options": [
+   "readonly",
+   "required",
+   "placeholder",
+   "hidden"
+  ],
+  "answer": 1,
+  "explanation": "Client validation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d11",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method should be used to submit a password?",
+  "options": [
+   "POST over HTTPS",
+   "GET in the URL",
+   "HEAD",
+   "OPTIONS"
+  ],
+  "answer": 0,
+  "explanation": "Not in URL or logs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d12",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CSS stands for",
+  "options": [
+   "Computer Styled Sections",
+   "Creative Style System",
+   "Coded Screen Sheet",
+   "Cascading Style Sheets"
+  ],
+  "answer": 3,
+  "explanation": "Styling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d13",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A stylesheet file is attached using",
+  "options": [
+   "<style src>",
+   "<css href>",
+   "<script rel>",
+   "<link rel=\"stylesheet\">"
+  ],
+  "answer": 3,
+  "explanation": "In head.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d14",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The selector .note matches",
+  "options": [
+   "the element with id note",
+   "<note> tags",
+   "elements with class note",
+   "all attributes named note"
+  ],
+  "answer": 2,
+  "explanation": "Dot means class.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d15",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The selector #main matches",
+  "options": [
+   "class main",
+   "the element with id main",
+   "tag main only",
+   "all children of main"
+  ],
+  "answer": 1,
+  "explanation": "Hash means id.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d16",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which wins for <p class=\"a\" id=\"b\">?\np {color:red} .a {color:blue} #b {color:green}",
+  "options": [
+   "green",
+   "blue",
+   "red",
+   "black"
+  ],
+  "answer": 0,
+  "explanation": "Id has highest specificity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d17",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Two rules .x {color:red} and .x {color:blue} appear in that order. The colour is",
+  "options": [
+   "blue",
+   "red",
+   "purple",
+   "default"
+  ],
+  "answer": 0,
+  "explanation": "Later wins at equal specificity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d18",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The specificity of ul li.active is",
+  "options": [
+   "0,0,3",
+   "1,0,2",
+   "0,2,1",
+   "0,1,2"
+  ],
+  "answer": 3,
+  "explanation": "One class, two elements.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d19",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under border-box, width 300px with padding 20px and border 5px gives content width",
+  "options": [
+   "300px",
+   "350px",
+   "250px",
+   "275px"
+  ],
+  "answer": 2,
+  "explanation": "300 − 40 − 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d20",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under content-box with the same values, the total rendered width is",
+  "options": [
+   "300px",
+   "350px",
+   "325px",
+   "250px"
+  ],
+  "answer": 1,
+  "explanation": "300 + 40 + 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d21",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The space between border and content is",
+  "options": [
+   "margin",
+   "padding",
+   "outline",
+   "gap of grid"
+  ],
+  "answer": 1,
+  "explanation": "Inside the border.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d22",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which position value keeps an element fixed while the page scrolls?",
+  "options": [
+   "fixed",
+   "relative",
+   "static",
+   "absolute to body content"
+  ],
+  "answer": 0,
+  "explanation": "Viewport based.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d23",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An absolutely positioned element is placed relative to",
+  "options": [
+   "the previous sibling always",
+   "the stylesheet",
+   "the file system",
+   "its nearest positioned ancestor"
+  ],
+  "answer": 3,
+  "explanation": "Or initial block.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d24",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which removes an element from layout entirely?",
+  "options": [
+   "visibility: hidden",
+   "opacity: 0",
+   "display: none",
+   "color: transparent"
+  ],
+  "answer": 2,
+  "explanation": "No space kept.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d25",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which unit is relative to the root element's font size?",
+  "options": [
+   "em",
+   "px",
+   "rem",
+   "pt"
+  ],
+  "answer": 2,
+  "explanation": "Root em.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d26",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "50vw means",
+  "options": [
+   "50 pixels",
+   "half the viewport width",
+   "half the parent height",
+   "50 words"
+  ],
+  "answer": 1,
+  "explanation": "Viewport units.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d27",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Styles that apply only on narrow screens are written using",
+  "options": [
+   "media queries",
+   "selectors with ids",
+   "JavaScript only",
+   "table tags"
+  ],
+  "answer": 0,
+  "explanation": "@media.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d28",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which layout tool arranges items along one axis?",
+  "options": [
+   "Grid",
+   "Table only",
+   "Float only",
+   "Flexbox"
+  ],
+  "answer": 3,
+  "explanation": "Main axis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d29",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The flex property that aligns items along the main axis is",
+  "options": [
+   "align-items",
+   "float",
+   "z-index",
+   "justify-content"
+  ],
+  "answer": 3,
+  "explanation": "align-items is cross axis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d30",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Stacking order of overlapping positioned elements is set by",
+  "options": [
+   "order-by",
+   "line-height",
+   "z-index",
+   "margin"
+  ],
+  "answer": 2,
+  "explanation": "Layering.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d31",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The tree of objects the browser builds from HTML is the",
+  "options": [
+   "CDN",
+   "DOM",
+   "DNS",
+   "ORM"
+  ],
+  "answer": 1,
+  "explanation": "Document Object Model.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d32",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is good for accessibility?",
+  "options": [
+   "A label linked to its input",
+   "Text inside images only",
+   "Colour as the only cue",
+   "Removing focus outlines"
+  ],
+  "answer": 0,
+  "explanation": "Screen readers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d33",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Server-side validation is needed even with HTML required fields.\nReason (R): Requests can be sent without using the form.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Client checks can be bypassed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d34",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): External stylesheets help maintenance.\nReason (R): One file can style many pages.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Reuse and caching.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d35",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): visibility:hidden removes the element's space.\nReason (R): display:none takes the element out of layout.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Hidden keeps space.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d36",
+  "topicId": "it06-html-and-css",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) <nav> (Q) <aside> (R) <footer> with (1) side content (2) closing information (3) navigation.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 1,
+  "explanation": "Semantics.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d37",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which HTML5 element draws graphics by script?",
+  "options": [
+   "<iframe>",
+   "<canvas>",
+   "<figure>",
+   "<meter>"
+  ],
+  "answer": 1,
+  "explanation": "Pixel drawing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d38",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The viewport meta tag is mainly for",
+  "options": [
+   "proper scaling on mobiles",
+   "search ranking words",
+   "password safety",
+   "character set"
+  ],
+  "answer": 0,
+  "explanation": "Responsive pages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d39",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which sets the character encoding?",
+  "options": [
+   "<title utf8>",
+   "<lang=\"utf\">",
+   "<encode>",
+   "<meta charset=\"utf-8\">"
+  ],
+  "answer": 3,
+  "explanation": "In head.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d40",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "a:hover is a",
+  "options": [
+   "pseudo-element",
+   "attribute selector",
+   "pseudo-class",
+   "id selector"
+  ],
+  "answer": 2,
+  "explanation": "State.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d41",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "::before is a",
+  "options": [
+   "pseudo-class",
+   "class",
+   "pseudo-element",
+   "combinator"
+  ],
+  "answer": 2,
+  "explanation": "Generated content.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d42",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The selector div > p matches",
+  "options": [
+   "all p inside div at any depth",
+   "p elements that are direct children of div",
+   "p after div",
+   "div inside p"
+  ],
+  "answer": 1,
+  "explanation": "Child combinator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d43",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "An element's font size is 20px; padding: 2em equals",
+  "options": [
+   "40px",
+   "2px",
+   "32px",
+   "20px"
+  ],
+  "answer": 0,
+  "explanation": "2 × 20.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d44",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "WCAG principles include perceivable, operable, understandable and",
+  "options": [
+   "rapid",
+   "relational",
+   "reusable",
+   "robust"
+  ],
+  "answer": 3,
+  "explanation": "POUR.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-html-and-css-d45",
+  "topicId": "it06-html-and-css",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "localStorage data",
+  "options": [
+   "is sent with every request",
+   "is on the server",
+   "lasts only one request",
+   "persists after the browser is closed"
+  ],
+  "answer": 3,
+  "explanation": "Client storage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d1",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "JavaScript was created by",
+  "options": [
+   "James Gosling",
+   "Guido van Rossum",
+   "Brendan Eich",
+   "Rasmus Lerdorf"
+  ],
+  "answer": 2,
+  "explanation": "1995.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d2",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The standard behind JavaScript is",
+  "options": [
+   "W3C HTML",
+   "ECMAScript",
+   "POSIX",
+   "ANSI SQL"
+  ],
+  "answer": 1,
+  "explanation": "ECMA-262.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d3",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which keyword declares a function-scoped variable?",
+  "options": [
+   "var",
+   "let",
+   "const",
+   "static"
+  ],
+  "answer": 0,
+  "explanation": "Hoisted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d4",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "What is logged?\nconsole.log(x); var x = 3;",
+  "options": [
+   "undefined",
+   "3",
+   "null",
+   "ReferenceError"
+  ],
+  "answer": 0,
+  "explanation": "var is hoisted without value.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d5",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Accessing a let variable before its declaration gives",
+  "options": [
+   "undefined",
+   "null",
+   "0",
+   "a ReferenceError"
+  ],
+  "answer": 3,
+  "explanation": "Temporal dead zone.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d6",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "const arr = [1]; arr.push(2); is",
+  "options": [
+   "a type error",
+   "a syntax error",
+   "allowed",
+   "ignored"
+  ],
+  "answer": 2,
+  "explanation": "Binding is fixed, contents are not.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d7",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of \"7\" - 2 is",
+  "options": [
+   "\"72\"",
+   "5",
+   "NaN",
+   "\"5\""
+  ],
+  "answer": 1,
+  "explanation": "Minus converts to number.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d8",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of 1 + 2 + \"3\" is",
+  "options": [
+   "\"123\"",
+   "\"33\"",
+   "6",
+   "\"15\""
+  ],
+  "answer": 1,
+  "explanation": "Left to right.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d9",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"1\" + 2 + 3 evaluates to",
+  "options": [
+   "\"123\"",
+   "\"15\"",
+   "6",
+   "\"33\""
+  ],
+  "answer": 0,
+  "explanation": "String from the start.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d10",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "typeof [] returns",
+  "options": [
+   "\"array\"",
+   "\"list\"",
+   "\"undefined\"",
+   "\"object\""
+  ],
+  "answer": 3,
+  "explanation": "Use Array.isArray.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d11",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which value is truthy?",
+  "options": [
+   "0",
+   "\"\"",
+   "\"0\"",
+   "null"
+  ],
+  "answer": 2,
+  "explanation": "Non-empty string.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d12",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NaN === NaN evaluates to",
+  "options": [
+   "true",
+   "undefined",
+   "false",
+   "an error"
+  ],
+  "answer": 2,
+  "explanation": "Use Number.isNaN.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d13",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrow functions differ in that they",
+  "options": [
+   "cannot return values",
+   "have no own this",
+   "cannot take arguments",
+   "are hoisted like declarations"
+  ],
+  "answer": 1,
+  "explanation": "Lexical this.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d14",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "const f = () => { let c = 0; return () => ++c; }; const g = f(); g(); g(); g() returns",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "Closure keeps c.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d15",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method adds to the end of an array?",
+  "options": [
+   "pop",
+   "shift",
+   "unshift",
+   "push"
+  ],
+  "answer": 3,
+  "explanation": "unshift adds at front.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d16",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which returns a new array of transformed values?",
+  "options": [
+   "forEach",
+   "splice",
+   "push",
+   "map"
+  ],
+  "answer": 3,
+  "explanation": "map.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d17",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "[1,2,3,4].filter(x => x % 2 === 0).map(x => x * 10) gives",
+  "options": [
+   "[10,30]",
+   "[2,4]",
+   "[20,40]",
+   "[10,20,30,40]"
+  ],
+  "answer": 2,
+  "explanation": "Evens times ten.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d18",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "[1,2,3].reduce((a,b) => a + b, 10) is",
+  "options": [
+   "6",
+   "16",
+   "10",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "10+1+2+3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d19",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "JSON.parse does what?",
+  "options": [
+   "Turns a JSON string into a value",
+   "Turns a value into a string",
+   "Validates HTML",
+   "Sends a request"
+  ],
+  "answer": 0,
+  "explanation": "stringify is the reverse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d20",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method stops a form's default submission?",
+  "options": [
+   "event.preventDefault()",
+   "event.stopPropagation()",
+   "return 1",
+   "form.remove only"
+  ],
+  "answer": 0,
+  "explanation": "Default action.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d21",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An event travelling from a child to its ancestors is",
+  "options": [
+   "capturing downward",
+   "polling",
+   "hoisting",
+   "bubbling"
+  ],
+  "answer": 3,
+  "explanation": "Propagation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d22",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Handling events of many children with one parent listener is",
+  "options": [
+   "memoisation",
+   "currying",
+   "event delegation",
+   "transpiling"
+  ],
+  "answer": 2,
+  "explanation": "Uses bubbling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d23",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Output order?\nconsole.log(\"A\"); setTimeout(()=>console.log(\"B\"),0); console.log(\"C\");",
+  "options": [
+   "A B C",
+   "A C B",
+   "B A C",
+   "C A B"
+  ],
+  "answer": 1,
+  "explanation": "Timer runs later.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d24",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A promise can be in which states?",
+  "options": [
+   "new, run, stop",
+   "pending, fulfilled, rejected",
+   "open, closed",
+   "sync, async"
+  ],
+  "answer": 1,
+  "explanation": "Three states.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d25",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "await can be used in",
+  "options": [
+   "async functions and modules",
+   "any normal function",
+   "only loops",
+   "CSS"
+  ],
+  "answer": 0,
+  "explanation": "Syntax rule.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d26",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fetching data without reloading the page is known as",
+  "options": [
+   "SSR only",
+   "CGI",
+   "DNS",
+   "AJAX"
+  ],
+  "answer": 3,
+  "explanation": "Asynchronous requests.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d27",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "fetch() rejects its promise when",
+  "options": [
+   "any 404",
+   "any 500",
+   "a network error occurs, not merely on status 404",
+   "the body is empty"
+  ],
+  "answer": 2,
+  "explanation": "Check r.ok.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d28",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The browser rule restricting scripts from reading other sites is the",
+  "options": [
+   "GIGW",
+   "box model",
+   "same-origin policy",
+   "event loop"
+  ],
+  "answer": 2,
+  "explanation": "Origin: scheme, host, port.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d29",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A server permits cross-origin reads using",
+  "options": [
+   "cookies only",
+   "CORS headers",
+   "CSS rules",
+   "robots.txt"
+  ],
+  "answer": 1,
+  "explanation": "Access-Control-Allow-Origin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d30",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Node.js is",
+  "options": [
+   "a JavaScript runtime outside the browser",
+   "a CSS library",
+   "a database",
+   "an HTML editor"
+  ],
+  "answer": 0,
+  "explanation": "Built on V8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d31",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which adds static typing to JavaScript?",
+  "options": [
+   "jQuery",
+   "JSON",
+   "Sass",
+   "TypeScript"
+  ],
+  "answer": 3,
+  "explanation": "Superset.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d32",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): JavaScript can handle many requests despite one main thread.\nReason (R): Waiting work is handled asynchronously through the event loop.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Non-blocking.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d33",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): == is preferred over === for safety.\nReason (R): == performs type conversion.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Coercion causes surprises.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d34",
+  "topicId": "it06-javascript",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) shift (Q) unshift (R) pop with (1) remove last (2) remove first (3) add first.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-3, Q-2, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Array ends.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d35",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which selects the first element with class box?",
+  "options": [
+   "document.querySelector(\".box\")",
+   "document.getElementById(\"box\")",
+   "document.getClass(\"box\")",
+   "window.box()"
+  ],
+  "answer": 0,
+  "explanation": "CSS selector.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d36",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "0.1 + 0.2 === 0.3 is false because",
+  "options": [
+   "binary floating point cannot store these exactly",
+   "strings are compared",
+   "+ concatenates",
+   "of hoisting"
+  ],
+  "answer": 0,
+  "explanation": "IEEE 754.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d37",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "typeof undefined is",
+  "options": [
+   "\"object\"",
+   "\"null\"",
+   "\"void\"",
+   "\"undefined\""
+  ],
+  "answer": 3,
+  "explanation": "Own type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d38",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "const o = {a:1}; const p = o; p.a = 2; o.a is",
+  "options": [
+   "1",
+   "undefined",
+   "2",
+   "error"
+  ],
+  "answer": 2,
+  "explanation": "Same object reference.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d39",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is setting text safely from user input?",
+  "options": [
+   "element.innerHTML = value",
+   "element.textContent = value",
+   "eval(value)",
+   "document.write(value)"
+  ],
+  "answer": 1,
+  "explanation": "Avoids XSS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d40",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The spread syntax ... is used to",
+  "options": [
+   "comment code",
+   "expand elements of an array or object",
+   "end a loop",
+   "import CSS"
+  ],
+  "answer": 1,
+  "explanation": "Spread.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d41",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "[...\"abc\"].length is",
+  "options": [
+   "3",
+   "1",
+   "0",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Characters spread.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d42",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "setInterval runs a function",
+  "options": [
+   "once",
+   "before page load only",
+   "on the server only",
+   "repeatedly at a set delay"
+  ],
+  "answer": 3,
+  "explanation": "Until cleared.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d43",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Strict mode is enabled by",
+  "options": [
+   "\"strict on\"",
+   "<strict>",
+   "\"use strict\"",
+   "#strict"
+  ],
+  "answer": 2,
+  "explanation": "Directive.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-javascript-d44",
+  "topicId": "it06-javascript",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which loop iterates over values of an iterable?",
+  "options": [
+   "for...in",
+   "repeat",
+   "for...of",
+   "until"
+  ],
+  "answer": 2,
+  "explanation": "for...in gives keys.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d1",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "CMS stands for",
+  "options": [
+   "Central Memory Store",
+   "Content Management System",
+   "Code Merge Service",
+   "Computer Monitoring Software"
+  ],
+  "answer": 1,
+  "explanation": "Web publishing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d2",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The main benefit of a CMS is that",
+  "options": [
+   "non-programmers can publish content",
+   "servers need no power",
+   "it removes the database",
+   "it compiles C"
+  ],
+  "answer": 0,
+  "explanation": "Authoring interface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d3",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a typical CMS, page content is stored mainly in",
+  "options": [
+   "CPU registers",
+   "DNS records",
+   "the browser cache only",
+   "a database"
+  ],
+  "answer": 3,
+  "explanation": "Separated from templates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d4",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The look of a CMS site is controlled by",
+  "options": [
+   "firewalls",
+   "cron jobs",
+   "indexes",
+   "themes or templates"
+  ],
+  "answer": 3,
+  "explanation": "Presentation layer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d5",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Functionality is extended in WordPress by",
+  "options": [
+   "kernels",
+   "drivers",
+   "plugins",
+   "macros"
+  ],
+  "answer": 2,
+  "explanation": "Add-ons.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d6",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which CMS is written in PHP?\n1. WordPress\n2. Joomla\n3. Drupal",
+  "options": [
+   "1 only",
+   "1, 2 and 3",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "answer": 1,
+  "explanation": "All PHP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d7",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a headless CMS?",
+  "options": [
+   "Strapi",
+   "Moodle",
+   "Tomcat",
+   "Nginx"
+  ],
+  "answer": 0,
+  "explanation": "API first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d8",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hugo and Jekyll are",
+  "options": [
+   "static site generators",
+   "database servers",
+   "antivirus tools",
+   "browsers"
+  ],
+  "answer": 0,
+  "explanation": "Pre-built HTML.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d9",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Moodle is mainly",
+  "options": [
+   "an operating system",
+   "a compiler",
+   "a firewall",
+   "a learning management system"
+  ],
+  "answer": 3,
+  "explanation": "LMS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d10",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "SharePoint is commonly used for",
+  "options": [
+   "packet routing",
+   "image editing only",
+   "intranet and document collaboration",
+   "compiling code"
+  ],
+  "answer": 2,
+  "explanation": "Microsoft platform.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d11",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In WordPress, which content type is chronological and can have categories and tags?",
+  "options": [
+   "Page",
+   "Post",
+   "Theme",
+   "Widget"
+  ],
+  "answer": 1,
+  "explanation": "Pages are static.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d12",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which WordPress role can publish and manage others' posts but not install plugins?",
+  "options": [
+   "Author",
+   "Editor",
+   "Contributor",
+   "Subscriber"
+  ],
+  "answer": 1,
+  "explanation": "Content manager.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d13",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which role can write posts but cannot publish them?",
+  "options": [
+   "Contributor",
+   "Author",
+   "Editor",
+   "Administrator"
+  ],
+  "answer": 0,
+  "explanation": "Needs review.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d14",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "WordPress database settings are kept in",
+  "options": [
+   "index.html",
+   "style.css",
+   "robots.txt",
+   "wp-config.php"
+  ],
+  "answer": 3,
+  "explanation": "Configuration file.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d15",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "User uploads in WordPress are normally stored under",
+  "options": [
+   "wp-admin",
+   "wp-includes",
+   "wp-content/uploads",
+   "the root of the disk"
+  ],
+  "answer": 2,
+  "explanation": "Content folder.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d16",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A complete backup of a CMS site needs",
+  "options": [
+   "only the theme",
+   "only the database",
+   "both the database and the files",
+   "only the URL"
+  ],
+  "answer": 2,
+  "explanation": "Both hold state.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d17",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The most important routine protection for a CMS is",
+  "options": [
+   "changing fonts",
+   "keeping core and plugins updated",
+   "adding more themes",
+   "disabling backups"
+  ],
+  "answer": 1,
+  "explanation": "Known flaws get patched.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d18",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "WYSIWYG means",
+  "options": [
+   "what you see is what you get",
+   "web yield system web interface gateway",
+   "write your site well",
+   "wide yearly support"
+  ],
+  "answer": 0,
+  "explanation": "Editor type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d19",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A workflow of draft, review and publish gives",
+  "options": [
+   "faster CPUs",
+   "smaller images",
+   "no need for users",
+   "editorial control"
+  ],
+  "answer": 3,
+  "explanation": "Approval.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d20",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "GIGW applies to",
+  "options": [
+   "game consoles",
+   "private email only",
+   "satellite links",
+   "Indian government websites and apps"
+  ],
+  "answer": 3,
+  "explanation": "Guidelines.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d21",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "S3WaaS is used to create",
+  "options": [
+   "operating systems",
+   "routers",
+   "government websites on a common secure platform",
+   "compilers"
+  ],
+  "answer": 2,
+  "explanation": "NIC service.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d22",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which file tells search engine crawlers what not to crawl?",
+  "options": [
+   "sitemap.css",
+   "robots.txt",
+   "config.sys",
+   "hosts"
+  ],
+  "answer": 1,
+  "explanation": "Crawler rules.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d23",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A sitemap helps",
+  "options": [
+   "search engines discover pages",
+   "encrypt data",
+   "assign IPs",
+   "compress video"
+  ],
+  "answer": 0,
+  "explanation": "URL list.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d24",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A readable URL such as /schemes/soil-health is called",
+  "options": [
+   "a clean or SEO-friendly URL",
+   "a MAC address",
+   "a query plan",
+   "a checksum"
+  ],
+  "answer": 0,
+  "explanation": "Permalink.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d25",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A headless CMS can serve both a website and a mobile app.\nReason (R): It exposes content through an API.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Any client can consume it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d26",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Unused plugins are harmless if inactive.\nReason (R): Their files may still contain exploitable code.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Remove them.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d27",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Static sites have a smaller attack surface.\nReason (R): They serve prebuilt files without server-side code or database at request time.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Less to attack.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d28",
+  "topicId": "it06-content-management-systems",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) theme (Q) plugin (R) database with (1) stores content (2) appearance (3) added features.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Parts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d29",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In Joomla, appearance is set by",
+  "options": [
+   "templates",
+   "pipelines",
+   "shells",
+   "indexes"
+  ],
+  "answer": 0,
+  "explanation": "Joomla term.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d30",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "WooCommerce is",
+  "options": [
+   "a database",
+   "a web server",
+   "a browser",
+   "an e-commerce plugin for WordPress"
+  ],
+  "answer": 3,
+  "explanation": "Online shop.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d31",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The delivery part of a CMS that shows content to visitors is the",
+  "options": [
+   "CMA",
+   "DBA",
+   "CDA",
+   "CPU"
+  ],
+  "answer": 2,
+  "explanation": "Content delivery application.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d32",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Versioning in a CMS lets editors",
+  "options": [
+   "change the server OS",
+   "route packets",
+   "restore earlier revisions",
+   "compile themes to C"
+  ],
+  "answer": 2,
+  "explanation": "History.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d33",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT a CMS?",
+  "options": [
+   "Drupal",
+   "Apache HTTP Server",
+   "Joomla",
+   "WordPress"
+  ],
+  "answer": 1,
+  "explanation": "A web server.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d34",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Categories differ from tags in that categories",
+  "options": [
+   "can be hierarchical",
+   "cannot group posts",
+   "are only for images",
+   "are passwords"
+  ],
+  "answer": 0,
+  "explanation": "Tags are flat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d35",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Restricting each user to required permissions follows",
+  "options": [
+   "open access",
+   "redundancy",
+   "polymorphism",
+   "least privilege"
+  ],
+  "answer": 3,
+  "explanation": "Security principle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d36",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A common attack on CMS login pages is",
+  "options": [
+   "disk fragmentation",
+   "deadlock",
+   "page fault",
+   "brute force password guessing"
+  ],
+  "answer": 3,
+  "explanation": "Limit attempts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d37",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which improves a CMS site's speed?",
+  "options": [
+   "More unused plugins",
+   "Larger images",
+   "Page caching",
+   "Debug logging on"
+  ],
+  "answer": 2,
+  "explanation": "Serve saved pages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d38",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The tag that gives a page's title in search results is",
+  "options": [
+   "<h6>",
+   "<title>",
+   "<b>",
+   "<caption>"
+  ],
+  "answer": 1,
+  "explanation": "SEO.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d39",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The database most commonly paired with WordPress is",
+  "options": [
+   "MySQL or MariaDB",
+   "Oracle Forms",
+   "Redis only",
+   "Cassandra"
+  ],
+  "answer": 0,
+  "explanation": "LAMP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d40",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DMS stands for",
+  "options": [
+   "Document Management System",
+   "Data Memory Stack",
+   "Domain Mail Server",
+   "Disk Mirror Set"
+  ],
+  "answer": 0,
+  "explanation": "Related family.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d41",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Decoupled CMS means",
+  "options": [
+   "no content exists",
+   "no database is allowed",
+   "only one user",
+   "the front end is separated from the back end"
+  ],
+  "answer": 3,
+  "explanation": "Architecture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d42",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Accessibility on government sites helps",
+  "options": [
+   "only administrators",
+   "crawlers alone",
+   "people with disabilities use the content",
+   "printers"
+  ],
+  "answer": 2,
+  "explanation": "Inclusive design.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d43",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Multisite in WordPress allows",
+  "options": [
+   "many databases per page",
+   "many sites from one installation",
+   "no themes",
+   "only static pages"
+  ],
+  "answer": 1,
+  "explanation": "Network feature.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d44",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HTTPS on the admin login mainly protects",
+  "options": [
+   "disk speed",
+   "credentials in transit",
+   "theme colours",
+   "SEO words only"
+  ],
+  "answer": 1,
+  "explanation": "Encryption.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-content-management-systems-d45",
+  "topicId": "it06-content-management-systems",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A staging site is used to",
+  "options": [
+   "test updates before applying them live",
+   "host visitors",
+   "store DNS",
+   "replace backups"
+  ],
+  "answer": 0,
+  "explanation": "Safe testing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d1",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which runs on the server?",
+  "options": [
+   "CSS",
+   "HTML rendering",
+   "DOM events",
+   "PHP"
+  ],
+  "answer": 3,
+  "explanation": "Server-side language.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d2",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The runtime of the .NET platform is the",
+  "options": [
+   "JVM",
+   "V8",
+   "CLR",
+   "CGI"
+  ],
+  "answer": 2,
+  "explanation": "Common Language Runtime.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d3",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main language used with ASP.NET Core is",
+  "options": [
+   "PHP",
+   "Ruby",
+   "C#",
+   "COBOL"
+  ],
+  "answer": 2,
+  "explanation": "Also F#.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d4",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": ".NET code is first compiled to",
+  "options": [
+   "HTML",
+   "Intermediate Language",
+   "SQL",
+   "assembly for one CPU only"
+  ],
+  "answer": 1,
+  "explanation": "IL, then JIT.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d5",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Microsoft web server usually hosting ASP.NET on Windows is",
+  "options": [
+   "IIS",
+   "Tomcat",
+   "BIND",
+   "Postfix"
+  ],
+  "answer": 0,
+  "explanation": "Internet Information Services.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d6",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which .NET technology is used for database access with objects?",
+  "options": [
+   "Hibernate",
+   "Laravel",
+   "jQuery",
+   "Entity Framework"
+  ],
+  "answer": 3,
+  "explanation": "An ORM.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d7",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ViewState is associated with",
+  "options": [
+   "PHP",
+   "Servlet lifecycle",
+   "CSS",
+   "ASP.NET Web Forms"
+  ],
+  "answer": 3,
+  "explanation": "Keeps control state across posts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d8",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Java source is compiled into",
+  "options": [
+   "IL of CLR",
+   "PHP opcodes",
+   "bytecode",
+   "HTML"
+  ],
+  "answer": 2,
+  "explanation": "Run by JVM.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d9",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method of a servlet is called once when it is loaded?",
+  "options": [
+   "service()",
+   "init()",
+   "destroy()",
+   "doGet()"
+  ],
+  "answer": 1,
+  "explanation": "Initialisation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d10",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method handles an HTTP POST in a servlet?",
+  "options": [
+   "doPost()",
+   "doGet()",
+   "post()",
+   "init()"
+  ],
+  "answer": 0,
+  "explanation": "Method dispatch.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d11",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A JSP scriptlet is written as",
+  "options": [
+   "<% code %>",
+   "<%= code %>",
+   "<%@ code %>",
+   "<?jsp code ?>"
+  ],
+  "answer": 0,
+  "explanation": "Java statements.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d12",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A JSP directive begins with",
+  "options": [
+   "<%!",
+   "<%=",
+   "<%--",
+   "<%@"
+  ],
+  "answer": 3,
+  "explanation": "Page, include, taglib.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d13",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an implicit object in JSP?",
+  "options": [
+   "cursor",
+   "socket",
+   "session",
+   "thread"
+  ],
+  "answer": 2,
+  "explanation": "Predefined.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d14",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which interface runs precompiled parameterised SQL in Java?",
+  "options": [
+   "ResultSet",
+   "PreparedStatement",
+   "DriverManager",
+   "Vector"
+  ],
+  "answer": 1,
+  "explanation": "JDBC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d15",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PHP variables begin with",
+  "options": [
+   "@",
+   "$",
+   "#",
+   "&"
+  ],
+  "answer": 1,
+  "explanation": "Sigil.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d16",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "PHP was created by",
+  "options": [
+   "Rasmus Lerdorf",
+   "Brendan Eich",
+   "James Gosling",
+   "Anders Hejlsberg"
+  ],
+  "answer": 0,
+  "explanation": "1994-95.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d17",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PHP code is enclosed in",
+  "options": [
+   "<% ... %>",
+   "<script php>",
+   "{{ ... }}",
+   "<?php ... ?>"
+  ],
+  "answer": 3,
+  "explanation": "Tags.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d18",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "<?php $a = \"5\"; $b = 5; var_dump($a === $b); prints",
+  "options": [
+   "bool(true)",
+   "int(10)",
+   "bool(false)",
+   "an error"
+  ],
+  "answer": 2,
+  "explanation": "Different types.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d19",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "<?php echo \"5\" . \"6\"; outputs",
+  "options": [
+   "11",
+   "5.6",
+   "56",
+   "an error"
+  ],
+  "answer": 2,
+  "explanation": "Dot concatenates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d20",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a required file is missing, require",
+  "options": [
+   "only warns and continues",
+   "stops the script with a fatal error",
+   "does nothing",
+   "creates the file"
+  ],
+  "answer": 1,
+  "explanation": "include only warns.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d21",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which function escapes output to reduce XSS in PHP?",
+  "options": [
+   "htmlspecialchars",
+   "strtoupper",
+   "implode",
+   "md5"
+  ],
+  "answer": 0,
+  "explanation": "Converts special characters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d22",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which function should hash passwords in PHP?",
+  "options": [
+   "md5",
+   "base64_encode",
+   "crc32",
+   "password_hash"
+  ],
+  "answer": 3,
+  "explanation": "Salted slow hash.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d23",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "LAMP stands for Linux, Apache, MySQL and",
+  "options": [
+   "Pascal",
+   "PowerShell",
+   "Proxy",
+   "PHP"
+  ],
+  "answer": 3,
+  "explanation": "Also Perl or Python.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d24",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a PHP framework?",
+  "options": [
+   "Spring",
+   "Django",
+   "Laravel",
+   "Express"
+  ],
+  "answer": 2,
+  "explanation": "Others use Java, Python, JS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d25",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Session data is normally stored",
+  "options": [
+   "only in the URL",
+   "on the server",
+   "in DNS",
+   "in the stylesheet"
+  ],
+  "answer": 1,
+  "explanation": "A cookie carries the id.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d26",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is stored on the client?",
+  "options": [
+   "Cookie",
+   "Server session",
+   "Database row",
+   "Application object"
+  ],
+  "answer": 0,
+  "explanation": "Browser stores it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d27",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "SOAP messages are written in",
+  "options": [
+   "XML",
+   "CSV",
+   "CSS",
+   "YAML only"
+  ],
+  "answer": 0,
+  "explanation": "Envelope format.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d28",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In REST, which method usually creates a new resource?",
+  "options": [
+   "GET",
+   "DELETE",
+   "HEAD",
+   "POST"
+  ],
+  "answer": 3,
+  "explanation": "PUT replaces.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d29",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The contract of a SOAP service is described in",
+  "options": [
+   "HTML",
+   "robots.txt",
+   "WSDL",
+   "JSP"
+  ],
+  "answer": 2,
+  "explanation": "Web Services Description Language.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d30",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A JSP page is slower on its first request.\nReason (R): It must be translated and compiled into a servlet.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Later requests reuse it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d31",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): PHP source is visible to the browser.\nReason (R): PHP is executed on the server and only output is sent.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "The browser sees the output.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d32",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Prepared statements prevent SQL injection.\nReason (R): Parameters are sent separately from the SQL structure.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Data is not parsed as code.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d33",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) ASP.NET (Q) JSP (R) PHP with (1) Tomcat (2) Zend engine (3) CLR.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Runtimes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d34",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CGI was inefficient mainly because it",
+  "options": [
+   "had no HTTP",
+   "needed Java",
+   "started a new process for each request",
+   "could not print"
+  ],
+  "answer": 2,
+  "explanation": "Process overhead.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d35",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is not a web server?",
+  "options": [
+   "Apache",
+   "Nginx",
+   "JDBC",
+   "IIS"
+  ],
+  "answer": 2,
+  "explanation": "JDBC is a database API.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d36",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The servlet container is responsible for",
+  "options": [
+   "styling pages",
+   "managing the servlet lifecycle",
+   "DNS",
+   "compiling C#"
+  ],
+  "answer": 1,
+  "explanation": "Tomcat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d37",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "JSTL is used in JSP to",
+  "options": [
+   "reduce Java scriptlets with tags",
+   "replace HTTP",
+   "encrypt disks",
+   "create indexes"
+  ],
+  "answer": 0,
+  "explanation": "Tag library.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d38",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The garbage collector in .NET is part of the",
+  "options": [
+   "IDE",
+   "browser",
+   "web.config",
+   "CLR"
+  ],
+  "answer": 3,
+  "explanation": "Memory management.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d39",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A JSON Web Token is mainly used for",
+  "options": [
+   "image compression",
+   "routing",
+   "styling",
+   "carrying signed claims for authentication"
+  ],
+  "answer": 3,
+  "explanation": "Stateless auth.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d40",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which superglobal holds uploaded file information?",
+  "options": [
+   "$_POST only",
+   "$_ENV",
+   "$_FILES",
+   "$_UP"
+  ],
+  "answer": 2,
+  "explanation": "Upload array.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d41",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which PHP function starts or resumes a session?",
+  "options": [
+   "start()",
+   "session_start()",
+   "cookie_open()",
+   "session_new_db()"
+  ],
+  "answer": 1,
+  "explanation": "Before output.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d42",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which JSP element declares a class-level variable?",
+  "options": [
+   "<%! int n; %>",
+   "<% int n; %>",
+   "<%= n %>",
+   "<%@ int n %>"
+  ],
+  "answer": 0,
+  "explanation": "Declaration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d43",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kestrel is",
+  "options": [
+   "the cross-platform web server of ASP.NET Core",
+   "a Java IDE",
+   "a PHP framework",
+   "a database"
+  ],
+  "answer": 0,
+  "explanation": "Built in server.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-net-jsp-and-php-d44",
+  "topicId": "it06-net-jsp-and-php",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Connection pooling improves web applications by",
+  "options": [
+   "adding more HTML",
+   "removing sessions",
+   "disabling TLS",
+   "reusing database connections"
+  ],
+  "answer": 3,
+  "explanation": "Avoids setup cost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d1",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "OWASP is known for",
+  "options": [
+   "assigning IP addresses",
+   "CSS standards",
+   "its Top 10 web application risks",
+   "chip design"
+  ],
+  "answer": 2,
+  "explanation": "Open community.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d2",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which protocol encrypts web traffic?",
+  "options": [
+   "HTTP",
+   "HTTPS",
+   "FTP",
+   "Telnet"
+  ],
+  "answer": 1,
+  "explanation": "HTTP over TLS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d3",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Input like ' OR '1'='1 is typical of",
+  "options": [
+   "CSRF",
+   "SQL injection",
+   "clickjacking",
+   "DDoS"
+  ],
+  "answer": 1,
+  "explanation": "Changes the WHERE clause.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d4",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A malicious script saved in a comment and run for every visitor is",
+  "options": [
+   "stored XSS",
+   "reflected XSS",
+   "CSRF",
+   "phishing"
+  ],
+  "answer": 0,
+  "explanation": "Persisted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d5",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A script echoed back from a crafted URL is",
+  "options": [
+   "stored XSS",
+   "SQL injection",
+   "SYN flood",
+   "reflected XSS"
+  ],
+  "answer": 3,
+  "explanation": "Reflected.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d6",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Tricking a logged-in user's browser into submitting a money transfer is",
+  "options": [
+   "XSS only",
+   "DNS caching",
+   "CSRF",
+   "brute force"
+  ],
+  "answer": 2,
+  "explanation": "Cross-site request forgery.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d7",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Changing /invoice?id=101 to id=102 and seeing another user's invoice is",
+  "options": [
+   "SQL injection",
+   "clickjacking",
+   "IDOR, a broken access control",
+   "buffer overflow"
+  ],
+  "answer": 2,
+  "explanation": "Missing permission check.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d8",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Loading a victim page in an invisible frame to capture clicks is",
+  "options": [
+   "pharming",
+   "clickjacking",
+   "smurfing",
+   "spoofing of MAC"
+  ],
+  "answer": 1,
+  "explanation": "UI redress.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d9",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The cookie flag that limits sending to HTTPS is",
+  "options": [
+   "Secure",
+   "HttpOnly",
+   "SameSite",
+   "Path"
+  ],
+  "answer": 0,
+  "explanation": "Secure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d10",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The flag that reduces cross-site sending of cookies is",
+  "options": [
+   "Max-Age",
+   "Domain",
+   "Secure",
+   "SameSite"
+  ],
+  "answer": 3,
+  "explanation": "CSRF defence.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d11",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which header restricts where scripts may load from?",
+  "options": [
+   "Content-Type",
+   "ETag",
+   "Accept",
+   "Content-Security-Policy"
+  ],
+  "answer": 3,
+  "explanation": "CSP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d12",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HSTS tells the browser to",
+  "options": [
+   "disable cookies",
+   "cache nothing",
+   "use only HTTPS for the site",
+   "allow all scripts"
+  ],
+  "answer": 2,
+  "explanation": "Strict Transport Security.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d13",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The best primary defence against XSS is",
+  "options": [
+   "hiding the URL",
+   "context-aware output encoding",
+   "long page titles",
+   "more images"
+  ],
+  "answer": 1,
+  "explanation": "Treat data as text.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d14",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Passwords should be stored as",
+  "options": [
+   "salted slow hashes",
+   "plain text",
+   "Base64",
+   "reversible cipher with key in code"
+  ],
+  "answer": 0,
+  "explanation": "e.g. bcrypt, Argon2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d15",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Limiting requests per client is called",
+  "options": [
+   "rate limiting",
+   "load shedding of CSS",
+   "minification",
+   "sharding"
+  ],
+  "answer": 0,
+  "explanation": "Against brute force and floods.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d16",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A device that filters HTTP traffic for attacks is a",
+  "options": [
+   "switch",
+   "repeater",
+   "modem",
+   "WAF"
+  ],
+  "answer": 3,
+  "explanation": "Web application firewall.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d17",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Status 401 means",
+  "options": [
+   "not found",
+   "server error",
+   "authentication is required",
+   "moved permanently"
+  ],
+  "answer": 2,
+  "explanation": "403 is forbidden.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d18",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which reduces the size of text files during transfer?",
+  "options": [
+   "TLS",
+   "Brotli or gzip",
+   "DNS",
+   "CSRF token"
+  ],
+  "answer": 1,
+  "explanation": "Compression.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d19",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Loading images only when they are about to be seen is",
+  "options": [
+   "preloading",
+   "lazy loading",
+   "minification",
+   "pipelining"
+  ],
+  "answer": 1,
+  "explanation": "Saves bandwidth.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d20",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The header that controls how long a response may be cached is",
+  "options": [
+   "Cache-Control",
+   "Host",
+   "Referer",
+   "Origin"
+  ],
+  "answer": 0,
+  "explanation": "max-age.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d21",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A 304 response means",
+  "options": [
+   "the resource was deleted",
+   "the server failed",
+   "access is denied",
+   "the cached copy is still valid"
+  ],
+  "answer": 3,
+  "explanation": "Not Modified.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d22",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A CDN improves performance by",
+  "options": [
+   "running SQL faster",
+   "adding scripts",
+   "serving content from servers near users",
+   "removing HTTPS"
+  ],
+  "answer": 2,
+  "explanation": "Edge caching.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d23",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Distributing requests among several servers is",
+  "options": [
+   "minification",
+   "normalisation",
+   "load balancing",
+   "tokenisation"
+  ],
+  "answer": 2,
+  "explanation": "Balancer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d24",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Adding more servers is",
+  "options": [
+   "vertical scaling",
+   "horizontal scaling",
+   "caching",
+   "sharding of CSS"
+  ],
+  "answer": 1,
+  "explanation": "Scale out.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d25",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which script attribute downloads without blocking and runs after parsing?",
+  "options": [
+   "defer",
+   "sync",
+   "block",
+   "lazy"
+  ],
+  "answer": 0,
+  "explanation": "async runs when ready.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d26",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "LCP measures",
+  "options": [
+   "layout shift",
+   "input response",
+   "server disk speed",
+   "loading performance of the largest content"
+  ],
+  "answer": 3,
+  "explanation": "Largest Contentful Paint.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d27",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CLS measures",
+  "options": [
+   "download speed",
+   "password strength",
+   "CPU temperature",
+   "unexpected movement of page content"
+  ],
+  "answer": 3,
+  "explanation": "Visual stability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d28",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): HttpOnly cookies reduce session theft through XSS.\nReason (R): Scripts cannot read them.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "document.cookie omits them.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d29",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): HTTPS prevents SQL injection.\nReason (R): HTTPS encrypts data in transit.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "The server still receives the input.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d30",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Caching reduces server load.\nReason (R): Repeated requests can be answered from a stored copy.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Less work.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d31",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) SQL injection (Q) XSS (R) CSRF with (1) anti-forgery token (2) prepared statement (3) output encoding.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Defences.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d32",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Client-side checks alone are enough for access control.\n2. Error messages should not reveal internals.\n3. Updates fix known vulnerabilities.",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 3,
+  "explanation": "Access checks belong on the server.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d33",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which improves database-heavy page speed most directly?",
+  "options": [
+   "Larger fonts",
+   "More redirects",
+   "Appropriate indexes",
+   "Longer URLs"
+  ],
+  "answer": 2,
+  "explanation": "Query speed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d34",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Minification removes",
+  "options": [
+   "database rows",
+   "unnecessary characters from code",
+   "security headers",
+   "user sessions"
+  ],
+  "answer": 1,
+  "explanation": "Smaller files.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d35",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An ETag helps the browser",
+  "options": [
+   "encrypt passwords",
+   "check whether a resource has changed",
+   "find the DNS server",
+   "run scripts"
+  ],
+  "answer": 1,
+  "explanation": "Validator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d36",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HTTP/2 improves performance mainly through",
+  "options": [
+   "multiplexing many requests on one connection",
+   "removing headers entirely",
+   "using Telnet",
+   "text-only images"
+  ],
+  "answer": 0,
+  "explanation": "Binary framing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d37",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an example of security misconfiguration?",
+  "options": [
+   "Using prepared statements",
+   "Enabling HTTPS",
+   "Validating input",
+   "Default admin password left unchanged"
+  ],
+  "answer": 3,
+  "explanation": "OWASP item.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d38",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Checking the type and size of uploaded files helps prevent",
+  "options": [
+   "DNS failure",
+   "slow typing",
+   "execution of malicious uploads",
+   "CSS errors"
+  ],
+  "answer": 2,
+  "explanation": "Upload safety.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d39",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Load testing is performed to",
+  "options": [
+   "fix spelling",
+   "design logos",
+   "see behaviour under expected traffic",
+   "assign domains"
+  ],
+  "answer": 2,
+  "explanation": "Performance check.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d40",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which image format generally gives smaller files for photos on the web than PNG?",
+  "options": [
+   "BMP",
+   "WebP",
+   "TIFF uncompressed",
+   "RAW"
+  ],
+  "answer": 1,
+  "explanation": "Efficient lossy mode.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d41",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "INP is a Core Web Vital concerned with",
+  "options": [
+   "responsiveness to user interaction",
+   "image colour",
+   "SEO keywords",
+   "DNS time only"
+  ],
+  "answer": 0,
+  "explanation": "Interaction to Next Paint.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d42",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Issuing a new session id after login defends against",
+  "options": [
+   "SQL injection",
+   "clickjacking",
+   "SYN flood",
+   "session fixation"
+  ],
+  "answer": 3,
+  "explanation": "An id planted earlier becomes useless.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d43",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A login page should report failures as",
+  "options": [
+   "which of the two was wrong",
+   "the stored hash",
+   "the SQL error",
+   "a generic wrong user name or password message"
+  ],
+  "answer": 3,
+  "explanation": "Prevents account enumeration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d44",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In SQL injection, the input admin' -- works because --",
+  "options": [
+   "encrypts the query",
+   "ends the session",
+   "comments out the rest of the query",
+   "creates a table"
+  ],
+  "answer": 2,
+  "explanation": "The password test is skipped.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it06-web-security-and-performance-d45",
+  "topicId": "it06-web-security-and-performance",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Keeping frequently read data in memory with Redis is an example of",
+  "options": [
+   "minification",
+   "application caching",
+   "CSRF protection",
+   "DNS resolution"
+  ],
+  "answer": 1,
+  "explanation": "Faster reads.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

@@ -1,7 +1,7 @@
 {
  "id": "qa8-heights-and-distances",
- "explanation": "## Basics\nThe **angle of elevation** is measured up from the horizontal; **depression** is measured down.\n\n## Going deeper\nDraw the right triangle and use tan = height/distance. For 30-60-90 the sides are 1 : √3 : 2; for 45° height equals distance.\n\n## Example\nFrom 30 m away, a top seen at 45° is 30 m above eye level.\n\n## Important for the exam\n- Angle of depression equals the elevation from the other end",
- "revisionNote": "- h = d tanθ",
+ "explanation": "## Basics\nThe **line of sight** runs from the eye to the object. The angle it makes with the horizontal is the **angle of elevation** (looking up) or **depression** (looking down). The two are equal for the same pair of points.\n\n## 1. Key triangles\n| Angle | Height : base |\n|---|---|\n| 30° | 1 : √3 |\n| 45° | 1 : 1 |\n| 60° | √3 : 1 |\n\n## 2. Two observations\nIf elevation changes from 30° to 60° on moving d towards a tower, height = d√3/2 and the final distance = d/2.\n\n## 3. Complementary angles\nFrom distances a and b on the same side with complementary elevations, height = √(ab).\n\n## 4. Method\nDraw the figure, mark right angles, choose tan.\n\n## Worked examples\n1. **45° from 30 m away:** height **30 m**.\n2. **Ladder 10 m at 60° to the ground** reaches 10 × √3/2 = **5√3 m**.\n3. **Complementary angles from 4 m and 9 m:** height **6 m**.\n4. **From 30° to 60° after walking 20 m:** height **10√3 m**.",
+ "revisionNote": "- tan = height/base\n- Elevation = depression\n- Complementary: √(ab)",
  "probableTypes": [
   {
    "type": "Tower height",

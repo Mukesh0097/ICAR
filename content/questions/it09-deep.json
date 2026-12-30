@@ -1,0 +1,2662 @@
+[
+ {
+  "id": "it09-installation-configuration-and-tuning-d1",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which database server listens on port 3306 by default?",
+  "options": [
+   "MySQL",
+   "PostgreSQL",
+   "SQL Server",
+   "Oracle"
+  ],
+  "answer": 0,
+  "explanation": "MariaDB shares it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d2",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "PostgreSQL listens by default on",
+  "options": [
+   "3306",
+   "27017",
+   "6379",
+   "5432"
+  ],
+  "answer": 3,
+  "explanation": "Default.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d3",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Microsoft SQL Server's default port is",
+  "options": [
+   "1521",
+   "3389",
+   "1433",
+   "389"
+  ],
+  "answer": 2,
+  "explanation": "Default instance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d4",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Oracle listener's default port is",
+  "options": [
+   "1433",
+   "1521",
+   "3306",
+   "5433"
+  ],
+  "answer": 1,
+  "explanation": "TNS listener.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d5",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MongoDB's default port is",
+  "options": [
+   "6379",
+   "27017",
+   "9200",
+   "8080"
+  ],
+  "answer": 1,
+  "explanation": "6379 is Redis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d6",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In MySQL, full Unicode including emoji needs",
+  "options": [
+   "utf8mb4",
+   "latin1",
+   "ascii",
+   "utf8 3-byte only"
+  ],
+  "answer": 0,
+  "explanation": "4-byte characters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d7",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A database instance consists of",
+  "options": [
+   "only data files",
+   "only backups",
+   "the client program",
+   "memory structures and background processes"
+  ],
+  "answer": 3,
+  "explanation": "Files are the database.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d8",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Why keep transaction logs on a different disk from data?",
+  "options": [
+   "To save licences",
+   "To disable recovery",
+   "For recovery safety and better write performance",
+   "Logs need no storage"
+  ],
+  "answer": 2,
+  "explanation": "One disk failure does not lose both.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d9",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Oracle's shared memory area is the",
+  "options": [
+   "PGA",
+   "BSS",
+   "SGA",
+   "TLB"
+  ],
+  "answer": 2,
+  "explanation": "System Global Area.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d10",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Memory private to a server process in Oracle is the",
+  "options": [
+   "SGA",
+   "PGA",
+   "buffer cache",
+   "redo log buffer"
+  ],
+  "answer": 1,
+  "explanation": "Program Global Area.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d11",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which Oracle process writes redo from the log buffer to disk?",
+  "options": [
+   "LGWR",
+   "DBWn",
+   "PMON",
+   "SMON"
+  ],
+  "answer": 0,
+  "explanation": "Log writer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d12",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which writes modified data blocks to data files?",
+  "options": [
+   "LGWR",
+   "PMON",
+   "ARCH only",
+   "DBWn"
+  ],
+  "answer": 3,
+  "explanation": "Database writer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d13",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which process cleans up after failed user processes?",
+  "options": [
+   "SMON",
+   "CKPT",
+   "LGWR",
+   "PMON"
+  ],
+  "answer": 3,
+  "explanation": "Process monitor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d14",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which performs instance recovery at start-up?",
+  "options": [
+   "PMON",
+   "DBWn",
+   "SMON",
+   "LGWR"
+  ],
+  "answer": 2,
+  "explanation": "System monitor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d15",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A logical storage unit that groups data files in Oracle is a",
+  "options": [
+   "cursor",
+   "tablespace",
+   "schema view",
+   "segment log"
+  ],
+  "answer": 1,
+  "explanation": "Tablespace.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d16",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PostgreSQL client authentication rules are in",
+  "options": [
+   "pg_hba.conf",
+   "my.cnf",
+   "postgresql.auto only",
+   "hosts.allow"
+  ],
+  "answer": 0,
+  "explanation": "Host based authentication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d17",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "innodb_buffer_pool_size controls",
+  "options": [
+   "memory caching InnoDB data and indexes",
+   "number of users",
+   "backup retention",
+   "port number"
+  ],
+  "answer": 0,
+  "explanation": "Key setting.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d18",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Too high max_connections can",
+  "options": [
+   "always speed queries",
+   "remove locks",
+   "reduce disk use",
+   "exhaust server memory"
+  ],
+  "answer": 3,
+  "explanation": "Each needs memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d19",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Reusing a set of open connections is",
+  "options": [
+   "sharding",
+   "mirroring",
+   "connection pooling",
+   "vacuuming"
+  ],
+  "answer": 2,
+  "explanation": "Less overhead.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d20",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which log helps find statements that take too long?",
+  "options": [
+   "redo log",
+   "slow query log",
+   "boot log",
+   "mail log"
+  ],
+  "answer": 1,
+  "explanation": "Tuning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d21",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first step of performance tuning is to",
+  "options": [
+   "buy more disks",
+   "measure and locate the bottleneck",
+   "add indexes on every column",
+   "restart daily"
+  ],
+  "answer": 1,
+  "explanation": "Measure first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d22",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which shows how a query will be executed?",
+  "options": [
+   "EXPLAIN",
+   "GRANT",
+   "VACUUM",
+   "COMMIT"
+  ],
+  "answer": 0,
+  "explanation": "Plan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d23",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Optimiser statistics in PostgreSQL are refreshed by",
+  "options": [
+   "REVOKE",
+   "TRUNCATE",
+   "SAVEPOINT",
+   "ANALYZE"
+  ],
+  "answer": 3,
+  "explanation": "Also autovacuum.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d24",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "VACUUM in PostgreSQL",
+  "options": [
+   "deletes the database",
+   "creates users",
+   "reclaims space from dead row versions",
+   "exports CSV"
+  ],
+  "answer": 2,
+  "explanation": "MVCC cleanup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d25",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Logical reads are 10,000 and physical reads 500. The buffer cache hit ratio is",
+  "options": [
+   "5%",
+   "50%",
+   "95%",
+   "99.5%"
+  ],
+  "answer": 2,
+  "explanation": "1 − 0.05.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d26",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A server handles 18,000 transactions in 10 minutes. Throughput is",
+  "options": [
+   "1800 per second",
+   "30 per second",
+   "3 per second",
+   "300 per second"
+  ],
+  "answer": 1,
+  "explanation": "18000/600.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d27",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sending read queries to copies of the database uses",
+  "options": [
+   "read replicas",
+   "triggers",
+   "cursors",
+   "sequences"
+  ],
+  "answer": 0,
+  "explanation": "Scale reads.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d28",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Splitting a large table by date into parts is",
+  "options": [
+   "normalisation",
+   "replication",
+   "encryption",
+   "partitioning"
+  ],
+  "answer": 3,
+  "explanation": "Partition pruning.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d29",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is usually the cheapest fix for a slow search on a large table?",
+  "options": [
+   "A bigger monitor",
+   "Removing constraints",
+   "Disabling logging",
+   "A suitable index"
+  ],
+  "answer": 3,
+  "explanation": "Index.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d30",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Before a version upgrade one should",
+  "options": [
+   "delete logs",
+   "upgrade production directly",
+   "back up and test on staging",
+   "remove users"
+  ],
+  "answer": 2,
+  "explanation": "Rollback plan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d31",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Default accounts should be changed or removed after installation.\nReason (R): Their names and passwords are widely known.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Easy target.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d32",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Adding indexes on every column is good tuning.\nReason (R): Indexes speed some reads.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "They slow writes and take space.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d33",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A database server should not be exposed directly to the internet.\nReason (R): Exposure invites password attacks and exploitation.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Restrict access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d34",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) 3306 (Q) 5432 (R) 1521 with (1) Oracle (2) MySQL (3) PostgreSQL.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Ports.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d35",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Redis listens by default on",
+  "options": [
+   "27017",
+   "1433",
+   "6379",
+   "3306"
+  ],
+  "answer": 2,
+  "explanation": "In-memory store.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d36",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Selecting only needed columns instead of *",
+  "options": [
+   "changes the schema",
+   "reduces data read and transferred",
+   "adds indexes",
+   "locks more rows"
+  ],
+  "answer": 1,
+  "explanation": "Efficiency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d37",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Response time means",
+  "options": [
+   "transactions per second",
+   "delay between a request and its result",
+   "disk size",
+   "number of tables"
+  ],
+  "answer": 1,
+  "explanation": "Latency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d38",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The MySQL server configuration file on Linux is commonly",
+  "options": [
+   "my.cnf",
+   "pg_hba.conf",
+   "tnsnames.ora",
+   "web.config"
+  ],
+  "answer": 0,
+  "explanation": "my.ini on Windows.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d39",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "tnsnames.ora is used by",
+  "options": [
+   "PostgreSQL",
+   "MongoDB",
+   "Redis",
+   "Oracle clients to resolve connect names"
+  ],
+  "answer": 3,
+  "explanation": "Net configuration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d40",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The checkpoint process signals that",
+  "options": [
+   "users be created",
+   "indexes be dropped",
+   "dirty buffers be written and records the position",
+   "logs be deleted unconditionally"
+  ],
+  "answer": 2,
+  "explanation": "Shortens recovery.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d41",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Index fragmentation is fixed by",
+  "options": [
+   "granting rights",
+   "adding users",
+   "rebuilding or reorganising",
+   "changing the port"
+  ],
+  "answer": 2,
+  "explanation": "Maintenance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d42",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Keeping statistics stale can lead to",
+  "options": [
+   "syntax errors",
+   "poor query plans",
+   "loss of data types",
+   "new ports"
+  ],
+  "answer": 1,
+  "explanation": "Estimates wrong.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d43",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A query reads 1,000,000 rows to return 5. The likely improvement is",
+  "options": [
+   "an index on the filter column",
+   "more users",
+   "a bigger log",
+   "removing the WHERE"
+  ],
+  "answer": 0,
+  "explanation": "Selective condition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d44",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Vertical scaling of a database server means",
+  "options": [
+   "adding more servers",
+   "sharding",
+   "deleting rows",
+   "adding CPU, RAM or faster disks to it"
+  ],
+  "answer": 3,
+  "explanation": "Scale up.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-installation-configuration-and-tuning-d45",
+  "topicId": "it09-installation-configuration-and-tuning",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a relational DBMS?",
+  "options": [
+   "Redis",
+   "Neo4j",
+   "Cassandra",
+   "MariaDB"
+  ],
+  "answer": 3,
+  "explanation": "Others are NoSQL.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d1",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NoSQL is commonly read as",
+  "options": [
+   "no structured logic",
+   "new open SQL",
+   "not only SQL",
+   "never use SQL"
+  ],
+  "answer": 2,
+  "explanation": "Usual reading.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d2",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "MongoDB is a",
+  "options": [
+   "graph database",
+   "document database",
+   "relational database",
+   "key-value only cache"
+  ],
+  "answer": 1,
+  "explanation": "Stores BSON documents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d3",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Neo4j is a",
+  "options": [
+   "graph database",
+   "document database",
+   "wide column store",
+   "spreadsheet"
+  ],
+  "answer": 0,
+  "explanation": "Nodes and relationships.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d4",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cassandra is classed as",
+  "options": [
+   "wide column",
+   "graph",
+   "document",
+   "relational"
+  ],
+  "answer": 0,
+  "explanation": "Column family.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d5",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Redis is primarily",
+  "options": [
+   "a graph store",
+   "an RDBMS",
+   "a search of files",
+   "an in-memory key-value store"
+  ],
+  "answer": 3,
+  "explanation": "Cache.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d6",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which family suits recommending friends of friends?",
+  "options": [
+   "Key-value",
+   "Wide column",
+   "Graph",
+   "Flat file"
+  ],
+  "answer": 2,
+  "explanation": "Traversals.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d7",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which suits storing web session data by session id?",
+  "options": [
+   "Graph",
+   "Key-value",
+   "Relational warehouse",
+   "XML files"
+  ],
+  "answer": 1,
+  "explanation": "Simple lookup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d8",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "MongoDB stores documents internally as",
+  "options": [
+   "CSV",
+   "BSON",
+   "XML",
+   "plain text"
+  ],
+  "answer": 1,
+  "explanation": "Binary JSON.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d9",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The MongoDB equivalent of a table is a",
+  "options": [
+   "collection",
+   "document",
+   "field",
+   "index"
+  ],
+  "answer": 0,
+  "explanation": "Holds documents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d10",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The equivalent of a row is a",
+  "options": [
+   "collection",
+   "database",
+   "shard",
+   "document"
+  ],
+  "answer": 3,
+  "explanation": "Document.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d11",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The unique identifier field every MongoDB document has is",
+  "options": [
+   "key",
+   "rowid",
+   "_id",
+   "pk"
+  ],
+  "answer": 2,
+  "explanation": "Primary key.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d12",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which finds documents where season is kharif?",
+  "options": [
+   "SELECT crops season kharif",
+   "db.find.season(kharif)",
+   "db.crops.find({season:\"kharif\"})",
+   "crops.get(kharif)"
+  ],
+  "answer": 2,
+  "explanation": "Query document.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d13",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which operator updates only the given field?",
+  "options": [
+   "$drop",
+   "$set",
+   "$find",
+   "$key"
+  ],
+  "answer": 1,
+  "explanation": "Update operator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d14",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum size of a MongoDB document is",
+  "options": [
+   "16 MB",
+   "1 KB",
+   "4 GB",
+   "unlimited"
+  ],
+  "answer": 0,
+  "explanation": "BSON limit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d15",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Data that is always read together with its parent is often",
+  "options": [
+   "placed in another database",
+   "dropped",
+   "encrypted only",
+   "embedded"
+  ],
+  "answer": 3,
+  "explanation": "Fewer lookups.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d16",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Data shared by many documents and changing often is better",
+  "options": [
+   "embedded in each",
+   "duplicated freely",
+   "kept in logs",
+   "referenced"
+  ],
+  "answer": 3,
+  "explanation": "Avoid update anomalies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d17",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A MongoDB replica set provides",
+  "options": [
+   "only compression",
+   "only joins",
+   "redundancy and failover",
+   "graph queries"
+  ],
+  "answer": 2,
+  "explanation": "Copies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d18",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Distributing documents across servers by a shard key is",
+  "options": [
+   "indexing",
+   "sharding",
+   "replication only",
+   "normalising"
+  ],
+  "answer": 1,
+  "explanation": "Horizontal scale.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d19",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A good shard key should",
+  "options": [
+   "spread data and load evenly",
+   "have one value",
+   "always increase for all writes to one shard",
+   "be null"
+  ],
+  "answer": 0,
+  "explanation": "Avoid hot spots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d20",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Summarising data in MongoDB is done with the",
+  "options": [
+   "aggregation pipeline",
+   "trigger log",
+   "PL/SQL block",
+   "cron"
+  ],
+  "answer": 0,
+  "explanation": "Stages.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d21",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which property group describes relational transactions?",
+  "options": [
+   "BASE",
+   "CAP",
+   "CRUD",
+   "ACID"
+  ],
+  "answer": 3,
+  "explanation": "Guarantees.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d22",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "CRUD stands for",
+  "options": [
+   "commit, rollback, undo, drop",
+   "copy, run, upload, download",
+   "create, read, update, delete",
+   "cache, read, use, discard"
+  ],
+  "answer": 2,
+  "explanation": "Basic operations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d23",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Eventual consistency means",
+  "options": [
+   "copies never agree",
+   "copies converge if no new updates occur",
+   "all reads are always latest",
+   "there are no copies"
+  ],
+  "answer": 1,
+  "explanation": "BASE.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d24",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which scaling is natural for many NoSQL stores?",
+  "options": [
+   "vertical only",
+   "horizontal",
+   "none",
+   "diagonal"
+  ],
+  "answer": 1,
+  "explanation": "Add nodes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d25",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A relational database is preferable when",
+  "options": [
+   "strong integrity and complex joins are required",
+   "data has no structure and huge writes only",
+   "only a cache is needed",
+   "no queries are run"
+  ],
+  "answer": 0,
+  "explanation": "e.g. banking.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d26",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The logical design step produces",
+  "options": [
+   "disk sector maps",
+   "user manuals",
+   "network cables",
+   "tables, columns and keys"
+  ],
+  "answer": 3,
+  "explanation": "From ER model.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d27",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Document databases allow different fields in documents of one collection.\nReason (R): They do not require a rigid schema by default.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Flexible.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d28",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): NoSQL databases cannot have indexes.\nReason (R): They use non-relational models.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Indexes are common.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d29",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Sharding increases write capacity.\nReason (R): Writes are divided among several servers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Parallel.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d30",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) Redis (Q) MongoDB (R) Neo4j with (1) graph (2) key-value (3) document.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Families.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d31",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. SQL databases have a predefined schema.\n2. CAP concerns behaviour during partitions.\n3. MongoDB stores rows in tables.",
+  "options": [
+   "1 only",
+   "3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answer": 3,
+  "explanation": "It stores documents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d32",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "HBase runs on top of",
+  "options": [
+   "MySQL",
+   "Redis",
+   "Oracle ASM",
+   "Hadoop HDFS"
+  ],
+  "answer": 3,
+  "explanation": "Wide column.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d33",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A graph database stores relationships as",
+  "options": [
+   "text comments",
+   "separate files only",
+   "first-class edges",
+   "views"
+  ],
+  "answer": 2,
+  "explanation": "Fast traversal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d34",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cypher is the query language of",
+  "options": [
+   "Cassandra",
+   "Neo4j",
+   "Redis",
+   "Oracle"
+  ],
+  "answer": 1,
+  "explanation": "Graph queries.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d35",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which command adds one document?",
+  "options": [
+   "insertOne",
+   "addRow",
+   "createRecord",
+   "pushTable"
+  ],
+  "answer": 0,
+  "explanation": "MongoDB method.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d36",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Time-stamped sensor readings at very high write rates suit",
+  "options": [
+   "a wide column store",
+   "a spreadsheet",
+   "a graph store only",
+   "a DNS server"
+  ],
+  "answer": 0,
+  "explanation": "Write optimised.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d37",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A many-to-many relationship in a relational model uses",
+  "options": [
+   "one column with a list",
+   "two primary keys in one column",
+   "a view",
+   "a junction table"
+  ],
+  "answer": 3,
+  "explanation": "Associative entity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d38",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Schema-on-read means",
+  "options": [
+   "data cannot be read",
+   "schema is fixed before writing",
+   "structure is applied when data is read",
+   "there is no data"
+  ],
+  "answer": 2,
+  "explanation": "Flexible stores.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d39",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "During a network partition a system that refuses some requests to avoid stale data favours",
+  "options": [
+   "availability",
+   "consistency",
+   "latency only",
+   "durability only"
+  ],
+  "answer": 1,
+  "explanation": "CP choice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d40",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TTL indexes or expiry are useful for",
+  "options": [
+   "permanent archives",
+   "automatically removing old sessions",
+   "foreign keys",
+   "joins"
+  ],
+  "answer": 1,
+  "explanation": "Expiry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d41",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Object-relational mapping connects",
+  "options": [
+   "program objects to database tables",
+   "IP to MAC",
+   "files to printers",
+   "CPU to RAM"
+  ],
+  "answer": 0,
+  "explanation": "ORM.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d42",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which MongoDB command removes one matching document?",
+  "options": [
+   "dropRow",
+   "truncateOne",
+   "erase",
+   "deleteOne"
+  ],
+  "answer": 3,
+  "explanation": "Delete operation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-relational-and-nosql-databases-and-modelling-d43",
+  "topicId": "it09-relational-and-nosql-databases-and-modelling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Writes acknowledged by a majority of a replica set are",
+  "options": [
+   "faster and less safe",
+   "never stored",
+   "safer but slower",
+   "read only"
+  ],
+  "answer": 2,
+  "explanation": "Write concern.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d1",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The CIA triad is confidentiality, integrity and",
+  "options": [
+   "authentication",
+   "auditing",
+   "availability",
+   "accounting"
+  ],
+  "answer": 2,
+  "explanation": "Security goals.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d2",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which statement gives a privilege?",
+  "options": [
+   "REVOKE",
+   "GRANT",
+   "DROP",
+   "COMMIT"
+  ],
+  "answer": 1,
+  "explanation": "DCL.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d3",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assigning privileges to a role and roles to users",
+  "options": [
+   "simplifies management",
+   "removes authentication",
+   "encrypts data",
+   "replaces backups"
+  ],
+  "answer": 0,
+  "explanation": "RBAC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d4",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An application's database account should have",
+  "options": [
+   "full DBA rights",
+   "no password",
+   "the root OS account",
+   "only the privileges it needs"
+  ],
+  "answer": 3,
+  "explanation": "Least privilege.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d5",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Access control where the owner of an object decides who may use it is",
+  "options": [
+   "mandatory",
+   "role based only",
+   "physical",
+   "discretionary"
+  ],
+  "answer": 3,
+  "explanation": "DAC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d6",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Access based on security labels and clearances is",
+  "options": [
+   "discretionary",
+   "anonymous",
+   "mandatory access control",
+   "open"
+  ],
+  "answer": 2,
+  "explanation": "MAC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d7",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Encrypting data files on disk is encryption",
+  "options": [
+   "in transit",
+   "at rest",
+   "in use only",
+   "in the DNS"
+  ],
+  "answer": 1,
+  "explanation": "TDE.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d8",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "TLS between application and database protects data",
+  "options": [
+   "in transit",
+   "at rest",
+   "in backups on shelves",
+   "in the index only"
+  ],
+  "answer": 0,
+  "explanation": "Network.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d9",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Showing only the last four digits of an ID number is",
+  "options": [
+   "data masking",
+   "sharding",
+   "normalisation",
+   "replication"
+  ],
+  "answer": 0,
+  "explanation": "Masking.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d10",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Recording who changed what and when is",
+  "options": [
+   "vacuuming",
+   "partitioning",
+   "pooling",
+   "auditing"
+  ],
+  "answer": 3,
+  "explanation": "Accountability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d11",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main defence against SQL injection is",
+  "options": [
+   "longer table names",
+   "more indexes",
+   "parameterised queries",
+   "cold backups"
+  ],
+  "answer": 2,
+  "explanation": "Separate data from code.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d12",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a logical backup tool for PostgreSQL?",
+  "options": [
+   "VACUUM",
+   "pg_dump",
+   "pg_hba",
+   "ANALYZE"
+  ],
+  "answer": 1,
+  "explanation": "Export.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d13",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The logical backup utility of MySQL is",
+  "options": [
+   "mysqld",
+   "mysqldump",
+   "mysqladmin ping",
+   "my.cnf"
+  ],
+  "answer": 1,
+  "explanation": "SQL dump.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d14",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Oracle's physical backup and recovery tool is",
+  "options": [
+   "RMAN",
+   "SQL*Loader",
+   "tnsping",
+   "LGWR"
+  ],
+  "answer": 0,
+  "explanation": "Recovery Manager.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d15",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which backs up MongoDB logically?",
+  "options": [
+   "mongosh find only",
+   "mongod --repair",
+   "mongostat",
+   "mongodump"
+  ],
+  "answer": 3,
+  "explanation": "Dump.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d16",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A physical backup is generally",
+  "options": [
+   "readable SQL text",
+   "portable to any DBMS",
+   "faster to restore for large databases",
+   "slower to restore always"
+  ],
+  "answer": 2,
+  "explanation": "File copies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d17",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Point-in-time recovery requires a base backup plus",
+  "options": [
+   "the user manual",
+   "a new schema",
+   "transaction log backups",
+   "index rebuilds only"
+  ],
+  "answer": 2,
+  "explanation": "Replay.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d18",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Synchronous replication means commit",
+  "options": [
+   "ignores the standby",
+   "waits for the standby to confirm",
+   "happens once a day",
+   "deletes logs"
+  ],
+  "answer": 1,
+  "explanation": "No committed data lost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d19",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A drawback of synchronous replication is",
+  "options": [
+   "added commit latency",
+   "certain data loss",
+   "no standby",
+   "no consistency"
+  ],
+  "answer": 0,
+  "explanation": "Round trip.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d20",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With asynchronous replication a primary failure may",
+  "options": [
+   "lose nothing by definition",
+   "corrupt the standby always",
+   "stop backups",
+   "lose recently committed transactions"
+  ],
+  "answer": 3,
+  "explanation": "Lag.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d21",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Oracle's standby database solution is",
+  "options": [
+   "Data Pump",
+   "RMAN catalog",
+   "AWR",
+   "Data Guard"
+  ],
+  "answer": 3,
+  "explanation": "High availability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d22",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The delay between primary and replica is",
+  "options": [
+   "seek time",
+   "TTL",
+   "replication lag",
+   "jitter only"
+  ],
+  "answer": 2,
+  "explanation": "Monitor it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d23",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which PostgreSQL view shows current sessions and queries?",
+  "options": [
+   "pg_dump",
+   "pg_stat_activity",
+   "pg_hba",
+   "information_schema only tables"
+  ],
+  "answer": 1,
+  "explanation": "Monitoring.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d24",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which MySQL command shows running threads?",
+  "options": [
+   "SHOW PROCESSLIST",
+   "SHOW GRANTS",
+   "DESCRIBE",
+   "USE"
+  ],
+  "answer": 0,
+  "explanation": "Sessions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d25",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Oracle dynamic performance views commonly start with",
+  "options": [
+   "V$",
+   "pg_",
+   "sys. only",
+   "DBA#"
+  ],
+  "answer": 0,
+  "explanation": "V$SESSION etc.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d26",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If the transaction log disk fills, the database typically",
+  "options": [
+   "runs faster",
+   "drops indexes",
+   "switches to read uncommitted",
+   "cannot process new changes"
+  ],
+  "answer": 3,
+  "explanation": "Writes need log space.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d27",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Backups run at midnight only and a failure happens at 6 pm. Without log backups, data lost is up to",
+  "options": [
+   "6 hours",
+   "none",
+   "18 hours",
+   "24 days"
+  ],
+  "answer": 2,
+  "explanation": "Since last backup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d28",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With log backups every 15 minutes, the worst-case loss is about",
+  "options": [
+   "24 hours",
+   "15 minutes",
+   "zero always",
+   "1 week"
+  ],
+  "answer": 1,
+  "explanation": "RPO.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d29",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Backups should be encrypted.\nReason (R): A stolen backup contains the same data as the database.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Protect copies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d30",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Replication replaces backups.\nReason (R): A mistaken delete is replicated to the standby.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Backups are still needed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d31",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Shared administrator accounts weaken auditing.\nReason (R): Actions cannot be traced to a person.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Accountability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d32",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) TDE (Q) TLS (R) masking with (1) hides values from viewers (2) data at rest (3) data in transit.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Protections.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d33",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Row level security restricts",
+  "options": [
+   "the number of columns in a table",
+   "disk size",
+   "which rows a user can see or change",
+   "the port"
+  ],
+  "answer": 2,
+  "explanation": "Fine grained.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d34",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A deadlock is resolved by the DBMS by",
+  "options": [
+   "restarting the server",
+   "rolling back one transaction",
+   "dropping the table",
+   "committing both"
+  ],
+  "answer": 1,
+  "explanation": "Victim.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d35",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An alert on 80% disk usage is an example of",
+  "options": [
+   "proactive monitoring",
+   "recovery",
+   "sharding",
+   "auditing only"
+  ],
+  "answer": 0,
+  "explanation": "Act early.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d36",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A logical backup is useful for",
+  "options": [
+   "fastest restore of terabytes",
+   "copying the OS",
+   "network routing",
+   "moving a single table to another version"
+  ],
+  "answer": 3,
+  "explanation": "Portable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d37",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A cold backup needs the database",
+  "options": [
+   "under heavy load",
+   "replicating",
+   "partitioned",
+   "shut down"
+  ],
+  "answer": 3,
+  "explanation": "Consistent files.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d38",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Failover means",
+  "options": [
+   "a backup is deleted",
+   "logs are truncated",
+   "a standby takes over from a failed primary",
+   "users are revoked"
+  ],
+  "answer": 2,
+  "explanation": "Availability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d39",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The time needed to bring service back is measured against",
+  "options": [
+   "RPO",
+   "RTO",
+   "TTL",
+   "MTU"
+  ],
+  "answer": 1,
+  "explanation": "Objective.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d40",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Removing public or anonymous access is part of",
+  "options": [
+   "hardening",
+   "tuning",
+   "modelling",
+   "sharding"
+  ],
+  "answer": 0,
+  "explanation": "Security.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d41",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which should never be stored in plain text?",
+  "options": [
+   "Passwords",
+   "Crop names",
+   "Dates",
+   "District names"
+  ],
+  "answer": 0,
+  "explanation": "Hash them.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d42",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A full backup takes 4 hours to restore and log replay 1 hour. Against a 4 hour RTO this plan",
+  "options": [
+   "meets it",
+   "improves the RPO",
+   "needs no change",
+   "fails to meet it"
+  ],
+  "answer": 3,
+  "explanation": "5 hours exceeds 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d43",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The principle of separating duties means",
+  "options": [
+   "one person does everything",
+   "users share logins",
+   "no single person controls every critical step",
+   "audits are disabled"
+  ],
+  "answer": 2,
+  "explanation": "Reduces misuse.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d44",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Security patches should be",
+  "options": [
+   "ignored",
+   "tested and applied promptly",
+   "applied only after a breach",
+   "removed"
+  ],
+  "answer": 1,
+  "explanation": "Close flaws.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it09-security-backup-recovery-and-monitoring-d45",
+  "topicId": "it09-security-backup-recovery-and-monitoring",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A view can improve security by",
+  "options": [
+   "encrypting disks",
+   "exposing only chosen columns and rows",
+   "adding CPUs",
+   "deleting logs"
+  ],
+  "answer": 1,
+  "explanation": "Restrict exposure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

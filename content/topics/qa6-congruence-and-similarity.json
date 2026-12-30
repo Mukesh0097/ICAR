@@ -1,7 +1,7 @@
 {
  "id": "qa6-congruence-and-similarity",
- "explanation": "## Basics\n**Congruent** figures have the same shape and size. **Similar** figures have the same shape; sides are proportional.\n\n## Going deeper\nCongruence tests: SSS, SAS, ASA, AAS, RHS. Similarity: AA, SAS, SSS. For similar triangles, areas are in the ratio of the squares of sides. **Thales:** a line parallel to one side divides the other two proportionally.\n\n## Example\nA 2 m pole casting a 3 m shadow: a tree with a 12 m shadow is 8 m tall.\n\n## Important for the exam\n- AAA proves similarity, not congruence",
- "revisionNote": "- Area ratio = (side ratio)²",
+ "explanation": "## Basics\n**Congruent** figures have the same shape and size; **similar** figures the same shape.\n\n## 1. Congruence tests\nSSS, SAS, ASA, AAS, RHS. (SSA and AAA are not tests of congruence.)\n\n## 2. Similarity tests\nAA, SSS (proportional sides), SAS.\n\n## 3. Ratios in similar triangles\nSides, perimeters, medians, altitudes are in the ratio k; **areas in k²**; volumes of similar solids in k³.\n\n## 4. Basic proportionality (Thales)\nA line parallel to one side divides the other two in the same ratio: AD/DB = AE/EC. The midpoint segment is parallel to the third side and half of it.\n\n## 5. Angle bisector theorem\nThe bisector of ∠A divides BC in the ratio AB:AC.\n\n## Worked examples\n1. **Similar triangles with sides 3:5** have areas **9:25**.\n2. **DE ∥ BC, AD = 4, DB = 6, AE = 5:** EC = **7.5**.\n3. **AB = 8, AC = 12, BC = 10:** the bisector splits BC into **4 and 6**.\n4. **A 6 m pole casts 4 m shadow;** a tower with 30 m shadow is **45 m**.",
+ "revisionNote": "- Areas ∝ square of sides\n- AD/DB = AE/EC\n- Bisector splits in ratio of sides",
  "probableTypes": [
   {
    "type": "Area ratio",

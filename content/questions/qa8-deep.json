@@ -1,0 +1,2702 @@
+[
+ {
+  "id": "qa8-ratios-degrees-and-radians-d1",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "30° in radians is",
+  "options": [
+   "π/6",
+   "π/12",
+   "π/3",
+   "π/7"
+  ],
+  "answer": 0,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d2",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "45° in radians is",
+  "options": [
+   "π/8",
+   "π/2",
+   "5π/12",
+   "π/4"
+  ],
+  "answer": 3,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d3",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "60° in radians is",
+  "options": [
+   "π/6",
+   "2π/3",
+   "π/3",
+   "π/2"
+  ],
+  "answer": 2,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d4",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "120° in radians is",
+  "options": [
+   "π/3",
+   "2π/3",
+   "4π/3",
+   "5π/6"
+  ],
+  "answer": 1,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d5",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "135° in radians is",
+  "options": [
+   "3π/8",
+   "3π/4",
+   "3π/2",
+   "11π/12"
+  ],
+  "answer": 1,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d6",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "150° in radians is",
+  "options": [
+   "5π/6",
+   "5π/12",
+   "5π/3",
+   "π"
+  ],
+  "answer": 0,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d7",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "210° in radians is",
+  "options": [
+   "7π/12",
+   "7π/3",
+   "4π/3",
+   "7π/6"
+  ],
+  "answer": 3,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d8",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "270° in radians is",
+  "options": [
+   "3π/4",
+   "3π",
+   "3π/2",
+   "5π/3"
+  ],
+  "answer": 2,
+  "explanation": "× π/180.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d9",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "π/6 radians in degrees is",
+  "options": [
+   "15°",
+   "60°",
+   "30°",
+   "45°"
+  ],
+  "answer": 2,
+  "explanation": "× 180/π.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d10",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "2π/3 radians in degrees is",
+  "options": [
+   "60°",
+   "120°",
+   "240°",
+   "135°"
+  ],
+  "answer": 1,
+  "explanation": "× 180/π.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d11",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "3π/4 radians in degrees is",
+  "options": [
+   "135°",
+   "67.5°",
+   "270°",
+   "150°"
+  ],
+  "answer": 0,
+  "explanation": "× 180/π.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d12",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "5π/12 radians in degrees is",
+  "options": [
+   "37.5°",
+   "150°",
+   "90°",
+   "75°"
+  ],
+  "answer": 3,
+  "explanation": "× 180/π.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d13",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "7π/6 radians in degrees is",
+  "options": [
+   "105°",
+   "420°",
+   "225°",
+   "210°"
+  ],
+  "answer": 3,
+  "explanation": "× 180/π.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d14",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "3π/5 radians in degrees is",
+  "options": [
+   "54°",
+   "216°",
+   "108°",
+   "123°"
+  ],
+  "answer": 2,
+  "explanation": "× 180/π.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d15",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = 3/5 and θ is acute, then tan θ =",
+  "options": [
+   "4/5",
+   "3/4",
+   "4/3",
+   "5/3"
+  ],
+  "answer": 1,
+  "explanation": "Adjacent side 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d16",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = 5/13 and θ is acute, then tan θ =",
+  "options": [
+   "5/12",
+   "12/13",
+   "12/5",
+   "13/5"
+  ],
+  "answer": 0,
+  "explanation": "Adjacent side 12.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d17",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = 8/17 and θ is acute, then tan θ =",
+  "options": [
+   "8/15",
+   "15/17",
+   "15/8",
+   "17/8"
+  ],
+  "answer": 0,
+  "explanation": "Adjacent side 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d18",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = 7/25 and θ is acute, then tan θ =",
+  "options": [
+   "24/25",
+   "24/7",
+   "25/7",
+   "7/24"
+  ],
+  "answer": 3,
+  "explanation": "Adjacent side 24.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d19",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = 20/29 and θ is acute, then tan θ =",
+  "options": [
+   "21/29",
+   "21/20",
+   "20/21",
+   "29/20"
+  ],
+  "answer": 2,
+  "explanation": "Adjacent side 21.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d20",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = 9/41 and θ is acute, then tan θ =",
+  "options": [
+   "40/41",
+   "9/40",
+   "40/9",
+   "41/9"
+  ],
+  "answer": 1,
+  "explanation": "Adjacent side 40.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d21",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If tan θ = 3/4, then sin θ + cos θ =",
+  "options": [
+   "5/7",
+   "7/5",
+   "1/5",
+   "7/12"
+  ],
+  "answer": 1,
+  "explanation": "Hypotenuse 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d22",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If tan θ = 5/12, then sin θ + cos θ =",
+  "options": [
+   "17/13",
+   "13/17",
+   "7/13",
+   "17/60"
+  ],
+  "answer": 0,
+  "explanation": "Hypotenuse 13.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d23",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If tan θ = 8/15, then sin θ + cos θ =",
+  "options": [
+   "17/23",
+   "7/17",
+   "23/120",
+   "23/17"
+  ],
+  "answer": 3,
+  "explanation": "Hypotenuse 17.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d24",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If tan θ = 7/24, then sin θ + cos θ =",
+  "options": [
+   "25/31",
+   "17/25",
+   "31/25",
+   "31/168"
+  ],
+  "answer": 2,
+  "explanation": "Hypotenuse 25.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d25",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of sin 30° + cos 60° is",
+  "options": [
+   "√3",
+   "1/2",
+   "1",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "Use the standard values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d26",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of 2 sin 45° cos 45° is",
+  "options": [
+   "2",
+   "1",
+   "1/2",
+   "√2"
+  ],
+  "answer": 1,
+  "explanation": "Use the standard values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d27",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of tan 45° + cot 45° is",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "√3"
+  ],
+  "answer": 0,
+  "explanation": "Use the standard values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d28",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of sin 60° cos 30° + sin 30° cos 60° is",
+  "options": [
+   "√3/2",
+   "1/2",
+   "3/2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Use the standard values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d29",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of cos² 30° − sin² 30° is",
+  "options": [
+   "1",
+   "√3/2",
+   "1/4",
+   "1/2"
+  ],
+  "answer": 3,
+  "explanation": "Use the standard values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d30",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of sec 60° + cosec 30° is",
+  "options": [
+   "2",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Use the standard values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d31",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The value of tan² 60° − 2 tan² 45° is",
+  "options": [
+   "3",
+   "1",
+   "0",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Use the standard values.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d32",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The length of an arc of radius 14 cm subtending 90° is",
+  "options": [
+   "7π cm",
+   "7π/2 cm",
+   "14π cm",
+   "49π cm"
+  ],
+  "answer": 0,
+  "explanation": "rθ with θ in radians.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d33",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The length of an arc of radius 21 cm subtending 60° is",
+  "options": [
+   "7π cm",
+   "7π/2 cm",
+   "14π cm",
+   "147π/2 cm"
+  ],
+  "answer": 0,
+  "explanation": "rθ with θ in radians.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d34",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The length of an arc of radius 12 cm subtending 45° is",
+  "options": [
+   "3π/2 cm",
+   "6π cm",
+   "18π cm",
+   "3π cm"
+  ],
+  "answer": 3,
+  "explanation": "rθ with θ in radians.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d35",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The length of an arc of radius 18 cm subtending 30° is",
+  "options": [
+   "3π/2 cm",
+   "6π cm",
+   "3π cm",
+   "27π cm"
+  ],
+  "answer": 2,
+  "explanation": "rθ with θ in radians.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d36",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The length of an arc of radius 35 cm subtending 120° is",
+  "options": [
+   "35π/3 cm",
+   "70π/3 cm",
+   "140π/3 cm",
+   "1225π/3 cm"
+  ],
+  "answer": 1,
+  "explanation": "rθ with θ in radians.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d37",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For an angle of 100°, the positive ratios are",
+  "options": [
+   "all six",
+   "sine and cosecant",
+   "tangent and cotangent",
+   "cosine and secant"
+  ],
+  "answer": 1,
+  "explanation": "Quadrant II.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d38",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For an angle of 210°, the positive ratios are",
+  "options": [
+   "tangent and cotangent",
+   "all six",
+   "sine and cosecant",
+   "cosine and secant"
+  ],
+  "answer": 0,
+  "explanation": "Quadrant III.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d39",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For an angle of 300°, the positive ratios are",
+  "options": [
+   "all six",
+   "sine and cosecant",
+   "tangent and cotangent",
+   "cosine and secant"
+  ],
+  "answer": 3,
+  "explanation": "Quadrant IV.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d40",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For an angle of 135°, the positive ratios are",
+  "options": [
+   "all six",
+   "tangent and cotangent",
+   "sine and cosecant",
+   "cosine and secant"
+  ],
+  "answer": 2,
+  "explanation": "Quadrant II.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d41",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a right triangle with legs 3 (opposite θ) and 4, cosec θ =",
+  "options": [
+   "3/5",
+   "5/4",
+   "5/3",
+   "4/3"
+  ],
+  "answer": 2,
+  "explanation": "Hypotenuse 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d42",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a right triangle with legs 5 (opposite θ) and 12, cosec θ =",
+  "options": [
+   "5/13",
+   "13/5",
+   "13/12",
+   "12/5"
+  ],
+  "answer": 1,
+  "explanation": "Hypotenuse 13.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d43",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In a right triangle with legs 8 (opposite θ) and 15, cosec θ =",
+  "options": [
+   "17/8",
+   "8/17",
+   "17/15",
+   "15/8"
+  ],
+  "answer": 0,
+  "explanation": "Hypotenuse 17.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d44",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "tan 90° is",
+  "options": [
+   "0",
+   "1",
+   "√3",
+   "not defined"
+  ],
+  "answer": 3,
+  "explanation": "cos 90° = 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-ratios-degrees-and-radians-d45",
+  "topicId": "qa8-ratios-degrees-and-radians",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): sin θ can never exceed 1.\nReason (R): The opposite side cannot be longer than the hypotenuse.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Ratio ≤ 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d1",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "sin² 25° + sin² 65° =",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "sin² 50°"
+  ],
+  "answer": 2,
+  "explanation": "sin(90−θ) = cos θ.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d2",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "sin² 18° + sin² 72° =",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "sin² 36°"
+  ],
+  "answer": 1,
+  "explanation": "sin(90−θ) = cos θ.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d3",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "sin² 37° + sin² 53° =",
+  "options": [
+   "1",
+   "0",
+   "2",
+   "sin² 74°"
+  ],
+  "answer": 0,
+  "explanation": "sin(90−θ) = cos θ.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d4",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "sin² 41° + sin² 49° =",
+  "options": [
+   "1",
+   "0",
+   "2",
+   "sin² 82°"
+  ],
+  "answer": 0,
+  "explanation": "sin(90−θ) = cos θ.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d5",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "sin² 12° + sin² 78° =",
+  "options": [
+   "0",
+   "2",
+   "sin² 24°",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "sin(90−θ) = cos θ.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d6",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "sin² 33° + sin² 57° =",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "sin² 66°"
+  ],
+  "answer": 2,
+  "explanation": "sin(90−θ) = cos θ.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d7",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of sin 35° / cos 55° is",
+  "options": [
+   "0",
+   "1",
+   "tan 35°",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "cos 55° = sin 35°.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d8",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of sin 22° / cos 68° is",
+  "options": [
+   "0",
+   "1",
+   "tan 22°",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "cos 68° = sin 22°.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d9",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of sin 48° / cos 42° is",
+  "options": [
+   "1",
+   "0",
+   "tan 48°",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "cos 42° = sin 48°.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d10",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of sin 17° / cos 73° is",
+  "options": [
+   "0",
+   "tan 17°",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "cos 73° = sin 17°.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d11",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of sin 64° / cos 26° is",
+  "options": [
+   "0",
+   "tan 64°",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "cos 26° = sin 64°.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d12",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "tan 20° × tan 70° =",
+  "options": [
+   "0",
+   "tan 90°",
+   "1",
+   "√3"
+  ],
+  "answer": 2,
+  "explanation": "Complementary angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d13",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "tan 35° × tan 55° =",
+  "options": [
+   "0",
+   "1",
+   "tan 90°",
+   "√3"
+  ],
+  "answer": 1,
+  "explanation": "Complementary angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d14",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "tan 15° × tan 75° =",
+  "options": [
+   "1",
+   "0",
+   "tan 90°",
+   "√3"
+  ],
+  "answer": 0,
+  "explanation": "Complementary angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d15",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "tan 28° × tan 62° =",
+  "options": [
+   "0",
+   "tan 90°",
+   "√3",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Complementary angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d16",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "tan 44° × tan 46° =",
+  "options": [
+   "0",
+   "tan 90°",
+   "√3",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Complementary angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d17",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sec θ + tan θ = 2, then sec θ =",
+  "options": [
+   "3/4",
+   "1",
+   "5/4",
+   "1/2"
+  ],
+  "answer": 2,
+  "explanation": "sec θ − tan θ = 1/2; add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d18",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sec θ + tan θ = 3, then sec θ =",
+  "options": [
+   "4/3",
+   "5/3",
+   "3/2",
+   "1/3"
+  ],
+  "answer": 1,
+  "explanation": "sec θ − tan θ = 1/3; add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d19",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sec θ + tan θ = 4, then sec θ =",
+  "options": [
+   "17/8",
+   "15/8",
+   "2",
+   "1/4"
+  ],
+  "answer": 0,
+  "explanation": "sec θ − tan θ = 1/4; add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d20",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sec θ + tan θ = 5, then sec θ =",
+  "options": [
+   "13/5",
+   "12/5",
+   "5/2",
+   "1/5"
+  ],
+  "answer": 0,
+  "explanation": "sec θ − tan θ = 1/5; add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d21",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sec θ + tan θ = 7, then sec θ =",
+  "options": [
+   "24/7",
+   "7/2",
+   "1/7",
+   "25/7"
+  ],
+  "answer": 3,
+  "explanation": "sec θ − tan θ = 1/7; add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d22",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If cosec θ − cot θ = 1/2, then cot θ =",
+  "options": [
+   "5/4",
+   "1/2",
+   "3/4",
+   "4/3"
+  ],
+  "answer": 2,
+  "explanation": "cosec θ + cot θ = 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d23",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If cosec θ − cot θ = 1/3, then cot θ =",
+  "options": [
+   "5/3",
+   "4/3",
+   "1",
+   "3/4"
+  ],
+  "answer": 1,
+  "explanation": "cosec θ + cot θ = 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d24",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If cosec θ − cot θ = 1/4, then cot θ =",
+  "options": [
+   "17/8",
+   "15/8",
+   "3/2",
+   "8/15"
+  ],
+  "answer": 1,
+  "explanation": "cosec θ + cot θ = 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d25",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If cosec θ − cot θ = 1/5, then cot θ =",
+  "options": [
+   "12/5",
+   "13/5",
+   "2",
+   "5/12"
+  ],
+  "answer": 0,
+  "explanation": "cosec θ + cot θ = 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d26",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum value of 3 sin θ + 4 cos θ is",
+  "options": [
+   "7",
+   "4",
+   "12",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "√(a² + b²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d27",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum value of 5 sin θ + 12 cos θ is",
+  "options": [
+   "17",
+   "12",
+   "13",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "√(a² + b²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d28",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum value of 8 sin θ + 15 cos θ is",
+  "options": [
+   "23",
+   "15",
+   "17",
+   "120"
+  ],
+  "answer": 2,
+  "explanation": "√(a² + b²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d29",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum value of 7 sin θ + 24 cos θ is",
+  "options": [
+   "31",
+   "25",
+   "24",
+   "168"
+  ],
+  "answer": 1,
+  "explanation": "√(a² + b²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d30",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum value of 6 sin θ + 8 cos θ is",
+  "options": [
+   "10",
+   "14",
+   "8",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "√(a² + b²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d31",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sin θ + cos θ = 3/2, then sin θ cos θ =",
+  "options": [
+   "9/8",
+   "5/4",
+   "13/8",
+   "5/8"
+  ],
+  "answer": 3,
+  "explanation": "Square both sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d32",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sin θ + cos θ = 4/3, then sin θ cos θ =",
+  "options": [
+   "8/9",
+   "7/9",
+   "25/18",
+   "7/18"
+  ],
+  "answer": 3,
+  "explanation": "Square both sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d33",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sin θ + cos θ = 5/4, then sin θ cos θ =",
+  "options": [
+   "25/32",
+   "9/16",
+   "9/32",
+   "41/32"
+  ],
+  "answer": 2,
+  "explanation": "Square both sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d34",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sin θ + cos θ = 7/6, then sin θ cos θ =",
+  "options": [
+   "49/72",
+   "13/72",
+   "13/36",
+   "85/72"
+  ],
+  "answer": 1,
+  "explanation": "Square both sides.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d35",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = cos 20°, with θ acute, then θ =",
+  "options": [
+   "70°",
+   "20°",
+   "160°",
+   "65°"
+  ],
+  "answer": 0,
+  "explanation": "θ + 20 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d36",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = cos 30°, with θ acute, then θ =",
+  "options": [
+   "60°",
+   "30°",
+   "150°",
+   "75°"
+  ],
+  "answer": 0,
+  "explanation": "θ + 30 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d37",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = cos 40°, with θ acute, then θ =",
+  "options": [
+   "40°",
+   "140°",
+   "85°",
+   "50°"
+  ],
+  "answer": 3,
+  "explanation": "θ + 40 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d38",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = cos 50°, with θ acute, then θ =",
+  "options": [
+   "50°",
+   "130°",
+   "40°",
+   "95°"
+  ],
+  "answer": 2,
+  "explanation": "θ + 50 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d39",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If sin θ = cos 65°, with θ acute, then θ =",
+  "options": [
+   "65°",
+   "25°",
+   "115°",
+   "110°"
+  ],
+  "answer": 1,
+  "explanation": "θ + 65 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d40",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sec 2θ = cosec(θ − 10°) with acute angles, then θ =",
+  "options": [
+   "26.67°",
+   "33.33°",
+   "30°",
+   "43.33°"
+  ],
+  "answer": 1,
+  "explanation": "2θ + θ − 10 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d41",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sec 3θ = cosec(θ − 20°) with acute angles, then θ =",
+  "options": [
+   "27.5°",
+   "17.5°",
+   "22.5°",
+   "37.5°"
+  ],
+  "answer": 0,
+  "explanation": "3θ + θ − 20 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d42",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sec 4θ = cosec(θ − 15°) with acute angles, then θ =",
+  "options": [
+   "15°",
+   "18°",
+   "31°",
+   "21°"
+  ],
+  "answer": 3,
+  "explanation": "4θ + θ − 15 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d43",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If sec 5θ = cosec(θ − 18°) with acute angles, then θ =",
+  "options": [
+   "12°",
+   "15°",
+   "18°",
+   "28°"
+  ],
+  "answer": 2,
+  "explanation": "5θ + θ − 18 = 90.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d44",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "sec²θ − tan²θ equals",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "sin²θ"
+  ],
+  "answer": 2,
+  "explanation": "Identity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-identities-and-complementary-angles-d45",
+  "topicId": "qa8-identities-and-complementary-angles",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): If A + B = 90° then tan A tan B = 1.\nReason (R): tan B = cot A.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Complementary angles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d1",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angle of elevation of the top of a tower from a point 20 m from its foot is 45°. Its height is",
+  "options": [
+   "20 m",
+   "20√3 m",
+   "10 m",
+   "40 m"
+  ],
+  "answer": 0,
+  "explanation": "tan 45° = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d2",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angle of elevation of the top of a tower from a point 35 m from its foot is 45°. Its height is",
+  "options": [
+   "35√3 m",
+   "17.5 m",
+   "70 m",
+   "35 m"
+  ],
+  "answer": 3,
+  "explanation": "tan 45° = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d3",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angle of elevation of the top of a tower from a point 48 m from its foot is 45°. Its height is",
+  "options": [
+   "48√3 m",
+   "24 m",
+   "96 m",
+   "48 m"
+  ],
+  "answer": 3,
+  "explanation": "tan 45° = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d4",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angle of elevation of the top of a tower from a point 75 m from its foot is 45°. Its height is",
+  "options": [
+   "75√3 m",
+   "37.5 m",
+   "75 m",
+   "150 m"
+  ],
+  "answer": 2,
+  "explanation": "tan 45° = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d5",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angle of elevation of the top of a tower from a point 120 m from its foot is 45°. Its height is",
+  "options": [
+   "120√3 m",
+   "120 m",
+   "60 m",
+   "240 m"
+  ],
+  "answer": 1,
+  "explanation": "tan 45° = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d6",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "From a point 30 m from a tower's foot the elevation of its top is 30°. The height is",
+  "options": [
+   "10√3 m",
+   "30√3 m",
+   "30 m",
+   "15 m"
+  ],
+  "answer": 0,
+  "explanation": "30/√3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d7",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "From a point 45 m from a tower's foot the elevation of its top is 30°. The height is",
+  "options": [
+   "15√3 m",
+   "45√3 m",
+   "45 m",
+   "22.5 m"
+  ],
+  "answer": 0,
+  "explanation": "45/√3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d8",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "From a point 60 m from a tower's foot the elevation of its top is 30°. The height is",
+  "options": [
+   "60√3 m",
+   "60 m",
+   "30 m",
+   "20√3 m"
+  ],
+  "answer": 3,
+  "explanation": "60/√3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d9",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "From a point 90 m from a tower's foot the elevation of its top is 30°. The height is",
+  "options": [
+   "90√3 m",
+   "90 m",
+   "30√3 m",
+   "45 m"
+  ],
+  "answer": 2,
+  "explanation": "90/√3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d10",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "From a point 135 m from a tower's foot the elevation of its top is 30°. The height is",
+  "options": [
+   "135√3 m",
+   "45√3 m",
+   "135 m",
+   "67.5 m"
+  ],
+  "answer": 1,
+  "explanation": "135/√3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d11",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The elevation of a tower's top from 12 m away is 60°. Its height is",
+  "options": [
+   "12 m",
+   "12√3 m",
+   "12/√3 m",
+   "24 m"
+  ],
+  "answer": 1,
+  "explanation": "tan 60° = √3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d12",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The elevation of a tower's top from 25 m away is 60°. Its height is",
+  "options": [
+   "25√3 m",
+   "25 m",
+   "25/√3 m",
+   "50 m"
+  ],
+  "answer": 0,
+  "explanation": "tan 60° = √3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d13",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The elevation of a tower's top from 40 m away is 60°. Its height is",
+  "options": [
+   "40 m",
+   "40/√3 m",
+   "80 m",
+   "40√3 m"
+  ],
+  "answer": 3,
+  "explanation": "tan 60° = √3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d14",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The elevation of a tower's top from 18 m away is 60°. Its height is",
+  "options": [
+   "18 m",
+   "18/√3 m",
+   "18√3 m",
+   "36 m"
+  ],
+  "answer": 2,
+  "explanation": "tan 60° = √3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d15",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The elevation of a tower's top from 50 m away is 60°. Its height is",
+  "options": [
+   "50 m",
+   "50/√3 m",
+   "50√3 m",
+   "100 m"
+  ],
+  "answer": 2,
+  "explanation": "tan 60° = √3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d16",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A ladder 20 m long makes 60° with the ground. Its foot is how far from the wall?",
+  "options": [
+   "10√3 m",
+   "10 m",
+   "20 m",
+   "5 m"
+  ],
+  "answer": 1,
+  "explanation": "cos 60° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d17",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A ladder 14 m long makes 60° with the ground. Its foot is how far from the wall?",
+  "options": [
+   "7 m",
+   "7√3 m",
+   "14 m",
+   "3.5 m"
+  ],
+  "answer": 0,
+  "explanation": "cos 60° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d18",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A ladder 30 m long makes 60° with the ground. Its foot is how far from the wall?",
+  "options": [
+   "15√3 m",
+   "30 m",
+   "7.5 m",
+   "15 m"
+  ],
+  "answer": 3,
+  "explanation": "cos 60° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d19",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A ladder 26 m long makes 60° with the ground. Its foot is how far from the wall?",
+  "options": [
+   "13√3 m",
+   "26 m",
+   "6.5 m",
+   "13 m"
+  ],
+  "answer": 3,
+  "explanation": "cos 60° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d20",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A ladder 50 m long makes 60° with the ground. Its foot is how far from the wall?",
+  "options": [
+   "25√3 m",
+   "50 m",
+   "25 m",
+   "12.5 m"
+  ],
+  "answer": 2,
+  "explanation": "cos 60° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d21",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A kite string 24 m long makes 30° with level ground. The kite's height is",
+  "options": [
+   "12√3 m",
+   "12 m",
+   "24 m",
+   "8 m"
+  ],
+  "answer": 1,
+  "explanation": "sin 30° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d22",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A kite string 36 m long makes 30° with level ground. The kite's height is",
+  "options": [
+   "18 m",
+   "18√3 m",
+   "36 m",
+   "12 m"
+  ],
+  "answer": 0,
+  "explanation": "sin 30° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d23",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A kite string 50 m long makes 30° with level ground. The kite's height is",
+  "options": [
+   "25 m",
+   "25√3 m",
+   "50 m",
+   "16.666666666666668 m"
+  ],
+  "answer": 0,
+  "explanation": "sin 30° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d24",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A kite string 64 m long makes 30° with level ground. The kite's height is",
+  "options": [
+   "32√3 m",
+   "64 m",
+   "21.333333333333332 m",
+   "32 m"
+  ],
+  "answer": 3,
+  "explanation": "sin 30° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d25",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A kite string 80 m long makes 30° with level ground. The kite's height is",
+  "options": [
+   "40√3 m",
+   "80 m",
+   "40 m",
+   "26.666666666666668 m"
+  ],
+  "answer": 2,
+  "explanation": "sin 30° = 1/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d26",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevations of a tower from points 4 m and 9 m from its base, on the same side, are complementary. Its height is",
+  "options": [
+   "13 m",
+   "6 m",
+   "6.5 m",
+   "5 m"
+  ],
+  "answer": 1,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d27",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevations of a tower from points 9 m and 16 m from its base, on the same side, are complementary. Its height is",
+  "options": [
+   "25 m",
+   "12 m",
+   "12.5 m",
+   "7 m"
+  ],
+  "answer": 1,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d28",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevations of a tower from points 8 m and 18 m from its base, on the same side, are complementary. Its height is",
+  "options": [
+   "12 m",
+   "26 m",
+   "13 m",
+   "10 m"
+  ],
+  "answer": 0,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d29",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevations of a tower from points 16 m and 25 m from its base, on the same side, are complementary. Its height is",
+  "options": [
+   "41 m",
+   "20.5 m",
+   "9 m",
+   "20 m"
+  ],
+  "answer": 3,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d30",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevations of a tower from points 12 m and 27 m from its base, on the same side, are complementary. Its height is",
+  "options": [
+   "39 m",
+   "19.5 m",
+   "18 m",
+   "15 m"
+  ],
+  "answer": 2,
+  "explanation": "√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d31",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevation of a tower changes from 30° to 60° on walking 20 m towards it. The height is",
+  "options": [
+   "20√3 m",
+   "10 m",
+   "10√3 m",
+   "20 m"
+  ],
+  "answer": 2,
+  "explanation": "h = d√3/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d32",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevation of a tower changes from 30° to 60° on walking 40 m towards it. The height is",
+  "options": [
+   "40√3 m",
+   "20√3 m",
+   "20 m",
+   "40 m"
+  ],
+  "answer": 1,
+  "explanation": "h = d√3/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d33",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevation of a tower changes from 30° to 60° on walking 60 m towards it. The height is",
+  "options": [
+   "30√3 m",
+   "60√3 m",
+   "30 m",
+   "60 m"
+  ],
+  "answer": 0,
+  "explanation": "h = d√3/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d34",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevation of a tower changes from 30° to 60° on walking 30 m towards it. The height is",
+  "options": [
+   "30√3 m",
+   "15 m",
+   "30 m",
+   "15√3 m"
+  ],
+  "answer": 3,
+  "explanation": "h = d√3/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d35",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The elevation of a tower changes from 30° to 60° on walking 100 m towards it. The height is",
+  "options": [
+   "100√3 m",
+   "50 m",
+   "100 m",
+   "50√3 m"
+  ],
+  "answer": 3,
+  "explanation": "h = d√3/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d36",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "From the top of a 10 m building the angle of depression of a car is 30°. Its distance from the building is",
+  "options": [
+   "10/√3 m",
+   "10 m",
+   "10√3 m",
+   "20 m"
+  ],
+  "answer": 2,
+  "explanation": "tan 30° = 10/d.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d37",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "From the top of a 15 m building the angle of depression of a car is 30°. Its distance from the building is",
+  "options": [
+   "15/√3 m",
+   "15√3 m",
+   "15 m",
+   "30 m"
+  ],
+  "answer": 1,
+  "explanation": "tan 30° = 15/d.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d38",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "From the top of a 24 m building the angle of depression of a car is 30°. Its distance from the building is",
+  "options": [
+   "24√3 m",
+   "24/√3 m",
+   "24 m",
+   "48 m"
+  ],
+  "answer": 0,
+  "explanation": "tan 30° = 24/d.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d39",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "From the top of a 30 m building the angle of depression of a car is 30°. Its distance from the building is",
+  "options": [
+   "30√3 m",
+   "30/√3 m",
+   "30 m",
+   "60 m"
+  ],
+  "answer": 0,
+  "explanation": "tan 30° = 30/d.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d40",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A tree breaks and its top touches the ground at 30°, 9√3 m from the foot. The original height was",
+  "options": [
+   "18 m",
+   "9 m",
+   "36 m",
+   "27 m"
+  ],
+  "answer": 3,
+  "explanation": "Standing part 9 m, broken part 18 m.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d41",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A tree breaks and its top touches the ground at 30°, 12√3 m from the foot. The original height was",
+  "options": [
+   "24 m",
+   "12 m",
+   "36 m",
+   "48 m"
+  ],
+  "answer": 2,
+  "explanation": "Standing part 12 m, broken part 24 m.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d42",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A tree breaks and its top touches the ground at 30°, 15√3 m from the foot. The original height was",
+  "options": [
+   "30 m",
+   "45 m",
+   "15 m",
+   "60 m"
+  ],
+  "answer": 1,
+  "explanation": "Standing part 15 m, broken part 30 m.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d43",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A tree breaks and its top touches the ground at 30°, 21√3 m from the foot. The original height was",
+  "options": [
+   "42 m",
+   "63 m",
+   "21 m",
+   "84 m"
+  ],
+  "answer": 1,
+  "explanation": "Standing part 21 m, broken part 42 m.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d44",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The angle between the horizontal and the line of sight to an object above is the angle of",
+  "options": [
+   "elevation",
+   "depression",
+   "incidence",
+   "reflection"
+  ],
+  "answer": 0,
+  "explanation": "Looking up.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa8-heights-and-distances-d45",
+  "topicId": "qa8-heights-and-distances",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A pole's shadow equals its height when the sun's elevation is 45°.\nReason (R): tan 45° = 1.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Height/shadow = 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

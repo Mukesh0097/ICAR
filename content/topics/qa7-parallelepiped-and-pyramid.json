@@ -1,7 +1,7 @@
 {
  "id": "qa7-parallelepiped-and-pyramid",
- "explanation": "## Basics\nA **cuboid** is a rectangular parallelepiped with faces that are rectangles; a **cube** has all edges equal. A **pyramid** joins a polygon base to an apex.\n\n## Going deeper\nCuboid: V = lbh, area 2(lb+bh+hl), diagonal √(l²+b²+h²). Cube: V = a³, area 6a², diagonal a√3. Pyramid: V = base area × h/3; lateral area = ½ × base perimeter × slant height.\n\n## Example\nA 2×1×1.5 m tank holds 3000 litres.\n\n## Important for the exam\n- Four walls area = 2h(l+b)",
- "revisionNote": "- Cube diagonal a√3\n- Pyramid ⅓Bh",
+ "explanation": "## Basics\nA **cuboid** (rectangular parallelepiped) l × b × h: volume lbh, total area 2(lb+bh+hl), diagonal √(l²+b²+h²). A **cube** of edge a: volume a³, area 6a², diagonal a√3.\n\n## Pyramid\nVolume = ⅓ × base area × height. Lateral area of a regular pyramid = ½ × base perimeter × slant height. Square pyramid slant l = √(h² + (a/2)²).\n\n## Room problems\nArea of four walls = 2h(l+b). Longest rod in a room = the space diagonal.\n\n## Scaling\nEdges ×k: area k², volume k³.\n\n## Worked examples\n1. **Cuboid 12 × 4 × 3:** volume **144**, diagonal **13**.\n2. **Cube of total area 150:** edge **5**, volume **125**.\n3. **Room 8 × 6 × 3:** walls 2×3×14 = **84 m²**.\n4. **Square pyramid a = 10, h = 12:** volume **400**, slant **13**.",
+ "revisionNote": "- Diagonal √(l²+b²+h²)\n- Walls 2h(l+b)\n- Pyramid ⅓Bh",
  "probableTypes": [
   {
    "type": "Diagonal",

@@ -1,7 +1,7 @@
 {
  "id": "qa7-prism-cone-and-cylinder",
- "explanation": "## Basics\n**Mensuration** measures area and volume of shapes. A **prism** has a uniform cross-section.\n\n## Going deeper\n| Solid | Volume | Curved or lateral area |\n|---|---|---|\n| Prism | base area × h | base perimeter × h |\n| Cylinder | πr²h | 2πrh |\n| Cone | πr²h/3 | πrl, l = √(r²+h²) |\n\n## Example\nA water drum r = 7 dm, h = 10 dm holds 1540 litres.\n\n## Important for the exam\n- 1 m³ = 1000 litres\n- Melting and recasting keeps volume",
- "revisionNote": "- Cone = ⅓ cylinder\n- Total cylinder area 2πr(r+h)",
+ "explanation": "## Basics\n**Volume** is space occupied; **surface area** the area covering the solid.\n\n| Solid | Volume | Curved/lateral area | Total area |\n|---|---|---|---|\n| Prism | base area × h | base perimeter × h | lateral + 2 × base |\n| Cylinder | πr²h | 2πrh | 2πr(r+h) |\n| Cone | ⅓πr²h | πrl | πr(r+l) |\n\nFor a cone, slant height l = √(r² + h²).\n\n## Frustum\nV = ⅓πh(R² + r² + Rr); curved area π(R + r)l.\n\n## Scaling\nIf every length is multiplied by k, area becomes k² and volume k³ times. 1 litre = 1000 cm³; 1 m³ = 1000 L.\n\n## Worked examples\n1. **Cylinder r = 7, h = 10** (π = 22/7): volume **1540 cm³**, curved area **440 cm²**.\n2. **Cone r = 3, h = 4:** l = 5, curved area **15π**, volume **12π**.\n3. **Doubling the radius of a cylinder** makes the volume **4 times**.\n4. **A cone and cylinder of equal base and height:** volumes are **1:3**.",
+ "revisionNote": "- Cylinder πr²h\n- Cone ⅓πr²h, l²=r²+h²\n- Scale: area k², volume k³",
  "probableTypes": [
   {
    "type": "Volume",

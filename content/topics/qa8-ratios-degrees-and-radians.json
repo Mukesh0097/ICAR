@@ -1,7 +1,7 @@
 {
  "id": "qa8-ratios-degrees-and-radians",
- "explanation": "## Basics\nIn a right triangle, sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent. π radians = 180°.\n\n## Going deeper\n| θ | 0° | 30° | 45° | 60° | 90° |\n|---|---|---|---|---|---|\n| sin | 0 | 1/2 | 1/√2 | √3/2 | 1 |\n| cos | 1 | √3/2 | 1/√2 | 1/2 | 0 |\n| tan | 0 | 1/√3 | 1 | √3 | undefined |\n\n## Example\n60° = π/3 radians.\n\n## Important for the exam\n- cosec, sec, cot are the reciprocals\n- Arc length = rθ with θ in radians",
- "revisionNote": "- Degrees × π/180 = radians",
+ "explanation": "## Basics\nIn a right triangle: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent. cosec, sec and cot are their reciprocals.\n\n## 1. Degrees and radians\nπ radians = 180°. Degrees × π/180 gives radians. One radian ≈ 57.3°. Arc length l = rθ (θ in radians).\n\n## 2. Standard values\n| θ | 0° | 30° | 45° | 60° | 90° |\n|---|---|---|---|---|---|\n| sin | 0 | 1/2 | 1/√2 | √3/2 | 1 |\n| cos | 1 | √3/2 | 1/√2 | 1/2 | 0 |\n| tan | 0 | 1/√3 | 1 | √3 | undefined |\n\n## 3. Signs by quadrant\nAll positive in I, sine in II, tangent in III, cosine in IV.\n\n## 4. One ratio gives all\nDraw the triangle: from sin θ = 3/5 the adjacent side is 4, so cos θ = 4/5, tan θ = 3/4.\n\n## Worked examples\n1. **135° in radians** = **3π/4**.\n2. **tan θ = 5/12:** sin θ = **5/13**, cos θ = **12/13**.\n3. **sin 30° + cos 60°** = **1**.\n4. **Arc with r = 14, θ = π/2** = **7π**.",
+ "revisionNote": "- π rad = 180°\n- Table 0,30,45,60,90\n- ASTC signs",
  "probableTypes": [
   {
    "type": "Conversion",

@@ -1,7 +1,7 @@
 {
  "id": "qa5-elementary-surds",
- "explanation": "## Basics\nA **surd** is an irrational root of a rational number, such as √2.\n\n## Going deeper\nLike surds add: 2√3 + 5√3 = 7√3. To **rationalise** 1/(√a − √b), multiply by the conjugate √a + √b. Compare surds of different order by raising to a common power.\n\n## Example\n√50 = 5√2.\n\n## Important for the exam\n- (√a+√b)(√a−√b) = a−b\n- a^(m/n) = n-th root of a^m",
- "revisionNote": "- Simplify, then combine\n- Conjugate removes the root",
+ "explanation": "## Basics\nA **surd** is an irrational root such as √2 or ∛5.\n\n## 1. Laws\n√a × √b = √(ab); √a/√b = √(a/b); a^(1/n) is the nth root. aᵐ×aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ.\n\n## 2. Simplifying\n√72 = √(36×2) = 6√2. Only like surds add.\n\n## 3. Rationalising\nMultiply by the conjugate: (√a−√b)(√a+√b) = a − b.\n\n## 4. Square root of a surd\n√(a + 2√b) = √x + √y where x + y = a, xy = b.\n\n## 5. Comparing\nRaise to the LCM of the root orders.\n\n## Worked examples\n1. **√50 + √18** = 5√2 + 3√2 = **8√2**.\n2. **6/√3** = **2√3**.\n3. **√(7 + 2√10)** = **√5 + √2**.\n4. **Compare √3 and ∛5:** sixth powers 27 and 25, so **√3 is larger**.",
+ "revisionNote": "- Pull out square factors\n- Conjugate to rationalise\n- Compare via LCM power",
  "probableTypes": [
   {
    "type": "Rationalise",

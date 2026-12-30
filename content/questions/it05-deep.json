@@ -1,0 +1,4462 @@
+[
+ {
+  "id": "it05-pointers-memory-and-file-handling-d1",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The operator that gives the address of a variable in C is",
+  "options": [
+   "&",
+   "*",
+   "->",
+   "%"
+  ],
+  "answer": 0,
+  "explanation": "Address-of.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d2",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "In the declaration int *p; the variable p holds",
+  "options": [
+   "an int value",
+   "a character string",
+   "a file",
+   "the address of an int"
+  ],
+  "answer": 3,
+  "explanation": "Pointer to int.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d3",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With 4-byte int, if p is 2000 then p + 5 is",
+  "options": [
+   "2005",
+   "2004",
+   "2020",
+   "2025"
+  ],
+  "answer": 2,
+  "explanation": "5 × 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d4",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "With int a[] = {2,4,6,8}; the expression *a + 2 gives",
+  "options": [
+   "6",
+   "4",
+   "2",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "(*a) is 2, plus 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d5",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For the same array, *(a + 3) is",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Fourth element.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d6",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "int a[5]; int *p = &a[4]; int *q = &a[1]; p - q equals",
+  "options": [
+   "3",
+   "12",
+   "4",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "Element difference.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d7",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "What is printed?\nint x=10; int *p=&x; (*p)++; printf(\"%d\",x);",
+  "options": [
+   "10",
+   "an address",
+   "12",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "The pointed value is incremented.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d8",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pointer that was never initialised is called",
+  "options": [
+   "null",
+   "void",
+   "wild",
+   "constant"
+  ],
+  "answer": 2,
+  "explanation": "Holds garbage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d9",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which type of pointer can hold the address of any data type?",
+  "options": [
+   "int *",
+   "char ** only",
+   "void *",
+   "float *"
+  ],
+  "answer": 2,
+  "explanation": "Generic pointer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d10",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In const int *p, which is allowed?",
+  "options": [
+   "*p = 5;",
+   "p = &y;",
+   "(*p)++;",
+   "*p += 1;"
+  ],
+  "answer": 1,
+  "explanation": "The pointer may move; the value is read only through it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d11",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "int *const p declares",
+  "options": [
+   "a constant pointer to int",
+   "a pointer to constant int",
+   "a constant integer",
+   "an array of pointers"
+  ],
+  "answer": 0,
+  "explanation": "p cannot be reassigned.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d12",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "C passes arguments to functions by",
+  "options": [
+   "reference by default",
+   "name",
+   "result only",
+   "value"
+  ],
+  "answer": 3,
+  "explanation": "Pointers are passed by value too.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d13",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A function swap(int a, int b) that exchanges a and b",
+  "options": [
+   "swaps the caller's variables",
+   "fails to compile",
+   "frees memory",
+   "does not change the caller's variables"
+  ],
+  "answer": 3,
+  "explanation": "Only copies change.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d14",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Local variables are normally stored on the",
+  "options": [
+   "heap",
+   "text segment",
+   "stack",
+   "disk"
+  ],
+  "answer": 2,
+  "explanation": "Freed on return.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d15",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Memory from malloc comes from the",
+  "options": [
+   "stack",
+   "heap",
+   "BSS",
+   "register file"
+  ],
+  "answer": 1,
+  "explanation": "Dynamic memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d16",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Uninitialised global variables are placed in the",
+  "options": [
+   "BSS segment",
+   "stack",
+   "heap",
+   "text segment"
+  ],
+  "answer": 0,
+  "explanation": "Zero filled.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d17",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "How many times does a static local variable get initialised?",
+  "options": [
+   "Once",
+   "On every call",
+   "Never",
+   "Twice"
+  ],
+  "answer": 0,
+  "explanation": "It persists.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d18",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A function has static int c = 0; c++; and prints c. The third call prints",
+  "options": [
+   "1",
+   "0",
+   "garbage",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Value is retained.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d19",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The keyword that refers to a variable defined in another file is",
+  "options": [
+   "static",
+   "register",
+   "extern",
+   "auto"
+  ],
+  "answer": 2,
+  "explanation": "External linkage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d20",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "malloc returns on failure",
+  "options": [
+   "0.0",
+   "NULL",
+   "-1 as a string",
+   "a wild address"
+  ],
+  "answer": 1,
+  "explanation": "Always check.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d21",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many bytes does calloc(10, 4) allocate?",
+  "options": [
+   "14",
+   "40",
+   "10",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Count × size.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d22",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which function changes the size of an allocated block?",
+  "options": [
+   "realloc",
+   "resize",
+   "calloc",
+   "memchange"
+  ],
+  "answer": 0,
+  "explanation": "It may move the block.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d23",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Calling free twice on the same pointer",
+  "options": [
+   "is always safe",
+   "doubles free memory",
+   "returns NULL",
+   "is undefined behaviour"
+  ],
+  "answer": 3,
+  "explanation": "Double free.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d24",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In C++, memory from new int[20] is released with",
+  "options": [
+   "delete",
+   "free()",
+   "delete[]",
+   "remove"
+  ],
+  "answer": 2,
+  "explanation": "Array form.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d25",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Automatic reclamation of unreachable objects is",
+  "options": [
+   "paging",
+   "linking",
+   "garbage collection",
+   "casting"
+  ],
+  "answer": 2,
+  "explanation": "Java, Python.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d26",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "fopen returns when the file cannot be opened",
+  "options": [
+   "EOF always",
+   "NULL",
+   "1",
+   "an empty file"
+  ],
+  "answer": 1,
+  "explanation": "Check the result.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d27",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which mode adds data at the end of an existing file without erasing it?",
+  "options": [
+   "\"a\"",
+   "\"w\"",
+   "\"r\"",
+   "\"w+\""
+  ],
+  "answer": 0,
+  "explanation": "Append.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d28",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which function writes a block of binary data?",
+  "options": [
+   "fputs",
+   "printf",
+   "fgets",
+   "fwrite"
+  ],
+  "answer": 3,
+  "explanation": "Binary output.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d29",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which call moves the position to the start of the file?",
+  "options": [
+   "fclose(f)",
+   "fflush(f)",
+   "feof(f)",
+   "rewind(f)"
+  ],
+  "answer": 3,
+  "explanation": "Or fseek to 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d30",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ftell returns",
+  "options": [
+   "the number of lines",
+   "the file name",
+   "the current file position",
+   "the error text"
+  ],
+  "answer": 2,
+  "explanation": "Byte offset.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d31",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Data buffered for output is forced to the file by",
+  "options": [
+   "fseek",
+   "fflush",
+   "ftell",
+   "fscanf"
+  ],
+  "answer": 1,
+  "explanation": "Flush.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d32",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Every malloc should be matched by a free.\n2. free(NULL) is harmless.\n3. calloc leaves memory uninitialised.",
+  "options": [
+   "1 and 2 only",
+   "1 only",
+   "3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "calloc zeroes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d33",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Returning the address of a local variable is unsafe.\nReason (R): The variable ceases to exist when the function returns.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Dangling pointer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d34",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A memory leak can exhaust memory in a long running program.\nReason (R): Allocated blocks are never released.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "They accumulate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d35",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Opening with mode \"w\" preserves existing data.\nReason (R): Mode \"w\" creates the file if it does not exist.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "It truncates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d36",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) malloc (Q) calloc (R) realloc with (1) resize (2) zeroed array (3) raw block.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-2, R-1",
+   "P-2, Q-3, R-1",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 1,
+  "explanation": "Functions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d37",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "On a system with 8-byte pointers, sizeof(char *) is",
+  "options": [
+   "1",
+   "8",
+   "4",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Pointer size does not depend on the pointed type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d38",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "char s[] = \"ICAR\"; sizeof(s) is",
+  "options": [
+   "5",
+   "4",
+   "8",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Includes the null terminator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d39",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For the same string, strlen(s) is",
+  "options": [
+   "5",
+   "8",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Excludes the terminator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d40",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "To access member m through a structure pointer p use",
+  "options": [
+   "p.m",
+   "&p.m",
+   "p->m",
+   "*p->m"
+  ],
+  "answer": 2,
+  "explanation": "Same as (*p).m.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d41",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The size of a union is at least",
+  "options": [
+   "the sum of all members",
+   "zero",
+   "that of its largest member",
+   "that of its smallest member"
+  ],
+  "answer": 2,
+  "explanation": "Members share memory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d42",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Writing past the end of an array is",
+  "options": [
+   "a memory leak",
+   "a buffer overflow",
+   "garbage collection",
+   "a type cast"
+  ],
+  "answer": 1,
+  "explanation": "Security risk.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d43",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The end of file indicator is tested with",
+  "options": [
+   "feof",
+   "fend",
+   "eofp",
+   "fstop"
+  ],
+  "answer": 0,
+  "explanation": "After a read fails.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d44",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Accessing the nth fixed-size record directly uses",
+  "options": [
+   "reading all records backwards",
+   "fopen in \"w\"",
+   "strcpy",
+   "fseek with offset (n−1) × size"
+  ],
+  "answer": 3,
+  "explanation": "Random access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-pointers-memory-and-file-handling-d45",
+  "topicId": "it05-pointers-memory-and-file-handling",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "int a[3][4] stored row major with base 1000 and 4-byte int: the address of a[2][1] is",
+  "options": [
+   "1024",
+   "1009",
+   "1040",
+   "1036"
+  ],
+  "answer": 3,
+  "explanation": "(2×4+1)×4 = 36.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d1",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An instance of a class is called",
+  "options": [
+   "a method",
+   "a package",
+   "an object",
+   "a pointer type"
+  ],
+  "answer": 2,
+  "explanation": "Class is the blueprint.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d2",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which is NOT a pillar of OOP?",
+  "options": [
+   "Encapsulation",
+   "Compilation",
+   "Inheritance",
+   "Polymorphism"
+  ],
+  "answer": 1,
+  "explanation": "The four are encapsulation, abstraction, inheritance, polymorphism.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d3",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first language to introduce classes was",
+  "options": [
+   "Simula",
+   "C",
+   "Pascal",
+   "Fortran"
+  ],
+  "answer": 0,
+  "explanation": "1960s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d4",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Exposing only essential features while hiding implementation is",
+  "options": [
+   "abstraction",
+   "inheritance",
+   "recursion",
+   "overloading"
+  ],
+  "answer": 0,
+  "explanation": "What, not how.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d5",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Members accessible in the class and its subclasses, but not outside, are",
+  "options": [
+   "private",
+   "public",
+   "static",
+   "protected"
+  ],
+  "answer": 3,
+  "explanation": "Access levels.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d6",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The default access of members in a C++ class is",
+  "options": [
+   "public",
+   "protected",
+   "private",
+   "friend"
+  ],
+  "answer": 2,
+  "explanation": "struct defaults to public.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d7",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A constructor",
+  "options": [
+   "returns int",
+   "has no return type",
+   "must be static",
+   "is called manually after use"
+  ],
+  "answer": 1,
+  "explanation": "Runs on creation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d8",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which constructor creates an object from another object of the same class?",
+  "options": [
+   "Default constructor",
+   "Copy constructor",
+   "Destructor",
+   "Friend constructor"
+  ],
+  "answer": 1,
+  "explanation": "Copy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d9",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many destructors can a C++ class have?",
+  "options": [
+   "One",
+   "Two",
+   "Any number",
+   "One per constructor"
+  ],
+  "answer": 0,
+  "explanation": "It takes no parameters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d10",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Class B derives from A. Creating a B object runs constructors in the order",
+  "options": [
+   "B then A",
+   "only B",
+   "only A",
+   "A then B"
+  ],
+  "answer": 3,
+  "explanation": "Base first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d11",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Destroying that B object runs destructors in the order",
+  "options": [
+   "A then B",
+   "only A",
+   "B then A",
+   "random"
+  ],
+  "answer": 2,
+  "explanation": "Reverse of construction.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d12",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A inherits to B and B inherits to C. This is",
+  "options": [
+   "multiple inheritance",
+   "hierarchical",
+   "multilevel inheritance",
+   "single only"
+  ],
+  "answer": 2,
+  "explanation": "A chain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d13",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "One class deriving from two base classes is",
+  "options": [
+   "multilevel",
+   "multiple inheritance",
+   "hierarchical",
+   "aggregation"
+  ],
+  "answer": 1,
+  "explanation": "Two parents.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d14",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Several classes deriving from one base is",
+  "options": [
+   "hierarchical inheritance",
+   "multiple",
+   "multilevel",
+   "hybrid only"
+  ],
+  "answer": 0,
+  "explanation": "One parent, many children.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d15",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The diamond problem is solved in C++ by",
+  "options": [
+   "friend functions",
+   "static members",
+   "templates",
+   "virtual inheritance"
+  ],
+  "answer": 3,
+  "explanation": "One shared base copy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d16",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Java supports multiple inheritance through",
+  "options": [
+   "classes",
+   "constructors",
+   "packages",
+   "interfaces"
+  ],
+  "answer": 3,
+  "explanation": "A class can implement several.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d17",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Function overloading is resolved at",
+  "options": [
+   "run time",
+   "link to database",
+   "compile time",
+   "garbage collection"
+  ],
+  "answer": 2,
+  "explanation": "By parameter list.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d18",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Run-time polymorphism in C++ requires",
+  "options": [
+   "overloaded operators only",
+   "virtual functions accessed through base pointers or references",
+   "static functions",
+   "macros"
+  ],
+  "answer": 1,
+  "explanation": "Dynamic binding.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d19",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Base has non-virtual show() and Derived redefines it. Calling p->show() with Base *p pointing to a Derived object runs",
+  "options": [
+   "Base::show",
+   "Derived::show",
+   "both",
+   "neither"
+  ],
+  "answer": 0,
+  "explanation": "Static binding by pointer type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d20",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If show() is declared virtual in Base, the same call runs",
+  "options": [
+   "Derived::show",
+   "Base::show",
+   "both in order",
+   "a compile error"
+  ],
+  "answer": 0,
+  "explanation": "Dynamic binding by object type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d21",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A pure virtual function is written as",
+  "options": [
+   "void f() virtual null;",
+   "abstract void f(){} in C++",
+   "virtual = f();",
+   "virtual void f() = 0;"
+  ],
+  "answer": 3,
+  "explanation": "The = 0 marker.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d22",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An abstract class",
+  "options": [
+   "cannot have members",
+   "cannot be inherited",
+   "cannot be instantiated",
+   "has only static data"
+  ],
+  "answer": 2,
+  "explanation": "It is a base for others.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d23",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A static data member is",
+  "options": [
+   "copied into each object",
+   "shared by all objects of the class",
+   "constant always",
+   "stored on the stack per call"
+  ],
+  "answer": 1,
+  "explanation": "Class level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d24",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Inside a member function, the pointer to the current object is",
+  "options": [
+   "self in C++",
+   "this",
+   "super",
+   "base"
+  ],
+  "answer": 1,
+  "explanation": "this.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d25",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A friend function",
+  "options": [
+   "can access private members of the class",
+   "is a member function",
+   "is inherited automatically",
+   "cannot take arguments"
+  ],
+  "answer": 0,
+  "explanation": "Granted access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d26",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"A Tractor is a Vehicle\" suggests",
+  "options": [
+   "composition",
+   "friendship",
+   "overloading",
+   "inheritance"
+  ],
+  "answer": 3,
+  "explanation": "Is-a.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d27",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In Java, the keyword that prevents a class from being extended is",
+  "options": [
+   "static",
+   "abstract",
+   "final",
+   "private super"
+  ],
+  "answer": 2,
+  "explanation": "final class.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d28",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In Java a subclass calls the parent constructor with",
+  "options": [
+   "this()",
+   "base()",
+   "super()",
+   "parent()"
+  ],
+  "answer": 2,
+  "explanation": "super.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d29",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which SOLID principle says subclasses must be usable wherever the base class is expected?",
+  "options": [
+   "Single responsibility",
+   "Liskov substitution",
+   "Interface segregation",
+   "Open-closed"
+  ],
+  "answer": 1,
+  "explanation": "Substitutability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d30",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Open for extension, closed for modification\" is the",
+  "options": [
+   "open-closed principle",
+   "dependency inversion",
+   "encapsulation law",
+   "DRY rule"
+  ],
+  "answer": 0,
+  "explanation": "O in SOLID.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d31",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The pattern ensuring a class has only one instance is",
+  "options": [
+   "Observer",
+   "Adapter",
+   "Strategy",
+   "Singleton"
+  ],
+  "answer": 3,
+  "explanation": "Creational.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d32",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The pattern that notifies dependents when an object changes is",
+  "options": [
+   "Factory",
+   "Decorator",
+   "Singleton",
+   "Observer"
+  ],
+  "answer": 3,
+  "explanation": "Publish-subscribe.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d33",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Encapsulation protects data integrity.\nReason (R): Outside code can change private data only through the class's methods.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Methods validate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d34",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Constructors can be overloaded.\nReason (R): A class may define several constructors with different parameters.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Overloading.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d35",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Assertion (A): A base class destructor should be virtual when deleting through base pointers.\nReason (R): Otherwise the derived destructor may not run.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Resources would leak.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d36",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Overloading needs different parameter lists.\n2. Overriding needs the same signature.\n3. Return type alone is enough to overload.",
+  "options": [
+   "1 and 2 only",
+   "1 only",
+   "3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "Return type alone is not enough.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d37",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Operator overloading is an example of",
+  "options": [
+   "run-time polymorphism",
+   "inheritance",
+   "aggregation",
+   "compile-time polymorphism"
+  ],
+  "answer": 3,
+  "explanation": "Resolved by the compiler.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d38",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Generic programming in C++ uses",
+  "options": [
+   "macros only",
+   "friend classes",
+   "templates",
+   "destructors"
+  ],
+  "answer": 2,
+  "explanation": "Type parameters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d39",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Adapter pattern is",
+  "options": [
+   "creational",
+   "structural",
+   "behavioural",
+   "architectural only"
+  ],
+  "answer": 1,
+  "explanation": "Converts interfaces.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d40",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A relationship where the part cannot exist without the whole is",
+  "options": [
+   "aggregation",
+   "composition",
+   "association only",
+   "inheritance"
+  ],
+  "answer": 1,
+  "explanation": "Strong ownership.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d41",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Sending a message to an object in OOP means",
+  "options": [
+   "calling its method",
+   "mailing it",
+   "copying its class",
+   "deleting it"
+  ],
+  "answer": 0,
+  "explanation": "Message passing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d42",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which can be overridden in Java?",
+  "options": [
+   "A constructor",
+   "A final method",
+   "A private method",
+   "A non-final instance method"
+  ],
+  "answer": 3,
+  "explanation": "Others cannot.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d43",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A class with 3 objects has a static counter incremented in its constructor. The counter is",
+  "options": [
+   "1",
+   "0",
+   "3",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "One shared variable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-object-oriented-programming-d44",
+  "topicId": "it05-object-oriented-programming",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is true of a Java interface?\n1. It can be implemented by many classes\n2. It can be instantiated with new directly",
+  "options": [
+   "2 only",
+   "Both",
+   "1 only",
+   "Neither"
+  ],
+  "answer": 2,
+  "explanation": "Interfaces cannot be instantiated.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d1",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which structure works on last in, first out?",
+  "options": [
+   "Queue",
+   "Stack",
+   "Array only",
+   "Graph"
+  ],
+  "answer": 1,
+  "explanation": "LIFO.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d2",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Access to the ith element of an array takes",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": 0,
+  "explanation": "Direct address.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d3",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which grows slowest?",
+  "options": [
+   "n",
+   "n log n",
+   "n²",
+   "log n"
+  ],
+  "answer": 3,
+  "explanation": "Logarithmic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d4",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A loop for i from 1 to n containing another loop from 1 to n runs in",
+  "options": [
+   "O(n)",
+   "O(2n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": 3,
+  "explanation": "n × n.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d5",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A loop that halves n until it reaches 1 runs in",
+  "options": [
+   "O(n)",
+   "O(n/2)",
+   "O(log n)",
+   "O(1)"
+  ],
+  "answer": 2,
+  "explanation": "Halving.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d6",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Inserting at the front of an array of n elements costs",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": 1,
+  "explanation": "Elements shift.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d7",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Finding an element in an unsorted linked list costs",
+  "options": [
+   "O(n)",
+   "O(1)",
+   "O(log n)",
+   "O(n log n)"
+  ],
+  "answer": 0,
+  "explanation": "Sequential.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d8",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which list allows traversal in both directions?",
+  "options": [
+   "Doubly linked list",
+   "Singly linked list",
+   "Stack",
+   "Simple queue"
+  ],
+  "answer": 0,
+  "explanation": "Two links.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d9",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a circular singly linked list the last node points to",
+  "options": [
+   "NULL",
+   "itself only",
+   "the previous node",
+   "the first node"
+  ],
+  "answer": 3,
+  "explanation": "Circle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d10",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Checking balanced parentheses uses a",
+  "options": [
+   "queue",
+   "heap",
+   "stack",
+   "hash of files"
+  ],
+  "answer": 2,
+  "explanation": "Match most recent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d11",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The postfix form of (A + B) * (C − D) is",
+  "options": [
+   "ABCD+-*",
+   "AB+CD-*",
+   "*+AB-CD",
+   "AB*CD+-"
+  ],
+  "answer": 1,
+  "explanation": "Operands then operators.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d12",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The prefix form of A + B * C is",
+  "options": [
+   "*+ABC",
+   "+A*BC",
+   "ABC*+",
+   "+*ABC"
+  ],
+  "answer": 1,
+  "explanation": "Operator first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d13",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of postfix 8 2 3 * + 4 - is",
+  "options": [
+   "10",
+   "26",
+   "18",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "8+6-4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d14",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Push 5, push 7, pop, push 9, push 2, pop. The top is now",
+  "options": [
+   "5",
+   "7",
+   "2",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "Stack is 5, 9.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d15",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Enqueue 1,2,3; dequeue; enqueue 4; dequeue. The front is now",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Queue 3,4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d16",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A circular queue of array size 8 with one slot unused holds at most",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "n − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d17",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In a circular queue of size 6 with front = 2 and rear = 5, the next rear position is",
+  "options": [
+   "6",
+   "0",
+   "3",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "(5+1) mod 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d18",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Insertion and deletion at both ends is allowed in a",
+  "options": [
+   "deque",
+   "stack",
+   "simple queue",
+   "max-heap"
+  ],
+  "answer": 0,
+  "explanation": "Double ended.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d19",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Breadth-first traversal uses a",
+  "options": [
+   "stack",
+   "heap",
+   "recursion only",
+   "queue"
+  ],
+  "answer": 3,
+  "explanation": "Level order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d20",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A binary heap is always",
+  "options": [
+   "a binary search tree",
+   "a full binary tree",
+   "a linked list",
+   "a complete binary tree"
+  ],
+  "answer": 3,
+  "explanation": "Shape property.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d21",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a max-heap the largest element is at the",
+  "options": [
+   "last leaf",
+   "leftmost leaf",
+   "root",
+   "middle index"
+  ],
+  "answer": 2,
+  "explanation": "Heap property.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d22",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which array is a valid max-heap?",
+  "options": [
+   "50, 60, 40, 10, 20",
+   "50, 30, 40, 10, 20",
+   "10, 20, 30, 40, 50",
+   "40, 50, 30, 20, 10"
+  ],
+  "answer": 1,
+  "explanation": "Each parent ≥ children.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d23",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With 0-based indexing, the parent of index 8 is",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "(8−1)/2 = 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d24",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Inserting 60 into max-heap 50,30,40,10,20 gives the array",
+  "options": [
+   "60,30,50,10,20,40",
+   "60,50,40,10,20,30",
+   "50,30,40,10,20,60",
+   "60,30,40,10,20,50"
+  ],
+  "answer": 0,
+  "explanation": "Sift up past 40 then 50.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d25",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Deleting the root of a heap of n elements costs",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(n log n)",
+   "O(log n)"
+  ],
+  "answer": 3,
+  "explanation": "Sift down.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d26",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Heap sort takes in the worst case",
+  "options": [
+   "O(n²)",
+   "O(n)",
+   "O(n log n)",
+   "O(log n)"
+  ],
+  "answer": 2,
+  "explanation": "n deletions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d27",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A priority queue is usually implemented efficiently with a",
+  "options": [
+   "plain stack",
+   "heap",
+   "unsorted file",
+   "circular list only"
+  ],
+  "answer": 1,
+  "explanation": "O(log n) operations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d28",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Storing colliding keys in a list at the same slot is",
+  "options": [
+   "linear probing",
+   "chaining",
+   "rehashing all",
+   "double hashing"
+  ],
+  "answer": 1,
+  "explanation": "Separate chaining.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d29",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Table size 10, h(k) = k mod 10, linear probing. Inserting 23, 33, 43 puts 43 in slot",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "3, 4, then 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d30",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The load factor of a table with 30 keys and 50 slots is",
+  "options": [
+   "1.67",
+   "20",
+   "80",
+   "0.6"
+  ],
+  "answer": 3,
+  "explanation": "30/50.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d31",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Linear probing suffers from",
+  "options": [
+   "no collisions",
+   "stack overflow",
+   "primary clustering",
+   "pointer leaks"
+  ],
+  "answer": 2,
+  "explanation": "Runs of filled slots.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d32",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Linked lists use more memory per element than arrays.\nReason (R): Each node stores one or more pointers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Overhead.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d33",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Binary search works efficiently on a singly linked list.\nReason (R): Reaching the middle node needs traversal.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "No random access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d34",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Recursion can be replaced by an explicit stack.\nReason (R): Function calls themselves are kept on a stack.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Same mechanism.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d35",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) stack (Q) queue (R) heap with (1) print spooling (2) undo (3) priority scheduling.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "Uses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d36",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Strings in Java are",
+  "options": [
+   "always modifiable in place",
+   "fixed at 255 characters",
+   "stored as linked lists",
+   "immutable"
+  ],
+  "answer": 3,
+  "explanation": "New object on change.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d37",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The KMP algorithm is used for",
+  "options": [
+   "sorting",
+   "shortest paths",
+   "pattern matching",
+   "memory allocation"
+  ],
+  "answer": 2,
+  "explanation": "Linear time.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d38",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Popping an empty stack is called",
+  "options": [
+   "overflow",
+   "underflow",
+   "thrashing",
+   "collision"
+  ],
+  "answer": 1,
+  "explanation": "No element.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d39",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "With 3 items pushed in order A, B, C (pops allowed in between), which pop order is impossible?",
+  "options": [
+   "C, A, B",
+   "A, B, C",
+   "B, A, C",
+   "C, B, A"
+  ],
+  "answer": 0,
+  "explanation": "After C, B is above A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d40",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The time to concatenate by appending n single characters to an immutable string one at a time is",
+  "options": [
+   "O(n²)",
+   "O(1)",
+   "O(log n)",
+   "O(n) exactly"
+  ],
+  "answer": 0,
+  "explanation": "Each step copies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d41",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A complete binary heap with 100 elements has height (edges)",
+  "options": [
+   "7",
+   "50",
+   "10",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "floor(log2 100).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d42",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dynamic arrays give appending at the end in",
+  "options": [
+   "always O(n)",
+   "O(n²)",
+   "amortised O(1)",
+   "O(log n)"
+  ],
+  "answer": 2,
+  "explanation": "Doubling.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d43",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is a non-linear structure?",
+  "options": [
+   "Stack",
+   "Tree",
+   "Queue",
+   "Linked list"
+  ],
+  "answer": 1,
+  "explanation": "Hierarchical.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-strings-lists-stacks-queues-and-heaps-d44",
+  "topicId": "it05-strings-lists-stacks-queues-and-heaps",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Reversing a string is natural with a",
+  "options": [
+   "queue",
+   "stack",
+   "heap",
+   "hash table"
+  ],
+  "answer": 1,
+  "explanation": "Order reverses.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d1",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A tree with 25 nodes has how many edges?",
+  "options": [
+   "24",
+   "25",
+   "26",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "n − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d2",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A node with no children is a",
+  "options": [
+   "root",
+   "parent",
+   "cycle",
+   "leaf"
+  ],
+  "answer": 3,
+  "explanation": "Terminal node.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d3",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The maximum number of nodes at level L (root is level 0) of a binary tree is",
+  "options": [
+   "2L",
+   "L²",
+   "2^L",
+   "2^L − 1"
+  ],
+  "answer": 2,
+  "explanation": "Doubles per level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d4",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A perfect binary tree of height 4 (edges) has",
+  "options": [
+   "16",
+   "15",
+   "31 nodes",
+   "32"
+  ],
+  "answer": 2,
+  "explanation": "2^5 − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d5",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The minimum height of a binary tree with 1000 nodes is",
+  "options": [
+   "10",
+   "9",
+   "1000",
+   "500"
+  ],
+  "answer": 1,
+  "explanation": "floor(log2 1000).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d6",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A binary tree has 15 leaves. The number of nodes with two children is",
+  "options": [
+   "14",
+   "16",
+   "15",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "n0 = n2 + 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d7",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Root, left, right is",
+  "options": [
+   "inorder",
+   "postorder",
+   "level order",
+   "preorder"
+  ],
+  "answer": 3,
+  "explanation": "Root first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d8",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which traversal is used to delete a whole tree safely?",
+  "options": [
+   "Preorder",
+   "Inorder",
+   "Reverse level with root first",
+   "Postorder"
+  ],
+  "answer": 3,
+  "explanation": "Children before parent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d9",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Preorder A B D E C and inorder D B E A C give postorder",
+  "options": [
+   "D B E C A",
+   "E D B C A",
+   "D E B C A",
+   "A C B E D"
+  ],
+  "answer": 2,
+  "explanation": "Root A; left subtree B(D,E); right C.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d10",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Inorder traversal of a BST gives keys in",
+  "options": [
+   "descending order",
+   "ascending order",
+   "insertion order",
+   "level order"
+  ],
+  "answer": 1,
+  "explanation": "Left, root, right.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d11",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Inserting 1,2,3,4,5 in that order into an empty BST gives height",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "A skewed chain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d12",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In the BST built from 50,30,70,20,40,60, the inorder successor of 50 is",
+  "options": [
+   "60",
+   "70",
+   "40",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Smallest in the right subtree.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d13",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Postorder of that BST is",
+  "options": [
+   "50 30 20 40 70 60",
+   "20 30 40 50 60 70",
+   "60 70 20 40 30 50",
+   "20 40 30 60 70 50"
+  ],
+  "answer": 3,
+  "explanation": "Left, right, root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d14",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Worst-case search in an unbalanced BST takes",
+  "options": [
+   "O(log n)",
+   "O(1)",
+   "O(n)",
+   "O(n log n)"
+  ],
+  "answer": 2,
+  "explanation": "Chain.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d15",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In an AVL tree the balance factor may be",
+  "options": [
+   "only 0",
+   "−1, 0 or +1",
+   "−2 to +2",
+   "any value"
+  ],
+  "answer": 1,
+  "explanation": "Height difference at most one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d16",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Inserting 10, 20, 30 into an AVL tree makes the root",
+  "options": [
+   "10",
+   "20",
+   "30",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "One left rotation (RR case).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d17",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Inserting 30, 10, 20 into an AVL tree needs",
+  "options": [
+   "an LR double rotation",
+   "a single LL rotation",
+   "no rotation",
+   "an RR rotation"
+  ],
+  "answer": 0,
+  "explanation": "Left child's right subtree.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d18",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The sum of degrees of an undirected graph with 9 edges is",
+  "options": [
+   "9",
+   "36",
+   "81",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "2E.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d19",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Maximum edges in a simple undirected graph of 8 vertices is",
+  "options": [
+   "56",
+   "64",
+   "28",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "8×7/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d20",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Space of an adjacency matrix for V vertices is",
+  "options": [
+   "O(V + E)",
+   "O(E)",
+   "O(V²)",
+   "O(log V)"
+  ],
+  "answer": 2,
+  "explanation": "Full table.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d21",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For a sparse graph the better representation is",
+  "options": [
+   "adjacency matrix",
+   "adjacency list",
+   "a 3D array",
+   "a heap"
+  ],
+  "answer": 1,
+  "explanation": "Less space.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d22",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DFS is naturally implemented with",
+  "options": [
+   "a stack or recursion",
+   "a queue",
+   "a priority queue only",
+   "a hash of weights"
+  ],
+  "answer": 0,
+  "explanation": "Go deep first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d23",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Shortest path in edges in an unweighted graph is found by",
+  "options": [
+   "DFS",
+   "heap sort",
+   "Kruskal",
+   "BFS"
+  ],
+  "answer": 3,
+  "explanation": "Level by level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d24",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Topological sorting is possible only for",
+  "options": [
+   "undirected graphs",
+   "graphs with cycles",
+   "complete graphs",
+   "directed acyclic graphs"
+  ],
+  "answer": 3,
+  "explanation": "Cycles break ordering.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d25",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Both BFS and DFS with adjacency lists take",
+  "options": [
+   "O(V²) always",
+   "O(E log V)",
+   "O(V + E)",
+   "O(V³)"
+  ],
+  "answer": 2,
+  "explanation": "Each visited once.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d26",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which algorithm handles negative edge weights?",
+  "options": [
+   "Dijkstra",
+   "Bellman-Ford",
+   "Prim",
+   "Kruskal"
+  ],
+  "answer": 1,
+  "explanation": "Relaxes all edges repeatedly.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d27",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "All-pairs shortest paths are computed by",
+  "options": [
+   "Floyd-Warshall",
+   "Kruskal",
+   "binary search",
+   "heapify"
+  ],
+  "answer": 0,
+  "explanation": "Dynamic programming.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d28",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kruskal's algorithm picks edges in order of",
+  "options": [
+   "increasing weight, skipping cycles",
+   "decreasing weight",
+   "vertex number",
+   "insertion time"
+  ],
+  "answer": 0,
+  "explanation": "Greedy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d29",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Cycle detection in Kruskal is commonly done with",
+  "options": [
+   "a stack of files",
+   "a B+ tree",
+   "a deque",
+   "union-find"
+  ],
+  "answer": 3,
+  "explanation": "Disjoint sets.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d30",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Prim's algorithm grows the tree",
+  "options": [
+   "by sorting vertices by name",
+   "by DFS order",
+   "from one vertex by adding the cheapest edge to a new vertex",
+   "by removing heaviest edges only"
+  ],
+  "answer": 2,
+  "explanation": "One connected tree.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d31",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The number of spanning trees of the complete graph on 4 vertices is",
+  "options": [
+   "4",
+   "16",
+   "6",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "4^2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d32",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Edges A-B 4, A-C 1, C-B 2, B-D 5, C-D 8. Shortest distance A to D is",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "A-C-B-D = 1+2+5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d33",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For the same graph, the weight of a minimum spanning tree is",
+  "options": [
+   "8",
+   "12",
+   "7",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Edges 1, 2, 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d34",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Dijkstra's algorithm is greedy.\nReason (R): It repeatedly finalises the closest unvisited vertex.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Greedy choice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d35",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A spanning tree contains a cycle.\nReason (R): It connects all vertices with V − 1 edges.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "No cycles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d36",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): An AVL tree guarantees logarithmic search.\nReason (R): Its height is kept O(log n) by rotations.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Balance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d37",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Every tree is a graph.\n2. Every graph is a tree.\n3. A tree has exactly one path between two nodes.",
+  "options": [
+   "1 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "explanation": "Graphs may have cycles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d38",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) preorder (Q) inorder (R) postorder with (1) left, right, root (2) root, left, right (3) left, root, right.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Orders.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d39",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The depth of the root node is",
+  "options": [
+   "1",
+   "−1",
+   "equal to n",
+   "0"
+  ],
+  "answer": 3,
+  "explanation": "Edges from root.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d40",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A full binary tree with 10 internal nodes has how many leaves?",
+  "options": [
+   "10",
+   "20",
+   "9",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "Internal nodes all have two children.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d41",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Postfix expression is obtained from an expression tree by",
+  "options": [
+   "preorder",
+   "inorder",
+   "postorder",
+   "level order"
+  ],
+  "answer": 2,
+  "explanation": "Operands then operator.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d42",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A directed graph's sum of in-degrees equals",
+  "options": [
+   "twice the edges",
+   "the number of edges",
+   "the number of vertices",
+   "zero"
+  ],
+  "answer": 1,
+  "explanation": "Each edge enters one vertex.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d43",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A back edge found during DFS of a directed graph indicates",
+  "options": [
+   "a cycle",
+   "a leaf",
+   "a spanning tree only",
+   "no path"
+  ],
+  "answer": 0,
+  "explanation": "Points to an ancestor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d44",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Red-black trees are",
+  "options": [
+   "self-balancing binary search trees",
+   "heaps",
+   "hash tables",
+   "tries"
+  ],
+  "answer": 0,
+  "explanation": "Colour rules.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-trees-and-graphs-d45",
+  "topicId": "it05-trees-and-graphs",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A graph has 10 vertices and 3 connected components with no cycle. It has",
+  "options": [
+   "9",
+   "3",
+   "10",
+   "7 edges"
+  ],
+  "answer": 3,
+  "explanation": "V − components.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d1",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Binary search requires the data to be",
+  "options": [
+   "unsorted",
+   "in a linked list",
+   "sorted",
+   "distinct primes"
+  ],
+  "answer": 2,
+  "explanation": "Halving relies on order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d2",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The average time of linear search is",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": 1,
+  "explanation": "Half the items.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d3",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The maximum number of probes of binary search in 500 items is",
+  "options": [
+   "500",
+   "9",
+   "250",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "floor(log2 500)+1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d4",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Binary search on 2,5,8,12,16,23,38 for 23 first examines",
+  "options": [
+   "12",
+   "2",
+   "16",
+   "38"
+  ],
+  "answer": 0,
+  "explanation": "Middle element.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d5",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Following on, the next element examined is",
+  "options": [
+   "16",
+   "38",
+   "8",
+   "23"
+  ],
+  "answer": 3,
+  "explanation": "Middle of 16,23,38.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d6",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which sort repeatedly swaps adjacent elements?",
+  "options": [
+   "Selection sort",
+   "Merge sort",
+   "Bubble sort",
+   "Counting sort"
+  ],
+  "answer": 2,
+  "explanation": "Adjacent comparisons.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d7",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "After the first pass of bubble sort on 5 1 4 2 8 the array is",
+  "options": [
+   "1 2 4 5 8",
+   "1 5 4 2 8",
+   "1 4 2 5 8",
+   "5 1 2 4 8"
+  ],
+  "answer": 2,
+  "explanation": "Largest moves right.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d8",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "After the first pass of selection sort on 29 10 14 37 13 the array is",
+  "options": [
+   "10 14 29 37 13",
+   "10 29 14 37 13",
+   "13 10 14 29 37",
+   "10 13 14 29 37"
+  ],
+  "answer": 1,
+  "explanation": "Smallest swapped to front.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d9",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which sort makes the fewest swaps in the worst case among these?",
+  "options": [
+   "Selection",
+   "Bubble",
+   "Insertion by swaps",
+   "Gnome"
+  ],
+  "answer": 0,
+  "explanation": "At most n − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d10",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is stable?",
+  "options": [
+   "Heap sort",
+   "Selection sort (usual)",
+   "Quick sort (usual)",
+   "Merge sort"
+  ],
+  "answer": 3,
+  "explanation": "Order of equals is kept.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d11",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which needs O(1) extra space and guarantees O(n log n)?",
+  "options": [
+   "Merge sort",
+   "Quick sort",
+   "Counting sort",
+   "Heap sort"
+  ],
+  "answer": 3,
+  "explanation": "In place.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d12",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The worst case of quicksort with first-element pivot occurs on",
+  "options": [
+   "random input",
+   "input with median first",
+   "already sorted input",
+   "balanced partitions"
+  ],
+  "answer": 2,
+  "explanation": "One side empty.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d13",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Choosing a random pivot",
+  "options": [
+   "removes the worst case entirely",
+   "makes the worst case unlikely",
+   "makes it stable",
+   "needs O(n) extra space"
+  ],
+  "answer": 1,
+  "explanation": "Probabilistic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d14",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Best case of insertion sort is",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(n log n)",
+   "O(1)"
+  ],
+  "answer": 0,
+  "explanation": "Sorted input.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d15",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bubble sort with an early exit flag on sorted input takes",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(log n)",
+   "O(n log n)"
+  ],
+  "answer": 0,
+  "explanation": "One pass.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d16",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Comparisons made by bubble sort without the flag on n = 10 are",
+  "options": [
+   "100",
+   "90",
+   "10",
+   "45"
+  ],
+  "answer": 3,
+  "explanation": "n(n−1)/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d17",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is not a comparison sort?",
+  "options": [
+   "Merge sort",
+   "Heap sort",
+   "Radix sort",
+   "Shell sort"
+  ],
+  "answer": 2,
+  "explanation": "Uses digits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d18",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Counting sort suits",
+  "options": [
+   "arbitrary real numbers",
+   "integers in a small range",
+   "huge key range with few items",
+   "linked records without keys"
+  ],
+  "answer": 1,
+  "explanation": "k must be small.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d19",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lower bound for comparison sorting is",
+  "options": [
+   "Ω(n)",
+   "Ω(n log n)",
+   "Ω(n²)",
+   "Ω(log n)"
+  ],
+  "answer": 1,
+  "explanation": "Decision tree argument.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d20",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For sorting data larger than memory one normally uses",
+  "options": [
+   "external merge sort",
+   "bubble sort",
+   "selection sort",
+   "binary search"
+  ],
+  "answer": 0,
+  "explanation": "Sequential access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d21",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The recurrence T(n) = 2T(n/2) + n solves to",
+  "options": [
+   "O(n²)",
+   "O(n)",
+   "O(log n)",
+   "O(n log n)"
+  ],
+  "answer": 3,
+  "explanation": "Merge sort.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d22",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Towers of Hanoi with 5 discs needs",
+  "options": [
+   "32",
+   "25",
+   "31 moves",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "2^5 − 1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d23",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Merging two sorted lists of sizes m and n needs at most",
+  "options": [
+   "m × n",
+   "m + n + 1",
+   "m + n − 1 comparisons",
+   "log(mn)"
+  ],
+  "answer": 2,
+  "explanation": "Each comparison places one.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d24",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Quick sort is often faster than merge sort in practice.\nReason (R): It sorts in place with good locality.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Low constants.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d25",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Heap sort is stable.\nReason (R): Heap sort runs in O(n log n).",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "It is not stable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d26",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Binary search is unsuitable for linked lists.\nReason (R): Linked lists lack constant time access to the middle.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Traversal needed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d27",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Consider these statements.\n1. Merge sort needs extra memory for arrays.\n2. Insertion sort is good for nearly sorted data.\n3. Selection sort is adaptive.",
+  "options": [
+   "1 only",
+   "3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answer": 3,
+  "explanation": "Selection always scans fully.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d28",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) merge (Q) quick (R) insertion with (1) pivot partition (2) divide and merge (3) building a sorted prefix.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Methods.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d29",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Shell sort improves on",
+  "options": [
+   "merge sort",
+   "insertion sort",
+   "heap sort",
+   "counting sort"
+  ],
+  "answer": 1,
+  "explanation": "Gapped insertion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d30",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The space used by merge sort on arrays is",
+  "options": [
+   "O(n)",
+   "O(1)",
+   "O(n²)",
+   "O(log n) only"
+  ],
+  "answer": 0,
+  "explanation": "Temporary array.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d31",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Interpolation search works best on",
+  "options": [
+   "uniformly distributed sorted keys",
+   "unsorted data",
+   "linked lists",
+   "identical keys"
+  ],
+  "answer": 0,
+  "explanation": "Estimates position.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d32",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Quicksort and merge sort follow",
+  "options": [
+   "greedy method",
+   "backtracking",
+   "brute force",
+   "divide and conquer"
+  ],
+  "answer": 3,
+  "explanation": "Split and solve.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d33",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which sort would keep equal-marks students in roll number order after sorting by marks?",
+  "options": [
+   "Any sort",
+   "Heap sort",
+   "A stable sort",
+   "An unstable selection sort"
+  ],
+  "answer": 2,
+  "explanation": "Stability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d34",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The number of passes of bubble sort needed at most for n elements is",
+  "options": [
+   "n",
+   "n − 1",
+   "n/2",
+   "log n"
+  ],
+  "answer": 1,
+  "explanation": "One element fixed per pass.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d35",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Radix sort processing least significant digit first needs each digit pass to be",
+  "options": [
+   "unstable",
+   "stable",
+   "quadratic",
+   "recursive"
+  ],
+  "answer": 1,
+  "explanation": "Earlier order must survive.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d36",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Insertion sort on 4 3 2 1 performs how many shifts?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "1+2+3 inversions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d37",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Searching by computing an address from the key is",
+  "options": [
+   "binary search",
+   "interpolation",
+   "DFS",
+   "hashing"
+  ],
+  "answer": 3,
+  "explanation": "Direct.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d38",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An in-place sort is one that",
+  "options": [
+   "sorts on disk",
+   "is always stable",
+   "uses only a small constant extra memory",
+   "needs no comparisons"
+  ],
+  "answer": 2,
+  "explanation": "Definition.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d39",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In partitioning 7 2 9 4 3 8 5 around pivot 5, the final index of 5 (0-based) is",
+  "options": [
+   "0",
+   "6",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Three smaller elements precede it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d40",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Timsort combines ideas of",
+  "options": [
+   "heap sort and radix sort",
+   "merge sort and insertion sort",
+   "bubble and counting",
+   "binary search and hashing"
+  ],
+  "answer": 1,
+  "explanation": "Used in Python.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d41",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Introsort switches from quicksort to heap sort to",
+  "options": [
+   "avoid quadratic time",
+   "become stable",
+   "save the input",
+   "sort strings only"
+  ],
+  "answer": 0,
+  "explanation": "Depth limit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d42",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The number of inversions in 3 1 2 is",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "(3,1) and (3,2).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d43",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Ternary search on a sorted array compared with binary search",
+  "options": [
+   "is O(1)",
+   "needs no order",
+   "is linear",
+   "does not reduce total comparisons in the worst case"
+  ],
+  "answer": 3,
+  "explanation": "More comparisons per step.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d44",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Selection sort on 100 items performs how many key comparisons?",
+  "options": [
+   "100",
+   "9900",
+   "4950",
+   "700"
+  ],
+  "answer": 2,
+  "explanation": "100×99/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it05-sorting-and-searching-d45",
+  "topicId": "it05-sorting-and-searching",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first step of merge sort is to",
+  "options": [
+   "pick a pivot",
+   "divide the list into halves",
+   "build a heap",
+   "count keys"
+  ],
+  "answer": 1,
+  "explanation": "Then merge.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
