@@ -1,7 +1,7 @@
 {
  "id": "gk4-economy-and-policy",
- "explanation": "## Basics\nAn **economy** produces and distributes goods and services. **GDP** is the value of final goods and services produced within a country; GNP adds net factor income from abroad. Sectors: primary (agriculture), secondary (industry), tertiary (services, largest in India's GVA).\n\n## Money and banking\n**RBI** (1935, nationalised 1949) is the central bank. **Repo rate**: RBI lends to banks against securities; **reverse repo**: banks park money with RBI; **CRR** kept as cash with RBI; **SLR** in liquid assets. Higher rates curb inflation. Monetary Policy Committee targets **4% ± 2%** CPI inflation. **Banks nationalised 1969 and 1980**. **SEBI** regulates securities.\n\n## Fiscal\nBudget: Article 112. **Fiscal deficit** = total expenditure − total non-borrowed receipts. Direct taxes (income, corporate); indirect (**GST**, 1 July 2017, 101st Amendment; GST Council Article 279A). **Finance Commission** (Article 280) shares taxes.\n\n## Planning and policy\nFive Year Plans 1951–2017; Planning Commission replaced by **NITI Aayog** (2015). New Economic Policy 1991: liberalisation, privatisation, globalisation.\n\n## Polity basics\nParliament: Lok Sabha and Rajya Sabha; President head of state; PM head of government. Fundamental Rights (Part III), Directive Principles (Part IV), Fundamental Duties (Art. 51A). 73rd and 74th Amendments: panchayats and municipalities.",
- "revisionNote": "- RBI 1935; GST 2017; NITI 2015\n- Art 112 budget, 280 FC",
+ "explanation": "> How to read this chapter: the history of the economy follows the NCERT Class XI chapters listed under Sources. Sections marked † are standard knowledge that was **not** checked against them; check current rates near the exam.\n\n## The economy at independence (1947)\nColonial policy made India a supplier of raw materials and a market for British goods.\n\n| Indicator | Position |\n|---|---|\n| Real output growth, first half of the century | Under 2% a year; per capita about 0.5% |\n| Dependence on agriculture | About 85% directly or indirectly |\n| Workforce in agriculture | About 70 to 75%; manufacturing about 10% |\n| Literacy | Under 16%; female about 7% |\n| Life expectancy | About 32 years |\n| Infant mortality | About 218 per 1,000 |\n\nHandicrafts declined, modern industry was small (cotton mills in Maharashtra and Gujarat, jute in Bengal; **TISCO**, 1907), and the export surplus did not come home because it paid for British expenses, the **drain**. Early national income estimates came from Dadabhai Naoroji, William Digby, Findlay Shirras, **V.K.R.V. Rao** and R.C. Desai. The first census was in **1881**. Railways arrived around 1850 and the Suez Canal opened in **1869**.\n\n## Planning, 1950 to 1990\nThe **Planning Commission** was set up in **1950** with the Prime Minister as chairperson. The goals of the Five Year Plans were **growth, modernisation, self-reliance and equity**. The **Second Plan** followed the ideas of **P.C. Mahalanobis** and stressed heavy industry.\n\n**Land reforms:** abolition of intermediaries (zamindars) and **ceilings** on holdings. Success was greatest in Kerala and West Bengal; elsewhere litigation and transfers to relatives weakened them.\n\n**Green Revolution:** high-yielding seeds, mainly wheat and rice, with irrigation and fertiliser.\n\n| Phase | Period | Spread |\n|---|---|---|\n| First | Mid-1960s to mid-1970s | Richer states such as Punjab, Andhra Pradesh, Tamil Nadu |\n| Second | Mid-1970s to mid-1980s | More states and crops |\n\nIndia became self-sufficient in food grains, yet about 65 per cent of people still depended on agriculture in 1990.\n\n**Industrial policy:** the **Industrial Policy Resolution, 1956** put industries in three groups (state only, state-led, private). Licensing created the **permit licence raj**; small-scale industries got reservations. **Import substitution** protected home industry with **tariffs** and **quotas**. Industry's share of GDP rose from about 13% (1950-51) to about 24.6% (1990-91).\n\n## The crisis of 1991 and reforms\nForeign exchange reserves could pay for only about **two weeks of imports**. India borrowed about US$7 billion from the World Bank and IMF and began the **New Economic Policy**.\n\n| Pillar | Measures |\n|---|---|\n| **Liberalisation** | Licensing ended for most industries, price controls eased, rupee devalued |\n| **Privatisation** | Disinvestment; autonomy through **Maharatna, Navratna, Miniratna** status |\n| **Globalisation** | Lower tariffs, import quotas removed, outsourcing grew |\n\nThe **WTO** (1995) succeeded **GATT** (1948). **GST**, enabled by a constitutional amendment in 2016, replaced many indirect taxes (in force from 1 July 2017 †).\n\n**Results.** Services led faster growth; reserves rose from about US$6 billion (1990-91) to about US$646 billion (2023-24). Critics point to slower agriculture, weak job growth and uneven gains.\n\n## Basic concepts †\n- **GDP:** value of final goods and services produced within the country. **GNP** = GDP plus net factor income from abroad. **NNP** = GNP minus depreciation.\n- **Sectors:** primary (agriculture, mining), secondary (industry), tertiary (services, the largest share of output).\n- **Fiscal deficit** = total expenditure minus total receipts other than borrowing.\n\n## Money, banking and finance †\nThe **Reserve Bank of India** began in 1935 and was nationalised in 1949.\n\n| Tool | Meaning |\n|---|---|\n| Repo rate | Rate at which RBI lends to banks against securities |\n| Reverse repo | Rate at which banks park money with RBI |\n| CRR | Share of deposits kept as cash with RBI |\n| SLR | Share of deposits kept in liquid assets |\n\nRaising these rates restrains inflation. The **Monetary Policy Committee** targets consumer price inflation of **4% with a band of 2%** either side. Banks were nationalised in **1969 and 1980**. **SEBI** regulates securities markets.\n\n## Government and policy basics †\nThe budget is the annual financial statement (**Article 112**). The **Finance Commission** (Article 280) recommends the sharing of taxes; the **GST Council** (Article 279A) sets GST rates. The Planning Commission was replaced by **NITI Aayog** in 2015. Fundamental Rights are in Part III, Directive Principles in Part IV and Fundamental Duties in Article 51A. The **73rd and 74th Amendments** gave constitutional status to panchayats and municipalities.\n\n## Common mistakes\n- Repo is RBI lending; reverse repo is RBI borrowing.\n- The 1956 Resolution is industrial policy; the Second Plan is the Mahalanobis plan.\n- Disinvestment is selling government shares, not closing the enterprise.",
+ "revisionNote": "- Planning Commission 1950; Mahalanobis, Second Plan\n- IPR 1956; permit licence raj\n- 1991: liberalisation, privatisation, globalisation\n- WTO 1995; GST 2017; NITI Aayog 2015\n- Repo: RBI lends; inflation target 4% (±2)",
  "probableTypes": [
   {
    "type": "Terms",
@@ -12,6 +12,29 @@
    "type": "Years",
    "example": "GST rollout.",
    "why": "Recall."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Indian Economic Development: Indian Economy on the Eve of Independence",
+   "publisher": "NCERT",
+   "url": "https://ncert.nic.in/textbook/pdf/keec101.pdf",
+   "supports": "Economy in 1947",
+   "locator": "Class XI, chapter 1"
+  },
+  {
+   "title": "Indian Economic Development: 1950 to 1990",
+   "publisher": "NCERT",
+   "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+   "supports": "Planning, land reforms, Green Revolution, industry and trade",
+   "locator": "Class XI, chapter 2"
+  },
+  {
+   "title": "Indian Economic Development: Economic Reforms since 1991",
+   "publisher": "NCERT",
+   "url": "https://ncert.nic.in/textbook/pdf/keec103.pdf",
+   "supports": "1991 crisis and reforms",
+   "locator": "Class XI, chapter 3"
   }
  ]
 }

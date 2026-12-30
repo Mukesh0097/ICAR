@@ -13,7 +13,7 @@
    "Amritmahal"
   ],
   "answer": 0,
-  "explanation": "The answer is Sahiwal.",
+  "explanation": "Sahiwal is one of the best indigenous milch breeds, alongside Red Sindhi and Gir.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -33,7 +33,7 @@
    "Hallikar"
   ],
   "answer": 3,
-  "explanation": "The answer is Hallikar.",
+  "explanation": "Hallikar of Karnataka is a hardy draught breed, the source of the Amrit Mahal line.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -53,7 +53,7 @@
    "wool type"
   ],
   "answer": 2,
-  "explanation": "The answer is dual purpose.",
+  "explanation": "Tharparkar, from the Thar region, gives fair milk and its males work well, so it is dual purpose.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -73,7 +73,7 @@
    "Punjab"
   ],
   "answer": 1,
-  "explanation": "The answer is Gujarat.",
+  "explanation": "Gir comes from the Gir hills of Saurashtra in Gujarat and has a domed forehead.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -93,7 +93,7 @@
    "Ayrshire"
   ],
   "answer": 1,
-  "explanation": "The answer is Holstein Friesian.",
+  "explanation": "Holstein Friesian gives the most milk, with a lower fat percentage than Jersey.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -113,7 +113,7 @@
    "black colour"
   ],
   "answer": 0,
-  "explanation": "The answer is high fat percentage.",
+  "explanation": "Jersey is a small breed whose milk is rich in fat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -133,7 +133,7 @@
    "NDRI Karnal"
   ],
   "answer": 3,
-  "explanation": "The answer is NDRI Karnal.",
+  "explanation": "Karan Fries, a Holstein Friesian cross with Tharparkar, was developed at NDRI Karnal.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -153,7 +153,7 @@
    "Bhadawari"
   ],
   "answer": 2,
-  "explanation": "The answer is Murrah.",
+  "explanation": "Murrah of Haryana is jet black with tightly coiled horns and is the leading dairy buffalo.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -173,7 +173,7 @@
    "Pandharpuri"
   ],
   "answer": 2,
-  "explanation": "The answer is Jaffarabadi.",
+  "explanation": "Jaffarabadi of Gujarat is the heaviest Indian buffalo.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -193,7 +193,7 @@
    "Murrah"
   ],
   "answer": 1,
-  "explanation": "The answer is Bhadawari.",
+  "explanation": "Bhadawari milk can carry about 8 to 13% fat, among the highest of any buffalo.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -213,7 +213,7 @@
    "Beetal for wool"
   ],
   "answer": 0,
-  "explanation": "The answer is Black Bengal.",
+  "explanation": "Black Bengal is small, highly prolific and known for meat and skin quality.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -233,7 +233,7 @@
    "Jamunapari"
   ],
   "answer": 3,
-  "explanation": "The answer is Jamunapari.",
+  "explanation": "Jamunapari of Uttar Pradesh is a tall goat with a Roman nose and long drooping ears.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -253,7 +253,7 @@
    "Changthangi goats"
   ],
   "answer": 3,
-  "explanation": "The answer is Changthangi goats.",
+  "explanation": "Changthangi goats of Ladakh grow the fine undercoat called pashmina.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -273,7 +273,7 @@
    "Plymouth Rock"
   ],
   "answer": 2,
-  "explanation": "The answer is White Leghorn.",
+  "explanation": "White Leghorn, a light Mediterranean breed, lays the most eggs with low feed use.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -293,7 +293,7 @@
    "milk"
   ],
   "answer": 1,
-  "explanation": "The answer is black meat.",
+  "explanation": "Kadaknath has black skin, meat and organs because of fibromelanosis.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -313,7 +313,7 @@
    "Nagaland"
   ],
   "answer": 0,
-  "explanation": "The answer is Madhya Pradesh.",
+  "explanation": "Kadaknath comes from the Jhabua region of Madhya Pradesh and has a GI tag.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -333,7 +333,7 @@
    "340 days"
   ],
   "answer": 0,
-  "explanation": "The answer is 280 days.",
+  "explanation": "Cattle gestation averages about 280 days.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -353,7 +353,7 @@
    "310 days"
   ],
   "answer": 3,
-  "explanation": "The answer is 310 days.",
+  "explanation": "Buffalo carry their young about 310 days, a month longer than cattle.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -373,7 +373,7 @@
    "31 days"
   ],
   "answer": 2,
-  "explanation": "The answer is 150 days.",
+  "explanation": "Goats and sheep carry for about five months.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -393,7 +393,7 @@
    "280 days"
   ],
   "answer": 1,
-  "explanation": "The answer is 114 days.",
+  "explanation": "A sow carries about 114 days, remembered as three months, three weeks and three days.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -413,7 +413,7 @@
    "90 days"
   ],
   "answer": 1,
-  "explanation": "The answer is 21 days.",
+  "explanation": "Cows come into heat about every 21 days.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -433,7 +433,7 @@
    "100 days"
   ],
   "answer": 0,
-  "explanation": "The answer is 305 days.",
+  "explanation": "Yields are compared on a 305-day lactation, which allows a 60-day dry period in a yearly calving cycle.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -453,7 +453,7 @@
    "colostrum"
   ],
   "answer": 3,
-  "explanation": "The answer is colostrum.",
+  "explanation": "Colostrum supplies antibodies that the newborn calf cannot get before birth, so it is fed within the first hours.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -473,7 +473,7 @@
    "37 °C"
   ],
   "answer": 2,
-  "explanation": "The answer is −196 °C in liquid nitrogen.",
+  "explanation": "Semen straws are kept in liquid nitrogen at −196 °C.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -493,7 +493,7 @@
    "Norman Borlaug"
   ],
   "answer": 2,
-  "explanation": "The answer is Verghese Kurien.",
+  "explanation": "Verghese Kurien led the dairy cooperative movement and the White Revolution.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -513,7 +513,7 @@
    "2000"
   ],
   "answer": 1,
-  "explanation": "The answer is 1970.",
+  "explanation": "Operation Flood, run by the National Dairy Development Board, began in 1970.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -533,7 +533,7 @@
    "Hisar"
   ],
   "answer": 0,
-  "explanation": "The answer is Karnal.",
+  "explanation": "ICAR's National Dairy Research Institute is at Karnal in Haryana.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -553,7 +553,7 @@
    "Hisar"
   ],
   "answer": 3,
-  "explanation": "The answer is Hisar.",
+  "explanation": "The Central Institute for Research on Buffaloes is at Hisar.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -573,7 +573,7 @@
    "Makhdoom"
   ],
   "answer": 3,
-  "explanation": "The answer is Makhdoom.",
+  "explanation": "The Central Institute for Research on Goats is at Makhdoom near Mathura.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -593,7 +593,7 @@
    "Nagpur"
   ],
   "answer": 2,
-  "explanation": "The answer is Avikanagar.",
+  "explanation": "The Central Sheep and Wool Research Institute is at Avikanagar in Rajasthan.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -653,7 +653,7 @@
    "roughage"
   ],
   "answer": 0,
-  "explanation": "The answer is ration.",
+  "explanation": "A ration is the total feed allowed for one day.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -673,7 +673,7 @@
    "balanced"
   ],
   "answer": 3,
-  "explanation": "The answer is balanced.",
+  "explanation": "A balanced ration supplies nutrients in the right amounts and proportions for the animal's needs.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -693,7 +693,7 @@
    "flushing ration"
   ],
   "answer": 2,
-  "explanation": "The answer is maintenance ration.",
+  "explanation": "The maintenance ration only holds body weight; production needs an additional allowance.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -713,7 +713,7 @@
    "of zero"
   ],
   "answer": 1,
-  "explanation": "The answer is above 18%.",
+  "explanation": "Roughages are bulky feeds with more than 18% crude fibre.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -733,7 +733,7 @@
    "Hay"
   ],
   "answer": 1,
-  "explanation": "The answer is Mustard oil cake.",
+  "explanation": "Oil cakes are low in fibre and rich in protein, so they are concentrates.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -753,7 +753,7 @@
    "Wheat bran"
   ],
   "answer": 0,
-  "explanation": "The answer is Paddy straw.",
+  "explanation": "Paddy straw is bulky and fibrous, a dry roughage.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -773,7 +773,7 @@
    "total digestible nutrients"
   ],
   "answer": 3,
-  "explanation": "The answer is total digestible nutrients.",
+  "explanation": "Total digestible nutrients is a measure of the energy value of feed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -793,7 +793,7 @@
    "0.5"
   ],
   "answer": 2,
-  "explanation": "The answer is 2.25.",
+  "explanation": "Fat gives about 2.25 times as much energy per unit weight as carbohydrate.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -813,7 +813,7 @@
    "reticulum"
   ],
   "answer": 2,
-  "explanation": "The answer is abomasum.",
+  "explanation": "The abomasum secretes acid and enzymes like a simple stomach.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -833,7 +833,7 @@
    "abomasum"
   ],
   "answer": 1,
-  "explanation": "The answer is rumen.",
+  "explanation": "The rumen is the large fermentation chamber and holds most of the stomach volume.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -853,7 +853,7 @@
    "omasum"
   ],
   "answer": 0,
-  "explanation": "The answer is reticulum.",
+  "explanation": "The reticulum has a honeycomb lining and traps foreign objects.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -873,7 +873,7 @@
    "Omasum"
   ],
   "answer": 3,
-  "explanation": "The answer is Omasum.",
+  "explanation": "The omasum's leaves absorb water and reduce particle size.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -893,7 +893,7 @@
    "volatile fatty acids"
   ],
   "answer": 3,
-  "explanation": "The answer is volatile fatty acids.",
+  "explanation": "Rumen microbes turn carbohydrates into acetic, propionic and butyric acids, the animal's main energy source.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -913,7 +913,7 @@
    "calcium"
   ],
   "answer": 2,
-  "explanation": "The answer is non-protein nitrogen.",
+  "explanation": "Rumen microbes use urea nitrogen to build protein.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -933,7 +933,7 @@
    "night blindness"
   ],
   "answer": 1,
-  "explanation": "The answer is ammonia toxicity.",
+  "explanation": "Urea breaks down quickly to ammonia; excess is absorbed into blood and is toxic.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -953,7 +953,7 @@
    "only vitamin A"
   ],
   "answer": 0,
-  "explanation": "The answer is B complex vitamins and vitamin K.",
+  "explanation": "A working rumen supplies B vitamins and vitamin K, so adults rarely need them in feed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -973,7 +973,7 @@
    "K"
   ],
   "answer": 0,
-  "explanation": "The answer is A.",
+  "explanation": "Vitamin A is needed for the visual pigment, so shortage causes night blindness.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -993,7 +993,7 @@
    "vitamin D"
   ],
   "answer": 3,
-  "explanation": "The answer is vitamin D.",
+  "explanation": "Vitamin D is needed to absorb calcium and phosphorus; without it young bones stay soft.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1013,7 +1013,7 @@
    "vitamin C"
   ],
   "answer": 2,
-  "explanation": "The answer is phosphorus.",
+  "explanation": "Phosphorus-deficient cattle often chew bones, soil and other odd things.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1033,7 +1033,7 @@
    "manganese"
   ],
   "answer": 1,
-  "explanation": "The answer is iodine.",
+  "explanation": "Iodine is needed for thyroid hormone; without it the gland swells.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1053,7 +1053,7 @@
    "selenium"
   ],
   "answer": 1,
-  "explanation": "The answer is iron.",
+  "explanation": "Piglets are born with little iron and sow milk is poor in it, so iron is often injected.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1073,7 +1073,7 @@
    "E"
   ],
   "answer": 0,
-  "explanation": "The answer is B12.",
+  "explanation": "Rumen microbes need cobalt to make vitamin B12.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1093,7 +1093,7 @@
    "selenium and vitamin E"
   ],
   "answer": 3,
-  "explanation": "The answer is selenium and vitamin E.",
+  "explanation": "Selenium and vitamin E protect muscle cells; shortage causes pale degenerated muscle.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1113,7 +1113,7 @@
    "25% of body weight"
   ],
   "answer": 2,
-  "explanation": "The answer is 2.5 to 3% of body weight.",
+  "explanation": "Cattle eat about 2.5 to 3% of body weight as dry matter; high yielders may eat more.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1133,7 +1133,7 @@
    "Anand"
   ],
   "answer": 2,
-  "explanation": "The answer is Bengaluru.",
+  "explanation": "The National Institute of Animal Nutrition and Physiology is at Bengaluru.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1153,7 +1153,7 @@
    "silage"
   ],
   "answer": 1,
-  "explanation": "The answer is bypass protein.",
+  "explanation": "Bypass protein escapes rumen breakdown and is digested in the lower gut, helping high yielders.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1173,7 +1173,7 @@
    "water"
   ],
   "answer": 0,
-  "explanation": "The answer is mineral matter.",
+  "explanation": "Ash is what remains after burning a feed and represents its minerals.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1193,7 +1193,7 @@
    "6.25"
   ],
   "answer": 3,
-  "explanation": "The answer is 6.25.",
+  "explanation": "Proteins average about 16% nitrogen, so nitrogen times 6.25 gives crude protein.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1213,7 +1213,7 @@
    "nitrogen"
   ],
   "answer": 3,
-  "explanation": "The answer is nitrogen.",
+  "explanation": "The Kjeldahl method measures nitrogen by digestion, distillation and titration.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -1233,7 +1233,7 @@
    "water"
   ],
   "answer": 2,
-  "explanation": "The answer is fat (ether extract).",
+  "explanation": "Soxhlet extraction with ether measures the fat fraction of a feed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2093,7 +2093,7 @@
    "fungus"
   ],
   "answer": 2,
-  "explanation": "The answer is virus.",
+  "explanation": "Foot and mouth disease is a highly contagious viral disease of cloven-hoofed animals.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2113,7 +2113,7 @@
    "Rabies"
   ],
   "answer": 1,
-  "explanation": "The answer is Rinderpest.",
+  "explanation": "Rinderpest was declared eradicated in 2011, the second disease after smallpox.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2133,7 +2133,7 @@
    "Eimeria"
   ],
   "answer": 0,
-  "explanation": "The answer is Bacillus anthracis.",
+  "explanation": "Anthrax is caused by the spore-forming bacterium Bacillus anthracis and can infect people.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2153,7 +2153,7 @@
    "Pasteurella multocida"
   ],
   "answer": 3,
-  "explanation": "The answer is Pasteurella multocida.",
+  "explanation": "Haemorrhagic septicaemia, common in buffalo in the monsoon, is caused by Pasteurella multocida.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2173,7 +2173,7 @@
    "Clostridium chauvoei"
   ],
   "answer": 3,
-  "explanation": "The answer is Clostridium chauvoei.",
+  "explanation": "Black quarter is a clostridial disease giving hot, gas-filled swelling in heavy muscles.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2193,7 +2193,7 @@
    "lameness only from hoof"
   ],
   "answer": 2,
-  "explanation": "The answer is abortion.",
+  "explanation": "Brucella infection typically causes abortion late in pregnancy.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2213,7 +2213,7 @@
    "fungus"
   ],
   "answer": 1,
-  "explanation": "The answer is capripox virus.",
+  "explanation": "Lumpy skin disease virus belongs to the capripox group and causes skin nodules.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2233,7 +2233,7 @@
    "horses"
   ],
   "answer": 0,
-  "explanation": "The answer is goats and sheep.",
+  "explanation": "Peste des petits ruminants, or goat plague, is a viral disease of goats and sheep.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2253,7 +2253,7 @@
    "camels"
   ],
   "answer": 0,
-  "explanation": "The answer is poultry.",
+  "explanation": "Ranikhet (Newcastle) disease is a serious viral disease of poultry.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2273,7 +2273,7 @@
    "Eimeria"
   ],
   "answer": 3,
-  "explanation": "The answer is Eimeria.",
+  "explanation": "Eimeria are protozoa that damage the poultry gut, often with bloody droppings.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2293,7 +2293,7 @@
    "Anaplasma"
   ],
   "answer": 2,
-  "explanation": "The answer is Trypanosoma evansi.",
+  "explanation": "Surra is caused by the blood protozoan Trypanosoma evansi.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2313,7 +2313,7 @@
    "snails"
   ],
   "answer": 1,
-  "explanation": "The answer is ticks.",
+  "explanation": "Theileria protozoa are carried by ticks, so tick control is central.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2333,7 +2333,7 @@
    "fleas"
   ],
   "answer": 1,
-  "explanation": "The answer is tabanid flies.",
+  "explanation": "Biting tabanid flies carry trypanosomes mechanically from animal to animal.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2353,7 +2353,7 @@
    "copper"
   ],
   "answer": 0,
-  "explanation": "The answer is calcium.",
+  "explanation": "Milk fever is a fall in blood calcium soon after calving, treated with calcium injection.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2373,7 +2373,7 @@
    "energy (glucose) deficiency"
   ],
   "answer": 3,
-  "explanation": "The answer is energy (glucose) deficiency.",
+  "explanation": "Early in lactation the cow uses more energy than it eats, breaks down fat and builds up ketone bodies.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2393,7 +2393,7 @@
    "bladder"
   ],
   "answer": 2,
-  "explanation": "The answer is rumen.",
+  "explanation": "Bloat traps fermentation gas in the rumen and can kill quickly, often after lush legume grazing.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2413,7 +2413,7 @@
    "liver"
   ],
   "answer": 2,
-  "explanation": "The answer is udder.",
+  "explanation": "Mastitis is udder inflammation, mostly bacterial.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2433,7 +2433,7 @@
    "TB"
   ],
   "answer": 1,
-  "explanation": "The answer is subclinical mastitis.",
+  "explanation": "The test reacts with cells in milk to show infection before visible signs appear.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2453,7 +2453,7 @@
    "stomach only"
   ],
   "answer": 0,
-  "explanation": "The answer is nervous system.",
+  "explanation": "Rabies virus travels along nerves to the brain.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2473,7 +2473,7 @@
    "Louis Pasteur"
   ],
   "answer": 3,
-  "explanation": "The answer is Louis Pasteur.",
+  "explanation": "Louis Pasteur developed the rabies vaccine, first used on a person in 1885.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2493,7 +2493,7 @@
    "Edward Jenner"
   ],
   "answer": 3,
-  "explanation": "The answer is Edward Jenner.",
+  "explanation": "Edward Jenner used cowpox material in 1796 to protect against smallpox.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2513,7 +2513,7 @@
    "coccidiosis"
   ],
   "answer": 2,
-  "explanation": "The answer is brucellosis.",
+  "explanation": "The programme vaccinates against foot and mouth disease and brucellosis.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2533,7 +2533,7 @@
    "Avikanagar"
   ],
   "answer": 1,
-  "explanation": "The answer is Izatnagar.",
+  "explanation": "The ICAR Indian Veterinary Research Institute is at Izatnagar near Bareilly.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2553,7 +2553,7 @@
    "Guwahati"
   ],
   "answer": 0,
-  "explanation": "The answer is Bhopal.",
+  "explanation": "The National Institute of High Security Animal Diseases at Bhopal handles dangerous pathogens such as avian influenza.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2573,7 +2573,7 @@
    "Bloat"
   ],
   "answer": 0,
-  "explanation": "The answer is Brucellosis.",
+  "explanation": "Brucellosis passes to people through milk or contact, causing undulant fever.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2593,7 +2593,7 @@
    "Milk fever"
   ],
   "answer": 3,
-  "explanation": "The answer is Milk fever.",
+  "explanation": "Milk fever comes from calcium imbalance, not from a germ.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2613,7 +2613,7 @@
    "dogs' bites"
   ],
   "answer": 2,
-  "explanation": "The answer is snails.",
+  "explanation": "Freshwater snails are the intermediate host of the liver fluke.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2633,7 +2633,7 @@
    "Haemonchus"
   ],
   "answer": 1,
-  "explanation": "The answer is Fasciola.",
+  "explanation": "Fasciola species are the flukes that damage cattle liver.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2653,7 +2653,7 @@
    "Listeria"
   ],
   "answer": 1,
-  "explanation": "The answer is Mycobacterium bovis.",
+  "explanation": "Bovine tuberculosis is caused by Mycobacterium bovis and can spread to people.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2673,7 +2673,7 @@
    "a mite"
   ],
   "answer": 0,
-  "explanation": "The answer is an influenza virus.",
+  "explanation": "Avian influenza is caused by influenza A viruses such as H5N1.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2733,7 +2733,7 @@
    "grading up"
   ],
   "answer": 2,
-  "explanation": "The answer is inbreeding.",
+  "explanation": "Inbreeding mates relatives, raising uniformity and the risk of depression.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2753,7 +2753,7 @@
    "species hybridisation"
   ],
   "answer": 1,
-  "explanation": "The answer is grading up.",
+  "explanation": "Grading up repeatedly uses pure sires, moving a local stock towards the improved breed.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2773,7 +2773,7 @@
    "a ram and a doe"
   ],
   "answer": 0,
-  "explanation": "The answer is a male donkey and a female horse.",
+  "explanation": "A male donkey crossed with a mare gives a mule; a stallion with a female donkey gives a hinny.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2793,7 +2793,7 @@
    "somatic cell nuclear transfer"
   ],
   "answer": 3,
-  "explanation": "The answer is somatic cell nuclear transfer.",
+  "explanation": "Dolly (born 1996) came from the nucleus of an adult body cell placed in an enucleated egg.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2813,7 +2813,7 @@
    "NDRI Karnal"
   ],
   "answer": 3,
-  "explanation": "The answer is NDRI Karnal.",
+  "explanation": "NDRI Karnal produced a cloned buffalo calf in 2009.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2833,7 +2833,7 @@
    "mineral oxide and enzyme therapy"
   ],
   "answer": 2,
-  "explanation": "The answer is multiple ovulation and embryo transfer.",
+  "explanation": "Multiple ovulation and embryo transfer spreads the genes of superior females.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2853,7 +2853,7 @@
    "faster gestation"
   ],
   "answer": 1,
-  "explanation": "The answer is wide use of superior sires.",
+  "explanation": "One good bull's semen can serve thousands of females, and it reduces disease spread.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2873,7 +2873,7 @@
    "higher ploidy"
   ],
   "answer": 0,
-  "explanation": "The answer is increased homozygosity.",
+  "explanation": "Homozygosity exposes harmful recessive genes, lowering vigour and fertility.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3373,7 +3373,7 @@
    "vermiculture"
   ],
   "answer": 2,
-  "explanation": "The answer is pisciculture.",
+  "explanation": "Pisciculture is the rearing of fish.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3393,7 +3393,7 @@
    "silviculture"
   ],
   "answer": 1,
-  "explanation": "The answer is mariculture.",
+  "explanation": "Mariculture is farming in sea water.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3413,7 +3413,7 @@
    "food grain"
   ],
   "answer": 0,
-  "explanation": "The answer is fish production.",
+  "explanation": "Blue Revolution refers to the rise in fish production.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3433,7 +3433,7 @@
    "Catla"
   ],
   "answer": 3,
-  "explanation": "The answer is Catla.",
+  "explanation": "Catla feeds at the surface, mainly on zooplankton.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3453,7 +3453,7 @@
    "column (middle) layer"
   ],
   "answer": 3,
-  "explanation": "The answer is column (middle) layer.",
+  "explanation": "Rohu feeds in the middle column, mainly on plant matter.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3473,7 +3473,7 @@
    "plankton filter at surface"
   ],
   "answer": 2,
-  "explanation": "The answer is bottom feeder.",
+  "explanation": "Mrigal feeds on bottom detritus.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3493,7 +3493,7 @@
    "Catla"
   ],
   "answer": 1,
-  "explanation": "The answer is Grass carp.",
+  "explanation": "Grass carp eats aquatic plants and helps clear weeds.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3513,7 +3513,7 @@
    "small fish"
   ],
   "answer": 0,
-  "explanation": "The answer is phytoplankton.",
+  "explanation": "Silver carp filters phytoplankton from the upper water.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3533,7 +3533,7 @@
    "integrated dairy"
   ],
   "answer": 0,
-  "explanation": "The answer is composite fish culture.",
+  "explanation": "Species that feed at different levels use all the pond's food with little competition.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3553,7 +3553,7 @@
    "hypophysation"
   ],
   "answer": 3,
-  "explanation": "The answer is hypophysation.",
+  "explanation": "Hypophysation injects pituitary gland extract to make fish spawn.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3573,7 +3573,7 @@
    "Borlaug"
   ],
   "answer": 2,
-  "explanation": "The answer is Hiralal Chaudhary and Alikunhi.",
+  "explanation": "Chaudhuri and Alikunhi bred Indian major carps by hypophysation in 1957.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3593,7 +3593,7 @@
    "brooder"
   ],
   "answer": 1,
-  "explanation": "The answer is fry.",
+  "explanation": "The sequence is egg, spawn, fry, fingerling.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3613,7 +3613,7 @@
    "larva in egg"
   ],
   "answer": 1,
-  "explanation": "The answer is fingerling.",
+  "explanation": "Fingerlings are large enough to survive well when stocked for grow-out.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3633,7 +3633,7 @@
    "Silver carp"
   ],
   "answer": 0,
-  "explanation": "The answer is Magur.",
+  "explanation": "Magur (catfish) has accessory organs for breathing air, so it survives in low-oxygen water.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3653,7 +3653,7 @@
    "anadromous"
   ],
   "answer": 3,
-  "explanation": "The answer is anadromous.",
+  "explanation": "Anadromous fish live in the sea and go up rivers to spawn.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3673,7 +3673,7 @@
    "benthic only"
   ],
   "answer": 2,
-  "explanation": "The answer is catadromous.",
+  "explanation": "Catadromous fish live in fresh water and go to sea to spawn.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3693,7 +3693,7 @@
    "krill"
   ],
   "answer": 2,
-  "explanation": "The answer is Litopenaeus vannamei.",
+  "explanation": "The Pacific white shrimp, Litopenaeus vannamei, now dominates Indian shrimp farming.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3713,7 +3713,7 @@
    "5 to 5.5"
   ],
   "answer": 1,
-  "explanation": "The answer is 7.5 to 8.5.",
+  "explanation": "Slightly alkaline water, about pH 7.5 to 8.5, gives good pond productivity.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3733,7 +3733,7 @@
    "above 500 mg/L"
   ],
   "answer": 0,
-  "explanation": "The answer is above 5 mg/L.",
+  "explanation": "Above about 5 mg per litre of dissolved oxygen, carp grow without stress.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3753,7 +3753,7 @@
    "correct acidity and disinfect"
   ],
   "answer": 3,
-  "explanation": "The answer is correct acidity and disinfect.",
+  "explanation": "Lime raises pH, improves fertiliser response and kills some pathogens.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3773,7 +3773,7 @@
    "2020"
   ],
   "answer": 3,
-  "explanation": "The answer is 2020.",
+  "explanation": "PMMSY was launched in 2020 to raise fish production and fisher incomes.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3793,7 +3793,7 @@
    "Barrackpore"
   ],
   "answer": 2,
-  "explanation": "The answer is Kochi.",
+  "explanation": "The Central Marine Fisheries Research Institute is at Kochi.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3813,7 +3813,7 @@
    "Cuttack"
   ],
   "answer": 1,
-  "explanation": "The answer is Bhubaneswar.",
+  "explanation": "The Central Institute of Freshwater Aquaculture is at Bhubaneswar.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3833,7 +3833,7 @@
    "Hyderabad"
   ],
   "answer": 0,
-  "explanation": "The answer is Barrackpore.",
+  "explanation": "The Central Inland Fisheries Research Institute is at Barrackpore.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3853,7 +3853,7 @@
    "Bhubaneswar"
   ],
   "answer": 0,
-  "explanation": "The answer is Mumbai.",
+  "explanation": "The Central Institute of Fisheries Education, a deemed university, is at Mumbai.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3873,7 +3873,7 @@
    "Chennai"
   ],
   "answer": 3,
-  "explanation": "The answer is Chennai.",
+  "explanation": "The Central Institute of Brackishwater Aquaculture is at Chennai.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3893,7 +3893,7 @@
    "herpetology"
   ],
   "answer": 2,
-  "explanation": "The answer is ichthyology.",
+  "explanation": "Ichthyology is the branch of zoology dealing with fish.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3913,7 +3913,7 @@
    "E and C"
   ],
   "answer": 1,
-  "explanation": "The answer is A and D.",
+  "explanation": "Fish liver oil is rich in the fat soluble vitamins A and D.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3933,7 +3933,7 @@
    "skin only"
   ],
   "answer": 1,
-  "explanation": "The answer is gills.",
+  "explanation": "Gills exchange oxygen and carbon dioxide with the water.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -3953,7 +3953,7 @@
    "electricity to catch fish"
   ],
   "answer": 0,
-  "explanation": "The answer is microbial flocs to recycle nitrogen.",
+  "explanation": "With added carbon, bacteria turn waste nitrogen into flocs that the fish or shrimp can eat.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4413,7 +4413,7 @@
    "apiculture"
   ],
   "answer": 3,
-  "explanation": "The answer is apiculture.",
+  "explanation": "Apiculture is beekeeping.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4433,7 +4433,7 @@
    "Apis mellifera"
   ],
   "answer": 2,
-  "explanation": "The answer is Apis dorsata.",
+  "explanation": "Apis dorsata builds one large comb in the open and is hard to domesticate.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4453,7 +4453,7 @@
    "Trigona"
   ],
   "answer": 1,
-  "explanation": "The answer is Apis florea.",
+  "explanation": "Apis florea is the smallest of these and builds a small single comb.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4473,7 +4473,7 @@
    "Apis florea"
   ],
   "answer": 0,
-  "explanation": "The answer is Apis mellifera.",
+  "explanation": "The Italian bee is Apis mellifera ligustica, widely kept for high yield.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4493,7 +4493,7 @@
    "Bombus"
   ],
   "answer": 0,
-  "explanation": "The answer is Apis cerana indica.",
+  "explanation": "Apis cerana indica is the Indian hive bee, which builds several parallel combs.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4513,7 +4513,7 @@
    "unfertilised eggs"
   ],
   "answer": 3,
-  "explanation": "The answer is unfertilised eggs.",
+  "explanation": "Drones come from unfertilised eggs (parthenogenesis) and are haploid.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4533,7 +4533,7 @@
    "haploid males"
   ],
   "answer": 2,
-  "explanation": "The answer is sterile females.",
+  "explanation": "Workers are females whose ovaries do not normally function.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4553,7 +4553,7 @@
    "water"
   ],
   "answer": 1,
-  "explanation": "The answer is royal jelly.",
+  "explanation": "A larva fed royal jelly throughout develops into a queen.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4573,7 +4573,7 @@
    "40 days"
   ],
   "answer": 1,
-  "explanation": "The answer is 21 days.",
+  "explanation": "A worker takes about 21 days from egg to adult.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4593,7 +4593,7 @@
    "30 days"
   ],
   "answer": 0,
-  "explanation": "The answer is 16 days.",
+  "explanation": "A queen develops fastest, in about 16 days.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4613,7 +4613,7 @@
    "24 days"
   ],
   "answer": 3,
-  "explanation": "The answer is 24 days.",
+  "explanation": "A drone takes the longest, about 24 days.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4633,7 +4633,7 @@
    "Huber only"
   ],
   "answer": 2,
-  "explanation": "The answer is Karl von Frisch.",
+  "explanation": "Karl von Frisch showed that the dance conveys direction and distance of food.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4653,7 +4653,7 @@
    "Charles Darwin"
   ],
   "answer": 2,
-  "explanation": "The answer is L. L. Langstroth.",
+  "explanation": "Langstroth's movable frame hive (1851) was built around the bee space.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4673,7 +4673,7 @@
    "0.01 mm"
   ],
   "answer": 1,
-  "explanation": "The answer is 1 cm.",
+  "explanation": "Gaps of about 6 to 10 mm are left open by bees as passages, roughly 1 cm.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4693,7 +4693,7 @@
    "fats"
   ],
   "answer": 0,
-  "explanation": "The answer is fructose and glucose.",
+  "explanation": "Honey is mostly fructose and glucose with about 17 to 18% water.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4713,7 +4713,7 @@
    "glands of worker bees"
   ],
   "answer": 3,
-  "explanation": "The answer is glands of worker bees.",
+  "explanation": "Young workers secrete wax from glands under the abdomen.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4733,7 +4733,7 @@
    "bee glue collected from plant resins"
   ],
   "answer": 3,
-  "explanation": "The answer is bee glue collected from plant resins.",
+  "explanation": "Bees use resinous propolis to seal cracks and protect the hive.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4753,7 +4753,7 @@
    "Ixodes"
   ],
   "answer": 2,
-  "explanation": "The answer is Varroa.",
+  "explanation": "Varroa mites feed on bees and brood and spread viruses.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4773,7 +4773,7 @@
    "mite"
   ],
   "answer": 1,
-  "explanation": "The answer is bacterium.",
+  "explanation": "American foulbrood is caused by the spore-forming bacterium Paenibacillus larvae.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4793,7 +4793,7 @@
    "nematode"
   ],
   "answer": 0,
-  "explanation": "The answer is virus.",
+  "explanation": "Sacbrood virus leaves dead larvae in a sac-like skin.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4813,7 +4813,7 @@
    "supersedure"
   ],
   "answer": 0,
-  "explanation": "The answer is swarming.",
+  "explanation": "In swarming, the old queen leaves with part of the workers to start a new colony.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4833,7 +4833,7 @@
    "absconding"
   ],
   "answer": 3,
-  "explanation": "The answer is absconding.",
+  "explanation": "Absconding is desertion by the whole colony, often from food shortage, pests or disturbance.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4853,7 +4853,7 @@
    "winnower"
   ],
   "answer": 2,
-  "explanation": "The answer is centrifugal extractor.",
+  "explanation": "The extractor spins uncapped frames so honey is thrown out and the comb can be reused.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4873,7 +4873,7 @@
    "16 October"
   ],
   "answer": 1,
-  "explanation": "The answer is 20 May.",
+  "explanation": "20 May marks the birth of Anton Janša, a pioneer of beekeeping.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4893,7 +4893,7 @@
    "soil aeration"
   ],
   "answer": 1,
-  "explanation": "The answer is pollination.",
+  "explanation": "Pollination raises seed and fruit set, worth far more than the honey.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -4913,7 +4913,7 @@
    "Potato tuber yield"
   ],
   "answer": 0,
-  "explanation": "The answer is Sunflower.",
+  "explanation": "Sunflower is largely cross pollinated, and bees raise its seed set.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
