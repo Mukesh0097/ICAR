@@ -83,7 +83,7 @@ export default async function TopicPage({ params, searchParams }: {
         <TabsContent value="learn" className="space-y-3 outline-none">
           <p className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
             <Badge tone={status === "verified" || status === "published" ? "success" : "warning"}>{status.replace("-", " ")}</Badge>
-            {sources.length ? `${sources.length} source(s) listed below.` : "AI-drafted. Not yet checked against a source."}
+            {sources.length ? `AI-written with reference to the ${sources.length} sources below. Not yet reviewed by a person.` : "AI-drafted. Not yet checked against a source."}
           </p>
           {!topic.explanation && <Empty>Study notes for this topic are not written yet.</Empty>}
           {toc.length > 2 && (
