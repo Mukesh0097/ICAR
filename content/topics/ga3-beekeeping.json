@@ -1,17 +1,43 @@
 {
  "id": "ga3-beekeeping",
- "explanation": "## Basics\n**Apiculture** is the keeping of honey bees for honey, wax and pollination.\n\n## Species\n| Bee | Note |\n|---|---|\n| *Apis dorsata* | Rock bee; large, wild, single comb in the open |\n| *Apis florea* | Little bee; small single comb |\n| *Apis cerana indica* | Indian hive bee; several parallel combs |\n| *Apis mellifera* | European (Italian) bee; high yielding, widely reared |\n| *Melipona / Trigona* | Stingless bees |\n\n## Colony\nOne **queen** (diploid, lays eggs, fed **royal jelly**), thousands of **workers** (sterile diploid females), and some **drones** (haploid males from unfertilised eggs; parthenogenesis). Development from egg to adult: queen about 16 days, worker 21, drone 24. Karl von Frisch decoded the **waggle dance** (distance and direction of food); the round dance signals nearby food.\n\n## Management\nThe **Langstroth hive** uses movable frames based on **bee space** (about 1 cm). Honey is taken with a centrifugal **extractor**; a **smoker** calms bees. **Swarming** is colony division with the old queen leaving; **absconding** is the whole colony leaving. Feed sugar syrup in lean periods.\n\n## Products and enemies\nHoney (mainly fructose and glucose), beeswax (from worker wax glands), royal jelly, propolis, pollen, venom. Enemies: **Varroa** mite, wax moth, wasps; diseases American and European foulbrood (bacteria), sacbrood (virus, Thai sacbrood hit *A. cerana*).\n\nThe **National Beekeeping and Honey Mission** supports the \"Sweet Revolution\". World Bee Day is **20 May**.",
- "revisionNote": "- Queen 16, worker 21, drone 24 days\n- Drones haploid\n- Waggle dance: von Frisch",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\n**Apiculture** is the keeping of honey bees. Its value is larger than honey: bee pollination can raise the yield of many crops by 20 to 80%.\n\n## Species\n| Bee | Common name | Habit |\n|---|---|---|\n| *Apis cerana* | Indian hive bee | Native, domesticated |\n| *Apis mellifera* | European or Italian bee | Introduced in the 20th century, high yielding |\n| *Apis dorsata* | Rock bee | Wild |\n| *Apis florea* | Little bee | Wild |\n| *Tetragonula iridipennis* | Stingless bee | Small yields of prized honey |\n\n## The colony\nOne queen, a few hundred drones and thousands of workers. Queens and workers come from **fertilised** eggs; drones from **unfertilised** eggs (parthenogenesis). Whether a female larva becomes queen or worker depends on the quantity and quality of its food.\n\n| Caste | Features and work |\n|---|---|\n| Queen | Only egg layer; up to 2,000 eggs a day in *A. mellifera*; mates on nuptial flights 5 to 10 days after emerging; lives about 3 years; her mandibular secretion (“queen substance”) holds the colony together and suppresses worker ovaries |\n| Drone | Male, stout, no sting; mates with a young queen and dies; driven out in lean seasons |\n| Worker | Sterile female; lives about 4 weeks in the busy season, 8 to 10 in the slack one |\n\nWorkers divide labour by age. Young workers first clean, feed larvae (royal jelly first, then pollen and honey), tend the queen, build comb and guard; older ones forage for nectar, pollen, water and propolis, usually within 1 to 1.5 km. About 10 kg of honey is consumed to make 1 kg of wax. Pollen is the protein food for brood.\n\nDevelopment from egg to adult † is about 16 days for a queen, 21 for a worker and 24 for a drone (*A. mellifera*).\n\n## Behaviour and management †\nThe **waggle dance**, decoded by Karl von Frisch, signals direction and distance of food. The **Langstroth hive** uses movable frames spaced by the **bee space**. A smoker calms bees and a centrifugal extractor removes honey without destroying comb. **Swarming** is colony division; **absconding** is the whole colony leaving. Feed sugar syrup when flowers are scarce.\n\n## Products\nHoney (main product), beeswax (second by volume), royal jelly (commercial production mainly from *A. mellifera*), pollen, propolis and venom.\n\n## Pests\n| Pest | Damage | Control in the source |\n|---|---|---|\n| Greater wax moth (*Galleria mellonella*) | Tunnels and webs in comb | Keep colonies strong, clean; store spare comb closed |\n| *Varroa destructor* | External mite on brood | Sulphur dust or formic acid |\n| Tracheal mite (*Acarapis woodi*) | Acarine disease; “K-wing”, crawling bees | Same as above |\n| *Tropilaelaps clareae* | Brood mite of *A. mellifera* | |\n| Wasps, ants, bee-eaters | Predation | Narrow entrance, ant pans |\n\n## Diseases\n| Disease | Cause | Sign |\n|---|---|---|\n| European foulbrood | Bacterium (*Streptococcus pluton*, now *Melissococcus plutonius* †) | Larvae turn yellow-brown, foul smell |\n| American foulbrood | Bacterium (*Bacillus larvae*, now *Paenibacillus larvae* †) | Sunken dark cappings; destroy the colony |\n| Nosema | *Nosema apis* (now classed as a fungus †) | Dysentery, inability to fly |\n| Thai sacbrood | Virus of *A. cerana* | Sac-like dead prepupae; destroyed many colonies in South India in the early 1990s |\n| Chalk brood | Fungus *Ascosphaera apis* | Mummified larvae |\n\nOlder control recommendations include antibiotics and other chemicals; follow current approved advice, since residues in honey are regulated †.\n\n## Indian sector\nThe Beekeeping Development Committee (2019) estimated about 34 lakh colonies against a potential of about 20 crore, and honey output of about 105,000 t in 2017-18 (National Bee Board), with Uttar Pradesh, West Bengal, Punjab and Bihar giving over half. Bodies include the **National Bee Board**, **CBRTI Pune** (under KVIC) and ICAR's coordinated project on honey bees and pollinators. World Bee Day is 20 May †.\n\n## Common misconceptions\n- *“The queen rules the colony.”* She lays eggs; behaviour emerges from workers responding to signals.\n- *“All bees sting.”* Drones cannot, and stingless bees do not.\n\n## Examination angles\nSpecies identification, caste and ploidy, development days, disease to cause and bee products.",
+ "revisionNote": "- Cerana, mellifera (hive); dorsata, florea (wild)\n- Queen and worker from fertilised eggs; drone unfertilised\n- Queen 16, worker 21, drone 24 days\n- Waggle dance: von Frisch; Langstroth movable frame\n- Varroa, wax moth; AFB and EFB bacterial; Thai sacbrood viral\n- Pollination raises yields 20-80%\n- National Bee Board; CBRTI Pune",
  "probableTypes": [
   {
-   "type": "Species",
-   "example": "Which bee is wild?",
-   "why": "Recall."
+   "type": "Caste",
+   "example": "From which eggs do drones develop?",
+   "why": "Parthenogenesis."
   },
   {
-   "type": "Castes",
-   "example": "Origin of drones.",
-   "why": "Very common."
+   "type": "Matching",
+   "example": "Match disease to causal agent.",
+   "why": "Tests health."
+  },
+  {
+   "type": "Species",
+   "example": "Which Apis species was introduced to India?",
+   "why": "A. mellifera."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Report of the Beekeeping Development Committee (2019)",
+   "publisher": "Economic Advisory Council to the Prime Minister",
+   "url": "https://eacpm.gov.in/wp-content/uploads/2019/06/Report-of-the-Beekeeping-Development-Committee_Inner_Part-I.pdf",
+   "supports": "Species, production, institutions, products, pollination"
+  },
+  {
+   "title": "Castes of honey bee, Agritech Portal",
+   "publisher": "Tamil Nadu Agricultural University",
+   "url": "https://agritech.tnau.ac.in/apiculture/fe_api_castesofhoneybee.html",
+   "supports": "Castes and division of labour"
+  },
+  {
+   "title": "Pests and diseases of honey bees, Agritech Portal",
+   "publisher": "Tamil Nadu Agricultural University",
+   "url": "https://agritech.tnau.ac.in/apiculture/fe_api_pestanddiseases.html",
+   "supports": "Pests and diseases"
   }
  ]
 }

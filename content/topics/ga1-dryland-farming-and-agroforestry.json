@@ -1,17 +1,43 @@
 {
  "id": "ga1-dryland-farming-and-agroforestry",
- "explanation": "## Basics\nAbout half of India's net sown area is **rainfed**. By annual rainfall: **dry farming** below 750 mm, **dryland farming** 750 to 1150 mm, **rainfed farming** above 1150 mm. The main problem is moisture stress; soil erosion and low fertility add to it.\n\n## Moisture conservation\n- **Contour** ploughing and bunding, terracing, broad bed and furrow.\n- **Mulching** (straw, plastic, dust mulch) cuts evaporation.\n- **Antitranspirants**: kaolin (reflects), PMA (closes stomata).\n- **Watershed management**: treat land from ridge to valley.\n- **Water harvesting**: farm ponds, check dams, percolation tanks.\n\n## Cropping\nShort duration, drought tolerant crops (pearl millet, sorghum, pulses, castor), timely sowing, intercropping, contingency crop plans and life-saving irrigation.\n\n## Soil erosion\nWater erosion: splash → sheet → rill → gully. Wind erosion is checked by shelter belts and wind breaks.\n\n## Agroforestry\nDeliberately growing trees with crops and/or animals on the same land.\n| System | Components |\n|---|---|\n| Agri-silviculture | Crops + trees |\n| Silvi-pastoral | Trees + pasture/animals |\n| Agri-silvi-pastoral | Crops + trees + animals |\n| Agri-horticulture | Crops + fruit trees |\n| Alley cropping | Crops between hedgerows |\n| Taungya | Crops during early years of forest plantation |\n\nIndia adopted the **National Agroforestry Policy in 2014**, the first such national policy in the world. The Central Agroforestry Research Institute is at **Jhansi**; **CRIDA** is at Hyderabad; **ICRISAT** at Patancheru near Hyderabad; CAZRI at **Jodhpur**.",
- "revisionNote": "- Dry < 750 mm; dryland 750-1150; rainfed >1150\n- CAFRI Jhansi, CRIDA Hyderabad, CAZRI Jodhpur\n- Agroforestry policy 2014",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\nA large part of India's cropped area depends on rain alone, so yields rise and fall with the monsoon. **Dryland agriculture** is the growing of crops entirely under rainfed conditions. Its central problem is moisture: rain arrives in bursts, part runs off, part percolates below the roots, and the surface then dries by evaporation and transpiration.\n\n## Definitions\n| Term | Annual rainfall |\n|---|---|\n| Dry farming | below 750 mm |\n| Dryland farming | 750 to 1150 mm † (the source says above 750 mm) |\n| Rainfed farming | above 1150 mm |\n\n## The water balance †\n**Rainfall = runoff + evaporation + transpiration + deep percolation + change in soil moisture**\n\nDryland management increases what enters and stays in the root zone and reduces the other losses.\n\n## Moisture conservation †\n| Aim | Practices |\n|---|---|\n| Let water enter | Contour ploughing and bunding, deep summer ploughing, broad bed and furrow |\n| Cut evaporation | Straw, plastic or dust mulch |\n| Cut transpiration | Weeding; antitranspirants such as kaolin (reflective) and PMA (closes stomata) |\n| Store runoff | Farm ponds, check dams, percolation tanks |\n\n**Watershed management** treats the whole catchment from ridge to valley, so that water and soil are held where rain falls.\n\n## Cropping strategy †\nShort-duration, drought-tolerant crops (pearl millet, sorghum, pulses, castor), timely sowing, intercropping, contingency crop plans when the monsoon is late, and a life-saving irrigation from harvested water.\n\nICAR's NICRA project has prepared **District Agriculture Contingency Plans** for 651 mainly agricultural districts (Government reply, December 2024).\n\n## Erosion †\nWater erosion progresses from **splash → sheet → rill → gully**. Wind erosion is checked by shelter belts and windbreaks.\n\n## Agroforestry\nAgroforestry is a collective name for land-use systems in which trees are combined with crops and/or animals on the same unit of land. It gives several products while protecting the resource base, relies on many indigenous trees and shrubs, suits low-input and fragile areas, and is structurally more complex than a single crop.\n\n| System † | Components |\n|---|---|\n| Agri-silviculture | Crops + trees |\n| Silvi-pasture | Trees + pasture or animals |\n| Agri-silvi-pasture | Crops + trees + animals |\n| Agri-horticulture | Crops + fruit trees |\n| Alley cropping | Crops between hedgerows |\n| Taungya | Crops during the early years of a forest plantation |\n\n**National Agroforestry Policy** (2014) †. Research centres: CRIDA (Hyderabad), CAZRI (Jodhpur), Central Agroforestry Research Institute (Jhansi), ICRISAT (Patancheru) †.\n\n## More facts to know †\n- **Contour farming** follows lines of equal elevation; **stubble mulching** leaves crop residue on the surface.\n- Shifting cultivation in north-east India is **jhum**.\n- **Khejri** (*Prosopis cineraria*) is the multipurpose tree of arid Rajasthan; **subabul** (*Leucaena*) fixes nitrogen; poplar is grown with wheat in western Uttar Pradesh, Punjab and Haryana.\n\n## Common misconceptions †\n- *“Dryland means desert.”* It covers much semi-arid and even sub-humid farmland.\n- *“Mulch adds water.”* It only reduces loss.\n\n## Examination angles\nRainfall classes, matching an agroforestry system to its components, erosion sequence and antitranspirant types.",
+ "revisionNote": "- Dry < 750 mm; dryland 750-1150; rainfed > 1150\n- Splash, sheet, rill, gully\n- Kaolin reflective, PMA closes stomata\n- Agri-silvi = crops + trees; silvi-pasture = trees + animals\n- Taungya: crops in young forest plantation\n- Agroforestry policy 2014",
  "probableTypes": [
   {
-   "type": "System naming",
-   "example": "Trees with pasture are called?",
-   "why": "Terms."
+   "type": "Classification",
+   "example": "A tract with 600 mm rain falls under which term?",
+   "why": "Tests rainfall classes."
   },
   {
-   "type": "Institute location",
-   "example": "Where is CRIDA?",
-   "why": "Recall."
+   "type": "Matching",
+   "example": "Match silvi-pasture and agri-horticulture to components.",
+   "why": "Tests systems."
+  },
+  {
+   "type": "Sequence",
+   "example": "Arrange the stages of water erosion.",
+   "why": "Tests order."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Dryland agriculture, Agritech Portal",
+   "publisher": "Tamil Nadu Agricultural University",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_dryland_drylandagriclutre.html",
+   "supports": "Definition and rainfall classes, soil moisture losses"
+  },
+  {
+   "title": "Agroforestry, Agritech Portal",
+   "publisher": "Tamil Nadu Agricultural University",
+   "url": "https://agritech.tnau.ac.in/forestry/agroforestry_mainpage.html",
+   "supports": "Definition and characteristics of agroforestry"
+  },
+  {
+   "title": "Impact of climate change on agriculture (6 December 2024)",
+   "publisher": "Press Information Bureau",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2081582",
+   "supports": "District contingency plans"
   }
  ]
 }

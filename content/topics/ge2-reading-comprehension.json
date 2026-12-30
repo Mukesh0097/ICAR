@@ -1,6 +1,6 @@
 {
  "id": "ge2-reading-comprehension",
- "explanation": "## Basics\nRead a passage and answer only from it.\n\n## Method\n1. Read the questions first.\n2. Find the **main idea** (often first or last sentence).\n3. **Detail** questions: locate the line. **Inference**: what must be true, not what may be. **Vocabulary in context**: substitute the option. **Tone**: factual, critical, optimistic, cautionary.\n\n## Traps\nOptions that are too extreme (*all, never, only*), true in life but not in the passage, or half right. Connectors signal meaning: *however/but* (contrast), *therefore/so* (result), *for example* (illustration).\n\n## Practice passages\nThe questions below each carry a short passage; answer from that text alone.",
+ "explanation": "> These language notes are standard usage written for this app and were not checked against a cited reference.\n\n## Basics\nRead a passage and answer only from it.\n\n## Method\n1. Read the questions first.\n2. Find the **main idea** (often first or last sentence).\n3. **Detail** questions: locate the line. **Inference**: what must be true, not what may be. **Vocabulary in context**: substitute the option. **Tone**: factual, critical, optimistic, cautionary.\n\n## Traps\nOptions that are too extreme (*all, never, only*), true in life but not in the passage, or half right. Connectors signal meaning: *however/but* (contrast), *therefore/so* (result), *for example* (illustration).\n\n## Practice passages\nThe questions below each carry a short passage; answer from that text alone.\n\n## Worked example\n> *Mulching reduces the water lost from soil. It also keeps weeds down, although thick organic mulch can shelter some pests.*\n\n| Question | Answer and reason |\n|---|---|\n| Main idea | Mulching helps but has a drawback |\n| Detail: what can it shelter? | Some pests |\n| Inference: which is true? | A farmer should watch for pests under mulch. “Mulch always causes pest attacks” is too extreme |\n| Tone | Balanced, informative |\n\n## Time plan\nSpend about a minute on the questions and first reading, then answer detail questions before inference ones.",
  "revisionNote": "- Answer from the passage only\n- Beware extreme options",
  "probableTypes": [
   {
@@ -13,5 +13,7 @@
    "example": "What can be concluded?",
    "why": "Common."
   }
- ]
+ ],
+ "status": "generated",
+ "sources": []
 }

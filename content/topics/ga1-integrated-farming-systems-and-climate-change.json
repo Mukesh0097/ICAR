@@ -1,17 +1,37 @@
 {
  "id": "ga1-integrated-farming-systems-and-climate-change",
- "explanation": "## Basics\nAn **Integrated Farming System (IFS)** combines enterprises (crops, livestock, poultry, fish, horticulture, bees, biogas, trees) so that **the waste of one is the input of another**. Aims: more income and employment, nutrient recycling, lower risk, sustainability. Examples: rice-fish-duck; dairy + biogas + vermicompost; poultry over fish ponds.\n\n## Climate change\nLong-term change in temperature and rainfall patterns, now driven mainly by greenhouse gases: **CO₂, CH₄, N₂O** and fluorinated gases. Water vapour is also a natural greenhouse gas.\n\n| Farm source | Gas |\n|---|---|\n| Flooded rice, ruminant digestion | Methane |\n| Nitrogen fertiliser, manure | Nitrous oxide |\n| Residue burning, fuel | Carbon dioxide |\n\n**Mitigation** cuts emissions or stores carbon (alternate wetting and drying, neem-coated urea, biogas, trees, conservation tillage). **Adaptation** copes with effects (tolerant varieties, changed sowing dates, insurance, water harvesting).\n\n**Climate-smart agriculture:** productivity, adaptation and mitigation together.\n\n## Institutions and agreements\nIPCC (1988), UNFCCC (1992), Kyoto Protocol (1997), Paris Agreement (2015). India announced **net zero by 2070** at COP26 (2021). ICAR launched **NICRA** in 2011; the **National Mission for Sustainable Agriculture** is part of the NAPCC (2008).\n\n## Conservation agriculture\nThree principles: minimum soil disturbance, permanent soil cover, diversified rotation.",
- "revisionNote": "- IFS recycles wastes\n- CH4 rice and ruminants; N2O fertiliser\n- NICRA 2011; net zero 2070\n- Conservation agriculture: 3 principles",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\nAn **integrated farming system (IFS)** combines cropping with enterprises such as livestock, poultry, fish, mushroom, biogas or orchards so that **one enterprise's waste or space serves another**. It aims at higher income and employment, recycling and lower risk, which matters most to small and rainfed farmers.\n\n## Interactions\n| Link | What moves |\n|---|---|\n| Animals → biogas → field | Dung gives fuel, slurry gives manure |\n| Poultry shed over a fish pond | Droppings feed the pond |\n| Crop residue → mushroom, fodder | Residue becomes food or feed |\n| Goats and fruit trees with rainfed crops | Income even when rain fails |\n\n## Evidence from TNAU trials\nThese are trial results at the prices of their time; learn the pattern, not the rupees.\n\n| Setting | System | Result |\n|---|---|---|\n| Wetland | Poultry cum fish with rice | Net ₹20,188/ha against ₹11,730 conventional |\n| Wetland | Crop + poultry + fish + mushroom | Gross income about double the control |\n| Garden land | Three crossbred cows + 2 m³ biogas, 1 ha | Waste recycled into gas and manure |\n| Dryland | Crop + 20 Tellicherry ewes and 1 buck | Goats supplied 57% of income |\n\nThe dryland model for black soils keeps 3 acres of crops, 1 acre of drought-hardy orchard (ber, guava) and a few goats.\n\n## Climate change and agriculture\nClimate change is a lasting shift in temperature and rainfall patterns driven mainly by greenhouse gases.\n\n| Farm source † | Gas |\n|---|---|\n| Flooded rice, ruminant digestion | Methane |\n| Nitrogen fertiliser, manure | Nitrous oxide |\n| Residue burning, fuel | Carbon dioxide |\n\n**Mitigation** cuts emissions or stores carbon (alternate wetting and drying, neem-coated urea, biogas, trees, less tillage). **Adaptation** copes with effects (tolerant varieties, shifted sowing, water harvesting, insurance). **Climate-smart agriculture** † pursues productivity, adaptation and mitigation together.\n\n## India's programmes\n- The **National Action Plan on Climate Change** (2008) is the national framework; the **National Mission for Sustainable Agriculture** is one of its missions.\n- **NICRA**, ICAR's network project, studies impacts on crops, livestock, horticulture and fisheries. It assessed 651 districts and found 310 vulnerable (109 very high, 201 high). Technologies were demonstrated in 448 **climate resilient villages** in 151 districts.\n- Of 2,593 varieties released by ICAR in 2014 to 2024, 2,177 tolerate one or more biotic or abiotic stresses.\n- **Per Drop More Crop** (2015-16) promotes drip and sprinkler; **Rainfed Area Development** (2014-15) promotes integrated farming systems.\n\n## International framework †\nIPCC (1988), UNFCCC (1992), Kyoto Protocol (1997), Paris Agreement (2015). India announced net zero by 2070 in 2021.\n\n## Conservation agriculture †\nMinimum soil disturbance, permanent soil cover and diversified rotation.\n\n## More facts to know †\n- Carbon dioxide is the largest human-caused greenhouse gas by volume; the **Montreal Protocol** covers ozone-depleting substances.\n- **Carbon sequestration** is storage of carbon in soil and vegetation; neem-coated urea slows nitrification.\n- The **Happy Seeder** sows wheat into standing rice residue, avoiding burning. Hot nights during grain filling cut wheat yield.\n- NICRA was launched in 2011. World Environment Day is 5 June; World Soil Day is 5 December.\n\n## Common misconceptions †\n- *“IFS is just mixed cropping.”* It links different enterprises so that resources cycle between them.\n- *“Weather and climate are the same.”* Climate is the long-term pattern.\n\n## Examination angles\nGas to farm source, mitigation against adaptation, programme to year, and benefits of an IFS link.",
+ "revisionNote": "- IFS: waste of one is input of another\n- Methane: rice, ruminants. N2O: N fertiliser\n- Mitigation reduces emissions; adaptation copes\n- NAPCC 2008; NMSA; NICRA (ICAR)\n- NICRA: 651 districts assessed, 310 vulnerable\n- Per Drop More Crop 2015-16; RAD 2014-15\n- Conservation agriculture: 3 principles",
  "probableTypes": [
   {
-   "type": "Gas source",
-   "example": "Main gas from paddy fields.",
-   "why": "Very common."
+   "type": "Classification",
+   "example": "Is changing sowing date mitigation or adaptation?",
+   "why": "Core distinction."
   },
   {
-   "type": "Agreements",
-   "example": "Year of Paris Agreement.",
-   "why": "Recall."
+   "type": "Matching",
+   "example": "Match gas to farm source.",
+   "why": "Tests emissions."
+  },
+  {
+   "type": "Recall",
+   "example": "Which programme promotes micro-irrigation?",
+   "why": "Per Drop More Crop."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Integrated farming system research, Agritech Portal",
+   "publisher": "Tamil Nadu Agricultural University",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_majorareas_ifs_farmingsystemresearchl.html",
+   "supports": "Components, interactions and trial results"
+  },
+  {
+   "title": "Impact of climate change on agriculture (6 December 2024)",
+   "publisher": "Press Information Bureau",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2081582",
+   "supports": "NAPCC, NMSA, NICRA figures and schemes"
   }
  ]
 }

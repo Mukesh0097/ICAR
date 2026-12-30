@@ -1,6 +1,6 @@
 {
  "id": "gk3-everyday-observations-with-a-scientific-basis",
- "explanation": "## Basics\nEveryday events follow simple science.\n\n## Heat\nMetals conduct; wood and air insulate, so woollens trap air. Heat moves by conduction, convection, radiation. Water boils lower at altitude; **pressure cookers** raise the boiling point. Evaporation cools (sweat, earthen pots). White reflects, black absorbs. Water is densest at **4 °C**, so lakes freeze from the top.\n\n## Light\nBlue sky: Rayleigh **scattering**. Red sunsets: longer path. Rainbow: refraction, dispersion, total internal reflection. A straw looks bent: refraction. Mirage and optical fibres: total internal reflection. Concave mirrors for shaving; convex for rear view. Myopia corrected by concave lens, hypermetropia by convex.\n\n## Sound and mechanics\nSound needs a medium; faster in solids. Lightning is seen before thunder is heard. Inertia throws passengers forward; friction lets us walk; rockets use Newton's third law. Sharp knives raise pressure. Ships float by buoyancy (**Archimedes**). Salt water gives more buoyancy.\n\n## Chemistry and biology\nRust: iron + oxygen + water (galvanising prevents it). Curd: *Lactobacillus*. Bread rises: CO₂ from yeast. Apples brown: oxidation by enzymes. Soap forms micelles. Onion tears: a sulphur compound. Ant bite: formic acid; baking soda soothes. Vitamin D from sunlight. Antacids neutralise stomach acid. Vitamins: A night blindness, B1 beriberi, C scurvy, D rickets, K clotting.",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\nGeneral science questions ask why everyday things happen. Learn the principle first, then the examples that use it.\n\n## The eye\n| Part | Job |\n|---|---|\n| Cornea | Does most of the refraction |\n| Iris and pupil | Control how much light enters |\n| Crystalline lens | Fine focusing (accommodation) through the ciliary muscles |\n| Retina | Forms a real, inverted image; optic nerve carries it to the brain |\n\nThe near point of a normal young adult is about 25 cm and the far point is infinity.\n\n| Defect | Problem | Correction |\n|---|---|---|\n| Myopia | Distant objects blurred; image in front of retina | Concave lens |\n| Hypermetropia | Near objects blurred; image behind retina | Convex lens |\n| Presbyopia | Accommodation weakens with age | Often bifocals |\n| Cataract | Lens turns cloudy | Surgery |\n\n## Light in the sky\n- **Dispersion:** a prism splits white light into VIBGYOR; red bends least, violet most.\n- **Rainbow:** refraction, dispersion and internal reflection in raindrops; seen opposite the Sun.\n- **Twinkling:** atmospheric refraction changes constantly; planets, being extended sources, do not twinkle.\n- **Advance sunrise and delayed sunset:** about 2 minutes each, again by refraction.\n- **Blue sky:** air molecules scatter short wavelengths most. Above the atmosphere the sky looks dark.\n- **Red danger lamps:** red is scattered least.\n- **Tyndall effect:** a beam becomes visible in smoke or mist.\n\n## Acids, bases and daily life\n| Source | Acid |\n|---|---|\n| Vinegar | Acetic |\n| Ant sting | Formic |\n| Citrus | Citric |\n| Curd | Lactic |\n| Spinach | Oxalic |\n| Tamarind, grapes | Tartaric |\n\n**Indicators:** litmus (from lichens) is red in acid and blue in base; turmeric turns red in base; China rose gives magenta in acid and green in base; phenolphthalein is colourless in acid and pink in base.\n\n**Neutralisation:** acid + base → salt + water + heat. So antacids relieve excess stomach acid, moist baking soda soothes an ant bite, lime treats acidic soil, and acidic factory waste is neutralised before release. Acid rain comes from oxides of sulphur, nitrogen and carbon dissolving in rain.\n\n## Chemical changes\n| Type | Example |\n|---|---|\n| Combination | CaO + H₂O → Ca(OH)₂ + heat |\n| Decomposition | CaCO₃ → CaO + CO₂ |\n| Displacement | Fe + CuSO₄ → FeSO₄ + Cu |\n| Double displacement | Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl |\n\nRespiration and composting are exothermic. **Corrosion** is oxidation of a metal: iron rusts reddish brown, silver blackens, copper turns green. **Rancidity** is oxidation of fats and oils; antioxidants, airtight containers and nitrogen flushing delay it.\n\n## Heat †\nMetals conduct; wood and air insulate, so woollens trap air. Heat moves by conduction, convection, radiation. Water boils lower at altitude; **pressure cookers** raise the boiling point. Evaporation cools (sweat, earthen pots). White reflects, black absorbs. Water is densest at **4 °C**, so lakes freeze from the top.\n\n## Light (quick recap) †\nBlue sky: Rayleigh **scattering**. Red sunsets: longer path. Rainbow: refraction, dispersion, total internal reflection. A straw looks bent: refraction. Mirage and optical fibres: total internal reflection. Concave mirrors for shaving; convex for rear view. Myopia corrected by concave lens, hypermetropia by convex.\n\n## Sound and mechanics †\nSound needs a medium; faster in solids. Lightning is seen before thunder is heard. Inertia throws passengers forward; friction lets us walk; rockets use Newton's third law. Sharp knives raise pressure. Ships float by buoyancy (**Archimedes**). Salt water gives more buoyancy.\n\n## Chemistry and biology †\nRust: iron + oxygen + water (galvanising prevents it). Curd: *Lactobacillus*. Bread rises: CO₂ from yeast. Apples brown: oxidation by enzymes. Soap forms micelles. Onion tears: a sulphur compound. Ant bite: formic acid; baking soda soothes. Vitamin D from sunlight. Antacids neutralise stomach acid. Vitamins: A night blindness, B1 beriberi, C scurvy, D rickets, K clotting.",
  "revisionNote": "- Water densest at 4 °C\n- Scattering: blue sky\n- Concave lens for myopia",
  "probableTypes": [
   {
@@ -12,6 +12,27 @@
    "type": "Deficiency",
    "example": "Vitamin and disease.",
    "why": "Recall."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Science, Class X: The Human Eye and the Colourful World",
+   "publisher": "NCERT",
+   "url": "https://ncert.nic.in/textbook/pdf/jesc110.pdf",
+   "supports": "Eye, defects, dispersion, refraction, scattering"
+  },
+  {
+   "title": "Science: Acids, Bases and Salts",
+   "publisher": "NCERT",
+   "url": "https://ncert.nic.in/textbook/pdf/gesc104.pdf",
+   "supports": "Acids, bases, indicators, neutralisation"
+  },
+  {
+   "title": "Science, Class X: Chemical Reactions and Equations",
+   "publisher": "NCERT",
+   "url": "https://ncert.nic.in/textbook/pdf/jesc101.pdf",
+   "supports": "Reaction types, corrosion, rancidity"
   }
  ]
 }

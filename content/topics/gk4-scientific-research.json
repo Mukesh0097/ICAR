@@ -1,7 +1,7 @@
 {
  "id": "gk4-scientific-research",
- "explanation": "## Basics\nScientific research is organised inquiry to find new knowledge. **Basic** research seeks understanding; **applied** research solves problems.\n\n## Institutions\n| Body | Field | Founded |\n|---|---|---|\n| CSIR | Industrial research | 1942 |\n| DAE / BARC | Atomic energy | 1954 (BARC Trombay) |\n| DRDO | Defence | 1958 |\n| ISRO | Space | 1969 |\n| ICAR | Agriculture | 1929 |\n| ICMR | Medicine | 1911 (as IRFA) |\n| DBT | Biotechnology | 1986 |\n| IMD | Weather | 1875 |\n\n**ANRF** (Anusandhan National Research Foundation, 2023) funds research.\n\n## Milestones\nAryabhata (first satellite, 1975); SLV-3 (1980); Pokhran I (1974) and II (1998); Chandrayaan-1 (2008); Mangalyaan (2013 launch, orbit 2014); Chandrayaan-3 landing (23 August 2023, now **National Space Day**); Aditya-L1 (2023); SpaDeX docking (2025). Launchers: PSLV, GSLV, LVM3; Sriharikota is the launch site.\n\n## Scientists\nC. V. Raman (Raman effect, 28 February 1928, National Science Day; Nobel 1930), S. N. Bose (Bose-Einstein statistics), Homi Bhabha (atomic programme), Vikram Sarabhai (space), J. C. Bose, Meghnad Saha, Ramanujan, A. P. J. Abdul Kalam, Har Gobind Khorana (genetic code, Nobel 1968), M. S. Swaminathan.\n\n## Method\nQuestion → hypothesis → experiment (control, replication) → analysis → conclusion; **intellectual property** via patents.",
- "revisionNote": "- Raman effect 28 Feb\n- ISRO 1969; DRDO 1958\n- Space Day 23 August",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Recent space milestones\n| Date | Event |\n|---|---|\n| 30 December 2024 | PSLV-C60 launches the two SpaDeX satellites |\n| 16 January 2025 | SpaDeX docking achieved |\n| 25 June 2025 | Shubhanshu Shukla flies on Axiom-4 to the space station for an 18-day stay |\n| 30 July 2025 | NISAR launched on GSLV-F16 |\n| 2 November 2025 | LVM3-M5 launches CMS-03 |\n| 12 January 2026 | PSLV-C62 mission fails at the third stage |\n| 4 September 2026 | GSLV-F17 places EOS-05 |\n| 30 October 2026 | GSLV-F18 launches NVS-03, restoring NavIC service |\n\nThe first uncrewed Gaganyaan mission (G1) was planned for early 2027 at the time of compiling.\n\n## Basics †\nScientific research is organised inquiry to find new knowledge. **Basic** research seeks understanding; **applied** research solves problems.\n\n## Institutions †\n| Body | Field | Founded |\n|---|---|---|\n| CSIR | Industrial research | 1942 |\n| DAE / BARC | Atomic energy | 1954 (BARC Trombay) |\n| DRDO | Defence | 1958 |\n| ISRO | Space | 1969 |\n| ICAR | Agriculture | 1929 |\n| ICMR | Medicine | 1911 (as IRFA) |\n| DBT | Biotechnology | 1986 |\n| IMD | Weather | 1875 |\n\n**ANRF** (Anusandhan National Research Foundation, 2023) funds research.\n\n## Milestones †\nAryabhata (first satellite, 1975); SLV-3 (1980); Pokhran I (1974) and II (1998); Chandrayaan-1 (2008); Mangalyaan (2013 launch, orbit 2014); Chandrayaan-3 landing (23 August 2023, now **National Space Day**); Aditya-L1 (2023); SpaDeX docking (2025). Launchers: PSLV, GSLV, LVM3; Sriharikota is the launch site.\n\n## Scientists †\nC. V. Raman (Raman effect, 28 February 1928, National Science Day; Nobel 1930), S. N. Bose (Bose-Einstein statistics), Homi Bhabha (atomic programme), Vikram Sarabhai (space), J. C. Bose, Meghnad Saha, Ramanujan, A. P. J. Abdul Kalam, Har Gobind Khorana (genetic code, Nobel 1968), M. S. Swaminathan.\n\n## Method †\nQuestion → hypothesis → experiment (control, replication) → analysis → conclusion; **intellectual property** via patents.",
+ "revisionNote": "- Raman effect 28 Feb\n- ISRO 1969; DRDO 1958\n- Space Day 23 August\n- SpaDeX docking 16 Jan 2025\n- NISAR 30 Jul 2025",
  "probableTypes": [
   {
    "type": "Organisation field",
@@ -12,6 +12,21 @@
    "type": "Missions",
    "example": "Year of a landing.",
    "why": "Recall."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Department of Space: achievements in 2025",
+   "publisher": "Press Information Bureau",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2205387",
+   "supports": "2025 missions"
+  },
+  {
+   "title": "Achievements of Department of Space, 2026",
+   "publisher": "ISRO",
+   "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+   "supports": "2026 missions"
   }
  ]
 }

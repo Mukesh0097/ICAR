@@ -1,6 +1,6 @@
 {
  "id": "gk2-current-events",
- "explanation": "## Basics\nThis page covers notable events of **2026**, compiled in late December 2026 from news sources. Check PIB (pib.gov.in) for anything near the exam date, since events keep changing.\n\n## Agriculture and economy\n- **Union Budget 2026-27** presented on 1 February 2026; it announced **Bharat-VISTAAR** (multilingual AI farm advisory), a Coconut Promotion Scheme, a cashew and cocoa programme and development of 500 reservoirs and Amrit Sarovars.\n- **Kharif 2026-27 MSP** (May): common paddy ₹2,441, arhar ₹8,450, moong ₹8,780 per quintal.\n- **Rabi 2027-28 MSP** (30 September): wheat ₹2,610, masur ₹7,390, rapeseed-mustard ₹6,613, safflower ₹7,215.\n- 2025-26 foodgrain output was reported as a record, about **378.5 million tonnes**.\n- UN **International Year of the Woman Farmer** and of **Rangelands and Pastoralists**.\n\n## Summits\n**India AI Impact Summit** (New Delhi, February); **BRICS Summit** hosted by India (New Delhi, September); SCO Summit at Bishkek; **COP31** at Antalya, Türkiye (November); CBD COP17 at Yerevan; WTO MC14 at Yaoundé; G7 at Évian.\n\n## Sports\nIndia won the **ICC Men's T20 World Cup** (co-hosted with Sri Lanka), beating New Zealand in the final. **FIFA World Cup** (USA, Canada, Mexico): Spain beat Argentina. **Asian Games** at Aichi-Nagoya, Japan: India 4th with 85 medals (21 gold). **Commonwealth Games** at Glasgow: India 4th with 39 medals.\n\n## Awards\nNobel Peace Prize 2026: **Navi Pillay** (South Africa). Jnanpith: **R. Vairamuthu**. 131 Padma awards announced.\n\n## Routine\nKeep one page per month: who, what, where, why it matters.",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Sports tallies and space, checked against official releases\n- **Commonwealth Games, Glasgow** (23 July to 2 August 2026): India fourth, 39 medals.\n- **Asian Games, Aichi-Nagoya** (19 September to 4 October 2026): India fourth, 85 medals.\n- **Asian Para Games, Aichi-Nagoya** (18 to 24 October 2026): India fourth with a record 114 medals (30 gold).\n- **Space:** GSLV-F17 placed EOS-05 (4 September) and GSLV-F18 launched NVS-03 (30 October).\n\n## Basics †\nThis page covers notable events of **2026**, compiled in late December 2026 from news sources. Check PIB (pib.gov.in) for anything near the exam date, since events keep changing.\n\n## Agriculture and economy †\n- **Union Budget 2026-27** presented on 1 February 2026; it announced **Bharat-VISTAAR** (multilingual AI farm advisory), a Coconut Promotion Scheme, a cashew and cocoa programme and development of 500 reservoirs and Amrit Sarovars.\n- **Kharif 2026-27 MSP** (May): common paddy ₹2,441, arhar ₹8,450, moong ₹8,780 per quintal.\n- **Rabi 2027-28 MSP** (30 September): wheat ₹2,610, masur ₹7,390, rapeseed-mustard ₹6,613, safflower ₹7,215.\n- 2025-26 foodgrain output was reported as a record, about **378.5 million tonnes**.\n- UN **International Year of the Woman Farmer** and of **Rangelands and Pastoralists**.\n\n## Summits †\n**India AI Impact Summit** (New Delhi, February); **BRICS Summit** hosted by India (New Delhi, September); SCO Summit at Bishkek; **COP31** at Antalya, Türkiye (November); CBD COP17 at Yerevan; WTO MC14 at Yaoundé; G7 at Évian.\n\n## Sports †\nIndia won the **ICC Men's T20 World Cup** (co-hosted with Sri Lanka), beating New Zealand in the final. **FIFA World Cup** (USA, Canada, Mexico): Spain beat Argentina. **Asian Games** at Aichi-Nagoya, Japan: India 4th with 85 medals (21 gold, 27 silver, 37 bronze). **Commonwealth Games** at Glasgow: India 4th with 39 medals (13 gold, 17 silver, 9 bronze).\n\n## Awards †\nNobel Peace Prize 2026: **Navi Pillay** (South Africa). Jnanpith: **R. Vairamuthu**. 131 Padma awards announced.\n\n## Routine †\nKeep one page per month: who, what, where, why it matters.",
  "revisionNote": "- AI summit and BRICS in New Delhi\n- T20 World Cup: India\n- COP31 Antalya",
  "probableTypes": [
   {
@@ -12,6 +12,21 @@
    "type": "Days and themes",
    "example": "Date of a national day.",
    "why": "Recall."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Year-End Review 2026, Department of Sports",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350528&reg=1&lang=1",
+   "supports": "Games dates and medal tallies"
+  },
+  {
+   "title": "Achievements of Department of Space, 2026",
+   "publisher": "ISRO",
+   "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+   "supports": "2026 launches"
   }
  ]
 }

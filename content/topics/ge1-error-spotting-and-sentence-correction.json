@@ -1,6 +1,6 @@
 {
  "id": "ge1-error-spotting-and-sentence-correction",
- "explanation": "## Basics\nFind the wrong part or pick the right sentence. Check in this order: verb, pronoun, article, preposition, modifier, word choice.\n\n## Subject-verb agreement\n- The verb agrees with the real subject: \"The quality of the apples **is** good.\"\n- *Each, every, either, neither, everyone, one of* take a singular verb: \"One of the boys **is** here.\"\n- With *either...or / neither...nor*, agree with the nearer subject.\n- *As well as, along with, together with* do not make the subject plural.\n- *The number of* is singular; *a number of* is plural.\n- Sums, distances and periods as one unit are singular: \"Ten kilometres **is** far.\"\n\n## Tenses\n*Since* (point) and *for* (period) go with the perfect tenses. Past perfect shows the earlier of two past actions. No \"will\" in *if/when* clauses: \"If it **rains**, we will stay.\" Unreal conditions: \"If I **were** you\".\n\n## Pronouns, articles, adjectives\n*Between you and **me***. *Less* for uncountables, *fewer* for countables. *An* before a vowel sound (an hour, a university). No article before most uncountables (advice, information, furniture, equipment have no plural). *Elder* within family; *older* otherwise. Comparatives: *superior to, senior to, prefer X to Y*.\n\n## Prepositions and fixed forms\n*Good at, afraid of, married to, comply with, consist of, abide by, die of, discuss* (no \"about\"). *No sooner ... than; hardly/scarcely ... when; not only ... but also; lest ... should; though ... yet* (not \"but\").\n\n## Modifiers and parallelism\nA participle must attach to the right noun; keep lists parallel (\"reading, writing and swimming\").",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Method\nRead the whole sentence, find the subject and verb, then check in this order: agreement, tense, pronoun, article, preposition, modifier, parallelism, word choice.\n\n## Agreement: the core rules\n| Rule | Correct form |\n|---|---|\n| Subjects joined by *and* are plural | Ravi and Meena **are** here |\n| Singular subjects joined by *or/nor* are singular | Neither the cup nor the plate **is** clean |\n| With *or/nor*, agree with the nearer subject | The officer or the clerks **are** responsible |\n| A phrase between subject and verb changes nothing | One of the bags **is** torn |\n| *Each, everyone, nobody, either* are singular | Each of the girls **has** a book |\n| *News, mathematics, measles* are singular | The news **is** good |\n| A sum of money as one amount is singular | Fifty rupees **is** enough |\n| *Scissors, trousers* are plural | The scissors **are** blunt |\n| *There is/are* agrees with what follows | There **are** two reasons |\n| Collective nouns are usually singular | The committee **meets** today |\n| *As well as, along with, including* add no plural | The teacher, with her pupils, **is** coming |\n\n## Dangling modifiers\nThe doer of an opening phrase must be the subject of the main clause.\n- Wrong: *Having arrived late, a written excuse was needed.*\n- Right: *Having arrived late, the captain needed a written excuse.*\n\nFix by naming the doer, or by turning the phrase into a full clause: *Because Maria did not know his name, it was difficult to introduce him.*\n\n## Parallel structure\nItems joined by *and/or* or listed after a colon take the same form.\n- Wrong: *hiking, swimming and to ride a bicycle*\n- Right: *hiking, swimming and riding a bicycle*\n\n## Worked examples †\n1. *The list of items are on the desk.* → **is** (subject is *list*).\n2. *He is senior than me.* → **senior to**.\n3. *We discussed about the plan.* → delete **about**.\n\n## Tenses †\n*Since* (point) and *for* (period) go with the perfect tenses. Past perfect shows the earlier of two past actions. No \"will\" in *if/when* clauses: \"If it **rains**, we will stay.\" Unreal conditions: \"If I **were** you\".\n\n## Pronouns, articles, adjectives †\n*Between you and **me***. *Less* for uncountables, *fewer* for countables. *An* before a vowel sound (an hour, a university). No article before most uncountables (advice, information, furniture, equipment have no plural). *Elder* within family; *older* otherwise. Comparatives: *superior to, senior to, prefer X to Y*.\n\n## Prepositions and fixed forms †\n*Good at, afraid of, married to, comply with, consist of, abide by, die of, discuss* (no \"about\"). *No sooner ... than; hardly/scarcely ... when; not only ... but also; lest ... should; though ... yet* (not \"but\").\n\n## Modifiers and parallelism †\nA participle must attach to the right noun; keep lists parallel (\"reading, writing and swimming\").",
  "revisionNote": "- One of + plural noun + singular verb\n- No sooner than; hardly when\n- Advice, information: uncountable",
  "probableTypes": [
   {
@@ -12,6 +12,27 @@
    "type": "Fill the form",
    "example": "Choose the correct verb.",
    "why": "Standard."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Subject/Verb Agreement",
+   "publisher": "Purdue Online Writing Lab",
+   "url": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+   "supports": "Agreement rules"
+  },
+  {
+   "title": "Dangling Modifiers",
+   "publisher": "Purdue Online Writing Lab",
+   "url": "https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html",
+   "supports": "Modifier rule and fixes"
+  },
+  {
+   "title": "Parallel Structure",
+   "publisher": "Purdue Online Writing Lab",
+   "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parallel_structure.html",
+   "supports": "Parallelism rules"
   }
  ]
 }

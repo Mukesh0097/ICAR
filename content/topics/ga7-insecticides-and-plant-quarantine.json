@@ -1,17 +1,43 @@
 {
  "id": "ga7-insecticides-and-plant-quarantine",
- "explanation": "## Basics\nAn **insecticide law** controls which pesticides may be made and sold; **plant quarantine** stops pests entering with plant material.\n\n## Pesticide law\n**Insecticides Act 1968** (Rules 1971). **Central Insecticides Board** advises; **Registration Committee** registers. Licensing by states; **Central Insecticides Laboratory** at Faridabad for analysis; inspectors and insecticide analysts.\n\n## Toxicity labels (by oral LD50, mg/kg)\n| Colour | Class | LD50 |\n|---|---|---|\n| Red | Extremely toxic | 1-50 |\n| Yellow | Highly toxic | 51-500 |\n| Blue | Moderately toxic | 501-5000 |\n| Green | Slightly toxic | above 5000 |\n\n**LD50**: dose killing half of test animals; lower means more toxic. **Waiting period**: interval between last spray and harvest. **MRL**: maximum residue limit (FSSAI).\n\n## Plant quarantine\n**Destructive Insects and Pests Act 1914**; **Plant Quarantine (Regulation of Import into India) Order 2003**. Implemented by the **Directorate of Plant Protection, Quarantine and Storage** (Faridabad). Imports need a permit and a **phytosanitary certificate**. **NBPGR** handles quarantine of germplasm. International: **IPPC** (1951, under FAO), **SPS Agreement** (WTO), **Codex Alimentarius** (FAO and WHO).\n\n**Domestic quarantine** restricts movement between states (e.g. banana bunchy top, San Jose scale, potato wart and golden nematode).\n\n## Pest management\n**IPM** prefers cultural, biological and mechanical controls, with chemicals as last resort, using economic threshold levels.",
- "revisionNote": "- Act 1968; CIB and RC\n- Red < 50 LD50\n- DIP Act 1914; PQ Order 2003",
+ "explanation": "> How to read this chapter: sections rest on the public sources listed under Sources. Anything marked † is standard knowledge or an earlier note that was **not** checked against them. Figures and scheme details change, so note the year.\n\n## Introduction\nTwo legal shields protect Indian farming: **pesticide law** decides which chemicals may be made, sold and used, and **plant quarantine** keeps harmful pests from entering or spreading with plant material.\n\n## Insecticides Act, 1968\nIn force from **1 August 1971**, with the Insecticides Rules, 1971.\n\n| Section | Subject |\n|---|---|\n| 3 | Definitions, including “insecticide” and “misbranded” |\n| 4 | **Central Insecticides Board**: technical advice to Centre and States |\n| 5 | **Registration Committee**: chairman and up to five Board members; checks formulae and claims of efficacy and safety |\n| 9 | Registration, generally decided within twelve months |\n| 10, 11 | Appeal to the Central Government within 30 days; revision |\n| 12 to 15 | State licensing officers grant, renew and revoke licences |\n| 16 | **Central Insecticides Laboratory** (set up 1981) |\n| 17, 18 | No import, manufacture, sale or use of misbranded, unregistered or prohibited insecticides |\n| 19, 20 | Insecticide analysts and inspectors, who may have no financial interest in the trade |\n| 21, 22 | Inspectors' powers; stop sale up to 20 days, take samples |\n| 29 | Punishment, up to two years' imprisonment for serious first offences |\n\nRegistration is central; licences to manufacture and sell are granted by states.\n\n## Toxicity labels †\n| Label colour | Class | Oral LD₅₀ (mg/kg) |\n|---|---|---|\n| Red | Extremely toxic | 1 to 50 |\n| Yellow | Highly toxic | 51 to 500 |\n| Blue | Moderately toxic | 501 to 5000 |\n| Green | Slightly toxic | above 5000 |\n\n**LD₅₀** is the dose that kills half the test animals: lower means more poisonous. The **waiting period** is the gap between last spray and harvest; **MRL** is the maximum residue limit.\n\n## Plant quarantine\n- **Destructive Insects and Pests Act, 1914** is the parent law.\n- **Plant Quarantine (Regulation of Import into India) Order, 2003** governs imports.\n- The **Directorate of Plant Protection, Quarantine and Storage**, Faridabad, set up in **1946** on the recommendation of the Woodhead Commission, inspects imports and exports, issues **import permits** and **phytosanitary certificates** and orders fumigation.\n- **NBPGR** handles quarantine of germplasm †.\n- **Domestic quarantine** limits movement between states, for example for banana bunchy top and golden nematode †.\n\nThe Directorate also has the **Locust Warning Organisation** for the desert areas of Rajasthan and Gujarat, with a field station at Bikaner, and has promoted **integrated pest management** since 1985 through farmer field schools.\n\n## International framework †\nIPPC (1951, under FAO), the WTO Sanitary and Phytosanitary Agreement and Codex Alimentarius (FAO and WHO).\n\n## More facts to know †\n- **Economic injury level** is the pest density causing economic damage; the **economic threshold level**, set below it, is when control starts.\n- *Trichogramma* parasitises borer eggs; Bt comes from *Bacillus thuringiensis*; neem products act through azadirachtin.\n- Endosulfan was banned by order of the Supreme Court.\n\n## Common misconceptions †\n- *“Registration lets anyone sell the product.”* A state licence is still needed.\n- *“Green label means harmless.”* It is only the least toxic class.\n\n## Examination angles\nAct to year, body to function, label colour and LD₅₀, quarantine documents.",
+ "revisionNote": "- Insecticides Act 1968, in force 1 Aug 1971\n- CIB s.4 advises; RC s.5 registers; CIL s.16\n- States license; Centre registers\n- Red > yellow > blue > green (toxicity)\n- DIP Act 1914; PQ Order 2003\n- DPPQS Faridabad, 1946\n- Phytosanitary certificate",
  "probableTypes": [
   {
-   "type": "Label colour",
-   "example": "Most toxic triangle.",
-   "why": "Very common."
+   "type": "Function",
+   "example": "Which body registers insecticides?",
+   "why": "Registration Committee."
   },
   {
-   "type": "Law year",
-   "example": "Year of the Insecticides Act.",
-   "why": "Recall."
+   "type": "Classification",
+   "example": "LD50 of 300 mg/kg has which label?",
+   "why": "Yellow."
+  },
+  {
+   "type": "Year",
+   "example": "Year of the DIP Act.",
+   "why": "1914."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "The Insecticides Act, 1968",
+   "publisher": "India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/13595/1/the_insecticides_act,1968.pdf",
+   "supports": "Sections and penalties"
+  },
+  {
+   "title": "RTI manual 2024",
+   "publisher": "Directorate of Plant Protection, Quarantine and Storage",
+   "url": "https://ppqs.gov.in/sites/default/files/rti_manual_in_english_2024_0.pdf",
+   "supports": "DPPQ&S, CIB&RC, CIL, quarantine, locust, IPM"
+  },
+  {
+   "title": "Acts and rules",
+   "publisher": "Directorate of Plant Protection, Quarantine and Storage",
+   "url": "https://ppqs.gov.in/acts",
+   "supports": "Acts and orders in force"
   }
  ]
 }

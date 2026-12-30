@@ -1,6 +1,6 @@
 {
  "id": "ge3-sentence-arrangement-and-completion",
- "explanation": "## Basics\nPut jumbled parts in order, or fill a blank so the sentence makes sense.\n\n## Para jumbles\nFind the **opener** (introduces the subject, no pronoun or connector), then **pairs** (pronoun to noun, article *a* before *the*, cause before effect, time order), then the **conclusion** (*thus, therefore, finally*).\n\n## Sentence completion\nRead the clue words: contrast (*although, but, yet, however*), cause (*because, since*), result (*so, therefore*), condition (*if, unless*), addition (*moreover, besides*), purpose (*so that, in order to*). Check grammar: tense, preposition and collocation (*make a decision, do homework, take a risk*).\n\n## Collocations\nheavy rain, strong tea, commit a mistake, pay attention, raise a question, keep a promise, draw a conclusion.",
+ "explanation": "> These language notes are standard usage written for this app and were not checked against a cited reference.\n\n## Basics\nPut jumbled parts in order, or fill a blank so the sentence makes sense.\n\n## Para jumbles\nFind the **opener** (introduces the subject, no pronoun or connector), then **pairs** (pronoun to noun, article *a* before *the*, cause before effect, time order), then the **conclusion** (*thus, therefore, finally*).\n\n## Sentence completion\nRead the clue words: contrast (*although, but, yet, however*), cause (*because, since*), result (*so, therefore*), condition (*if, unless*), addition (*moreover, besides*), purpose (*so that, in order to*). Check grammar: tense, preposition and collocation (*make a decision, do homework, take a risk*).\n\n## Collocations\nheavy rain, strong tea, commit a mistake, pay attention, raise a question, keep a promise, draw a conclusion.\n\n## Worked para jumble\nP: *It* then moves to the roots. Q: *A farmer* opens the field channel. R: *Water* flows along the furrow. S: Thus the crop is irrigated.\n\n**Order: Q R P S.** Q introduces the actor, R brings in water, P uses *it* for water, and S concludes with *thus*.\n\n## Worked completion\n*The rain was heavy, ____ the match continued.* The clauses contrast, so **yet** fits; *so* and *because* reverse the logic.",
  "revisionNote": "- Opener has no pronoun\n- Use connectors to pick the word",
  "probableTypes": [
   {
@@ -13,5 +13,7 @@
    "example": "Choose the word that fits.",
    "why": "Standard."
   }
- ]
+ ],
+ "status": "generated",
+ "sources": []
 }
