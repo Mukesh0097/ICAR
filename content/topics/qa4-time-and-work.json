@@ -1,7 +1,7 @@
 {
  "id": "qa4-time-and-work",
- "explanation": "## Basics\nIf A finishes a job in n days, A does 1/n of it per day.\n\n## Going deeper\nTogether, rates add: two workers taking a and b days need ab/(a+b). M1 D1 H1 / W1 = M2 D2 H2 / W2. A leak or outlet pipe has a negative rate. The LCM method takes total work as the LCM of the days.\n\n## Example\nOne takes 6 days, another 3: together 2 days.\n\n## Important for the exam\n- Wages are shared in the ratio of work done",
- "revisionNote": "- Together = ab/(a+b)\n- M×D×H ∝ work",
+ "explanation": "## Basics\nIf A finishes a job in n days, A does **1/n** per day.\n\n## 1. Working together\nA in a days and B in b days: together ab/(a+b) days.\n\n## 2. LCM method\nTake total work = LCM of the days; each person's units per day follow.\n\n## 3. Man-days\nM₁D₁H₁/W₁ = M₂D₂H₂/W₂.\n\n## 4. Efficiency\nTwice as efficient means half the time. Wages are shared in the ratio of work done.\n\n## 5. Pipes and cisterns\nAn inlet adds, an outlet subtracts: net rate = 1/a − 1/b.\n\n## Worked examples\n1. **A 12 days, B 24 days:** together 12×24/36 = **8 days**.\n2. **A, B, C in 6, 8, 12 days:** LCM 24 units; rates 4+3+2 = 9; time **8/3 days**.\n3. **15 men finish in 20 days; 25 men** need 15×20/25 = **12 days**.\n4. **Inlet 4 h, outlet 6 h:** net 1/4 − 1/6 = 1/12, so **12 h**.",
+ "revisionNote": "- Rate = 1/days\n- ab/(a+b)\n- M1D1 = M2D2\n- Outlet subtracts",
  "probableTypes": [
   {
    "type": "Joint work",

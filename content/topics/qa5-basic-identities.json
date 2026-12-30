@@ -1,7 +1,7 @@
 {
  "id": "qa5-basic-identities",
- "explanation": "## Basics\nAn **identity** is an equation true for every value.\n\n## Going deeper\n- (a±b)² = a² ± 2ab + b²\n- a² − b² = (a+b)(a−b)\n- a³ ± b³ = (a±b)(a² ∓ ab + b²)\n- (a+b+c)² = a²+b²+c² + 2(ab+bc+ca)\n\nIf x + 1/x = k then x² + 1/x² = k² − 2 and x³ + 1/x³ = k³ − 3k. If a+b+c = 0 then a³+b³+c³ = 3abc.\n\n## Example\n99² = (100−1)² = 9801.\n\n## Important for the exam\n- The x + 1/x family is asked repeatedly",
- "revisionNote": "- x²+1/x² = k²−2\n- a+b+c=0 ⇒ Σa³ = 3abc",
+ "explanation": "## Basics\nAn **identity** is true for every value of the variables.\n\n## 1. Squares\n(a+b)² = a² + 2ab + b²; (a−b)² = a² − 2ab + b²; a² − b² = (a+b)(a−b); (a+b)² − (a−b)² = 4ab.\n\n## 2. Cubes\n(a+b)³ = a³ + b³ + 3ab(a+b); a³ + b³ = (a+b)(a² − ab + b²); a³ − b³ = (a−b)(a² + ab + b²).\n\n## 3. Three terms\n(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). a³+b³+c³−3abc = (a+b+c)(a²+b²+c²−ab−bc−ca); so if a+b+c = 0 then a³+b³+c³ = 3abc.\n\n## 4. x + 1/x forms\nIf x + 1/x = k then x² + 1/x² = k² − 2 and x³ + 1/x³ = k³ − 3k.\n\n## Worked examples\n1. **103² = (100+3)²** = 10000 + 600 + 9 = **10609**.\n2. **97 × 103** = 100² − 3² = **9991**.\n3. **x + 1/x = 4:** x² + 1/x² = **14**, x³ + 1/x³ = **52**.\n4. **25³ + (−12)³ + (−13)³:** the sum of bases is 0, so it equals 3×25×12×13 = **11700**.",
+ "revisionNote": "- a²−b²=(a+b)(a−b)\n- x+1/x=k: squares k²−2\n- a+b+c=0 → a³+b³+c³=3abc",
  "probableTypes": [
   {
    "type": "Reciprocal powers",

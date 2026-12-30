@@ -1,0 +1,2862 @@
+[
+ {
+  "id": "qa5-basic-identities-d1",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of 103² is",
+  "options": [
+   "10629",
+   "10409",
+   "10712",
+   "10609"
+  ],
+  "answer": 3,
+  "explanation": "Use (100 ± k)² or (1000 − 1)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d2",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of 98² is",
+  "options": [
+   "9624",
+   "9404",
+   "9604",
+   "9702"
+  ],
+  "answer": 2,
+  "explanation": "Use (100 ± k)² or (1000 − 1)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d3",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of 105² is",
+  "options": [
+   "11045",
+   "11025",
+   "10825",
+   "11130"
+  ],
+  "answer": 1,
+  "explanation": "Use (100 ± k)² or (1000 − 1)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d4",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of 97² is",
+  "options": [
+   "9429",
+   "9409",
+   "9209",
+   "9506"
+  ],
+  "answer": 1,
+  "explanation": "Use (100 ± k)² or (1000 − 1)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d5",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of 111² is",
+  "options": [
+   "12321",
+   "12341",
+   "12121",
+   "12432"
+  ],
+  "answer": 0,
+  "explanation": "Use (100 ± k)² or (1000 − 1)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d6",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The value of 999² is",
+  "options": [
+   "998021",
+   "997801",
+   "999000",
+   "998001"
+  ],
+  "answer": 3,
+  "explanation": "Use (100 ± k)² or (1000 − 1)².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d7",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "97 × 103 =",
+  "options": [
+   "10009",
+   "9981",
+   "9991",
+   "10091"
+  ],
+  "answer": 2,
+  "explanation": "100² − 3².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d8",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "95 × 105 =",
+  "options": [
+   "10025",
+   "9965",
+   "9975",
+   "10075"
+  ],
+  "answer": 2,
+  "explanation": "100² − 5².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d9",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "48 × 52 =",
+  "options": [
+   "2504",
+   "2496",
+   "2486",
+   "2596"
+  ],
+  "answer": 1,
+  "explanation": "50² − 2².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d10",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "199 × 201 =",
+  "options": [
+   "39999",
+   "40001",
+   "39989",
+   "40099"
+  ],
+  "answer": 0,
+  "explanation": "200² − 1².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d11",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "88 × 112 =",
+  "options": [
+   "10144",
+   "9846",
+   "9956",
+   "9856"
+  ],
+  "answer": 3,
+  "explanation": "100² − 12².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d12",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "67 × 73 =",
+  "options": [
+   "4909",
+   "4881",
+   "4991",
+   "4891"
+  ],
+  "answer": 3,
+  "explanation": "70² − 3².",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d13",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If x + 1/x = 3, then x² + 1/x² =",
+  "options": [
+   "9",
+   "11",
+   "7",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "k² − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d14",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If x + 1/x = 4, then x² + 1/x² =",
+  "options": [
+   "16",
+   "14",
+   "18",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "k² − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d15",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If x + 1/x = 5, then x² + 1/x² =",
+  "options": [
+   "23",
+   "25",
+   "27",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "k² − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d16",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If x + 1/x = 6, then x² + 1/x² =",
+  "options": [
+   "34",
+   "36",
+   "38",
+   "32"
+  ],
+  "answer": 0,
+  "explanation": "k² − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d17",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If x + 1/x = 7, then x² + 1/x² =",
+  "options": [
+   "49",
+   "51",
+   "45",
+   "47"
+  ],
+  "answer": 3,
+  "explanation": "k² − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d18",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If x + 1/x = 10, then x² + 1/x² =",
+  "options": [
+   "100",
+   "102",
+   "98",
+   "96"
+  ],
+  "answer": 2,
+  "explanation": "k² − 2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d19",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If x + 1/x = 3, then x³ + 1/x³ =",
+  "options": [
+   "27",
+   "18",
+   "36",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "k³ − 3k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d20",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If x + 1/x = 4, then x³ + 1/x³ =",
+  "options": [
+   "64",
+   "52",
+   "76",
+   "56"
+  ],
+  "answer": 1,
+  "explanation": "k³ − 3k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d21",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If x + 1/x = 5, then x³ + 1/x³ =",
+  "options": [
+   "110",
+   "125",
+   "140",
+   "115"
+  ],
+  "answer": 0,
+  "explanation": "k³ − 3k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d22",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If x + 1/x = 6, then x³ + 1/x³ =",
+  "options": [
+   "216",
+   "234",
+   "204",
+   "198"
+  ],
+  "answer": 3,
+  "explanation": "k³ − 3k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d23",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If x + 1/x = 7, then x³ + 1/x³ =",
+  "options": [
+   "343",
+   "364",
+   "322",
+   "329"
+  ],
+  "answer": 2,
+  "explanation": "k³ − 3k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d24",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b = 9 and ab = 20, then a² + b² =",
+  "options": [
+   "61",
+   "121",
+   "41",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "(a+b)² − 2ab.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d25",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b = 12 and ab = 35, then a² + b² =",
+  "options": [
+   "109",
+   "74",
+   "214",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "(a+b)² − 2ab.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d26",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b = 11 and ab = 24, then a² + b² =",
+  "options": [
+   "73",
+   "97",
+   "169",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "(a+b)² − 2ab.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d27",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b = 15 and ab = 50, then a² + b² =",
+  "options": [
+   "175",
+   "325",
+   "25",
+   "125"
+  ],
+  "answer": 3,
+  "explanation": "(a+b)² − 2ab.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d28",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b = 13 and ab = 40, then a² + b² =",
+  "options": [
+   "129",
+   "249",
+   "9",
+   "89"
+  ],
+  "answer": 3,
+  "explanation": "(a+b)² − 2ab.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d29",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If a + b = 7 and ab = 10, then a³ + b³ =",
+  "options": [
+   "343",
+   "273",
+   "133",
+   "553"
+  ],
+  "answer": 2,
+  "explanation": "(a+b)³ − 3ab(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d30",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If a + b = 9 and ab = 18, then a³ + b³ =",
+  "options": [
+   "729",
+   "243",
+   "567",
+   "1215"
+  ],
+  "answer": 1,
+  "explanation": "(a+b)³ − 3ab(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d31",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If a + b = 8 and ab = 12, then a³ + b³ =",
+  "options": [
+   "224",
+   "512",
+   "416",
+   "800"
+  ],
+  "answer": 0,
+  "explanation": "(a+b)³ − 3ab(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d32",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If a + b = 10 and ab = 21, then a³ + b³ =",
+  "options": [
+   "370",
+   "1000",
+   "790",
+   "1630"
+  ],
+  "answer": 0,
+  "explanation": "(a+b)³ − 3ab(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d33",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If a + b = 12 and ab = 32, then a³ + b³ =",
+  "options": [
+   "1728",
+   "1344",
+   "2880",
+   "576"
+  ],
+  "answer": 3,
+  "explanation": "(a+b)³ − 3ab(a+b).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d34",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of (15)³ + (-7)³ + (-8)³ is",
+  "options": [
+   "0",
+   "840",
+   "2520",
+   "-2520"
+  ],
+  "answer": 2,
+  "explanation": "The bases add to zero, so it is 3abc.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d35",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of (20)³ + (-11)³ + (-9)³ is",
+  "options": [
+   "0",
+   "5940",
+   "1980",
+   "-5940"
+  ],
+  "answer": 1,
+  "explanation": "The bases add to zero, so it is 3abc.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d36",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of (13)³ + (-6)³ + (-7)³ is",
+  "options": [
+   "0",
+   "1638",
+   "546",
+   "-1638"
+  ],
+  "answer": 1,
+  "explanation": "The bases add to zero, so it is 3abc.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d37",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of (30)³ + (-18)³ + (-12)³ is",
+  "options": [
+   "19440",
+   "0",
+   "6480",
+   "-19440"
+  ],
+  "answer": 0,
+  "explanation": "The bases add to zero, so it is 3abc.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d38",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The value of (14)³ + (-5)³ + (-9)³ is",
+  "options": [
+   "0",
+   "630",
+   "-1890",
+   "1890"
+  ],
+  "answer": 3,
+  "explanation": "The bases add to zero, so it is 3abc.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d39",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b + c = 6 and a² + b² + c² = 14, then ab + bc + ca =",
+  "options": [
+   "22",
+   "25",
+   "11",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "[(Σa)² − Σa²]/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d40",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b + c = 10 and a² + b² + c² = 38, then ab + bc + ca =",
+  "options": [
+   "62",
+   "69",
+   "31",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "[(Σa)² − Σa²]/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d41",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b + c = 12 and a² + b² + c² = 50, then ab + bc + ca =",
+  "options": [
+   "94",
+   "47",
+   "97",
+   "19"
+  ],
+  "answer": 1,
+  "explanation": "[(Σa)² − Σa²]/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d42",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b + c = 9 and a² + b² + c² = 29, then ab + bc + ca =",
+  "options": [
+   "26",
+   "52",
+   "55",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "[(Σa)² − Σa²]/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d43",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b + c = 11 and a² + b² + c² = 45, then ab + bc + ca =",
+  "options": [
+   "76",
+   "83",
+   "17",
+   "38"
+  ],
+  "answer": 3,
+  "explanation": "[(Σa)² − Σa²]/2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d44",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (67² − 33²) ÷ (67 − 33)",
+  "options": [
+   "34",
+   "2211",
+   "200",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "It simplifies to a + b.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d45",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (85² − 15²) ÷ (85 − 15)",
+  "options": [
+   "70",
+   "1275",
+   "100",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": "It simplifies to a + b.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d46",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (0.76² − 0.24²) ÷ (0.76 − 0.24)",
+  "options": [
+   "0.52",
+   "1",
+   "0.18",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "It simplifies to a + b.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d47",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Evaluate (58² − 42²) ÷ (58 − 42)",
+  "options": [
+   "100",
+   "16",
+   "2436",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "It simplifies to a + b.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d48",
+  "topicId": "qa5-basic-identities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "If a + b + c = 0, then a³ + b³ + c³ equals",
+  "options": [
+   "3abc",
+   "0",
+   "abc",
+   "(a+b+c)²"
+  ],
+  "answer": 0,
+  "explanation": "From the factorisation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-basic-identities-d49",
+  "topicId": "qa5-basic-identities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): (a+b)² is not equal to a² + b² in general.\nReason (R): The expansion contains the term 2ab.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Unless ab = 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d1",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√72 simplifies to",
+  "options": [
+   "2√6",
+   "7√2",
+   "6√2",
+   "6√3"
+  ],
+  "answer": 2,
+  "explanation": "√(36×2).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d2",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√50 simplifies to",
+  "options": [
+   "2√5",
+   "5√2",
+   "6√2",
+   "5√3"
+  ],
+  "answer": 1,
+  "explanation": "√(25×2).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d3",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√75 simplifies to",
+  "options": [
+   "3√5",
+   "5√3",
+   "6√3",
+   "5√4"
+  ],
+  "answer": 1,
+  "explanation": "√(25×3).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d4",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√48 simplifies to",
+  "options": [
+   "4√3",
+   "3√4",
+   "5√3",
+   "4√4"
+  ],
+  "answer": 0,
+  "explanation": "√(16×3).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d5",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√200 simplifies to",
+  "options": [
+   "2√10",
+   "11√2",
+   "10√3",
+   "10√2"
+  ],
+  "answer": 3,
+  "explanation": "√(100×2).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d6",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√98 simplifies to",
+  "options": [
+   "2√7",
+   "8√2",
+   "7√2",
+   "7√3"
+  ],
+  "answer": 2,
+  "explanation": "√(49×2).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d7",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "√108 simplifies to",
+  "options": [
+   "3√6",
+   "7√3",
+   "6√3",
+   "6√4"
+  ],
+  "answer": 2,
+  "explanation": "√(36×3).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d8",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "5√2 + 3√2 =",
+  "options": [
+   "8√4",
+   "8√2",
+   "15√2",
+   "9√2"
+  ],
+  "answer": 1,
+  "explanation": "Like surds add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d9",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "6√3 + 4√3 =",
+  "options": [
+   "10√3",
+   "10√6",
+   "24√3",
+   "10√9"
+  ],
+  "answer": 0,
+  "explanation": "Like surds add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d10",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "7√5 + 2√5 =",
+  "options": [
+   "9√10",
+   "14√5",
+   "9√25",
+   "9√5"
+  ],
+  "answer": 3,
+  "explanation": "Like surds add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d11",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "4√7 + 5√7 =",
+  "options": [
+   "9√14",
+   "20√7",
+   "9√49",
+   "9√7"
+  ],
+  "answer": 3,
+  "explanation": "Like surds add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d12",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "8√11 + 3√11 =",
+  "options": [
+   "11√22",
+   "24√11",
+   "11√11",
+   "11√121"
+  ],
+  "answer": 2,
+  "explanation": "Like surds add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d13",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "9√2 + 6√2 =",
+  "options": [
+   "15√4",
+   "15√2",
+   "54√2",
+   "16√2"
+  ],
+  "answer": 1,
+  "explanation": "Like surds add.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d14",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "6/√3 rationalised is",
+  "options": [
+   "2√3",
+   "6√3",
+   "√3/6",
+   "3√3"
+  ],
+  "answer": 0,
+  "explanation": "Multiply above and below by √3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d15",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "10/√5 rationalised is",
+  "options": [
+   "2√5",
+   "10√5",
+   "√5/10",
+   "3√5"
+  ],
+  "answer": 0,
+  "explanation": "Multiply above and below by √5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d16",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "14/√7 rationalised is",
+  "options": [
+   "14√7",
+   "√7/14",
+   "3√7",
+   "2√7"
+  ],
+  "answer": 3,
+  "explanation": "Multiply above and below by √7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d17",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "15/√5 rationalised is",
+  "options": [
+   "15√5",
+   "√5/15",
+   "3√5",
+   "4√5"
+  ],
+  "answer": 2,
+  "explanation": "Multiply above and below by √5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d18",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "21/√7 rationalised is",
+  "options": [
+   "21√7",
+   "3√7",
+   "√7/21",
+   "4√7"
+  ],
+  "answer": 1,
+  "explanation": "Multiply above and below by √7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d19",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "22/√11 rationalised is",
+  "options": [
+   "22√11",
+   "2√11",
+   "√11/22",
+   "3√11"
+  ],
+  "answer": 1,
+  "explanation": "Multiply above and below by √11.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d20",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "√(5 + 2√6) =",
+  "options": [
+   "√3 + √2",
+   "√5 + √6",
+   "√3 − √2",
+   "√6 + 1"
+  ],
+  "answer": 0,
+  "explanation": "x + y = 5, xy = 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d21",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "√(7 + 2√10) =",
+  "options": [
+   "√7 + √10",
+   "√5 − √2",
+   "√10 + 1",
+   "√5 + √2"
+  ],
+  "answer": 3,
+  "explanation": "x + y = 7, xy = 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d22",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "√(8 + 2√15) =",
+  "options": [
+   "√8 + √15",
+   "√5 − √3",
+   "√5 + √3",
+   "√15 + 1"
+  ],
+  "answer": 2,
+  "explanation": "x + y = 8, xy = 15.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d23",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "√(10 + 2√21) =",
+  "options": [
+   "√10 + √21",
+   "√7 − √3",
+   "√7 + √3",
+   "√21 + 1"
+  ],
+  "answer": 2,
+  "explanation": "x + y = 10, xy = 21.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d24",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "√(12 + 2√35) =",
+  "options": [
+   "√12 + √35",
+   "√7 + √5",
+   "√7 − √5",
+   "√35 + 1"
+  ],
+  "answer": 1,
+  "explanation": "x + y = 12, xy = 35.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d25",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "√(18 + 2√77) =",
+  "options": [
+   "√11 + √7",
+   "√18 + √77",
+   "√11 − √7",
+   "√77 + 1"
+  ],
+  "answer": 0,
+  "explanation": "x + y = 18, xy = 77.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d26",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "2^5 × 2^3 =",
+  "options": [
+   "2^15",
+   "4^8",
+   "2^2",
+   "2^8"
+  ],
+  "answer": 3,
+  "explanation": "Add the powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d27",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "3^4 × 3^2 =",
+  "options": [
+   "3^8",
+   "9^6",
+   "3^2",
+   "3^6"
+  ],
+  "answer": 3,
+  "explanation": "Add the powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d28",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "5^3 × 5^4 =",
+  "options": [
+   "5^12",
+   "25^7",
+   "5^7",
+   "5^1"
+  ],
+  "answer": 2,
+  "explanation": "Add the powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d29",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "2^7 × 2^5 =",
+  "options": [
+   "2^35",
+   "2^12",
+   "4^12",
+   "2^2"
+  ],
+  "answer": 1,
+  "explanation": "Add the powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d30",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "7^6 × 7^2 =",
+  "options": [
+   "7^8",
+   "7^12",
+   "49^8",
+   "7^4"
+  ],
+  "answer": 0,
+  "explanation": "Add the powers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d31",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "8^(2/3) =",
+  "options": [
+   "4",
+   "5.33",
+   "8",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "(2^3)^(2/3) = 2^2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d32",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "27^(2/3) =",
+  "options": [
+   "18",
+   "27",
+   "12",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "(3^3)^(2/3) = 3^2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d33",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "16^(1/2) =",
+  "options": [
+   "8",
+   "16",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "(4^2)^(1/2) = 4^1.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d34",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "81^(3/4) =",
+  "options": [
+   "60.75",
+   "27",
+   "81",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "(3^4)^(3/4) = 3^3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d35",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "125^(2/3) =",
+  "options": [
+   "83.33",
+   "25",
+   "125",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "(5^3)^(2/3) = 5^2.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d36",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "32^(4/5) =",
+  "options": [
+   "16",
+   "25.6",
+   "32",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "(2^5)^(4/5) = 2^4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d37",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√5 + √3)(√5 − √3) =",
+  "options": [
+   "8",
+   "15",
+   "2√15",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "Difference of squares.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d38",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√7 + √5)(√7 − √5) =",
+  "options": [
+   "12",
+   "35",
+   "2",
+   "2√35"
+  ],
+  "answer": 2,
+  "explanation": "Difference of squares.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d39",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√6 + √2)(√6 − √2) =",
+  "options": [
+   "8",
+   "12",
+   "4",
+   "2√12"
+  ],
+  "answer": 2,
+  "explanation": "Difference of squares.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d40",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√11 + √7)(√11 − √7) =",
+  "options": [
+   "18",
+   "4",
+   "77",
+   "2√77"
+  ],
+  "answer": 1,
+  "explanation": "Difference of squares.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d41",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√10 + √8)(√10 − √8) =",
+  "options": [
+   "2",
+   "18",
+   "80",
+   "2√80"
+  ],
+  "answer": 0,
+  "explanation": "Difference of squares.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d42",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√3 + √2)² =",
+  "options": [
+   "5",
+   "5 + √6",
+   "6 + 2√5",
+   "5 + 2√6"
+  ],
+  "answer": 3,
+  "explanation": "a + b + 2√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d43",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√5 + √4)² =",
+  "options": [
+   "9",
+   "9 + √20",
+   "20 + 2√9",
+   "9 + 2√20"
+  ],
+  "answer": 3,
+  "explanation": "a + b + 2√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d44",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√2 + √1)² =",
+  "options": [
+   "3",
+   "3 + √2",
+   "3 + 2√2",
+   "2 + 2√3"
+  ],
+  "answer": 2,
+  "explanation": "a + b + 2√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d45",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "(√6 + √5)² =",
+  "options": [
+   "11",
+   "11 + 2√30",
+   "11 + √30",
+   "30 + 2√11"
+  ],
+  "answer": 1,
+  "explanation": "a + b + 2√(ab).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d46",
+  "topicId": "qa5-elementary-surds",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which of these is a surd?",
+  "options": [
+   "√11",
+   "√81",
+   "√(4/9)",
+   "∛8"
+  ],
+  "answer": 0,
+  "explanation": "√11 is irrational.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-elementary-surds-d47",
+  "topicId": "qa5-elementary-surds",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): √2 + √3 equals √5.\nReason (R): Surds with different radicands cannot be combined by adding radicands.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "3.146 is not 2.236.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d1",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of the triangle formed by 2x + 3y = 12 and the axes is",
+  "options": [
+   "24",
+   "10",
+   "6",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Intercepts 6 and 4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d2",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of the triangle formed by 3x + 4y = 24 and the axes is",
+  "options": [
+   "48",
+   "14",
+   "24",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Intercepts 8 and 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d3",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of the triangle formed by 5x + 2y = 20 and the axes is",
+  "options": [
+   "40",
+   "20",
+   "14",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Intercepts 4 and 10.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d4",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of the triangle formed by 4x + 7y = 56 and the axes is",
+  "options": [
+   "112",
+   "56",
+   "22",
+   "28"
+  ],
+  "answer": 1,
+  "explanation": "Intercepts 14 and 8.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d5",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The area of the triangle formed by 6x + 5y = 30 and the axes is",
+  "options": [
+   "15",
+   "30",
+   "11",
+   "7.5"
+  ],
+  "answer": 0,
+  "explanation": "Intercepts 5 and 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d6",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The slope of the line through (1,2) and (4,11) is",
+  "options": [
+   "1/3",
+   "-3",
+   "13/5",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Change in y over change in x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d7",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The slope of the line through (2,3) and (6,11) is",
+  "options": [
+   "1/2",
+   "-2",
+   "2",
+   "7/4"
+  ],
+  "answer": 2,
+  "explanation": "Change in y over change in x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d8",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The slope of the line through (0,5) and (4,13) is",
+  "options": [
+   "1/2",
+   "-2",
+   "2",
+   "9/2"
+  ],
+  "answer": 2,
+  "explanation": "Change in y over change in x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d9",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The slope of the line through (3,1) and (7,13) is",
+  "options": [
+   "1/3",
+   "3",
+   "-3",
+   "7/5"
+  ],
+  "answer": 1,
+  "explanation": "Change in y over change in x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d10",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The slope of the line through (1,9) and (5,1) is",
+  "options": [
+   "-2",
+   "-1/2",
+   "2",
+   "5/3"
+  ],
+  "answer": 0,
+  "explanation": "Change in y over change in x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d11",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lines x + y = 7 and x − y = 1 meet at",
+  "options": [
+   "(3, 4)",
+   "(7, 1)",
+   "(4, -3)",
+   "(4, 3)"
+  ],
+  "answer": 3,
+  "explanation": "Add and subtract the equations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d12",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lines x + y = 9 and x − y = 3 meet at",
+  "options": [
+   "(3, 6)",
+   "(9, 3)",
+   "(6, -3)",
+   "(6, 3)"
+  ],
+  "answer": 3,
+  "explanation": "Add and subtract the equations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d13",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lines x + y = 10 and x − y = 4 meet at",
+  "options": [
+   "(3, 7)",
+   "(10, 4)",
+   "(7, 3)",
+   "(7, -3)"
+  ],
+  "answer": 2,
+  "explanation": "Add and subtract the equations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d14",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lines x + y = 12 and x − y = 2 meet at",
+  "options": [
+   "(5, 7)",
+   "(7, 5)",
+   "(12, 2)",
+   "(7, -5)"
+  ],
+  "answer": 1,
+  "explanation": "Add and subtract the equations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d15",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lines x + y = 15 and x − y = 5 meet at",
+  "options": [
+   "(10, 5)",
+   "(5, 10)",
+   "(15, 5)",
+   "(10, -5)"
+  ],
+  "answer": 0,
+  "explanation": "Add and subtract the equations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d16",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lines x + y = 20 and x − y = 6 meet at",
+  "options": [
+   "(13, 7)",
+   "(7, 13)",
+   "(20, 6)",
+   "(13, -7)"
+  ],
+  "answer": 0,
+  "explanation": "Add and subtract the equations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d17",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which line is parallel to 2x + 3y = 5?",
+  "options": [
+   "3x − 2y = 5",
+   "4x + 6y = 10",
+   "3x + 3y = 5",
+   "4x + 6y = 11"
+  ],
+  "answer": 3,
+  "explanation": "Same ratio of x and y coefficients, different constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d18",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which line is parallel to 3x + 1y = 7?",
+  "options": [
+   "1x − 3y = 7",
+   "6x + 2y = 14",
+   "6x + 2y = 15",
+   "4x + 1y = 7"
+  ],
+  "answer": 2,
+  "explanation": "Same ratio of x and y coefficients, different constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d19",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which line is parallel to 4x + 5y = 2?",
+  "options": [
+   "5x − 4y = 2",
+   "8x + 10y = 5",
+   "8x + 10y = 4",
+   "5x + 5y = 2"
+  ],
+  "answer": 1,
+  "explanation": "Same ratio of x and y coefficients, different constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d20",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which line is parallel to 5x + 2y = 9?",
+  "options": [
+   "2x − 5y = 9",
+   "10x + 4y = 19",
+   "10x + 4y = 18",
+   "6x + 2y = 9"
+  ],
+  "answer": 1,
+  "explanation": "Same ratio of x and y coefficients, different constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d21",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which line is parallel to 7x + 4y = 1?",
+  "options": [
+   "14x + 8y = 3",
+   "4x − 7y = 1",
+   "14x + 8y = 2",
+   "8x + 4y = 1"
+  ],
+  "answer": 0,
+  "explanation": "Same ratio of x and y coefficients, different constant.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d22",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The y-intercept of y = 2x + 3 is",
+  "options": [
+   "2",
+   "-3",
+   "-3/2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Put x = 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d23",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The y-intercept of y = 3x − 2 is",
+  "options": [
+   "3",
+   "2",
+   "-2",
+   "2/3"
+  ],
+  "answer": 2,
+  "explanation": "Put x = 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d24",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The y-intercept of y = 4x + 5 is",
+  "options": [
+   "4",
+   "-5",
+   "5",
+   "-5/4"
+  ],
+  "answer": 2,
+  "explanation": "Put x = 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d25",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The y-intercept of y = -5x + 2 is",
+  "options": [
+   "-5",
+   "2",
+   "-2",
+   "2/5"
+  ],
+  "answer": 1,
+  "explanation": "Put x = 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d26",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The y-intercept of y = 6x − 7 is",
+  "options": [
+   "-7",
+   "6",
+   "7",
+   "7/6"
+  ],
+  "answer": 0,
+  "explanation": "Put x = 0.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d27",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The distance between (1,2) and (4,6) is",
+  "options": [
+   "7",
+   "25",
+   "1",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "√(3² + 4²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d28",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The distance between (1,2) and (7,10) is",
+  "options": [
+   "14",
+   "100",
+   "2",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "√(6² + 8²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d29",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The distance between (1,2) and (6,14) is",
+  "options": [
+   "17",
+   "169",
+   "13",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "√(5² + 12²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d30",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The distance between (1,2) and (9,17) is",
+  "options": [
+   "23",
+   "17",
+   "289",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "√(8² + 15²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d31",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The distance between (1,2) and (8,26) is",
+  "options": [
+   "25",
+   "31",
+   "625",
+   "17"
+  ],
+  "answer": 0,
+  "explanation": "√(7² + 24²).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d32",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The midpoint of (2,4) and (8,10) is",
+  "options": [
+   "(5, 7)",
+   "(3, 3)",
+   "(10, 14)",
+   "(3, 9)"
+  ],
+  "answer": 0,
+  "explanation": "Average the coordinates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d33",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The midpoint of (1,3) and (5,9) is",
+  "options": [
+   "(2, 3)",
+   "(6, 12)",
+   "(2, 7)",
+   "(3, 6)"
+  ],
+  "answer": 3,
+  "explanation": "Average the coordinates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d34",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The midpoint of (-2,6) and (4,2) is",
+  "options": [
+   "(3, -2)",
+   "(2, 8)",
+   "(1, 4)",
+   "(2, 3)"
+  ],
+  "answer": 2,
+  "explanation": "Average the coordinates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d35",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The midpoint of (0,0) and (10,14) is",
+  "options": [
+   "(10, 14)",
+   "(5, 7)",
+   "(0, 12)",
+   "(6, 7)"
+  ],
+  "answer": 1,
+  "explanation": "Average the coordinates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d36",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The midpoint of (3,7) and (9,1) is",
+  "options": [
+   "(3, -3)",
+   "(6, 4)",
+   "(12, 8)",
+   "(5, 5)"
+  ],
+  "answer": 1,
+  "explanation": "Average the coordinates.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d37",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For which k do 2x + 3y = 7 and 4x + ky = 5 have no solution?",
+  "options": [
+   "6",
+   "4",
+   "9",
+   "8/3"
+  ],
+  "answer": 0,
+  "explanation": "Parallel when 2/4 = 3/k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d38",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For which k do 3x + 5y = 7 and 6x + ky = 5 have no solution?",
+  "options": [
+   "6",
+   "15",
+   "18/5",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Parallel when 3/6 = 5/k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d39",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For which k do 1x + 4y = 7 and 3x + ky = 5 have no solution?",
+  "options": [
+   "3",
+   "16",
+   "12",
+   "3/4"
+  ],
+  "answer": 2,
+  "explanation": "Parallel when 1/3 = 4/k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d40",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For which k do 5x + 2y = 7 and 15x + ky = 5 have no solution?",
+  "options": [
+   "15",
+   "8",
+   "6",
+   "75/2"
+  ],
+  "answer": 2,
+  "explanation": "Parallel when 5/15 = 2/k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d41",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "For which k do 7x + 3y = 7 and 14x + ky = 5 have no solution?",
+  "options": [
+   "14",
+   "6",
+   "9",
+   "98/3"
+  ],
+  "answer": 1,
+  "explanation": "Parallel when 7/14 = 3/k.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d42",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "For the line y = 2x + (3), the value of y at x = 4 is",
+  "options": [
+   "11",
+   "9",
+   "5",
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "Substitute x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d43",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "For the line y = 5x + (-1), the value of y at x = 3 is",
+  "options": [
+   "7",
+   "16",
+   "10",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "Substitute x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d44",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "For the line y = -3x + (7), the value of y at x = 2 is",
+  "options": [
+   "6",
+   "-13",
+   "-27",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Substitute x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d45",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "For the line y = 4x + (2), the value of y at x = 6 is",
+  "options": [
+   "12",
+   "22",
+   "26",
+   "32"
+  ],
+  "answer": 2,
+  "explanation": "Substitute x.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d46",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The graph of x = 5 is a line",
+  "options": [
+   "parallel to the x-axis",
+   "parallel to the y-axis",
+   "through the origin",
+   "with slope 5"
+  ],
+  "answer": 1,
+  "explanation": "x is fixed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "qa5-graphs-of-linear-equations-d47",
+  "topicId": "qa5-graphs-of-linear-equations",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Parallel lines have no common solution.\nReason (R): They never intersect.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Inconsistent system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

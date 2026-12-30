@@ -1,7 +1,7 @@
 {
  "id": "qa5-graphs-of-linear-equations",
- "explanation": "## Basics\nA **linear equation** ax + by + c = 0 draws a straight line.\n\n## Going deeper\nForm y = mx + c: m is slope, c the y-intercept. Slope between points = (y2−y1)/(x2−x1). Two lines: one solution if a1/a2 ≠ b1/b2; none if parallel; infinitely many if all three ratios are equal. x = k is vertical; y = k horizontal.\n\n## Example\n2x + 3y = 6 cuts the axes at (3,0) and (0,2).\n\n## Important for the exam\n- Area with axes = ½ × x-intercept × y-intercept",
- "revisionNote": "- Parallel: equal slopes\n- Perpendicular: m1·m2 = −1",
+ "explanation": "## Basics\nA linear equation in two variables, ax + by + c = 0, is a **straight line**.\n\n## 1. Forms\nSlope-intercept y = mx + c; intercept x/a + y/b = 1; slope through two points (y₂−y₁)/(x₂−x₁).\n\n## 2. Special lines\ny = k is parallel to the x-axis; x = k parallel to the y-axis; y = mx passes through the origin.\n\n## 3. Intercepts and area\nPut y = 0 for the x-intercept, x = 0 for y. Area with the axes = |a·b|/2.\n\n## 4. Pairs of lines\n| Condition | Lines |\n|---|---|\n| a1/a2 ≠ b1/b2 | Intersect, one solution |\n| a1/a2 = b1/b2 ≠ c1/c2 | Parallel, none |\n| all equal | Coincide, infinitely many |\n\n## 5. Distance\n√((x₂−x₁)² + (y₂−y₁)²); midpoint is the average of coordinates.\n\n## Worked examples\n1. **2x + 3y = 12:** intercepts (6,0), (0,4); area **12**.\n2. **Slope through (1,2) and (4,11)** = 9/3 = **3**.\n3. **x + y = 5 and x − y = 1** meet at **(3,2)**.\n4. **Distance (0,0) to (6,8)** = **10**.",
+ "revisionNote": "- y = mx + c\n- Area = |ab|/2\n- Parallel: ratios of a,b equal, c differs",
  "probableTypes": [
   {
    "type": "Area of triangle",
