@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "it07-platforms-and-app-life-cycle-d1",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Android is built on which kernel?",
+  "options": [
+   "Linux",
+   "Windows NT",
+   "Darwin",
+   "Minix"
+  ],
+  "answer": 0,
+  "explanation": "Modified Linux.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d2",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The preferred language for new Android apps is",
+  "options": [
+   "Swift",
+   "PHP",
+   "Ruby",
+   "Kotlin"
+  ],
+  "answer": 3,
+  "explanation": "Google's recommendation since 2019.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d3",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The main modern language for iOS apps is",
+  "options": [
+   "Kotlin",
+   "C#",
+   "Swift",
+   "Dart"
+  ],
+  "answer": 2,
+  "explanation": "Apple 2014.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d4",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The runtime used by current Android versions is",
+  "options": [
+   "Dalvik",
+   "ART",
+   "CLR",
+   "JVM HotSpot"
+  ],
+  "answer": 1,
+  "explanation": "Android Runtime.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d5",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Android app code is executed from which format?",
+  "options": [
+   "EXE",
+   "DEX bytecode",
+   "IL",
+   "plain Java source"
+  ],
+  "answer": 1,
+  "explanation": "Dalvik Executable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d6",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The lowest layer of the Android stack is the",
+  "options": [
+   "Linux kernel",
+   "HAL",
+   "framework",
+   "system apps"
+  ],
+  "answer": 0,
+  "explanation": "Bottom up.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d7",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "How many basic app component types does Android define?",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Activity, service, receiver, provider.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d8",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A single screen with a user interface is an",
+  "options": [
+   "Service",
+   "Intent",
+   "Activity",
+   "Provider"
+  ],
+  "answer": 2,
+  "explanation": "Screen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d9",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Playing music while the user uses other apps needs a",
+  "options": [
+   "second activity only",
+   "content provider",
+   "foreground service",
+   "broadcast receiver only"
+  ],
+  "answer": 2,
+  "explanation": "With notification.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d10",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Responding to a \"battery low\" announcement uses a",
+  "options": [
+   "content provider",
+   "broadcast receiver",
+   "fragment",
+   "layout file"
+  ],
+  "answer": 1,
+  "explanation": "System broadcast.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d11",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Contacts are shared with other apps through a",
+  "options": [
+   "content provider",
+   "activity",
+   "manifest",
+   "toast"
+  ],
+  "answer": 0,
+  "explanation": "Structured data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d12",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An intent that names the exact component to start is",
+  "options": [
+   "implicit",
+   "sticky style",
+   "pending only",
+   "explicit"
+  ],
+  "answer": 3,
+  "explanation": "Targeted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d13",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "\"Open this web address in any capable app\" uses an",
+  "options": [
+   "explicit intent",
+   "content provider",
+   "service binding",
+   "implicit intent"
+  ],
+  "answer": 3,
+  "explanation": "System resolves it.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d14",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which callback is called when the activity becomes interactive?",
+  "options": [
+   "onCreate",
+   "onStop",
+   "onResume",
+   "onRestart"
+  ],
+  "answer": 2,
+  "explanation": "Foreground.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d15",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is called first when the activity loses focus?",
+  "options": [
+   "onStop",
+   "onPause",
+   "onDestroy",
+   "onStart"
+  ],
+  "answer": 1,
+  "explanation": "Pause precedes stop.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d16",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The callback sequence on first launch is",
+  "options": [
+   "onCreate, onStart, onResume",
+   "onStart, onCreate, onResume",
+   "onCreate, onResume, onStart",
+   "onResume, onStart, onCreate"
+  ],
+  "answer": 0,
+  "explanation": "Order.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d17",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Pressing Home on a running activity calls",
+  "options": [
+   "onPause then onStop",
+   "onDestroy only",
+   "onCreate then onStop",
+   "onRestart"
+  ],
+  "answer": 0,
+  "explanation": "No longer visible.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d18",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "By default, rotating the screen",
+  "options": [
+   "only repaints",
+   "closes the app",
+   "calls onRestart only",
+   "destroys and recreates the activity"
+  ],
+  "answer": 3,
+  "explanation": "Configuration change.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d19",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A class used to keep UI data across configuration changes is",
+  "options": [
+   "Toast",
+   "Intent filter",
+   "ViewModel",
+   "Manifest"
+  ],
+  "answer": 2,
+  "explanation": "Jetpack.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d20",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which API is suited to deferrable background work that must eventually run?",
+  "options": [
+   "a busy loop",
+   "WorkManager",
+   "Toast",
+   "Activity.onPause"
+  ],
+  "answer": 1,
+  "explanation": "Survives restarts.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d21",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A reusable part of UI hosted within an activity is a",
+  "options": [
+   "Service",
+   "Fragment",
+   "Provider",
+   "Gradle"
+  ],
+  "answer": 1,
+  "explanation": "Modular UI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d22",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The file declaring permissions and components is",
+  "options": [
+   "AndroidManifest.xml",
+   "build.gradle only",
+   "Info.plist",
+   "strings.xml"
+  ],
+  "answer": 0,
+  "explanation": "Manifest.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d23",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The iOS equivalent configuration file is",
+  "options": [
+   "AndroidManifest.xml",
+   "pom.xml",
+   "web.config",
+   "Info.plist"
+  ],
+  "answer": 3,
+  "explanation": "Property list.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d24",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The IDE for iOS is",
+  "options": [
+   "Android Studio",
+   "Eclipse",
+   "Xcode",
+   "NetBeans"
+  ],
+  "answer": 2,
+  "explanation": "Apple.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d25",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Apple's declarative UI framework is",
+  "options": [
+   "Jetpack Compose",
+   "Flutter",
+   "SwiftUI",
+   "Swing"
+  ],
+  "answer": 2,
+  "explanation": "Compose is Android's.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d26",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Android's declarative UI toolkit is",
+  "options": [
+   "SwiftUI",
+   "Jetpack Compose",
+   "JavaFX",
+   "WPF"
+  ],
+  "answer": 1,
+  "explanation": "Compose.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d27",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The file format uploaded to Google Play for new apps is",
+  "options": [
+   "AAB",
+   "IPA",
+   "EXE",
+   "DEB"
+  ],
+  "answer": 0,
+  "explanation": "Android App Bundle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d28",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An iOS app package has the extension",
+  "options": [
+   ".apk",
+   ".msi",
+   ".jar",
+   ".ipa"
+  ],
+  "answer": 3,
+  "explanation": "iOS package.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d29",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An app built with web technology in a native shell is",
+  "options": [
+   "native",
+   "firmware",
+   "kernel module",
+   "hybrid"
+  ],
+  "answer": 3,
+  "explanation": "WebView.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d30",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an advantage of native apps?",
+  "options": [
+   "One code base for all platforms",
+   "No installation",
+   "Best access to device features and performance",
+   "No app store review ever"
+  ],
+  "answer": 2,
+  "explanation": "Platform specific.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d31",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Long work should not run on the main thread.\nReason (R): Blocking it makes the UI unresponsive.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Leads to ANR.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d32",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): A service always runs on a separate thread.\nReason (R): By default it runs on the app's main thread.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "You must create threads.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d33",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Mobile apps should save state when paused.\nReason (R): The system may later kill the process to free memory.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "State could be lost.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d34",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ANR stands for",
+  "options": [
+   "Android Native Runtime",
+   "App Network Request",
+   "Automatic Nightly Release",
+   "Application Not Responding"
+  ],
+  "answer": 3,
+  "explanation": "Error dialog.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d35",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) Activity (Q) Service (R) Content provider with (1) background work (2) data sharing (3) screen.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2",
+   "P-3, Q-2, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Roles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d36",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange: 1 testing, 2 requirements, 3 release, 4 design, 5 coding.",
+  "options": [
+   "4,2,5,1,3",
+   "2,4,5,1,3",
+   "2,5,4,1,3",
+   "2,4,1,5,3"
+  ],
+  "answer": 1,
+  "explanation": "Life cycle.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d37",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The HAL provides",
+  "options": [
+   "user screens",
+   "a standard interface to hardware for the framework",
+   "app store billing",
+   "SQL queries"
+  ],
+  "answer": 1,
+  "explanation": "Abstraction.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d38",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "minSdkVersion states",
+  "options": [
+   "the lowest Android API level the app supports",
+   "the app's price",
+   "the screen size",
+   "the Java version of the server"
+  ],
+  "answer": 0,
+  "explanation": "Compatibility.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d39",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Permissions for camera or location on modern Android are",
+  "options": [
+   "never needed",
+   "granted by the developer alone",
+   "set in the database",
+   "requested at run time"
+  ],
+  "answer": 3,
+  "explanation": "Dangerous permissions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d40",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Each Android app normally runs",
+  "options": [
+   "with root rights",
+   "inside the kernel",
+   "in its own sandbox with a separate user id",
+   "in the browser"
+  ],
+  "answer": 2,
+  "explanation": "Isolation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d41",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An iOS app not visible and not executing code, but still in memory, is",
+  "options": [
+   "active",
+   "inactive foreground",
+   "suspended",
+   "not running"
+  ],
+  "answer": 2,
+  "explanation": "State.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d42",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which lets Android show short non-blocking messages?",
+  "options": [
+   "Provider",
+   "Toast",
+   "Gradle",
+   "APK"
+  ],
+  "answer": 1,
+  "explanation": "Brief popup.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-platforms-and-app-life-cycle-d43",
+  "topicId": "it07-platforms-and-app-life-cycle",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "onRestart is called when",
+  "options": [
+   "a stopped activity is about to start again",
+   "the app is installed",
+   "memory is freed",
+   "the screen is off"
+  ],
+  "answer": 0,
+  "explanation": "Before onStart.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d1",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Android Studio is based on",
+  "options": [
+   "Eclipse",
+   "Xcode",
+   "Vim",
+   "IntelliJ IDEA"
+  ],
+  "answer": 3,
+  "explanation": "JetBrains platform.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d2",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Which tool builds Android projects?",
+  "options": [
+   "Make only",
+   "Maven Central",
+   "npm only",
+   "Gradle"
+  ],
+  "answer": 3,
+  "explanation": "Build system.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d3",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "adb stands for",
+  "options": [
+   "Android Database Backup",
+   "App Data Bundle",
+   "Android Debug Bridge",
+   "Automated Device Build"
+  ],
+  "answer": 2,
+  "explanation": "Command tool.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d4",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Logs from a running Android app are viewed in",
+  "options": [
+   "Info.plist",
+   "Logcat",
+   "Gradle wrapper",
+   "Manifest"
+  ],
+  "answer": 1,
+  "explanation": "Logging.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d5",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In Kotlin, which declares a read-only reference?",
+  "options": [
+   "val",
+   "var",
+   "let",
+   "mutable"
+  ],
+  "answer": 0,
+  "explanation": "Cannot be reassigned.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d6",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "In Kotlin, a type that may hold null is written",
+  "options": [
+   "String?",
+   "String!",
+   "null String",
+   "String*"
+  ],
+  "answer": 0,
+  "explanation": "Nullable type.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d7",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Lightweight asynchronous programming in Kotlin uses",
+  "options": [
+   "triggers",
+   "servlets",
+   "cron",
+   "coroutines"
+  ],
+  "answer": 3,
+  "explanation": "Suspend functions.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d8",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Flutter's language is",
+  "options": [
+   "Kotlin",
+   "Swift",
+   "Dart",
+   "Go"
+  ],
+  "answer": 2,
+  "explanation": "Google.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d9",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": ".NET MAUI apps are written mainly in",
+  "options": [
+   "Dart",
+   "C#",
+   "Java",
+   "PHP"
+  ],
+  "answer": 1,
+  "explanation": "Microsoft.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d10",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "API stands for",
+  "options": [
+   "App Package Installer",
+   "Application Programming Interface",
+   "Applied Program Instruction",
+   "Automated Process Integration"
+  ],
+  "answer": 1,
+  "explanation": "Interface.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d11",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which HTTP method is intended for reading data?",
+  "options": [
+   "GET",
+   "POST",
+   "DELETE",
+   "PATCH"
+  ],
+  "answer": 0,
+  "explanation": "Safe.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d12",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which method replaces a resource and is idempotent?",
+  "options": [
+   "POST",
+   "CONNECT",
+   "TRACE only",
+   "PUT"
+  ],
+  "answer": 3,
+  "explanation": "Same result on repeat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d13",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Sending the same POST order twice may",
+  "options": [
+   "always create one",
+   "delete the order",
+   "create two orders",
+   "do nothing by definition"
+  ],
+  "answer": 2,
+  "explanation": "Not idempotent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d14",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which status means success with no body to return?",
+  "options": [
+   "200",
+   "201",
+   "204",
+   "304"
+  ],
+  "answer": 2,
+  "explanation": "No Content.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d15",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A malformed request should get",
+  "options": [
+   "201",
+   "400",
+   "302",
+   "503"
+  ],
+  "answer": 1,
+  "explanation": "Bad Request.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d16",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The data format most common in mobile REST APIs is",
+  "options": [
+   "JSON",
+   "DOCX",
+   "BMP",
+   "PDF"
+  ],
+  "answer": 0,
+  "explanation": "Compact text.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d17",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A protocol for a live two-way connection is",
+  "options": [
+   "SMTP",
+   "TFTP",
+   "ARP",
+   "WebSocket"
+  ],
+  "answer": 3,
+  "explanation": "Persistent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d18",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which popular Android library makes REST calls from interfaces?",
+  "options": [
+   "Room",
+   "Glide",
+   "Espresso",
+   "Retrofit"
+  ],
+  "answer": 3,
+  "explanation": "Glide loads images.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d19",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Delegated user authorisation commonly uses",
+  "options": [
+   "SNMP",
+   "FTP",
+   "OAuth 2.0",
+   "DHCP"
+  ],
+  "answer": 2,
+  "explanation": "Tokens.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d20",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Push notifications on iOS are delivered through",
+  "options": [
+   "FCM only",
+   "APNs",
+   "SMTP",
+   "MQTT only"
+  ],
+  "answer": 1,
+  "explanation": "Apple service.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d21",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Google's cross-platform push service is",
+  "options": [
+   "Firebase Cloud Messaging",
+   "APNs",
+   "Azure DevOps",
+   "Gradle"
+  ],
+  "answer": 0,
+  "explanation": "FCM.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d22",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which sensor measures acceleration?",
+  "options": [
+   "Accelerometer",
+   "Barometer",
+   "Proximity",
+   "Ambient light"
+  ],
+  "answer": 0,
+  "explanation": "Motion.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d23",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Short range contactless payment uses",
+  "options": [
+   "GPS",
+   "FM",
+   "Infrared remote",
+   "NFC"
+  ],
+  "answer": 3,
+  "explanation": "Near field communication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d24",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A farmer app saving the user's language choice should use",
+  "options": [
+   "a video file",
+   "the manifest",
+   "DataStore or Shared Preferences",
+   "external SIM"
+  ],
+  "answer": 2,
+  "explanation": "Small key-value.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d25",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Structured offline records with queries are best kept in",
+  "options": [
+   "Shared Preferences",
+   "SQLite",
+   "the APK",
+   "Logcat"
+  ],
+  "answer": 1,
+  "explanation": "Relational.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d26",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In Room, the interface containing queries is the",
+  "options": [
+   "Entity",
+   "DAO",
+   "Intent",
+   "Adapter"
+  ],
+  "answer": 1,
+  "explanation": "Data access object.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d27",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In Room, a class mapped to a table is annotated as",
+  "options": [
+   "@Entity",
+   "@Dao",
+   "@Activity",
+   "@View only"
+  ],
+  "answer": 0,
+  "explanation": "Table.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d28",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Apple's object graph and persistence framework is",
+  "options": [
+   "Room",
+   "Hibernate",
+   "Realm only",
+   "Core Data"
+  ],
+  "answer": 3,
+  "explanation": "Core Data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d29",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Firebase is best described as",
+  "options": [
+   "an operating system",
+   "a programming language",
+   "backend as a service",
+   "a CPU"
+  ],
+  "answer": 2,
+  "explanation": "BaaS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d30",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An app that works without network and syncs later follows",
+  "options": [
+   "server-only rendering",
+   "waterfall",
+   "offline-first design",
+   "polymorphism"
+  ],
+  "answer": 2,
+  "explanation": "Local storage first.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d31",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Network calls should not run on the main thread.\nReason (R): They may block for an unpredictable time.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "UI freezes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d32",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): REST servers keep the client's session state between requests.\nReason (R): REST uses HTTP methods on resources.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "REST is stateless.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d33",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): GraphQL can reduce over-fetching.\nReason (R): The client specifies the fields it needs.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Only those return.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d34",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) 201 (Q) 401 (R) 500 with (1) server error (2) created (3) unauthenticated.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Codes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d35",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Kotlin can",
+  "options": [
+   "run only on iOS",
+   "replace the kernel",
+   "call existing Java code",
+   "not use libraries"
+  ],
+  "answer": 2,
+  "explanation": "Interoperable.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d36",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which generates equals, hashCode and copy automatically in Kotlin?",
+  "options": [
+   "object class only",
+   "data class",
+   "sealed file",
+   "inline val"
+  ],
+  "answer": 1,
+  "explanation": "Data class.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d37",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PATCH is used for",
+  "options": [
+   "partial update",
+   "full creation only",
+   "reading",
+   "authentication only"
+  ],
+  "answer": 0,
+  "explanation": "Partial.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d38",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An emulator is used to",
+  "options": [
+   "test apps on virtual devices",
+   "publish apps",
+   "sign certificates only",
+   "host APIs"
+  ],
+  "answer": 0,
+  "explanation": "Virtual device.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d39",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An API key mainly identifies",
+  "options": [
+   "the user's fingerprint",
+   "the database table",
+   "the phone's colour",
+   "the calling application"
+  ],
+  "answer": 3,
+  "explanation": "App identity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d40",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is for loading images efficiently on Android?",
+  "options": [
+   "Retrofit",
+   "Dagger",
+   "Glide",
+   "JUnit"
+  ],
+  "answer": 2,
+  "explanation": "Image library.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d41",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "GPS-based features require",
+  "options": [
+   "SMS permission only",
+   "location permission",
+   "no permission ever",
+   "root access"
+  ],
+  "answer": 1,
+  "explanation": "Privacy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d42",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Changing a Room database schema in an update requires",
+  "options": [
+   "a new package name",
+   "a new version and a migration",
+   "deleting the DAO",
+   "rooting the device"
+  ],
+  "answer": 1,
+  "explanation": "Keeps user data.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-languages-tools-apis-and-databases-d43",
+  "topicId": "it07-languages-tools-apis-and-databases",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The response header that usually points to a newly created resource is",
+  "options": [
+   "Location",
+   "Accept",
+   "User-Agent",
+   "Referer"
+  ],
+  "answer": 0,
+  "explanation": "Sent with 201.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d1",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "UX stands for",
+  "options": [
+   "Universal Extension",
+   "Unit Execution",
+   "User Exchange",
+   "User Experience"
+  ],
+  "answer": 3,
+  "explanation": "Whole experience.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d2",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A simple layout sketch without colours or images is a",
+  "options": [
+   "release build",
+   "APK",
+   "wireframe",
+   "heuristic"
+  ],
+  "answer": 2,
+  "explanation": "Low fidelity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d3",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A clickable model used to test flows is a",
+  "options": [
+   "schema",
+   "manifest",
+   "prototype",
+   "kernel"
+  ],
+  "answer": 2,
+  "explanation": "Interactive.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d4",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A fictional but research-based description of a typical user is a",
+  "options": [
+   "wireframe",
+   "persona",
+   "sitemap only",
+   "use case class"
+  ],
+  "answer": 1,
+  "explanation": "Persona.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d5",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A widely used interface design tool is",
+  "options": [
+   "Figma",
+   "Gradle",
+   "Tomcat",
+   "Wireshark"
+  ],
+  "answer": 0,
+  "explanation": "Design tool.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d6",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Usability heuristics list of ten was proposed by",
+  "options": [
+   "Tim Berners-Lee",
+   "Barry Boehm",
+   "Linus Torvalds",
+   "Jakob Nielsen"
+  ],
+  "answer": 3,
+  "explanation": "1990s.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d7",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A \"Saving...\" spinner follows which heuristic?",
+  "options": [
+   "Recognition rather than recall",
+   "Help and documentation",
+   "Flexibility",
+   "Visibility of system status"
+  ],
+  "answer": 3,
+  "explanation": "Feedback.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d8",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An Undo button mainly supports",
+  "options": [
+   "aesthetic design",
+   "match with real world",
+   "user control and freedom",
+   "Hick's law"
+  ],
+  "answer": 2,
+  "explanation": "Easy exit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d9",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Showing a list of choices instead of asking users to type a code is",
+  "options": [
+   "error reporting",
+   "recognition rather than recall",
+   "minimalism only",
+   "flexibility for experts"
+  ],
+  "answer": 1,
+  "explanation": "Less memory load.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d10",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Disabling the Submit button until data is valid is",
+  "options": [
+   "error prevention",
+   "consistency only",
+   "documentation",
+   "system status only"
+  ],
+  "answer": 0,
+  "explanation": "Prevent mistakes.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d11",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Fitts's law relates movement time to",
+  "options": [
+   "distance and size of the target",
+   "number of colours",
+   "screen brightness",
+   "file size"
+  ],
+  "answer": 0,
+  "explanation": "Bigger, nearer is faster.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d12",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Hick's law says decision time grows with",
+  "options": [
+   "the screen resolution",
+   "battery level",
+   "network speed",
+   "the number of choices"
+  ],
+  "answer": 3,
+  "explanation": "Logarithmically.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d13",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Apple's design rules are called",
+  "options": [
+   "Material Design",
+   "Fluent only",
+   "Human Interface Guidelines",
+   "GIGW"
+  ],
+  "answer": 2,
+  "explanation": "HIG.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d14",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Material Design was introduced by",
+  "options": [
+   "Apple",
+   "Google",
+   "Microsoft",
+   "IBM"
+  ],
+  "answer": 1,
+  "explanation": "2014.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d15",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Recommended minimum Android touch target is about",
+  "options": [
+   "10 × 10 dp",
+   "48 × 48 dp",
+   "200 × 200 dp",
+   "20 × 20 px"
+  ],
+  "answer": 1,
+  "explanation": "Finger size.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d16",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which unit should layout dimensions use on Android?",
+  "options": [
+   "dp",
+   "px",
+   "sp",
+   "inch"
+  ],
+  "answer": 0,
+  "explanation": "Density independent.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d17",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "At 320 dpi, 10 dp equals",
+  "options": [
+   "10 px",
+   "5 px",
+   "32 px",
+   "20 px"
+  ],
+  "answer": 3,
+  "explanation": "10 × 320/160.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d18",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "At 480 dpi, a 48 dp button is",
+  "options": [
+   "48 px",
+   "96 px",
+   "144 px",
+   "480 px"
+  ],
+  "answer": 2,
+  "explanation": "48 × 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d19",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which view efficiently shows long scrolling lists?",
+  "options": [
+   "TextView",
+   "Toast",
+   "RecyclerView",
+   "ImageButton"
+  ],
+  "answer": 2,
+  "explanation": "Reuses item views.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d20",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which layout positions views by constraints between them?",
+  "options": [
+   "LinearLayout",
+   "ConstraintLayout",
+   "FrameLayout",
+   "TableRow"
+  ],
+  "answer": 1,
+  "explanation": "Flat hierarchy.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d21",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Android's screen reader is",
+  "options": [
+   "TalkBack",
+   "VoiceOver",
+   "NVDA",
+   "Narrator"
+  ],
+  "answer": 0,
+  "explanation": "VoiceOver is Apple's.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d22",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Images need which property for screen readers?",
+  "options": [
+   "a larger file",
+   "a border",
+   "animation",
+   "a content description"
+  ],
+  "answer": 3,
+  "explanation": "Alternative text.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d23",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The WCAG minimum contrast for normal text at level AA is",
+  "options": [
+   "1:1",
+   "2:1",
+   "10:1",
+   "4.5:1"
+  ],
+  "answer": 3,
+  "explanation": "3:1 for large text.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d24",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which framework draws its own widgets with its own engine?",
+  "options": [
+   "React Native",
+   "Ionic",
+   "Flutter",
+   ".NET MAUI"
+  ],
+  "answer": 2,
+  "explanation": "Skia/Impeller.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d25",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "React Native was created by",
+  "options": [
+   "Google",
+   "Meta (Facebook)",
+   "Apple",
+   "Oracle"
+  ],
+  "answer": 1,
+  "explanation": "2015.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d26",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Flutter was created by",
+  "options": [
+   "Google",
+   "Meta",
+   "Microsoft",
+   "Adobe"
+  ],
+  "answer": 0,
+  "explanation": "Google.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d27",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The successor to Xamarin.Forms is",
+  "options": [
+   ".NET MAUI",
+   "Ionic",
+   "Cordova",
+   "Electron"
+  ],
+  "answer": 0,
+  "explanation": "Multi-platform App UI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d28",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In Flutter, everything on screen is built from",
+  "options": [
+   "servlets",
+   "tables",
+   "shells",
+   "widgets"
+  ],
+  "answer": 3,
+  "explanation": "Widget tree.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d29",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Flutter's \"hot reload\" lets developers",
+  "options": [
+   "publish to stores",
+   "cool the device",
+   "see code changes quickly while keeping state",
+   "encrypt data"
+  ],
+  "answer": 2,
+  "explanation": "Productivity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d30",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A PWA relies on a",
+  "options": [
+   "kernel module",
+   "service worker and web app manifest",
+   "native APK only",
+   "Flash plugin"
+  ],
+  "answer": 1,
+  "explanation": "Offline and install.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d31",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Text sizes should be given in sp.\nReason (R): sp follows the user's font size preference.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Accessibility.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d32",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Cross-platform apps can never use device features.\nReason (R): They share code between platforms.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "Plugins give access.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d33",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Usability testing with a few users is valuable.\nReason (R): Even a small number reveals many serious problems.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Nielsen's finding.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d34",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) Flutter (Q) React Native (R) Ionic with (1) WebView (2) Dart (3) React components mapped to native.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-3, Q-1, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Technologies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d35",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Arrange in order: 1 prototype, 2 user research, 3 wireframe, 4 usability test.",
+  "options": [
+   "3,2,1,4",
+   "2,1,3,4",
+   "2,3,1,4",
+   "4,2,3,1"
+  ],
+  "answer": 2,
+  "explanation": "Design process.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d36",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "1 dp equals 1 px at",
+  "options": [
+   "320 dpi",
+   "160 dpi",
+   "72 dpi",
+   "480 dpi"
+  ],
+  "answer": 1,
+  "explanation": "Baseline density.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d37",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Using the same icon for the same action everywhere follows",
+  "options": [
+   "consistency and standards",
+   "error recovery",
+   "flexibility",
+   "visibility of status"
+  ],
+  "answer": 0,
+  "explanation": "Consistency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d38",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A clear message saying how to fix a wrong PIN helps users",
+  "options": [
+   "recall codes",
+   "multitask",
+   "save battery",
+   "recover from errors"
+  ],
+  "answer": 3,
+  "explanation": "Heuristic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d39",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A/B testing compares",
+  "options": [
+   "two programming languages",
+   "two databases",
+   "two phones' prices",
+   "two versions with different users"
+  ],
+  "answer": 3,
+  "explanation": "Measured choice.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d40",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Learnability means",
+  "options": [
+   "how fast the CPU is",
+   "how small the APK is",
+   "how easily new users accomplish tasks",
+   "how often it syncs"
+  ],
+  "answer": 2,
+  "explanation": "First use.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d41",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is an advantage of cross-platform development?",
+  "options": [
+   "Always smallest app size",
+   "One code base for several platforms",
+   "Instant new OS features",
+   "No testing"
+  ],
+  "answer": 1,
+  "explanation": "Cost saving.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d42",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dark theme and font scaling are examples of",
+  "options": [
+   "user preference support",
+   "cryptography",
+   "normalisation",
+   "load balancing"
+  ],
+  "answer": 0,
+  "explanation": "Adaptable UI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-ui-ux-and-cross-platform-frameworks-d43",
+  "topicId": "it07-ui-ux-and-cross-platform-frameworks",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For use in bright sunlight an interface should prefer",
+  "options": [
+   "high contrast",
+   "pale grey text",
+   "thin light fonts",
+   "tiny icons"
+  ],
+  "answer": 0,
+  "explanation": "Readability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d1",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "A unit testing framework for Java and Kotlin is",
+  "options": [
+   "Espresso only",
+   "Appium only",
+   "TestFlight",
+   "JUnit"
+  ],
+  "answer": 3,
+  "explanation": "Unit tests.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d2",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which tool automates UI tests across Android and iOS?",
+  "options": [
+   "Mockito",
+   "R8",
+   "Appium",
+   "Gradle"
+  ],
+  "answer": 2,
+  "explanation": "Cross-platform.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d3",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Mockito is used to",
+  "options": [
+   "publish apps",
+   "create mock objects in tests",
+   "obfuscate code",
+   "draw UI"
+  ],
+  "answer": 1,
+  "explanation": "Test doubles.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d4",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Apple's UI testing framework is",
+  "options": [
+   "Espresso",
+   "XCUITest",
+   "Robolectric",
+   "Selenium Grid"
+  ],
+  "answer": 1,
+  "explanation": "XCTest family.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d5",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Android tool that sends random user events is",
+  "options": [
+   "Monkey",
+   "Logcat",
+   "adb push",
+   "Lint"
+  ],
+  "answer": 0,
+  "explanation": "Stress testing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d6",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Firebase Test Lab provides",
+  "options": [
+   "app signing keys only",
+   "payments",
+   "UI drawing",
+   "testing on many real and virtual devices"
+  ],
+  "answer": 3,
+  "explanation": "Device farm.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d7",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Testing by a limited group of real users before public release is",
+  "options": [
+   "unit testing",
+   "static analysis",
+   "beta testing",
+   "smoke build"
+  ],
+  "answer": 2,
+  "explanation": "Early users.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d8",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Hard-coding a server password in an app is risky because",
+  "options": [
+   "it slows the UI",
+   "it increases DAU",
+   "the package can be decompiled",
+   "stores forbid strings"
+  ],
+  "answer": 2,
+  "explanation": "Secrets exposed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d9",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The iOS secure store for passwords and keys is the",
+  "options": [
+   "UserDefaults",
+   "Keychain",
+   "Info.plist",
+   "Documents folder"
+  ],
+  "answer": 1,
+  "explanation": "Encrypted.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d10",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Certificate pinning means the app",
+  "options": [
+   "accepts only an expected server certificate or key",
+   "stores passwords in a pin file",
+   "locks the screen",
+   "disables TLS"
+  ],
+  "answer": 0,
+  "explanation": "Against interception.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d11",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "R8 or ProGuard is used to",
+  "options": [
+   "write UI",
+   "host APIs",
+   "charge users",
+   "shrink and obfuscate code"
+  ],
+  "answer": 3,
+  "explanation": "Build step.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d12",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An Android app must be",
+  "options": [
+   "written in Swift",
+   "free of charge",
+   "approved by the handset maker",
+   "digitally signed to be installed"
+  ],
+  "answer": 3,
+  "explanation": "Signing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d13",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "For an update to install over an app it must",
+  "options": [
+   "have a lower versionCode",
+   "change its package name",
+   "use the same signing identity",
+   "be unsigned"
+  ],
+  "answer": 2,
+  "explanation": "Trust.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d14",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which number must increase with each Play release?",
+  "options": [
+   "minSdkVersion",
+   "versionCode",
+   "screen density",
+   "port number"
+  ],
+  "answer": 1,
+  "explanation": "Integer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d15",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The string users see as the app version is",
+  "options": [
+   "versionName",
+   "versionCode",
+   "applicationId",
+   "buildType"
+  ],
+  "answer": 0,
+  "explanation": "Display.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d16",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Android apps are published through",
+  "options": [
+   "Google Play Console",
+   "App Store Connect",
+   "Tomcat manager",
+   "cPanel only"
+  ],
+  "answer": 0,
+  "explanation": "Store console.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d17",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Apple's developer programme fee is charged",
+  "options": [
+   "once for life",
+   "per download",
+   "never",
+   "annually"
+  ],
+  "answer": 3,
+  "explanation": "Yearly membership.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d18",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Releasing an update to a small percentage first is",
+  "options": [
+   "big bang integration",
+   "sideloading",
+   "staged rollout",
+   "rooting"
+  ],
+  "answer": 2,
+  "explanation": "Limits damage.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d19",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Installing an APK from outside an app store is",
+  "options": [
+   "pinning",
+   "sideloading",
+   "obfuscation",
+   "provisioning"
+  ],
+  "answer": 1,
+  "explanation": "Manual install.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d20",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A model with a free basic version and paid upgrades is",
+  "options": [
+   "paid download",
+   "freemium",
+   "sponsorship",
+   "licensing per CPU"
+  ],
+  "answer": 1,
+  "explanation": "Free plus premium.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d21",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Coins in a game that are used up are",
+  "options": [
+   "consumable in-app purchases",
+   "subscriptions",
+   "banner ads",
+   "paid downloads"
+  ],
+  "answer": 0,
+  "explanation": "Consumed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d22",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A full-screen ad shown at a natural break is",
+  "options": [
+   "banner",
+   "native icon",
+   "push token",
+   "interstitial"
+  ],
+  "answer": 3,
+  "explanation": "Full screen.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d23",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An ad watched voluntarily for a benefit is a",
+  "options": [
+   "banner",
+   "interstitial forced",
+   "rewarded ad",
+   "sponsorship"
+  ],
+  "answer": 2,
+  "explanation": "Opt-in.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d24",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DAU stands for",
+  "options": [
+   "device application unit",
+   "data access utility",
+   "daily active users",
+   "download and update"
+  ],
+  "answer": 2,
+  "explanation": "Engagement.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d25",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "An app earns 50,000 rupees from 10,000 active users in a month. ARPU is",
+  "options": [
+   "50 rupees",
+   "5 rupees",
+   "0.2 rupees",
+   "500 rupees"
+  ],
+  "answer": 1,
+  "explanation": "50000/10000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d26",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Of 2000 users who installed, 400 return after 30 days. Retention is",
+  "options": [
+   "20%",
+   "80%",
+   "40%",
+   "5%"
+  ],
+  "answer": 0,
+  "explanation": "400/2000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d27",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The percentage of users who stop using an app is",
+  "options": [
+   "retention",
+   "conversion",
+   "reach",
+   "churn"
+  ],
+  "answer": 3,
+  "explanation": "Loss rate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d28",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "India's 2023 law on personal data is the",
+  "options": [
+   "Aadhaar Act",
+   "IT Act 2000",
+   "Right to Information Act",
+   "Digital Personal Data Protection Act"
+  ],
+  "answer": 3,
+  "explanation": "DPDP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d29",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "OWASP publishes for mobile apps a",
+  "options": [
+   "Material Design",
+   "store fee list",
+   "Mobile Top 10",
+   "ISO 9001"
+  ],
+  "answer": 2,
+  "explanation": "Risk list.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d30",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Server-side validation is required even if the app validates.\nReason (R): Requests can be forged without the app.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Never trust client.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d31",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Obfuscation makes a hard-coded secret safe.\nReason (R): Obfuscation renames and rearranges code.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 3,
+  "explanation": "It only slows attackers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d32",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Apps should request minimum permissions.\nReason (R): Unnecessary access increases privacy risk.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Least privilege.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d33",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match: (P) Espresso (Q) TestFlight (R) Keystore with (1) iOS beta distribution (2) key storage (3) UI testing.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-2, R-1",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "Tools.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d34",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A crash-free rate measures",
+  "options": [
+   "number of downloads",
+   "revenue",
+   "share of users or sessions without crashes",
+   "code size"
+  ],
+  "answer": 2,
+  "explanation": "Quality.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d35",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A privacy policy is needed to tell users",
+  "options": [
+   "the source code",
+   "what data is collected and how it is used",
+   "screen resolution",
+   "server passwords"
+  ],
+  "answer": 1,
+  "explanation": "Transparency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d36",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Android Lint performs",
+  "options": [
+   "runtime billing",
+   "static analysis of code and resources",
+   "push delivery",
+   "store review"
+  ],
+  "answer": 1,
+  "explanation": "Finds problems.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d37",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Testing on 2G or flaky networks checks",
+  "options": [
+   "behaviour under poor connectivity",
+   "battery chemistry",
+   "app pricing",
+   "icon colour"
+  ],
+  "answer": 0,
+  "explanation": "Robustness.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d38",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A recurring payment for continued access is",
+  "options": [
+   "consumable",
+   "interstitial",
+   "paid download",
+   "subscription"
+  ],
+  "answer": 3,
+  "explanation": "Recurring.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d39",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "If 30 of 1000 free users buy premium, the conversion rate is",
+  "options": [
+   "30%",
+   "0.3%",
+   "3%",
+   "97%"
+  ],
+  "answer": 2,
+  "explanation": "30/1000.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d40",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rooting or jailbreaking a device",
+  "options": [
+   "improves app signing",
+   "is required by stores",
+   "weakens platform security protections",
+   "encrypts traffic"
+  ],
+  "answer": 2,
+  "explanation": "Sandbox can be bypassed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d41",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In the test pyramid the largest number of tests should be",
+  "options": [
+   "UI tests",
+   "unit tests",
+   "manual tests",
+   "store reviews"
+  ],
+  "answer": 1,
+  "explanation": "Fast and cheap.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d42",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A back stack in Android is popped when the user",
+  "options": [
+   "presses Back",
+   "rotates the screen",
+   "receives a push",
+   "installs an update"
+  ],
+  "answer": 0,
+  "explanation": "Last in, first out.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "it07-testing-security-deployment-and-monetisation-d43",
+  "topicId": "it07-testing-security-deployment-and-monetisation",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Play's internal testing track is used to",
+  "options": [
+   "charge users",
+   "host the database",
+   "sign certificates only",
+   "try a build with a small trusted group"
+  ],
+  "answer": 3,
+  "explanation": "Pre-release.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
