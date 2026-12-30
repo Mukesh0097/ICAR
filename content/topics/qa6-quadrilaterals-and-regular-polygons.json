@@ -1,7 +1,7 @@
 {
  "id": "qa6-quadrilaterals-and-regular-polygons",
- "explanation": "## Basics\nA **quadrilateral** has four sides; its angles sum to 360°. A **regular** polygon has equal sides and angles.\n\n## Going deeper\n| Shape | Area | Diagonals |\n|---|---|---|\n| Parallelogram | base × height | Bisect each other |\n| Rhombus | d1 d2/2 | Bisect at right angles |\n| Rectangle | l × b | Equal |\n| Square | a² | Equal, perpendicular |\n| Trapezium | (a+b)h/2 | |\n\nn-gon: interior sum (n−2)180°, each exterior 360°/n, diagonals n(n−3)/2.\n\n## Example\nA hexagon's interior angle is 120°.\n\n## Important for the exam\n- Regular hexagon area = (3√3/2)a²",
- "revisionNote": "- Exterior = 360/n\n- Diagonals n(n−3)/2",
+ "explanation": "## Basics\nA quadrilateral's angles add to 360°.\n\n## 1. Family\n| Shape | Key properties | Area |\n|---|---|---|\n| Parallelogram | Opposite sides parallel, diagonals bisect | base × height |\n| Rectangle | Right angles, equal diagonals | l × b |\n| Rhombus | Equal sides, diagonals at 90° | d₁d₂/2 |\n| Square | All of these | a² |\n| Trapezium | One pair parallel | ½(a+b)h |\n| Kite | Two pairs of adjacent sides equal | d₁d₂/2 |\n\n## 2. Polygons of n sides\nSum of interior angles (n−2)×180°; each exterior angle of a regular polygon 360/n; diagonals n(n−3)/2.\n\n## 3. Regular hexagon\nArea (3√3/2)a²; circumradius equals the side.\n\n## Worked examples\n1. **Regular octagon:** exterior 45°, interior **135°**.\n2. **Decagon diagonals** 10×7/2 = **35**.\n3. **Rhombus diagonals 10 and 24:** area **120**, side **13**.\n4. **Trapezium 8 and 12, height 5:** area **50**.",
+ "revisionNote": "- Interior sum (n−2)180\n- Exterior 360/n\n- Diagonals n(n−3)/2",
  "probableTypes": [
   {
    "type": "Number of sides",
