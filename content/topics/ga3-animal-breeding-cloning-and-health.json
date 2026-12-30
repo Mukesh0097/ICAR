@@ -1,17 +1,32 @@
 {
  "id": "ga3-animal-breeding-cloning-and-health",
- "explanation": "## Basics\nAnimal diseases are caused by viruses, bacteria, protozoa, fungi, parasites and nutritional or metabolic faults. **Zoonoses** pass between animals and humans.\n\n| Disease | Cause | Note |\n|---|---|---|\n| Foot and mouth (FMD) | Virus | Blisters in mouth and feet |\n| Rinderpest | Virus | Eradicated worldwide in 2011 |\n| Lumpy skin disease | Capripox virus | Nodules; 2022 outbreak in India |\n| PPR | Virus | \"Goat plague\" |\n| Rabies | Lyssavirus | Zoonotic, fatal |\n| Ranikhet (Newcastle) | Virus | Poultry |\n| Anthrax | *Bacillus anthracis* | Spores, zoonotic |\n| Haemorrhagic septicaemia | *Pasteurella multocida* | Common in buffalo, monsoon |\n| Black quarter | *Clostridium chauvoei* | Gas in muscles |\n| Brucellosis | *Brucella* | Abortion |\n| Tuberculosis | *Mycobacterium bovis* | |\n| Theileriosis, babesiosis | Protozoa | Tick borne |\n| Trypanosomiasis (surra) | *Trypanosoma evansi* | Tabanid flies |\n| Coccidiosis | *Eimeria* | Poultry |\n\n**Metabolic:** milk fever (low blood calcium after calving), ketosis (low glucose), bloat (gas in rumen). **Mastitis** is udder inflammation (California Mastitis Test). The **National Animal Disease Control Programme** (2019) targets FMD and brucellosis by vaccination. Jenner developed the first vaccine; Pasteur the rabies vaccine.\n\n## Animal breeding and cloning\n**Inbreeding** mates relatives and raises homozygosity, leading to inbreeding depression. **Outbreeding** includes outcrossing, crossbreeding, grading up (repeated use of purebred sires on non-descript females) and species hybridisation (mule = male donkey × mare; hinny = stallion × female donkey). **Artificial insemination** spreads superior sires; **embryo transfer** and MOET spread superior females; sexed semen raises female calves. **Somatic cell nuclear transfer** produced Dolly the sheep (1996); NDRI produced the first cloned buffalo calf (2009).",
- "revisionNote": "- Milk fever = calcium\n- HS Pasteurella, BQ Clostridium\n- NADCP 2019: FMD, brucellosis\n- Dolly 1996; cloned buffalo at NDRI",
+ "explanation": "> How to read this chapter: sections cite the NCERT books listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against them. Production figures are those printed in the book for the years named.\n\n## Introduction\nHealthy animals give more milk and breed regularly. Disease control rests on daily observation, vaccination, hygiene and prompt isolation.\n\n## Recognising illness\nInspect animals daily. Warning signs include reduced or no feed intake, less rumination, dullness, teeth grinding, unusual aggression and faster breathing. Isolate a suspect animal and call a veterinarian. The source gives comfortable conditions as about 15 to 27 °C and 40 to 60% relative humidity.\n\n## Vaccination schedule for cattle\n| Disease | First dose | Afterwards |\n|---|---|---|\n| Foot and mouth disease (FMD) | 4 to 6 months | Booster 9 months later, then yearly |\n| Haemorrhagic septicaemia (HS) | 6 months | Yearly |\n| Black quarter (BQ) | 6 months | Yearly |\n| Anthrax | 6 months | Yearly in endemic areas |\n| Brucellosis | Female calves only, 4 to 8 months | Once |\n\nVaccinate only healthy animals, usually by subcutaneous or intramuscular injection. Official schedules are revised, so follow the current veterinary advice †.\n\n## Diseases †\n| Disease | Cause | Point |\n|---|---|---|\n| FMD | Virus | Vesicles in mouth and on feet |\n| Rinderpest | Virus | Declared eradicated worldwide in 2011 |\n| Lumpy skin disease | Capripoxvirus | Skin nodules; large Indian outbreak in 2022 |\n| PPR | Virus | Goat and sheep plague |\n| Rabies | Lyssavirus | Zoonotic, fatal once signs appear |\n| Ranikhet (Newcastle) | Virus | Poultry |\n| Anthrax | *Bacillus anthracis* | Spore former, zoonotic; do not open the carcass |\n| HS | *Pasteurella multocida* | Severe in buffalo, monsoon |\n| Black quarter | *Clostridium chauvoei* | Gas-filled muscle swelling |\n| Brucellosis | *Brucella* | Abortion; zoonotic |\n| Theileriosis, babesiosis | Protozoa | Tick borne |\n| Surra | *Trypanosoma evansi* | Spread by biting flies |\n| Coccidiosis | *Eimeria* | Poultry |\n\n### Production and metabolic disorders †\n| Disorder | Cause |\n|---|---|\n| Milk fever | Low blood calcium around calving |\n| Ketosis | Energy deficit in early lactation |\n| Bloat | Gas trapped in the rumen |\n| Mastitis | Udder infection; screened by the California Mastitis Test |\n\nIndia's **National Animal Disease Control Programme** (2019) targets FMD and brucellosis through vaccination †.\n\n## Breeding †\nSelective breeding mates the best animals; crossbreeding mates different breeds.\n\n| System | Meaning |\n|---|---|\n| Inbreeding | Mating relatives; raises homozygosity, risks inbreeding depression |\n| Outcrossing | Unrelated animals of the same breed |\n| Crossbreeding | Different breeds; gives heterosis |\n| Grading up | Repeated use of purebred sires on non-descript females |\n| Species hybridisation | Mule = male donkey × mare; hinny = stallion × female donkey |\n\nWith grading up the improver breed's share is 50%, 75%, 87.5% and 93.75% after four generations.\n\n### Reproductive technologies †\n- **Artificial insemination:** semen of a superior bull is stored in liquid nitrogen at −196 °C and used on many females.\n- **Embryo transfer (MOET):** a superior female is superovulated and her embryos carried by surrogates.\n- **Sexed semen:** raises the chance of female calves.\n- **Somatic cell nuclear transfer (cloning):** Dolly the sheep (born 1996); NDRI Karnal produced a cloned buffalo calf in 2009.\n\nThe oestrous cycle of the cow is about 21 days.\n\n## Common misconceptions †\n- *“Vaccines treat sick animals.”* They prevent disease; give them to healthy animals.\n- *“Milk fever is a fever.”* It is low calcium and body temperature is often below normal.\n- *“A clone is genetically new.”* It copies the nuclear genome of the donor.\n\n## Examination angles\nDisease to causal group, vaccination age, breeding system definitions and firsts in cloning. No verified past paper has been checked.",
+ "revisionNote": "- FMD 4-6 months, booster after 9 months, then yearly\n- HS, BQ, anthrax: 6 months, yearly\n- Brucella: female calves 4-8 months\n- HS Pasteurella; BQ Clostridium chauvoei; surra Trypanosoma\n- Milk fever = low calcium\n- Grading up: 50, 75, 87.5, 93.75%\n- AI semen at -196 C\n- Dolly 1996; NDRI cloned buffalo 2009",
  "probableTypes": [
   {
-   "type": "Disease type",
-   "example": "Which is viral?",
-   "why": "Very common."
+   "type": "Schedule",
+   "example": "At what age is Brucella vaccine given?",
+   "why": "Tests the schedule."
   },
   {
-   "type": "Firsts",
-   "example": "First cloned mammal.",
-   "why": "Recall."
+   "type": "Matching",
+   "example": "Match HS, BQ and surra to organisms.",
+   "why": "Tests causes."
+  },
+  {
+   "type": "Numerical",
+   "example": "Exotic-equivalent inheritance after three generations of grading up.",
+   "why": "87.5%."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Dairy Farmer I, Class XI (vocational)",
+   "publisher": "NCERT",
+   "locator": "Unit on management of dairy animals",
+   "url": "https://ncert.nic.in/vocational/pdf/kedf103.pdf",
+   "supports": "Vaccination schedule, health monitoring, housing climate"
   }
  ]
 }
