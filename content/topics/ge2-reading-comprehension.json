@@ -1,7 +1,7 @@
 {
  "id": "ge2-reading-comprehension",
- "explanation": "## Basics\nRead a passage and answer questions on it.\n\n## Going deeper\n1. Skim the questions first.\n2. Find the **main idea**, often in the first or last sentence.\n3. Answer only from the passage.\n4. For vocabulary, use the surrounding sentence.\n5. Avoid extreme options with *always* or *never* unless the text says so.\n\n## Example\nPassage: \"Drip irrigation delivers water near the roots. It saves water, but the equipment costs more at the start.\"\nMain idea: drip irrigation saves water at a higher initial cost.\n\n## Important for the exam\n- Inference must follow from the text, not from your knowledge",
- "revisionNote": "- Questions first, then passage",
+ "explanation": "## Basics\nRead a passage and answer only from it.\n\n## Method\n1. Read the questions first.\n2. Find the **main idea** (often first or last sentence).\n3. **Detail** questions: locate the line. **Inference**: what must be true, not what may be. **Vocabulary in context**: substitute the option. **Tone**: factual, critical, optimistic, cautionary.\n\n## Traps\nOptions that are too extreme (*all, never, only*), true in life but not in the passage, or half right. Connectors signal meaning: *however/but* (contrast), *therefore/so* (result), *for example* (illustration).\n\n## Practice passages\nThe questions below each carry a short passage; answer from that text alone.",
+ "revisionNote": "- Answer from the passage only\n- Beware extreme options",
  "probableTypes": [
   {
    "type": "Main idea",
