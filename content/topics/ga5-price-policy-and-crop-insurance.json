@@ -1,17 +1,32 @@
 {
  "id": "ga5-price-policy-and-crop-insurance",
- "explanation": "## Basics\n**Price policy** protects producers and consumers. **Crop insurance** transfers production risk.\n\n## MSP\nRecommended by the **Commission for Agricultural Costs and Prices** (CACP; set up 1965 as Agricultural Prices Commission, renamed 1985); approved by the Cabinet Committee on Economic Affairs; announced before the season. **22 mandated crops** (14 kharif, 6 rabi, 2 commercial: jute and copra) plus **FRP** for sugarcane. Since 2018-19 MSP is fixed at least **1.5 times the cost of production** (A2+FL). **FCI** (1965) procures and stores; buffer stock; PDS; **National Food Security Act 2013**. **PM-AASHA** (2018) supports pulses, oilseeds, copra.\n\n## Insurance\n**PMFBY** (kharif 2016) replaced earlier schemes. Farmer premium: **2% kharif**, **1.5% rabi**, **5%** annual commercial and horticultural. Rest is subsidised by centre and states. Covers prevented sowing, standing crop, post harvest (14 days) and localised calamities. Uses area approach; **weather based insurance** (WBCIS) pays on weather indices. Voluntary for loanee farmers since 2020.\n\n## Other support\n**PM-KISAN** (₹6,000 a year in three instalments, 2019), **PM Kisan Maan Dhan** pension, interest subvention on KCC.",
- "revisionNote": "- CACP 1965\n- PMFBY 2/1.5/5\n- FRP sugarcane; 22 MSP crops",
+ "explanation": "> How to read this chapter: sections cite the NCERT book listed under Sources. Anything marked † is standard textbook knowledge that was **not** checked against it. Schemes, rates and figures change; confirm current values before the exam.\n\n## Introduction\nFarm prices swing with the harvest. **Price policy** protects producers from a collapse and consumers from a spike; **crop insurance** transfers production risk.\n\n## Instruments\n| Instrument | What it does |\n|---|---|\n| Minimum support price (MSP) | Announced floor price for listed crops |\n| Procurement and buffer stock | The Food Corporation of India holds wheat and rice |\n| Public distribution system | Supplies grain and sugar at lower prices |\n| Regulated markets, e-NAM | Better price discovery |\n\n## MSP †\nThe **Commission for Agricultural Costs and Prices** (set up in 1965 as the Agricultural Prices Commission, renamed in 1985) recommends MSP and the Cabinet Committee on Economic Affairs approves it before the season. It covers 22 mandated crops (14 kharif, 6 rabi, jute and copra); sugarcane has a **fair and remunerative price** (FRP) instead. Since 2018-19 MSP has been set at no less than 1.5 times cost A2+FL.\n\n| Cost concept | Includes |\n|---|---|\n| A2 | Paid-out costs |\n| A2+FL | A2 plus imputed family labour |\n| C2 | A2+FL plus imputed rent and interest on owned land and capital |\n\n*Example:* if A2+FL is ₹1,400 a quintal, the 1.5 rule gives at least **₹2,100**.\n\nThe **National Food Security Act** (2013) gives a legal entitlement to subsidised grain. **PM-AASHA** (2018) supports price schemes for pulses, oilseeds and copra.\n\n## Crop insurance †\n**PMFBY** began in kharif 2016.\n\n| Season or crop | Maximum farmer premium |\n|---|---|\n| Kharif food and oilseed crops | 2% of sum insured |\n| Rabi food and oilseed crops | 1.5% |\n| Annual commercial and horticultural | 5% |\n\nGovernments subsidise the rest. Cover includes prevented sowing, standing crop, post-harvest loss (14 days) and localised calamities, mainly on an **area approach**. **Weather based** insurance pays on weather indices instead of measured yield. Participation has been voluntary for loanee farmers since 2020.\n\n*Example:* on a ₹50,000 sum insured, a kharif farmer pays at most ₹1,000.\n\n## Income and credit support †\n**PM-KISAN** (2019) pays ₹6,000 a year in three instalments. Kisan Credit Card loans carry interest subvention.\n\n## Comparisons †\n| MSP | FRP |\n|---|---|\n| Government procurement is the backstop | Mills must pay it for cane |\n| 22 crops | Sugarcane |\n\n## Common misconceptions †\n- *“MSP is a legal guarantee for every sale.”* It is mainly effective where procurement happens.\n- *“CACP fixes MSP.”* It recommends; the Cabinet committee decides.\n\n## Examination angles\nRecommending body, cost concept, premium rates and premium numericals. No verified past paper has been checked.",
+ "revisionNote": "- CACP (APC 1965, renamed 1985) recommends; CCEA approves\n- 22 MSP crops; FRP for sugarcane\n- MSP at least 1.5 x A2+FL (since 2018-19)\n- PMFBY 2016: 2% kharif, 1.5% rabi, 5% commercial/horticulture\n- PM-KISAN Rs 6000 in three instalments\n- FCI holds buffer stock",
  "probableTypes": [
   {
-   "type": "Premium",
-   "example": "Kharif premium under PMFBY.",
-   "why": "Very common."
+   "type": "Numerical",
+   "example": "Farmer premium on Rs 80,000 rabi sum insured.",
+   "why": "Rs 1,200."
   },
   {
-   "type": "Recommending body",
+   "type": "Recall",
    "example": "Who recommends MSP?",
-   "why": "Recall."
+   "why": "CACP."
+  },
+  {
+   "type": "Statement based",
+   "example": "Which statement about PMFBY is incorrect?",
+   "why": "Tests cover and premium."
+  }
+ ],
+ "status": "generated",
+ "sources": [
+  {
+   "title": "Indian Economic Development, Class XI",
+   "publisher": "NCERT",
+   "locator": "Chapter on rural development",
+   "url": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+   "supports": "Rural credit, NABARD, self-help groups, agricultural marketing, price support, cooperatives, diversification and organic farming"
   }
  ]
 }
