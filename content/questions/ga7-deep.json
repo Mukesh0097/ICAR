@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d1",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Seeds Act was passed in",
+  "options": [
+   "1966",
+   "1955",
+   "1983",
+   "2001"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1966.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d2",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Seed (Control) Order was issued in",
+  "options": [
+   "1966",
+   "1971",
+   "2005",
+   "1983"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1983.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d3",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Seed Control Order is issued under the",
+  "options": [
+   "Patents Act",
+   "Factories Act",
+   "Essential Commodities Act",
+   "Companies Act"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Essential Commodities Act.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d4",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The PPV&FR Act was enacted in",
+  "options": [
+   "1999",
+   "2001",
+   "2005",
+   "2010"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2001.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d5",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The PPV&FR Authority has headquarters in",
+  "options": [
+   "Chennai",
+   "New Delhi",
+   "Mumbai",
+   "Hyderabad"
+  ],
+  "answer": 1,
+  "explanation": "The answer is New Delhi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d6",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DUS testing stands for",
+  "options": [
+   "distinctness, uniformity and stability",
+   "drought, utility and sturdiness",
+   "density, uptake and size",
+   "disease, use and sale"
+  ],
+  "answer": 0,
+  "explanation": "The answer is distinctness, uniformity and stability.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d7",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The period of protection for field crop varieties is",
+  "options": [
+   "5 years",
+   "25 years",
+   "50 years",
+   "15 years"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 15 years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d8",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The period of protection for trees and vines is",
+  "options": [
+   "15 years",
+   "10 years",
+   "18 years",
+   "30 years"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 18 years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d9",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Under the Act a farmer may",
+  "options": [
+   "sell it under the registered brand name freely",
+   "stop others from farming",
+   "save, resow and exchange seed of a protected variety",
+   "patent it abroad"
+  ],
+  "answer": 2,
+  "explanation": "The answer is save, resow and exchange seed of a protected variety.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d10",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "India's plant variety protection is called a sui generis system under",
+  "options": [
+   "WTO agriculture schedule only",
+   "TRIPS",
+   "UN Charter",
+   "Paris Agreement"
+  ],
+  "answer": 1,
+  "explanation": "The answer is TRIPS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d11",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Biodiversity Authority is located in",
+  "options": [
+   "Chennai",
+   "Dehradun",
+   "New Delhi",
+   "Kolkata"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Chennai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d12",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The NBA was established in",
+  "options": [
+   "1992",
+   "2010",
+   "2015",
+   "2003"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2003.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d13",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Biological Diversity Act was passed in",
+  "options": [
+   "1972",
+   "1986",
+   "2012",
+   "2002"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2002.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d14",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Convention on Biological Diversity was opened for signature in",
+  "options": [
+   "1972",
+   "2000",
+   "1992",
+   "2010"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d15",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The protocol on access and benefit sharing is",
+  "options": [
+   "Kyoto",
+   "Nagoya",
+   "Montreal",
+   "Cartagena"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Nagoya.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d16",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Cartagena Protocol deals with",
+  "options": [
+   "biosafety of living modified organisms",
+   "ozone",
+   "wetlands",
+   "hazardous waste trade"
+  ],
+  "answer": 0,
+  "explanation": "The answer is biosafety of living modified organisms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d17",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The committees that prepare People's Biodiversity Registers are",
+  "options": [
+   "Biodiversity Management Committees",
+   "Gram Kosh committees",
+   "seed certification agencies",
+   "district courts"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Biodiversity Management Committees.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d18",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The body approving environmental release of GM crops in India is",
+  "options": [
+   "NABARD",
+   "FSSAI alone",
+   "CACP",
+   "GEAC"
+  ],
+  "answer": 3,
+  "explanation": "The answer is GEAC.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d19",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The GEAC functions under the",
+  "options": [
+   "Seeds Act 1966",
+   "Forest Act 1927",
+   "Environment (Protection) Act 1986",
+   "Patents Act"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Environment (Protection) Act 1986.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d20",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "India's first registered GI product was",
+  "options": [
+   "Basmati rice",
+   "Darjeeling tea",
+   "Alphonso mango",
+   "Kanchipuram silk"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Darjeeling tea.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d21",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The GI Act was passed in",
+  "options": [
+   "2005",
+   "1999",
+   "1970",
+   "2010"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1999.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d22",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The GI Registry is in",
+  "options": [
+   "Chennai",
+   "Pune",
+   "Delhi",
+   "Kochi"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Chennai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d23",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first and only approved commercial GM crop in India is",
+  "options": [
+   "Bt brinjal",
+   "GM mustard sown widely",
+   "golden rice",
+   "Bt cotton"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Bt cotton.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d24",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bt cotton was approved in India in",
+  "options": [
+   "1996",
+   "2009",
+   "2002",
+   "2015"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 2002.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d25",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The international treaty on plant genetic resources for food and agriculture was adopted in",
+  "options": [
+   "1983",
+   "2010",
+   "2001",
+   "1995"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 2001.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d26",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Wildlife in India is protected mainly under the",
+  "options": [
+   "Seeds Act",
+   "Wild Life (Protection) Act 1972",
+   "GI Act",
+   "Factories Act"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Wild Life (Protection) Act 1972.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d27",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT a requirement for registering a new plant variety?",
+  "options": [
+   "Geographical indication",
+   "Distinctness",
+   "Uniformity",
+   "Stability"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Geographical indication.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d28",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Seeds Act applies to varieties that are",
+  "options": [
+   "unnamed",
+   "imported only",
+   "all weeds",
+   "notified"
+  ],
+  "answer": 3,
+  "explanation": "The answer is notified.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d29",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Seed certification under the Seeds Act is",
+  "options": [
+   "compulsory for all seed sold",
+   "banned",
+   "only for vegetables",
+   "voluntary for notified varieties"
+  ],
+  "answer": 3,
+  "explanation": "The answer is voluntary for notified varieties.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d30",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Central Seed Committee",
+  "options": [
+   "fixes MSP",
+   "registers trademarks",
+   "advises the government on seed matters",
+   "trains police"
+  ],
+  "answer": 2,
+  "explanation": "The answer is advises the government on seed matters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d31",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Farmers' rights are recognised in India's law.\nReason (R): Farmers conserve and improve genetic diversity.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Recognition of contribution.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d32",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): GI registration helps local producers.\nReason (R): Only those in the area can use the name for the product.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Exclusivity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d33",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The PPV&FR Act protects farmers' rights to save and exchange seed.\n2. NBA is at Shimla.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: The PPV&FR Act protects farmers' rights to save and exchange seed. NBA is at Chennai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d34",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Trees get 5 years of protection under the PPV&FR Act.\n2. CBD was adopted at Rio in 1992.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Trees get 18 years of protection under the PPV&FR Act. CBD was adopted at Rio in 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d35",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Nagoya Protocol deals with benefit sharing.\n2. Darjeeling tea has GI status.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Nagoya Protocol deals with benefit sharing. Darjeeling tea has GI status.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d36",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Any plant species can be patented in India.\n2. GEAC regulates bank loans.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Plants and animals are excluded from patents in India. GEAC regulates GM organisms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d37",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Seeds Act, (Q) PPV&FR Act, (R) Biological Diversity Act with (1) 2002, (2) 1966, (3) 2001.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Seeds Act: 1966; PPV&FR Act: 2001; Biological Diversity Act: 2002",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d38",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Nagoya, (Q) Cartagena, (R) Montreal with (1) biosafety, (2) ozone, (3) benefit sharing.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Nagoya: benefit sharing; Cartagena: biosafety; Montreal: ozone",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d39",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) NBA, (Q) PPVFR Authority, (R) NBPGR with (1) New Delhi, (2) Chennai, (3) plant genetic resources.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "NBA: Chennai; PPVFR Authority: New Delhi; NBPGR: plant genetic resources",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d40",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NBA is at Shimla.",
+   "Trees get 5 years of protection under the PPV&FR Act.",
+   "The PPV&FR Act protects farmers' rights to save and exchange seed.",
+   "CBD was adopted at Kyoto in 1997."
+  ],
+  "answer": 2,
+  "explanation": "The PPV&FR Act protects farmers' rights to save and exchange seed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d41",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Trees get 5 years of protection under the PPV&FR Act.",
+   "CBD was adopted at Kyoto in 1997.",
+   "NBA is at Chennai.",
+   "Nagoya Protocol deals with ozone depletion."
+  ],
+  "answer": 2,
+  "explanation": "NBA is at Chennai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d42",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "CBD was adopted at Kyoto in 1997.",
+   "Trees get 18 years of protection under the PPV&FR Act.",
+   "Nagoya Protocol deals with ozone depletion.",
+   "Darjeeling tea is patented as a new species."
+  ],
+  "answer": 1,
+  "explanation": "Trees get 18 years of protection under the PPV&FR Act.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d43",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "CBD was adopted at Rio in 1992.",
+   "Nagoya Protocol deals with ozone depletion.",
+   "Darjeeling tea is patented as a new species.",
+   "Any plant species can be patented in India."
+  ],
+  "answer": 0,
+  "explanation": "CBD was adopted at Rio in 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d44",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Darjeeling tea is patented as a new species.",
+   "Any plant species can be patented in India.",
+   "GEAC regulates bank loans.",
+   "Nagoya Protocol deals with benefit sharing."
+  ],
+  "answer": 3,
+  "explanation": "Nagoya Protocol deals with benefit sharing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d45",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Any plant species can be patented in India.",
+   "GEAC regulates bank loans.",
+   "The PPV&FR Act forbids farmers from saving any seed.",
+   "Darjeeling tea has GI status."
+  ],
+  "answer": 3,
+  "explanation": "Darjeeling tea has GI status.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d46",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "GEAC regulates bank loans.",
+   "The PPV&FR Act forbids farmers from saving any seed.",
+   "Plants and animals are excluded from patents in India.",
+   "NBA is at Shimla."
+  ],
+  "answer": 2,
+  "explanation": "Plants and animals are excluded from patents in India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d47",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The PPV&FR Act forbids farmers from saving any seed.",
+   "GEAC regulates GM organisms.",
+   "NBA is at Shimla.",
+   "Trees get 5 years of protection under the PPV&FR Act."
+  ],
+  "answer": 1,
+  "explanation": "GEAC regulates GM organisms.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d48",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The PPV&FR Act forbids farmers from saving any seed.",
+   "NBA is at Chennai.",
+   "Trees get 18 years of protection under the PPV&FR Act.",
+   "CBD was adopted at Rio in 1992."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: The PPV&FR Act protects farmers' rights to save and exchange seed.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d49",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Trees get 5 years of protection under the PPV&FR Act.",
+   "CBD was adopted at Rio in 1992.",
+   "Nagoya Protocol deals with benefit sharing.",
+   "Darjeeling tea has GI status."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Trees get 18 years of protection under the PPV&FR Act.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d50",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Darjeeling tea has GI status.",
+   "Plants and animals are excluded from patents in India.",
+   "GEAC regulates GM organisms.",
+   "Nagoya Protocol deals with ozone depletion."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Nagoya Protocol deals with benefit sharing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-seed-plant-variety-and-biodiversity-laws-d51",
+  "topicId": "ga7-seed-plant-variety-and-biodiversity-laws",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "GEAC regulates GM organisms.",
+   "The PPV&FR Act protects farmers' rights to save and exchange seed.",
+   "Any plant species can be patented in India.",
+   "NBA is at Chennai."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Plants and animals are excluded from patents in India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d1",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Insecticides Act of India was passed in",
+  "options": [
+   "1914",
+   "1968",
+   "1983",
+   "2003"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1968.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d2",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The rules under the Insecticides Act were framed in",
+  "options": [
+   "1968",
+   "1971",
+   "1986",
+   "1999"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1971.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d3",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The body that registers pesticides is the",
+  "options": [
+   "Registration Committee",
+   "GEAC",
+   "CACP",
+   "NABARD"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Registration Committee.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d4",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Insecticides Board",
+  "options": [
+   "fixes crop prices",
+   "issues seed tags",
+   "grants bank loans",
+   "advises government on technical matters"
+  ],
+  "answer": 3,
+  "explanation": "The answer is advises government on technical matters.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d5",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Central Insecticides Laboratory is at",
+  "options": [
+   "Nagpur",
+   "Hyderabad",
+   "Faridabad",
+   "Kanpur"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Faridabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d6",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The label colour for extremely toxic pesticides is",
+  "options": [
+   "yellow",
+   "blue",
+   "red",
+   "green"
+  ],
+  "answer": 2,
+  "explanation": "The answer is red.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d7",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The label colour for slightly toxic pesticides is",
+  "options": [
+   "blue",
+   "green",
+   "yellow",
+   "red"
+  ],
+  "answer": 1,
+  "explanation": "The answer is green.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d8",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The label colour for highly toxic pesticides is",
+  "options": [
+   "yellow",
+   "red",
+   "green",
+   "blue"
+  ],
+  "answer": 0,
+  "explanation": "The answer is yellow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d9",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The label colour for moderately toxic pesticides is",
+  "options": [
+   "green",
+   "red",
+   "black",
+   "blue"
+  ],
+  "answer": 3,
+  "explanation": "The answer is blue.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d10",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "An oral LD50 of 30 mg/kg would put a pesticide in the",
+  "options": [
+   "green class",
+   "blue class",
+   "yellow class",
+   "red class"
+  ],
+  "answer": 3,
+  "explanation": "The answer is red class.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d11",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An oral LD50 of 200 mg/kg falls in the",
+  "options": [
+   "red class",
+   "blue class",
+   "yellow class",
+   "green class"
+  ],
+  "answer": 2,
+  "explanation": "The answer is yellow class.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d12",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An oral LD50 of 1500 mg/kg falls in the",
+  "options": [
+   "red class",
+   "blue class",
+   "yellow class",
+   "green class"
+  ],
+  "answer": 1,
+  "explanation": "The answer is blue class.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d13",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A lower LD50 value indicates",
+  "options": [
+   "higher toxicity",
+   "lower toxicity",
+   "no toxicity",
+   "longer shelf life"
+  ],
+  "answer": 0,
+  "explanation": "The answer is higher toxicity.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d14",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The interval between the last spray and harvest is the",
+  "options": [
+   "waiting period",
+   "dormancy period",
+   "latent period",
+   "lag period"
+  ],
+  "answer": 0,
+  "explanation": "The answer is waiting period.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d15",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "MRL stands for",
+  "options": [
+   "minimum release level",
+   "mean rainfall level",
+   "market reserve limit",
+   "maximum residue limit"
+  ],
+  "answer": 3,
+  "explanation": "The answer is maximum residue limit.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d16",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Destructive Insects and Pests Act was passed in",
+  "options": [
+   "1968",
+   "1947",
+   "1914",
+   "2003"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1914.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d17",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Plant Quarantine (Regulation of Import into India) Order is of",
+  "options": [
+   "1984",
+   "2003",
+   "1914",
+   "2010"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 2003.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d18",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The certificate accompanying imported plants to show freedom from pests is the",
+  "options": [
+   "seed certificate",
+   "phytosanitary certificate",
+   "fitness certificate",
+   "GI certificate"
+  ],
+  "answer": 1,
+  "explanation": "The answer is phytosanitary certificate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d19",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The national quarantine of germplasm is done by",
+  "options": [
+   "NBPGR",
+   "NDRI",
+   "NAARM",
+   "CIFE"
+  ],
+  "answer": 0,
+  "explanation": "The answer is NBPGR.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d20",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Directorate of Plant Protection, Quarantine and Storage is headquartered at",
+  "options": [
+   "Kolkata",
+   "Chennai",
+   "Bhopal",
+   "Faridabad"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Faridabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d21",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "IPPC works under the",
+  "options": [
+   "WHO",
+   "UNESCO",
+   "FAO",
+   "ILO"
+  ],
+  "answer": 2,
+  "explanation": "The answer is FAO.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d22",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Codex Alimentarius is run jointly by",
+  "options": [
+   "IMF and WTO",
+   "ILO and UNDP",
+   "FAO and WHO",
+   "UNEP and IMO"
+  ],
+  "answer": 2,
+  "explanation": "The answer is FAO and WHO.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d23",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The WTO agreement on plant and animal health measures is",
+  "options": [
+   "TRIPS",
+   "SPS",
+   "GATS",
+   "TBT for health only"
+  ],
+  "answer": 1,
+  "explanation": "The answer is SPS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d24",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Endosulfan was banned in India by order of the",
+  "options": [
+   "Supreme Court",
+   "Election Commission",
+   "RBI",
+   "CAG"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Supreme Court.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d25",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The level of pest at which control should start to avoid economic damage is the",
+  "options": [
+   "economic injury level",
+   "equilibrium position",
+   "tolerance limit",
+   "economic threshold level"
+  ],
+  "answer": 3,
+  "explanation": "The answer is economic threshold level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d26",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The pest level that causes economic damage is the",
+  "options": [
+   "threshold of zero",
+   "dormancy level",
+   "sampling level",
+   "economic injury level"
+  ],
+  "answer": 3,
+  "explanation": "The answer is economic injury level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d27",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IPM uses chemical pesticides",
+  "options": [
+   "on a fixed calendar always",
+   "never under any condition",
+   "as a last resort and need based",
+   "at double dose"
+  ],
+  "answer": 2,
+  "explanation": "The answer is as a last resort and need based.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d28",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The parasitoid used against sugarcane borer eggs is",
+  "options": [
+   "Chrysoperla only as parasitoid",
+   "Trichogramma",
+   "Trichoderma",
+   "Azotobacter"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Trichogramma.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d29",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Bt based biopesticide is made from",
+  "options": [
+   "Bacillus thuringiensis",
+   "Beauveria bassiana",
+   "Trichoderma",
+   "Rhizobium"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Bacillus thuringiensis.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d30",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Neem based pesticides contain mainly",
+  "options": [
+   "azadirachtin",
+   "pyrethrin",
+   "nicotine",
+   "rotenone"
+  ],
+  "answer": 0,
+  "explanation": "The answer is azadirachtin.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d31",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Waiting periods must be observed.\nReason (R): They let residues fall below safe limits.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Consumer safety.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d32",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Quarantine is cheaper than control.\nReason (R): Excluding a pest avoids its establishment.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Prevention.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d33",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Red label means extremely toxic.\n2. Higher LD50 means more toxic.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Red label means extremely toxic. Lower LD50 means more toxic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d34",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Phytosanitary certificates replace MSP.\n2. The DIP Act dates from 1914.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Phytosanitary certificates support quarantine. The DIP Act dates from 1914.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d35",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. NBPGR handles germplasm quarantine.\n2. IPM integrates several control methods.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: NBPGR handles germplasm quarantine. IPM integrates several control methods.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d36",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Domestic quarantine only concerns imports by sea.\n2. The ETL is always above the EIL.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Domestic quarantine restricts movement between states. The ETL is below the economic injury level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d37",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Red, (Q) Yellow, (R) Blue with (1) moderately toxic, (2) extremely toxic, (3) highly toxic.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Red: extremely toxic; Yellow: highly toxic; Blue: moderately toxic",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d38",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Insecticides Act, (Q) DIP Act, (R) PQ Order with (1) 1914, (2) 2003, (3) 1968.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Insecticides Act: 1968; DIP Act: 1914; PQ Order: 2003",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d39",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) IPPC, (Q) Codex, (R) SPS with (1) FAO and WHO, (2) FAO, (3) WTO.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "IPPC: FAO; Codex: FAO and WHO; SPS: WTO",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d40",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Red label means extremely toxic.",
+   "Higher LD50 means more toxic.",
+   "Phytosanitary certificates replace MSP.",
+   "The DIP Act dates from 2014."
+  ],
+  "answer": 0,
+  "explanation": "Red label means extremely toxic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d41",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Phytosanitary certificates replace MSP.",
+   "The DIP Act dates from 2014.",
+   "NABARD handles germplasm quarantine.",
+   "Lower LD50 means more toxic."
+  ],
+  "answer": 3,
+  "explanation": "Lower LD50 means more toxic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d42",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The DIP Act dates from 2014.",
+   "NABARD handles germplasm quarantine.",
+   "IPM relies only on chemicals.",
+   "Phytosanitary certificates support quarantine."
+  ],
+  "answer": 3,
+  "explanation": "Phytosanitary certificates support quarantine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d43",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NABARD handles germplasm quarantine.",
+   "IPM relies only on chemicals.",
+   "The DIP Act dates from 1914.",
+   "Domestic quarantine only concerns imports by sea."
+  ],
+  "answer": 2,
+  "explanation": "The DIP Act dates from 1914.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d44",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "IPM relies only on chemicals.",
+   "NBPGR handles germplasm quarantine.",
+   "Domestic quarantine only concerns imports by sea.",
+   "The ETL is always above the EIL."
+  ],
+  "answer": 1,
+  "explanation": "NBPGR handles germplasm quarantine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d45",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "IPM integrates several control methods.",
+   "Domestic quarantine only concerns imports by sea.",
+   "The ETL is always above the EIL.",
+   "Green label means extremely toxic."
+  ],
+  "answer": 0,
+  "explanation": "IPM integrates several control methods.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d46",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Domestic quarantine restricts movement between states.",
+   "The ETL is always above the EIL.",
+   "Green label means extremely toxic.",
+   "Higher LD50 means more toxic."
+  ],
+  "answer": 0,
+  "explanation": "Domestic quarantine restricts movement between states.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d47",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Green label means extremely toxic.",
+   "Higher LD50 means more toxic.",
+   "Phytosanitary certificates replace MSP.",
+   "The ETL is below the economic injury level."
+  ],
+  "answer": 3,
+  "explanation": "The ETL is below the economic injury level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d48",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Lower LD50 means more toxic.",
+   "Phytosanitary certificates support quarantine.",
+   "Green label means extremely toxic.",
+   "The DIP Act dates from 1914."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Red label means extremely toxic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d49",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "The DIP Act dates from 1914.",
+   "Phytosanitary certificates replace MSP.",
+   "NBPGR handles germplasm quarantine.",
+   "IPM integrates several control methods."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Phytosanitary certificates support quarantine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d50",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "IPM integrates several control methods.",
+   "NABARD handles germplasm quarantine.",
+   "Domestic quarantine restricts movement between states.",
+   "The ETL is below the economic injury level."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: NBPGR handles germplasm quarantine.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga7-insecticides-and-plant-quarantine-d51",
+  "topicId": "ga7-insecticides-and-plant-quarantine",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Domestic quarantine only concerns imports by sea.",
+   "The ETL is below the economic injury level.",
+   "Red label means extremely toxic.",
+   "Lower LD50 means more toxic."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: Domestic quarantine restricts movement between states.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]

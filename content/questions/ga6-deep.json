@@ -1,0 +1,4082 @@
+[
+ {
+  "id": "ga6-cooperatives-and-human-resources-d1",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first Cooperative Credit Societies Act of India was passed in",
+  "options": [
+   "1904",
+   "1912",
+   "1947",
+   "1969"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1904.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d2",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Rochdale Pioneers started their society in",
+  "options": [
+   "1904",
+   "1950",
+   "1776",
+   "1844"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1844.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d3",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The base level of the short term cooperative credit structure is the",
+  "options": [
+   "State Cooperative Bank",
+   "NABARD",
+   "PACS",
+   "RRB"
+  ],
+  "answer": 2,
+  "explanation": "The answer is PACS.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d4",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "PACS stands for",
+  "options": [
+   "Public Agriculture Credit Scheme",
+   "Primary Agricultural Credit Society",
+   "Private Agro Crop Service",
+   "Panchayat Agriculture Cooperative Store"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Primary Agricultural Credit Society.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d5",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Above PACS in the structure comes the",
+  "options": [
+   "RBI",
+   "District Central Cooperative Bank",
+   "commercial bank",
+   "SEBI"
+  ],
+  "answer": 1,
+  "explanation": "The answer is District Central Cooperative Bank.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d6",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Ministry of Cooperation of India was formed in",
+  "options": [
+   "2021",
+   "2014",
+   "2004",
+   "1991"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2021.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d7",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The 97th Constitutional Amendment deals with",
+  "options": [
+   "GST",
+   "panchayats",
+   "reservation",
+   "cooperative societies"
+  ],
+  "answer": 3,
+  "explanation": "The answer is cooperative societies.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d8",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IFFCO mainly produces and markets",
+  "options": [
+   "seeds of fish",
+   "tractors",
+   "fertilisers",
+   "cloth"
+  ],
+  "answer": 2,
+  "explanation": "The answer is fertilisers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d9",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Anand pattern is associated with",
+  "options": [
+   "sugar mills only",
+   "cotton mills",
+   "dairy cooperatives",
+   "fishing boats"
+  ],
+  "answer": 2,
+  "explanation": "The answer is dairy cooperatives.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d10",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "NCDC is concerned with",
+  "options": [
+   "nuclear research",
+   "cooperative development finance",
+   "soil survey",
+   "disease control of humans"
+  ],
+  "answer": 1,
+  "explanation": "The answer is cooperative development finance.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d11",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NAFED is mainly engaged in",
+  "options": [
+   "marketing of agricultural produce",
+   "dairy breeding",
+   "rural electrification",
+   "education"
+  ],
+  "answer": 0,
+  "explanation": "The answer is marketing of agricultural produce.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d12",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NDDB was established in",
+  "options": [
+   "1955",
+   "1975",
+   "1985",
+   "1965"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1965.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d13",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "In a cooperative the voting rule is usually",
+  "options": [
+   "one share one vote",
+   "the richest decides",
+   "government nominee only",
+   "one member one vote"
+  ],
+  "answer": 3,
+  "explanation": "The answer is one member one vote.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d14",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The International Year of Cooperatives declared by the UN again was",
+  "options": [
+   "2015",
+   "2020",
+   "2025",
+   "2030"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 2025.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d15",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The number of cooperative principles stated by ICA is",
+  "options": [
+   "3",
+   "7",
+   "14",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 7.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d16",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Recruitment means",
+  "options": [
+   "attracting suitable applicants",
+   "dismissing staff",
+   "paying wages",
+   "auditing accounts"
+  ],
+  "answer": 0,
+  "explanation": "The answer is attracting suitable applicants.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d17",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Selection means",
+  "options": [
+   "choosing from among applicants",
+   "advertising a post",
+   "retiring staff",
+   "training only"
+  ],
+  "answer": 0,
+  "explanation": "The answer is choosing from among applicants.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d18",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Orientation of a new employee is called",
+  "options": [
+   "appraisal",
+   "demotion",
+   "retrenchment",
+   "induction"
+  ],
+  "answer": 3,
+  "explanation": "The answer is induction.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d19",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The highest level in Maslow's hierarchy is",
+  "options": [
+   "safety",
+   "social needs",
+   "self-actualisation",
+   "physiological needs"
+  ],
+  "answer": 2,
+  "explanation": "The answer is self-actualisation.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d20",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The lowest level in Maslow's hierarchy is",
+  "options": [
+   "esteem",
+   "physiological needs",
+   "self-actualisation",
+   "love"
+  ],
+  "answer": 1,
+  "explanation": "The answer is physiological needs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d21",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Herzberg's theory has motivators and",
+  "options": [
+   "genetic factors",
+   "hygiene factors",
+   "rent factors",
+   "tax factors"
+  ],
+  "answer": 1,
+  "explanation": "The answer is hygiene factors.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d22",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Theory X and Theory Y were proposed by",
+  "options": [
+   "McGregor",
+   "Maslow",
+   "Taylor",
+   "Fayol"
+  ],
+  "answer": 0,
+  "explanation": "The answer is McGregor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d23",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The father of scientific management is",
+  "options": [
+   "Henri Fayol",
+   "Elton Mayo",
+   "Peter Drucker",
+   "F. W. Taylor"
+  ],
+  "answer": 3,
+  "explanation": "The answer is F. W. Taylor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d24",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Fayol gave how many principles of management?",
+  "options": [
+   "7",
+   "5",
+   "14",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 14.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d25",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "POSDCORB was coined by",
+  "options": [
+   "Weber",
+   "Taylor",
+   "Luther Gulick",
+   "Mayo"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Luther Gulick.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d26",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Hawthorne studies are associated with",
+  "options": [
+   "Fayol",
+   "Elton Mayo",
+   "McGregor",
+   "Herzberg"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Elton Mayo.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d27",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Appraisal by superiors, peers, subordinates and self is",
+  "options": [
+   "360 degree appraisal",
+   "ranking method only",
+   "confidential report",
+   "time study"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 360 degree appraisal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d28",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "A leader who takes decisions alone follows the style",
+  "options": [
+   "democratic",
+   "laissez-faire",
+   "participative",
+   "autocratic"
+  ],
+  "answer": 3,
+  "explanation": "The answer is autocratic.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d29",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "A leader giving almost complete freedom to the group is",
+  "options": [
+   "autocratic",
+   "bureaucratic",
+   "paternal",
+   "laissez-faire"
+  ],
+  "answer": 3,
+  "explanation": "The answer is laissez-faire.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d30",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Training is mainly meant to",
+  "options": [
+   "fix salary",
+   "recruit staff",
+   "improve knowledge and skill for the job",
+   "dissolve teams"
+  ],
+  "answer": 2,
+  "explanation": "The answer is improve knowledge and skill for the job.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d31",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Cooperatives help small farmers.\nReason (R): Pooling gives them bargaining power and cheaper inputs.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Scale.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d32",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Training improves work performance.\nReason (R): It builds knowledge and skills.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Capacity building.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d33",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The 1904 Act began cooperative credit in India.\n2. PACS operate at national level.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: The 1904 Act began cooperative credit in India. PACS operate at village level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d34",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. A cooperative is controlled by one outside investor.\n2. Maslow placed esteem above social needs.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "2 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: A cooperative is member controlled. Maslow placed esteem above social needs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d35",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Recruitment precedes selection.\n2. Amul is linked to the Anand pattern.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Recruitment precedes selection. Amul is linked to the Anand pattern.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d36",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The Ministry of Cooperation was formed in 1951.\n2. Herzberg said salary is the only motivator.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: The Ministry of Cooperation was formed in 2021. Hygiene factors prevent dissatisfaction in Herzberg's theory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d37",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Maslow, (Q) McGregor, (R) Herzberg with (1) two factor theory, (2) need hierarchy, (3) Theory X and Y.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-3, R-1",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 1,
+  "explanation": "Maslow: need hierarchy; McGregor: Theory X and Y; Herzberg: two factor theory",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d38",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Taylor, (Q) Fayol, (R) Mayo with (1) 14 principles, (2) Hawthorne studies, (3) scientific management.",
+  "options": [
+   "P-3, Q-1, R-2",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "Taylor: scientific management; Fayol: 14 principles; Mayo: Hawthorne studies",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d39",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) IFFCO, (Q) NAFED, (R) NDDB with (1) marketing, (2) fertiliser, (3) dairy.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "IFFCO: fertiliser; NAFED: marketing; NDDB: dairy",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d40",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) PACS, (Q) DCCB, (R) StCB with (1) village, (2) state, (3) district.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "PACS: village; DCCB: district; StCB: state",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d41",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "PACS operate at national level.",
+   "A cooperative is controlled by one outside investor.",
+   "The 1904 Act began cooperative credit in India.",
+   "Maslow placed physiological needs at the top."
+  ],
+  "answer": 2,
+  "explanation": "The 1904 Act began cooperative credit in India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d42",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "A cooperative is controlled by one outside investor.",
+   "PACS operate at village level.",
+   "Maslow placed physiological needs at the top.",
+   "Selection precedes recruitment."
+  ],
+  "answer": 1,
+  "explanation": "PACS operate at village level.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d43",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "A cooperative is member controlled.",
+   "Maslow placed physiological needs at the top.",
+   "Selection precedes recruitment.",
+   "Amul is a government department."
+  ],
+  "answer": 0,
+  "explanation": "A cooperative is member controlled.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d44",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Selection precedes recruitment.",
+   "Amul is a government department.",
+   "The Ministry of Cooperation was formed in 1951.",
+   "Maslow placed esteem above social needs."
+  ],
+  "answer": 3,
+  "explanation": "Maslow placed esteem above social needs.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d45",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Amul is a government department.",
+   "The Ministry of Cooperation was formed in 1951.",
+   "Herzberg said salary is the only motivator.",
+   "Recruitment precedes selection."
+  ],
+  "answer": 3,
+  "explanation": "Recruitment precedes selection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d46",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Ministry of Cooperation was formed in 1951.",
+   "Herzberg said salary is the only motivator.",
+   "Amul is linked to the Anand pattern.",
+   "Cooperative credit in India began after 1969."
+  ],
+  "answer": 2,
+  "explanation": "Amul is linked to the Anand pattern.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d47",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Herzberg said salary is the only motivator.",
+   "The Ministry of Cooperation was formed in 2021.",
+   "Cooperative credit in India began after 1969.",
+   "PACS operate at national level."
+  ],
+  "answer": 1,
+  "explanation": "The Ministry of Cooperation was formed in 2021.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d48",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Hygiene factors prevent dissatisfaction in Herzberg's theory.",
+   "Cooperative credit in India began after 1969.",
+   "PACS operate at national level.",
+   "A cooperative is controlled by one outside investor."
+  ],
+  "answer": 0,
+  "explanation": "Hygiene factors prevent dissatisfaction in Herzberg's theory.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d49",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Cooperative credit in India began after 1969.",
+   "PACS operate at village level.",
+   "A cooperative is member controlled.",
+   "Maslow placed esteem above social needs."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: The 1904 Act began cooperative credit in India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d50",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Maslow placed esteem above social needs.",
+   "Recruitment precedes selection.",
+   "Amul is linked to the Anand pattern.",
+   "A cooperative is controlled by one outside investor."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: A cooperative is member controlled.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d51",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Amul is linked to the Anand pattern.",
+   "The Ministry of Cooperation was formed in 2021.",
+   "Selection precedes recruitment.",
+   "Hygiene factors prevent dissatisfaction in Herzberg's theory."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Recruitment precedes selection.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-cooperatives-and-human-resources-d52",
+  "topicId": "ga6-cooperatives-and-human-resources",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Hygiene factors prevent dissatisfaction in Herzberg's theory.",
+   "The Ministry of Cooperation was formed in 1951.",
+   "The 1904 Act began cooperative credit in India.",
+   "PACS operate at village level."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The Ministry of Cooperation was formed in 2021.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d1",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NEP 2020 superseded the national policy of",
+  "options": [
+   "1968",
+   "1986",
+   "2000",
+   "2009"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1986.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d2",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The chair of the drafting committee of NEP 2020 was",
+  "options": [
+   "K. Kasturirangan",
+   "D. S. Kothari",
+   "M. S. Swaminathan",
+   "Yash Pal"
+  ],
+  "answer": 0,
+  "explanation": "The answer is K. Kasturirangan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d3",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The new school structure in NEP 2020 is",
+  "options": [
+   "10+2+3",
+   "8+4+3",
+   "6+6+4",
+   "5+3+3+4"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 5+3+3+4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d4",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The foundational stage of NEP lasts",
+  "options": [
+   "3 years",
+   "4 years",
+   "5 years",
+   "2 years"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 5 years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d5",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The preparatory stage lasts",
+  "options": [
+   "5 years",
+   "4 years",
+   "3 years",
+   "1 year"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 3 years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d6",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The secondary stage lasts",
+  "options": [
+   "3 years",
+   "4 years",
+   "5 years",
+   "2 years"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 4 years.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d7",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "NEP's structure covers ages",
+  "options": [
+   "3 to 18",
+   "6 to 14",
+   "5 to 16",
+   "3 to 14"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 3 to 18.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d8",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NEP targets a GER in higher education of",
+  "options": [
+   "30% by 2030",
+   "100% by 2025",
+   "75% by 2040",
+   "50% by 2035"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 50% by 2035.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d9",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NEP recommends public investment in education of",
+  "options": [
+   "1% of GDP",
+   "10% of GDP",
+   "3% of GDP",
+   "6% of GDP"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 6% of GDP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d10",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The mother tongue is preferred as medium at least up to",
+  "options": [
+   "grade 1 only",
+   "grade 12",
+   "grade 5",
+   "college"
+  ],
+  "answer": 2,
+  "explanation": "The answer is grade 5.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d11",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Foundational literacy and numeracy is to be achieved by",
+  "options": [
+   "grade 8",
+   "grade 3",
+   "grade 10",
+   "grade 12"
+  ],
+  "answer": 1,
+  "explanation": "The answer is grade 3.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d12",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The national mission for foundational literacy is",
+  "options": [
+   "NIPUN Bharat",
+   "PM-KUSUM",
+   "Ujjwala",
+   "Jal Jeevan"
+  ],
+  "answer": 0,
+  "explanation": "The answer is NIPUN Bharat.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d13",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The assessment centre proposed by NEP is",
+  "options": [
+   "PARAKH",
+   "NAAC",
+   "NIRF",
+   "UGC"
+  ],
+  "answer": 0,
+  "explanation": "The answer is PARAKH.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d14",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Under multiple exit, after one year a student gets a",
+  "options": [
+   "diploma",
+   "degree",
+   "doctorate",
+   "certificate"
+  ],
+  "answer": 3,
+  "explanation": "The answer is certificate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d15",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "After two years of the UG programme a student gets a",
+  "options": [
+   "certificate",
+   "honours degree",
+   "diploma",
+   "PG degree"
+  ],
+  "answer": 2,
+  "explanation": "The answer is diploma.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d16",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The credit storage system is called",
+  "options": [
+   "Credit Guarantee Fund",
+   "Academic Bank of Credits",
+   "Kisan Credit",
+   "Skill Voucher"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Academic Bank of Credits.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d17",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The single regulator proposed for higher education (except medical and legal) is",
+  "options": [
+   "AICTE",
+   "Higher Education Commission of India",
+   "ICAR",
+   "NCTE"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Higher Education Commission of India.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d18",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NEP 2020 discontinued the",
+  "options": [
+   "M.Phil.",
+   "Ph.D.",
+   "B.Ed.",
+   "PG degree"
+  ],
+  "answer": 0,
+  "explanation": "The answer is M.Phil..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d19",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Vocational exposure in schools is to begin from",
+  "options": [
+   "grade 11",
+   "grade 1",
+   "after college",
+   "grade 6"
+  ],
+  "answer": 3,
+  "explanation": "The answer is grade 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d20",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The minimum degree for teaching by 2030 is a",
+  "options": [
+   "one-year diploma",
+   "certificate course",
+   "4-year integrated B.Ed.",
+   "no qualification"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 4-year integrated B.Ed..",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d21",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The policy of 1968 followed the report of the",
+  "options": [
+   "Radhakrishnan Commission",
+   "Mudaliar Commission",
+   "Kothari Commission",
+   "Sarkaria Commission"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Kothari Commission.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d22",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The University Education Commission of 1948 was headed by",
+  "options": [
+   "D. S. Kothari",
+   "S. Radhakrishnan",
+   "Mudaliar",
+   "Zakir Husain"
+  ],
+  "answer": 1,
+  "explanation": "The answer is S. Radhakrishnan.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d23",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Secondary Education Commission of 1952 was chaired by",
+  "options": [
+   "A. L. Mudaliar",
+   "Radhakrishnan",
+   "Kothari",
+   "Kasturirangan"
+  ],
+  "answer": 0,
+  "explanation": "The answer is A. L. Mudaliar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d24",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The right to education for ages 6 to 14 is in Article",
+  "options": [
+   "45 only",
+   "19",
+   "32",
+   "21A"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 21A.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d25",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The RTE Act was passed in",
+  "options": [
+   "2002",
+   "2015",
+   "1995",
+   "2009"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2009.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d26",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The constitutional amendment inserting Article 21A was the",
+  "options": [
+   "42nd",
+   "73rd",
+   "86th",
+   "101st"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 86th.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d27",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Education is in which list of the Constitution?",
+  "options": [
+   "Union List only",
+   "Concurrent List",
+   "State List only",
+   "Residual"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Concurrent List.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d28",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "NEP 2020 was approved by the Cabinet in",
+  "options": [
+   "July 2020",
+   "January 2019",
+   "March 2021",
+   "August 2022"
+  ],
+  "answer": 0,
+  "explanation": "The answer is July 2020.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d29",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): NEP promotes mother tongue learning.\nReason (R): Young children grasp concepts better in a familiar language.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Comprehension.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d30",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): Multiple exit options help students.\nReason (R): They can leave with a recognised credential and return later.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Flexibility.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d31",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. NEP 2020 recommends 6% of GDP for education.\n2. It aims for 50% GER by 2025.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: NEP 2020 recommends 6% of GDP for education. It aims for 50% GER by 2035.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d32",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The school structure is 10+2.\n2. Multiple entry and exit is a feature of NEP.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: The school structure is 5+3+3+4. Multiple entry and exit is a feature of NEP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d33",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Kasturirangan chaired the drafting committee.\n2. Education is a concurrent subject.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: Kasturirangan chaired the drafting committee. Education is a concurrent subject.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d34",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. NEP requires single discipline colleges only.\n2. Vocational education begins only after graduation.\nWhich is/are correct?",
+  "options": [
+   "Neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: The NEP favours multidisciplinary universities. Vocational education starts from grade 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d35",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Foundational, (Q) Preparatory, (R) Secondary with (1) 4 years, (2) 5 years, (3) 3 years.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Foundational: 5 years; Preparatory: 3 years; Secondary: 4 years",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d36",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Kothari, (Q) Radhakrishnan, (R) Mudaliar with (1) 1948 university commission, (2) 1952 secondary, (3) 1964-66 commission.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "Kothari: 1964-66 commission; Radhakrishnan: 1948 university commission; Mudaliar: 1952 secondary",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d37",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) PARAKH, (Q) NIPUN Bharat, (R) ABC with (1) literacy and numeracy, (2) assessment, (3) credit bank.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "PARAKH: assessment; NIPUN Bharat: literacy and numeracy; ABC: credit bank",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d38",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) RTE Act, (Q) NEP, (R) Amendment 86 with (1) 2009, (2) 2002, (3) 2020.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "RTE Act: 2009; NEP: 2020; Amendment 86: 2002",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d39",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NEP 2020 recommends 6% of GDP for education.",
+   "It aims for 50% GER by 2025.",
+   "The school structure is 10+2.",
+   "NEP forbids leaving a programme midway with any credential."
+  ],
+  "answer": 0,
+  "explanation": "NEP 2020 recommends 6% of GDP for education.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d40",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The school structure is 10+2.",
+   "NEP forbids leaving a programme midway with any credential.",
+   "Kothari chaired the NEP 2020 drafting committee.",
+   "It aims for 50% GER by 2035."
+  ],
+  "answer": 3,
+  "explanation": "It aims for 50% GER by 2035.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d41",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NEP forbids leaving a programme midway with any credential.",
+   "Kothari chaired the NEP 2020 drafting committee.",
+   "Education is exclusively a Union subject.",
+   "The school structure is 5+3+3+4."
+  ],
+  "answer": 3,
+  "explanation": "The school structure is 5+3+3+4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d42",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Kothari chaired the NEP 2020 drafting committee.",
+   "Education is exclusively a Union subject.",
+   "Multiple entry and exit is a feature of NEP.",
+   "NEP requires single discipline colleges only."
+  ],
+  "answer": 2,
+  "explanation": "Multiple entry and exit is a feature of NEP.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d43",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Education is exclusively a Union subject.",
+   "Kasturirangan chaired the drafting committee.",
+   "NEP requires single discipline colleges only.",
+   "Vocational education begins only after graduation."
+  ],
+  "answer": 1,
+  "explanation": "Kasturirangan chaired the drafting committee.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d44",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Education is a concurrent subject.",
+   "NEP requires single discipline colleges only.",
+   "Vocational education begins only after graduation.",
+   "NEP 2020 recommends 1% of GDP for education."
+  ],
+  "answer": 0,
+  "explanation": "Education is a concurrent subject.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d45",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The NEP favours multidisciplinary universities.",
+   "Vocational education begins only after graduation.",
+   "NEP 2020 recommends 1% of GDP for education.",
+   "It aims for 50% GER by 2025."
+  ],
+  "answer": 0,
+  "explanation": "The NEP favours multidisciplinary universities.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d46",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NEP 2020 recommends 1% of GDP for education.",
+   "It aims for 50% GER by 2025.",
+   "The school structure is 10+2.",
+   "Vocational education starts from grade 6."
+  ],
+  "answer": 3,
+  "explanation": "Vocational education starts from grade 6.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d47",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "It aims for 50% GER by 2035.",
+   "The school structure is 5+3+3+4.",
+   "NEP 2020 recommends 1% of GDP for education.",
+   "Multiple entry and exit is a feature of NEP."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: NEP 2020 recommends 6% of GDP for education.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d48",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Multiple entry and exit is a feature of NEP.",
+   "The school structure is 10+2.",
+   "Kasturirangan chaired the drafting committee.",
+   "Education is a concurrent subject."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: The school structure is 5+3+3+4.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d49",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "Education is a concurrent subject.",
+   "Kothari chaired the NEP 2020 drafting committee.",
+   "The NEP favours multidisciplinary universities.",
+   "Vocational education starts from grade 6."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: Kasturirangan chaired the drafting committee.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-education-policy-2020-d50",
+  "topicId": "ga6-education-policy-2020",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "NEP requires single discipline colleges only.",
+   "Vocational education starts from grade 6.",
+   "NEP 2020 recommends 6% of GDP for education.",
+   "It aims for 50% GER by 2035."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: The NEP favours multidisciplinary universities.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d1",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The founding date of ICAR is",
+  "options": [
+   "15 August 1947",
+   "26 January 1950",
+   "2 October 1965",
+   "16 July 1929"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 16 July 1929.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d2",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICAR was first known as the",
+  "options": [
+   "Indian Crop Agency",
+   "Royal Crop Institute",
+   "Imperial Council of Agricultural Research",
+   "National Farm Board"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Imperial Council of Agricultural Research.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d3",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ICAR was set up following the recommendations of the",
+  "options": [
+   "Kothari Commission",
+   "Simon Commission",
+   "Royal Commission on Agriculture",
+   "Sarkaria Commission"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Royal Commission on Agriculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d4",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ex-officio President of ICAR is the",
+  "options": [
+   "Prime Minister",
+   "Union Minister of Agriculture",
+   "President of India",
+   "Finance Minister"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Union Minister of Agriculture.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d5",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Director General of ICAR is also Secretary of",
+  "options": [
+   "DARE",
+   "DBT",
+   "DST",
+   "MoFPI"
+  ],
+  "answer": 0,
+  "explanation": "The answer is DARE.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d6",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DARE was created in",
+  "options": [
+   "1929",
+   "1991",
+   "2002",
+   "1973"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1973.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d7",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The city that hosts NAARM is",
+  "options": [
+   "New Delhi",
+   "Karnal",
+   "Bengaluru",
+   "Hyderabad"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Hyderabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d8",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "NAARM was established in",
+  "options": [
+   "1960",
+   "1990",
+   "1976",
+   "2005"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1976.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d9",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ASRB was set up in",
+  "options": [
+   "1965",
+   "1973",
+   "1982",
+   "1998"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1973.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d10",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The first State Agricultural University in India is at",
+  "options": [
+   "Pantnagar",
+   "Ludhiana",
+   "Coimbatore",
+   "Pune"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Pantnagar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d11",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Pantnagar university was set up in",
+  "options": [
+   "1960",
+   "1947",
+   "1970",
+   "1980"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 1960.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d12",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which is NOT a deemed university under ICAR?",
+  "options": [
+   "IARI",
+   "IVRI",
+   "NDRI",
+   "CRIDA"
+  ],
+  "answer": 3,
+  "explanation": "The answer is CRIDA.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d13",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "IVRI is located at",
+  "options": [
+   "Karnal",
+   "Mumbai",
+   "Izatnagar",
+   "Hyderabad"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Izatnagar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d14",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "CIFE is at",
+  "options": [
+   "Kochi",
+   "Mumbai",
+   "Kolkata",
+   "Izatnagar"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Mumbai.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d15",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "IARI's campus is in",
+  "options": [
+   "Lucknow",
+   "New Delhi (Pusa)",
+   "Nagpur",
+   "Shimla"
+  ],
+  "answer": 1,
+  "explanation": "The answer is New Delhi (Pusa).",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d16",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Central Agricultural University for the north-east is at",
+  "options": [
+   "Imphal",
+   "Guwahati",
+   "Shillong",
+   "Itanagar"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Imphal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d17",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Rani Lakshmi Bai Central Agricultural University is at",
+  "options": [
+   "Gwalior",
+   "Indore",
+   "Jabalpur",
+   "Jhansi"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Jhansi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d18",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Dr Rajendra Prasad Central Agricultural University is at",
+  "options": [
+   "Patna City Hall",
+   "Ranchi",
+   "Pusa, Bihar",
+   "Varanasi"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Pusa, Bihar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d19",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "National Agriculture Education Day is observed on",
+  "options": [
+   "23 December",
+   "16 July",
+   "3 December",
+   "5 June"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 3 December.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d20",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "Kisan Diwas is observed on",
+  "options": [
+   "3 December",
+   "23 December",
+   "16 July",
+   "15 October"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 23 December.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d21",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The ICAR Foundation Day is",
+  "options": [
+   "16 July",
+   "16 October",
+   "5 September",
+   "1 April"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 16 July.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d22",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "All India Coordinated Research Projects mainly",
+  "options": [
+   "sell seeds",
+   "issue loans",
+   "regulate mandis",
+   "test technologies across multiple locations"
+  ],
+  "answer": 3,
+  "explanation": "The answer is test technologies across multiple locations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d23",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Bureau of Plant Genetic Resources is at",
+  "options": [
+   "Karnal",
+   "Lucknow",
+   "Nagpur",
+   "New Delhi"
+  ],
+  "answer": 3,
+  "explanation": "The answer is New Delhi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d24",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Bureau of Animal Genetic Resources is at",
+  "options": [
+   "Izatnagar",
+   "Hisar",
+   "Karnal",
+   "Anand"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Karnal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d25",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The National Bureau of Fish Genetic Resources is at",
+  "options": [
+   "Kochi",
+   "Lucknow",
+   "Chennai",
+   "Barrackpore"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Lucknow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d26",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Bureau of Soil Survey and Land Use Planning is at",
+  "options": [
+   "Nagpur",
+   "Bhopal",
+   "Jodhpur",
+   "Dehradun"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Nagpur.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d27",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Bureau of Agricultural Insect Resources is at",
+  "options": [
+   "Bengaluru",
+   "Pune",
+   "Ranchi",
+   "Delhi"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Bengaluru.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d28",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Indian Institute of Soil Science is at",
+  "options": [
+   "Nagpur",
+   "Karnal",
+   "Lucknow",
+   "Bhopal"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Bhopal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d29",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Indian Institute of Sugarcane Research is at",
+  "options": [
+   "Coimbatore",
+   "Kanpur",
+   "Lucknow",
+   "Pune"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Lucknow.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d30",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Indian Agricultural Statistics Research Institute is at",
+  "options": [
+   "Hyderabad",
+   "New Delhi",
+   "Kalyani",
+   "Anand"
+  ],
+  "answer": 1,
+  "explanation": "The answer is New Delhi.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d31",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): AICRPs speed up release of varieties.\nReason (R): They test entries at many agro-climatic locations.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Multi-location testing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d32",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): SAUs were modelled on the US land grant system.\nReason (R): They combine teaching, research and extension.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Integrated mandate.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d33",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. ICAR was established in 1929.\n2. NAARM is at Karnal.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2",
+   "1 only"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: ICAR was established in 1929. NAARM is at Hyderabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d34",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The Prime Minister is ICAR President.\n2. DARE was created in 1973.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Both 1 and 2",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: The Union Agriculture Minister is ICAR President. DARE was created in 1973.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d35",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. Pantnagar was the first SAU.\n2. NDRI is at Karnal.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: Pantnagar was the first SAU. NDRI is at Karnal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d36",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. ASRB fixes MSP.\n2. NAARM awards the BSc to all SAU students.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "Neither 1 nor 2",
+   "2 only",
+   "Both 1 and 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: ASRB recruits scientists. IARI is a deemed university.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d37",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) ICAR, (Q) DARE, (R) NAARM with (1) 1976, (2) 1929, (3) 1973.",
+  "options": [
+   "P-2, Q-3, R-1",
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 0,
+  "explanation": "ICAR: 1929; DARE: 1973; NAARM: 1976",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d38",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) IARI, (Q) IVRI, (R) NDRI with (1) Izatnagar, (2) Karnal, (3) New Delhi.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-3, Q-1, R-2"
+  ],
+  "answer": 3,
+  "explanation": "IARI: New Delhi; IVRI: Izatnagar; NDRI: Karnal",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d39",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) NBPGR, (Q) NBAGR, (R) NBFGR with (1) Karnal, (2) New Delhi, (3) Lucknow.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 3,
+  "explanation": "NBPGR: New Delhi; NBAGR: Karnal; NBFGR: Lucknow",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d40",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Kisan Diwas, (Q) Education Day, (R) ICAR Foundation Day with (1) 23 December, (2) 16 July, (3) 3 December.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 2,
+  "explanation": "Kisan Diwas: 23 December; Education Day: 3 December; ICAR Foundation Day: 16 July",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d41",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NAARM is at Karnal.",
+   "ICAR was established in 1929.",
+   "The Prime Minister is ICAR President.",
+   "DARE was created in 1929."
+  ],
+  "answer": 1,
+  "explanation": "ICAR was established in 1929.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d42",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NAARM is at Hyderabad.",
+   "The Prime Minister is ICAR President.",
+   "DARE was created in 1929.",
+   "Ludhiana was the first SAU."
+  ],
+  "answer": 0,
+  "explanation": "NAARM is at Hyderabad.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d43",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The Union Agriculture Minister is ICAR President.",
+   "DARE was created in 1929.",
+   "Ludhiana was the first SAU.",
+   "NDRI is at Anand."
+  ],
+  "answer": 0,
+  "explanation": "The Union Agriculture Minister is ICAR President.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d44",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Ludhiana was the first SAU.",
+   "NDRI is at Anand.",
+   "ASRB fixes MSP.",
+   "DARE was created in 1973."
+  ],
+  "answer": 3,
+  "explanation": "DARE was created in 1973.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d45",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NDRI is at Anand.",
+   "ASRB fixes MSP.",
+   "Pantnagar was the first SAU.",
+   "NAARM awards the BSc to all SAU students."
+  ],
+  "answer": 2,
+  "explanation": "Pantnagar was the first SAU.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d46",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "ASRB fixes MSP.",
+   "NDRI is at Karnal.",
+   "NAARM awards the BSc to all SAU students.",
+   "ICAR was established in 1969."
+  ],
+  "answer": 1,
+  "explanation": "NDRI is at Karnal.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d47",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "NAARM awards the BSc to all SAU students.",
+   "ASRB recruits scientists.",
+   "ICAR was established in 1969.",
+   "NAARM is at Karnal."
+  ],
+  "answer": 1,
+  "explanation": "ASRB recruits scientists.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d48",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "IARI is a deemed university.",
+   "ICAR was established in 1969.",
+   "NAARM is at Karnal.",
+   "The Prime Minister is ICAR President."
+  ],
+  "answer": 0,
+  "explanation": "IARI is a deemed university.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d49",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "NAARM is at Hyderabad.",
+   "The Union Agriculture Minister is ICAR President.",
+   "DARE was created in 1973.",
+   "ICAR was established in 1969."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: ICAR was established in 1929.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d50",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "DARE was created in 1973.",
+   "Pantnagar was the first SAU.",
+   "The Prime Minister is ICAR President.",
+   "NDRI is at Karnal."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: The Union Agriculture Minister is ICAR President.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d51",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "NDRI is at Karnal.",
+   "ASRB recruits scientists.",
+   "Ludhiana was the first SAU.",
+   "IARI is a deemed university."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: Pantnagar was the first SAU.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-icar-naarm-and-agricultural-universities-d52",
+  "topicId": "ga6-icar-naarm-and-agricultural-universities",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "IARI is a deemed university.",
+   "ASRB fixes MSP.",
+   "ICAR was established in 1929.",
+   "NAARM is at Hyderabad."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: ASRB recruits scientists.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d1",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first Krishi Vigyan Kendra was established at",
+  "options": [
+   "Puducherry",
+   "Coimbatore",
+   "Pantnagar",
+   "Delhi"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Puducherry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d2",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The first KVK was set up in",
+  "options": [
+   "1952",
+   "1985",
+   "1992",
+   "1974"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1974.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d3",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "KVKs were recommended by the committee headed by",
+  "options": [
+   "Kothari",
+   "Ashok Mehta",
+   "Balwant Rai Mehta",
+   "Mohan Singh Mehta"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Mohan Singh Mehta.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d4",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "KVKs are mainly funded by",
+  "options": [
+   "RBI",
+   "SEBI",
+   "ICAR",
+   "NITI Aayog only"
+  ],
+  "answer": 2,
+  "explanation": "The answer is ICAR.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d5",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "KVK activities are monitored at zonal level by",
+  "options": [
+   "NABARD",
+   "ATARI",
+   "ICRISAT",
+   "SAIL"
+  ],
+  "answer": 1,
+  "explanation": "The answer is ATARI.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d6",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An FLD is a",
+  "options": [
+   "front line demonstration",
+   "farm loan document",
+   "field level duty",
+   "forest land department"
+  ],
+  "answer": 0,
+  "explanation": "The answer is front line demonstration.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d7",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "OFT stands for",
+  "options": [
+   "on-farm trial",
+   "off-farm tax",
+   "organic food test",
+   "open field tillage"
+  ],
+  "answer": 0,
+  "explanation": "The answer is on-farm trial.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d8",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The main principle of KVK training is",
+  "options": [
+   "rote learning",
+   "lecture only",
+   "written exam",
+   "learning by doing"
+  ],
+  "answer": 3,
+  "explanation": "The answer is learning by doing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d9",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "ATMA stands for",
+  "options": [
+   "All Tribal Marketing Association",
+   "Agri Trade Monitoring Authority",
+   "Agricultural Technology Management Agency",
+   "Animal Treatment and Medicine Agency"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Agricultural Technology Management Agency.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d10",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The usual size of an SHG is",
+  "options": [
+   "100 to 200",
+   "10 to 20 members",
+   "2 to 3",
+   "500"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 10 to 20 members.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d11",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The SHG-Bank Linkage Programme was started by NABARD in",
+  "options": [
+   "1975",
+   "1992",
+   "2011",
+   "2004"
+  ],
+  "answer": 1,
+  "explanation": "The answer is 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d12",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Grameen Bank was founded by",
+  "options": [
+   "Muhammad Yunus",
+   "Verghese Kurien",
+   "Amartya Sen",
+   "Ela Bhatt"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Muhammad Yunus.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d13",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "DAY-NRLM was launched in",
+  "options": [
+   "1999",
+   "2005",
+   "2018",
+   "2011"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 2011.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d14",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Lakhpati Didi initiative targets",
+  "options": [
+   "tractor sales",
+   "crop insurance for traders",
+   "income of women SHG members",
+   "fish export"
+  ],
+  "answer": 2,
+  "explanation": "The answer is income of women SHG members.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d15",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Societies Registration Act is of",
+  "options": [
+   "1956",
+   "2010",
+   "1860",
+   "1904"
+  ],
+  "answer": 2,
+  "explanation": "The answer is 1860.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d16",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Foreign contributions to NGOs are regulated by",
+  "options": [
+   "RTI Act",
+   "FCRA",
+   "FEMA alone for goods",
+   "Companies Act only"
+  ],
+  "answer": 1,
+  "explanation": "The answer is FCRA.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d17",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Community Development Programme was launched on",
+  "options": [
+   "2 October 1952",
+   "15 August 1947",
+   "26 January 1950",
+   "14 November 1960"
+  ],
+  "answer": 0,
+  "explanation": "The answer is 2 October 1952.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d18",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The National Extension Service was started in",
+  "options": [
+   "1947",
+   "1966",
+   "1979",
+   "1953"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1953.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d19",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Lab to Land programme was started in",
+  "options": [
+   "1952",
+   "1991",
+   "2004",
+   "1979"
+  ],
+  "answer": 3,
+  "explanation": "The answer is 1979.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d20",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The Training and Visit system of extension is associated with",
+  "options": [
+   "F. L. Brayne",
+   "Tagore",
+   "Daniel Benor",
+   "Albert Mayer"
+  ],
+  "answer": 2,
+  "explanation": "The answer is Daniel Benor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d21",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Sriniketan experiment is linked with",
+  "options": [
+   "Gandhiji at Sevagram",
+   "Rabindranath Tagore",
+   "Brayne",
+   "Mayer"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Rabindranath Tagore.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d22",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Gurgaon experiment was led by",
+  "options": [
+   "F. L. Brayne",
+   "Albert Mayer",
+   "Spencer Hatch",
+   "Benor"
+  ],
+  "answer": 0,
+  "explanation": "The answer is F. L. Brayne.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d23",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The Etawah pilot project was led by",
+  "options": [
+   "Albert Mayer",
+   "Brayne",
+   "Tagore",
+   "Hatch"
+  ],
+  "answer": 0,
+  "explanation": "The answer is Albert Mayer.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d24",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Marthandam project is associated with",
+  "options": [
+   "Mayer",
+   "Benor",
+   "Brayne",
+   "Spencer Hatch"
+  ],
+  "answer": 3,
+  "explanation": "The answer is Spencer Hatch.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d25",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "easy",
+  "stem": "The extension approach of learning by seeing is served mainly by",
+  "options": [
+   "written tests",
+   "radio silence",
+   "demonstrations",
+   "audits"
+  ],
+  "answer": 2,
+  "explanation": "The answer is demonstrations.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d26",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "The ICAR institute of women in agriculture is at",
+  "options": [
+   "Lucknow",
+   "Bhubaneswar",
+   "Hyderabad",
+   "Jaipur"
+  ],
+  "answer": 1,
+  "explanation": "The answer is Bhubaneswar.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d27",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "An FPO is formed mainly by",
+  "options": [
+   "traders alone",
+   "farmers who are producers",
+   "bank managers",
+   "exporters only"
+  ],
+  "answer": 1,
+  "explanation": "The answer is farmers who are producers.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d28",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "The Gram Sabha consists of",
+  "options": [
+   "all registered voters of the village",
+   "only the sarpanch",
+   "landless persons only",
+   "government officers"
+  ],
+  "answer": 0,
+  "explanation": "The answer is all registered voters of the village.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d29",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): FLDs convince farmers.\nReason (R): They show results on farmers' own fields.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Seeing is believing.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d30",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Assertion (A): SHGs help women access credit.\nReason (R): Group guarantee replaces physical collateral.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": 0,
+  "explanation": "Peer pressure.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d31",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. The first KVK was at Puducherry.\n2. SHGs forbid members from saving.\nWhich is/are correct?",
+  "options": [
+   "2 only",
+   "Both 1 and 2",
+   "1 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Correct facts: The first KVK was at Puducherry. SHGs encourage savings and internal lending.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d32",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. RBI closed SHG-bank linkage in 1992.\n2. KVKs conduct on-farm trials.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Correct facts: NABARD started SHG-bank linkage in 1992. KVKs conduct on-farm trials.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d33",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. CDP began in 1952.\n2. T and V system is associated with Benor.\nWhich is/are correct?",
+  "options": [
+   "Both 1 and 2",
+   "1 only",
+   "2 only",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Correct facts: CDP began in 1952. T and V system is associated with Benor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d34",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Consider these statements.\n1. NGOs cannot be registered at all.\n2. KVKs are international centres of CGIAR.\nWhich is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "explanation": "Correct facts: Societies can be registered under the 1860 Act. KVKs are district level centres.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d35",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) Sriniketan, (Q) Gurgaon, (R) Etawah with (1) Mayer, (2) Tagore, (3) Brayne.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "explanation": "Sriniketan: Tagore; Gurgaon: Brayne; Etawah: Mayer",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d36",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) KVK, (Q) SHG-bank linkage, (R) DAY-NRLM with (1) 1992, (2) 2011, (3) 1974.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-1, Q-3, R-2",
+   "P-3, Q-1, R-2",
+   "P-2, Q-1, R-3"
+  ],
+  "answer": 2,
+  "explanation": "KVK: 1974; SHG-bank linkage: 1992; DAY-NRLM: 2011",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d37",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) OFT, (Q) FLD, (R) ATMA with (1) front line demonstration, (2) on-farm trial, (3) technology management agency.",
+  "options": [
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-1, Q-3, R-2",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 1,
+  "explanation": "OFT: on-farm trial; FLD: front line demonstration; ATMA: technology management agency",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d38",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Match the pairs: (P) CDP, (Q) NES, (R) Lab to Land with (1) 1952, (2) 1979, (3) 1953.",
+  "options": [
+   "P-1, Q-3, R-2",
+   "P-1, Q-2, R-3",
+   "P-2, Q-1, R-3",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 0,
+  "explanation": "CDP: 1952; NES: 1953; Lab to Land: 1979",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d39",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The first KVK was at Puducherry.",
+   "SHGs forbid members from saving.",
+   "RBI closed SHG-bank linkage in 1992.",
+   "KVKs only sell fertiliser."
+  ],
+  "answer": 0,
+  "explanation": "The first KVK was at Puducherry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d40",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "RBI closed SHG-bank linkage in 1992.",
+   "KVKs only sell fertiliser.",
+   "CDP began in 1982.",
+   "SHGs encourage savings and internal lending."
+  ],
+  "answer": 3,
+  "explanation": "SHGs encourage savings and internal lending.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d41",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "KVKs only sell fertiliser.",
+   "CDP began in 1982.",
+   "NABARD started SHG-bank linkage in 1992.",
+   "T and V system was founded by Tagore."
+  ],
+  "answer": 2,
+  "explanation": "NABARD started SHG-bank linkage in 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d42",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "CDP began in 1982.",
+   "KVKs conduct on-farm trials.",
+   "T and V system was founded by Tagore.",
+   "NGOs cannot be registered at all."
+  ],
+  "answer": 1,
+  "explanation": "KVKs conduct on-farm trials.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d43",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "T and V system was founded by Tagore.",
+   "CDP began in 1952.",
+   "NGOs cannot be registered at all.",
+   "KVKs are international centres of CGIAR."
+  ],
+  "answer": 1,
+  "explanation": "CDP began in 1952.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d44",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "T and V system is associated with Benor.",
+   "NGOs cannot be registered at all.",
+   "KVKs are international centres of CGIAR.",
+   "The first KVK was at Ludhiana in 1960."
+  ],
+  "answer": 0,
+  "explanation": "T and V system is associated with Benor.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d45",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "topic-test",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "KVKs are international centres of CGIAR.",
+   "The first KVK was at Ludhiana in 1960.",
+   "SHGs forbid members from saving.",
+   "Societies can be registered under the 1860 Act."
+  ],
+  "answer": 3,
+  "explanation": "Societies can be registered under the 1860 Act.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d46",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "medium",
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The first KVK was at Ludhiana in 1960.",
+   "SHGs forbid members from saving.",
+   "KVKs are district level centres.",
+   "RBI closed SHG-bank linkage in 1992."
+  ],
+  "answer": 2,
+  "explanation": "KVKs are district level centres.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d47",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "SHGs encourage savings and internal lending.",
+   "NABARD started SHG-bank linkage in 1992.",
+   "The first KVK was at Ludhiana in 1960.",
+   "KVKs conduct on-farm trials."
+  ],
+  "answer": 2,
+  "explanation": "The correct statement is: The first KVK was at Puducherry.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d48",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "KVKs conduct on-farm trials.",
+   "RBI closed SHG-bank linkage in 1992.",
+   "CDP began in 1952.",
+   "T and V system is associated with Benor."
+  ],
+  "answer": 1,
+  "explanation": "The correct statement is: NABARD started SHG-bank linkage in 1992.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d49",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "CDP began in 1982.",
+   "T and V system is associated with Benor.",
+   "Societies can be registered under the 1860 Act.",
+   "KVKs are district level centres."
+  ],
+  "answer": 0,
+  "explanation": "The correct statement is: CDP began in 1952.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ },
+ {
+  "id": "ga6-kvks-ngos-and-self-help-groups-d50",
+  "topicId": "ga6-kvks-ngos-and-self-help-groups",
+  "pool": "bank",
+  "label": "practice",
+  "difficulty": "hard",
+  "stem": "Which of the following statements is NOT correct?",
+  "options": [
+   "KVKs are district level centres.",
+   "The first KVK was at Puducherry.",
+   "SHGs encourage savings and internal lending.",
+   "NGOs cannot be registered at all."
+  ],
+  "answer": 3,
+  "explanation": "The correct statement is: Societies can be registered under the 1860 Act.",
+  "check": {
+   "status": "verified",
+   "note": "Drafted and self-checked by AI; not reviewed by a second person"
+  }
+ }
+]
