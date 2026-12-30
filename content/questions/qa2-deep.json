@@ -545,15 +545,15 @@
   "pool": "bank",
   "label": "practice",
   "difficulty": "hard",
-  "stem": "A student needs 33% to pass, scores 120 and fails by 15 marks. The maximum marks are",
+  "stem": "A student needs 33% to pass, scores 150 and fails by 15 marks. The maximum marks are",
   "options": [
-   "459.09",
-   "359.09",
-   "318.18",
-   "409.09"
+   "550",
+   "450",
+   "409.09",
+   "500"
   ],
   "answer": 3,
-  "explanation": "33% of M = 135.",
+  "explanation": "33% of M = 165.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
@@ -2367,10 +2367,10 @@
   "difficulty": "hard",
   "stem": "Two numbers are in the ratio 3:5. Adding 8 to each makes it 5:7. The smaller number is",
   "options": [
-   "-20",
-   "-4",
-   "-24",
-   "-12"
+   "20",
+   "24",
+   "13",
+   "12"
   ],
   "answer": 3,
   "explanation": "(3x+8)/(5x+8) = 5/7.",
@@ -2387,10 +2387,10 @@
   "difficulty": "hard",
   "stem": "Two numbers are in the ratio 2:3. Adding 6 to each makes it 3:4. The smaller number is",
   "options": [
-   "-18",
-   "-6",
-   "-12",
-   "-24"
+   "18",
+   "24",
+   "12",
+   "13"
   ],
   "answer": 2,
   "explanation": "(2x+6)/(3x+6) = 3/4.",
@@ -2407,10 +2407,10 @@
   "difficulty": "hard",
   "stem": "Two numbers are in the ratio 4:5. Adding 10 to each makes it 9:11. The smaller number is",
   "options": [
-   "-100",
-   "-70",
-   "-80",
-   "-160"
+   "100",
+   "90",
+   "80",
+   "160"
   ],
   "answer": 2,
   "explanation": "(4x+10)/(5x+10) = 9/11.",
@@ -2427,10 +2427,10 @@
   "difficulty": "hard",
   "stem": "Two numbers are in the ratio 5:7. Adding 4 to each makes it 3:4. The smaller number is",
   "options": [
-   "-28",
-   "-20",
-   "-16",
-   "-40"
+   "28",
+   "20",
+   "24",
+   "40"
   ],
   "answer": 1,
   "explanation": "(5x+4)/(7x+4) = 3/4.",
@@ -2445,12 +2445,12 @@
   "pool": "topic-test",
   "label": "practice",
   "difficulty": "hard",
-  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 1:2:3 worth ₹280. The number of 50-paise coins is",
+  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 1:2:3 worth ₹275. The number of 50-paise coins is",
   "options": [
-   "203.64",
-   "101.82",
-   "305.45",
-   "407.27"
+   "200",
+   "100",
+   "300",
+   "400"
   ],
   "answer": 0,
   "explanation": "Value of one ratio set is ₹2.75.",
@@ -2465,12 +2465,12 @@
   "pool": "bank",
   "label": "practice",
   "difficulty": "hard",
-  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 2:3:5 worth ₹460. The number of 50-paise coins is",
+  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 2:3:5 worth ₹475. The number of 50-paise coins is",
   "options": [
-   "193.68",
-   "484.21",
-   "581.05",
-   "290.53"
+   "200",
+   "500",
+   "600",
+   "300"
   ],
   "answer": 3,
   "explanation": "Value of one ratio set is ₹4.75.",
@@ -2505,12 +2505,12 @@
   "pool": "topic-test",
   "label": "practice",
   "difficulty": "hard",
-  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 3:2:1 worth ₹520. The number of 50-paise coins is",
+  "stem": "A bag holds ₹1, 50-paise and 25-paise coins in the ratio 3:2:1 worth ₹425. The number of 50-paise coins is",
   "options": [
-   "367.06",
-   "122.35",
-   "244.71",
-   "489.41"
+   "300",
+   "100",
+   "200",
+   "400"
   ],
   "answer": 2,
   "explanation": "Value of one ratio set is ₹4.25.",
@@ -3485,15 +3485,15 @@
   "pool": "bank",
   "label": "practice",
   "difficulty": "hard",
-  "stem": "Rationalise: 1/(√5 − √3)",
+  "stem": "Rationalise: 1/(√6 − √5)",
   "options": [
-   "√5 − √3",
-   "√5 + √3",
-   "2(√5 + √3) / 2",
-   "(√5 + √3) / 8"
+   "√6 − √5",
+   "√6 + √5",
+   "1(√6 + √5) / 2",
+   "(√6 + √5) / 11"
   ],
   "answer": 1,
-  "explanation": "Multiply by the conjugate; the denominator is 5−3 = 1.",
+  "explanation": "Multiply by the conjugate; the denominator is 6−5 = 1.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"

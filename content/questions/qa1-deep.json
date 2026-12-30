@@ -2165,15 +2165,15 @@
   "pool": "bank",
   "label": "practice",
   "difficulty": "hard",
-  "stem": "The digits of a two-digit number add to 13. Reversing the digits reduces it by 63. The number is",
+  "stem": "The digits of a two-digit number add to 13. Reversing the digits reduces it by 45. The number is",
   "options": [
-   "40",
-   "112",
-   "94",
-   "103"
+   "49",
+   "103",
+   "85",
+   "94"
   ],
   "answer": 3,
-  "explanation": "Digit difference = 63/9 = 7.",
+  "explanation": "Digit difference = 45/9 = 5.",
   "check": {
    "status": "verified",
    "note": "Drafted and self-checked by AI; not reviewed by a second person"
