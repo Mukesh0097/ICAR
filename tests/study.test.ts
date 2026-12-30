@@ -62,7 +62,7 @@ describe("provenance rules", () => {
   it("wants the original of an adapted question", () => expect(change({ label: "adapted-pyq" })).toContain("reference to its original"));
   it("will not call notes verified without a source", () => {
     const c = loadContent();
-    c.notes[0] = { ...c.notes[0], status: "verified" };
+    c.notes[0] = { ...c.notes[0], status: "verified", sources: [] };
     expect(validate(c).join()).toContain("need a source");
   });
 });
